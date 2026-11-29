@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261129-01-i-want-to-take-some-time",
+    "legacyKey": "English:I want to take some time to declutter the bedroom so it feels spotless.",
+    "pairId": "wife-20261129-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "routine",
+    "tags": [
+      "routine"
+    ],
+    "sentence": "I want to take some time to declutter the bedroom so it feels spotless.",
+    "translation": "침실이 아주 깔끔하게 느껴지도록 시간을 내어 정리하고 싶어요.",
+    "cloze": "declutter",
+    "keyPoints": "declutter는 집안 정리나 불필요한 물건을 비울 때 쓰는 실생활 필수 동사입니다.",
+    "vocabIds": [
+      "en-vocab-declutter",
+      "en-vocab-spotless"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-en-wife-20261129-02-spending-a-peaceful-afte",
+    "legacyKey": "English:Spending a peaceful afternoon at home helps me recharge completely.",
+    "pairId": "wife-20261129-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "Spending a peaceful afternoon at home helps me recharge completely.",
+    "translation": "집에서 평화로운 오후를 보내는 것은 내가 완전히 재충전하는 데 도움이 된다.",
+    "cloze": "peaceful afternoon",
+    "keyPoints": "peaceful은 조용하고 평온한 분위기를 묘사할 때 자주 쓰입니다.",
+    "vocabIds": [
+      "en-vocab-recharge",
+      "en-vocab-peaceful"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-en-wife-20261129-03-there-is-no-rush-today",
+    "legacyKey": "English:There is no rush today, so let us just take it easy.",
+    "pairId": "wife-20261129-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "expression",
+    "tags": [
+      "expression"
+    ],
+    "sentence": "There is no rush today, so let us just take it easy.",
+    "translation": "오늘은 서두를 필요 없으니 그냥 마음 편히 쉬엄쉬엄 하자.",
+    "cloze": "take it easy",
+    "keyPoints": "take it easy는 상대방을 안심시키거나 휴식을 권할 때 쓰는 부드러운 표현입니다.",
+    "vocabIds": [
+      "en-vocab-takeiteasy",
+      "en-vocab-burden"
+    ],
+    "date": "2026-11-29"
+  },
+  {
     "id": "s-en-wife-20261128-01-could-i-have-a-medium-de",
     "legacyKey": "English:Could I have a medium decaf latte to go, please?",
     "pairId": "wife-20261128-01",

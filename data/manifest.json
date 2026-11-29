@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T04:34:28.388Z",
+  "updatedAt": "2026-11-29T03:31:41.020Z",
   "counts": {
-    "vocab": 582,
-    "sentences": 388,
-    "pairs": 188
+    "vocab": 592,
+    "sentences": 398,
+    "pairs": 193
   },
   "languages": [
     "English",
@@ -37,6 +37,7 @@
     "dining",
     "drinks",
     "emotion",
+    "family",
     "food",
     "health",
     "hiking",
@@ -75,17 +76,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-11-28",
+  "latestDate": "2026-11-29",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-08-30",
+    "cutoffIso": "2026-08-31",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-11",
-        "vocabCount": 90,
-        "sentenceCount": 80
+        "vocabCount": 100,
+        "sentenceCount": 90
       },
       {
         "month": "2026-10",

@@ -1,5 +1,195 @@
 [
   {
+    "id": "en-pulse",
+    "legacyKey": "English:pulse",
+    "lang": "English",
+    "level": "B1",
+    "word": "pulse",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "맥박",
+    "example": "Take a moment to check your pulse.",
+    "tags": [
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-01"
+  },
+  {
+    "id": "de-puls",
+    "legacyKey": "German:der Puls",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Puls",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Pulse)",
+    "gender": "der",
+    "plural": "die Pulse",
+    "meaning": "맥박",
+    "example": "Es ist wichtig, den Puls nach dem Training zu messen.",
+    "tags": [
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-01"
+  },
+  {
+    "id": "en-posture",
+    "legacyKey": "English:posture",
+    "lang": "English",
+    "level": "B1",
+    "word": "posture",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "자세",
+    "example": "Good posture helps prevent back pain.",
+    "tags": [
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-02"
+  },
+  {
+    "id": "de-haltung",
+    "legacyKey": "German:die Körperhaltung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Körperhaltung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Körperhaltungen)",
+    "gender": "die",
+    "plural": "die Körperhaltungen",
+    "meaning": "신체 자세",
+    "example": "Eine aufrechte Körperhaltung ist wichtig für die Gesundheit.",
+    "tags": [
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-02"
+  },
+  {
+    "id": "en-curiosity",
+    "legacyKey": "English:curiosity",
+    "lang": "English",
+    "level": "B1",
+    "word": "curiosity",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "호기심",
+    "example": "Children show great curiosity about nature.",
+    "tags": [
+      "family"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-03"
+  },
+  {
+    "id": "de-neugier",
+    "legacyKey": "German:die Neugier",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Neugier",
+    "pos": "noun",
+    "posDetail": "Feminin",
+    "gender": "die",
+    "plural": null,
+    "meaning": "호기심",
+    "example": "Die Neugier der Kinder ist grenzenlos.",
+    "tags": [
+      "family"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-03"
+  },
+  {
+    "id": "en-laughter",
+    "legacyKey": "English:laughter",
+    "lang": "English",
+    "level": "A2",
+    "word": "laughter",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "웃음",
+    "example": "Laughter filled the living room.",
+    "tags": [
+      "family"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-04"
+  },
+  {
+    "id": "de-das-gelaechter",
+    "legacyKey": "German:das Gelächter",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Gelächter",
+    "pos": "noun",
+    "posDetail": "Neutrum",
+    "gender": "das",
+    "plural": null,
+    "meaning": "웃음소리",
+    "example": "Aus der Küche war fröhliches Gelächter zu hören.",
+    "tags": [
+      "family"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-04"
+  },
+  {
+    "id": "en-priority",
+    "legacyKey": "English:priority",
+    "lang": "English",
+    "level": "B1",
+    "word": "priority",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "우선순위",
+    "example": "Setting tasks helps manage priorities.",
+    "tags": [
+      "planning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-05"
+  },
+  {
+    "id": "de-zielsetzung",
+    "legacyKey": "German:die Zielsetzung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Zielsetzung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Zielsetzungen)",
+    "gender": "die",
+    "plural": "die Zielsetzungen",
+    "meaning": "목표 설정",
+    "example": "Eine klare Zielsetzung ist für nächste Woche entscheidend.",
+    "tags": [
+      "planning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "20261129-05"
+  },
+  {
     "id": "de-01-1",
     "legacyKey": "German:der Fahrradanhänger",
     "lang": "German",

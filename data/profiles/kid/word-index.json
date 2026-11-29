@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T04:34:39.884Z",
+  "updatedAt": "2026-11-29T03:31:52.288Z",
   "counts": {
-    "vocab": 48,
-    "sentences": 24,
-    "englishVocab": 48,
+    "vocab": 54,
+    "sentences": 27,
+    "englishVocab": 54,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "rain",
+      "wet",
+      "sofa",
+      "rest",
+      "help",
+      "kind",
       "monkey",
       "banana",
       "balloon",
@@ -61,6 +67,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-11-29",
+      "lang": "English",
+      "sentence": "The rain is cool today."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "English",
+      "sentence": "Coco takes a rest on the sofa."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "English",
+      "sentence": "You are very kind to help me."
+    },
     {
       "date": "2026-11-28",
       "lang": "English",

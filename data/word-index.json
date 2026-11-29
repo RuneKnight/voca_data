@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T04:34:28.388Z",
+  "updatedAt": "2026-11-29T03:31:41.020Z",
   "counts": {
-    "vocab": 582,
-    "sentences": 388,
-    "englishVocab": 254,
-    "germanVocab": 328
+    "vocab": 592,
+    "sentences": 398,
+    "englishVocab": 259,
+    "germanVocab": 333
   },
   "words": {
     "English": [
+      "pulse",
+      "posture",
+      "curiosity",
+      "laughter",
+      "priority",
       "trailer",
       "dirt road",
       "main course",
@@ -265,6 +270,11 @@
       "relaxing"
     ],
     "German": [
+      "der Puls",
+      "die Körperhaltung",
+      "die Neugier",
+      "das Gelächter",
+      "die Zielsetzung",
       "der Fahrradanhänger",
       "der Feldweg",
       "die Kaffeepause",
@@ -597,6 +607,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-11-29",
+      "lang": "English",
+      "sentence": "Take a moment to check your pulse and relax your shoulders."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "German",
+      "sentence": "Nimm dir einen Moment Zeit, um den Puls zu messen und die Schultern zu entspannen."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "English",
+      "sentence": "Maintaining good posture while working at the desk is essential."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "German",
+      "sentence": "Das Halten einer guten Körperhaltung am Schreibtisch ist von großer Bedeutung."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "English",
+      "sentence": "My daughter asked a lot of questions out of pure curiosity."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "German",
+      "sentence": "Meine Tochter stellte aus purem Jux und Neugier viele Fragen."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "English",
+      "sentence": "Warm laughter filled the kitchen during dinner."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "German",
+      "sentence": "Herzliches Gelächter erfüllte die Küche beim Abendessen."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "English",
+      "sentence": "We need to set our priorities for next week on Monday morning."
+    },
+    {
+      "date": "2026-11-29",
+      "lang": "German",
+      "sentence": "Wir müssen am Montagmorgen unsere Zielsetzungen für die nächste Woche festlegen."
+    },
+    {
       "date": "2026-11-28",
       "lang": "English",
       "sentence": "We attached a trailer to the bicycle to carry extra gear for our weekend trip."
@@ -695,56 +755,6 @@
       "date": "2026-11-27",
       "lang": "German",
       "sentence": "Auf unserer Radtour durch das unwegsame Gelände haben wir jedes Wegstück genossen."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "Profiling the application revealed a hidden memory leak in the background worker."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "German",
-      "sentence": "Die Profilerstellung der Anwendung offenbarte ein verstecktes Speicherleck im Hintergrundprozess."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "We need to update the analytics dashboard with the latest user engagement metrics."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "German",
-      "sentence": "Wir müssen das Anzeigefenster für die Analysen mit den neuesten Kennzahlen aktualisieren."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "I will step out briefly to run an errand during my lunch break."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "German",
-      "sentence": "Ich gehe in der Mittagspause kurz hinaus, um eine dringende Besorgung zu erledigen."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "Could you please confirm our restaurant reservation for this Friday evening?"
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "German",
-      "sentence": "Könnten Sie bitte unsere Tischreservierung für diesen Freitagabend bestätigen?"
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "I always use a leather bookmark so I do not lose track of my chapter."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "German",
-      "sentence": "Ich verwende immer ein schönes Lesezeichen, damit ich die aktuelle Seite wiederfinde."
     }
   ]
 }

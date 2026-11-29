@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-declutter",
+    "legacyKey": "English:declutter",
+    "lang": "English",
+    "level": "B1",
+    "word": "declutter",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "불필요한 물건을 치우다, 정리하다",
+    "example": "I plan to declutter my living room this weekend.",
+    "tags": [
+      "home",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "wife-20261129-01"
+  },
+  {
+    "id": "en-vocab-spotless",
+    "legacyKey": "English:spotless",
+    "lang": "English",
+    "level": "B1",
+    "word": "spotless",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "아주 깔끔한, 흠 잡을 데 없는",
+    "example": "She likes to keep the kitchen spotless.",
+    "tags": [
+      "home",
+      "cleaning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "wife-20261129-01"
+  },
+  {
+    "id": "en-vocab-recharge",
+    "legacyKey": "English:recharge",
+    "lang": "English",
+    "level": "A2",
+    "word": "recharge",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "재충전하다, 휴식을 취하다",
+    "example": "I need a quiet weekend to recharge my batteries.",
+    "tags": [
+      "relaxation",
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "wife-20261129-02"
+  },
+  {
+    "id": "en-vocab-peaceful",
+    "legacyKey": "English:peaceful",
+    "lang": "English",
+    "level": "A2",
+    "word": "peaceful",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "평화로운, 조용한",
+    "example": "It is a peaceful morning with no rush.",
+    "tags": [
+      "mood",
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "wife-20261129-02"
+  },
+  {
+    "id": "en-vocab-takeiteasy",
+    "legacyKey": "English:take it easy",
+    "lang": "English",
+    "level": "A2",
+    "word": "take it easy",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "마음을 편히 가지다, 쉬엄쉬엄 하다",
+    "example": "You worked hard all week, so take it easy today.",
+    "tags": [
+      "idiom",
+      "advice"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "wife-20261129-03"
+  },
+  {
+    "id": "en-vocab-burden",
+    "legacyKey": "English:burden",
+    "lang": "English",
+    "level": "B1",
+    "word": "burden",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "부담, 짐",
+    "example": "Let us share the burden of housework.",
+    "tags": [
+      "daily",
+      "life"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "wife-20261129-03"
+  },
+  {
     "id": "en-vocab-01",
     "legacyKey": "English:decaf",
     "lang": "English",

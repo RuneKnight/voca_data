@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-rain",
+    "legacyKey": "English:rain",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "rain",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "하늘에서 내리는 비",
+    "example": "Look at the rain!",
+    "tags": [
+      "weather",
+      "nature"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "kid-20261129-01"
+  },
+  {
+    "id": "en-vocab-wet",
+    "legacyKey": "English:wet",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "wet",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "물이 묻어 젖은",
+    "example": "My shoes are wet.",
+    "tags": [
+      "weather",
+      "state"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "kid-20261129-01"
+  },
+  {
+    "id": "en-vocab-sofa",
+    "legacyKey": "English:sofa",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "sofa",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "거실에 있는 긴 소파",
+    "example": "Coco sits on the sofa.",
+    "tags": [
+      "home",
+      "furniture"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "kid-20261129-02"
+  },
+  {
+    "id": "en-vocab-rest",
+    "legacyKey": "English:rest",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "rest",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "편하게 쉬다",
+    "example": "Let us rest now.",
+    "tags": [
+      "home",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "kid-20261129-02"
+  },
+  {
+    "id": "en-vocab-help",
+    "legacyKey": "English:help",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "help",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "다른 사람을 도와주다",
+    "example": "I want to help you.",
+    "tags": [
+      "kindness",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "kid-20261129-03"
+  },
+  {
+    "id": "en-vocab-kind",
+    "legacyKey": "English:kind",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "kind",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "마음이 착하고 친절한",
+    "example": "You are so kind.",
+    "tags": [
+      "kindness",
+      "feeling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-29",
+    "pairId": "kid-20261129-03"
+  },
+  {
     "id": "en-vocab-monkey-01",
     "legacyKey": "English:monkey",
     "lang": "English",

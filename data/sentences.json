@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261129-01-take-a-moment-to-check-y",
+    "legacyKey": "English:Take a moment to check your pulse and relax your shoulders.",
+    "pairId": "20261129-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Take a moment to check your pulse and relax your shoulders.",
+    "translation": "잠시 시간을 내어 맥박을 확인하고 어깨의 긴장을 푸세요.",
+    "cloze": "pulse",
+    "keyPoints": "Use 'take a moment to' for encouraging a short pause.",
+    "vocabIds": [
+      "en-pulse"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-de-20261129-01-nimm-dir-einen-moment-ze",
+    "legacyKey": "German:Nimm dir einen Moment Zeit, um den Puls zu messen und die Schultern zu entspannen.",
+    "pairId": "20261129-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Nimm dir einen Moment Zeit, um den Puls zu messen und die Schultern zu entspannen.",
+    "translation": "잠시 시간을 내어 맥박을 측정하고 어깨를 이완시키세요.",
+    "cloze": "Puls",
+    "keyPoints": "Reflexive verb 'sich entspannen' used for relaxation.",
+    "vocabIds": [
+      "de-puls"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-en-20261129-02-maintaining-good-posture",
+    "legacyKey": "English:Maintaining good posture while working at the desk is essential.",
+    "pairId": "20261129-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Maintaining good posture while working at the desk is essential.",
+    "translation": "책상에서 일하는 동안 바른 자세를 유지하는 것은 필수적이다.",
+    "cloze": "posture",
+    "keyPoints": "Gerund 'maintaining' acts as the subject of the sentence.",
+    "vocabIds": [
+      "en-posture"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-de-20261129-02-das-halten-einer-guten-k",
+    "legacyKey": "German:Das Halten einer guten Körperhaltung am Schreibtisch ist von großer Bedeutung.",
+    "pairId": "20261129-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Das Halten einer guten Körperhaltung am Schreibtisch ist von großer Bedeutung.",
+    "translation": "책상에서 좋은 자세를 유지하는 것은 매우 중요하다.",
+    "cloze": "Körperhaltung",
+    "keyPoints": "Nominalization using 'Das Halten' instead of a full subclause.",
+    "vocabIds": [
+      "de-haltung"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-en-20261129-03-my-daughter-asked-a-lot",
+    "legacyKey": "English:My daughter asked a lot of questions out of pure curiosity.",
+    "pairId": "20261129-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "My daughter asked a lot of questions out of pure curiosity.",
+    "translation": "내 딸은 순수한 호기심에서 많은 질문을 했다.",
+    "cloze": "curiosity",
+    "keyPoints": "Prepositional phrase 'out of pure curiosity'.",
+    "vocabIds": [
+      "en-curiosity"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-de-20261129-03-meine-tochter-stellte-au",
+    "legacyKey": "German:Meine Tochter stellte aus purem Jux und Neugier viele Fragen.",
+    "pairId": "20261129-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Meine Tochter stellte aus purem Jux und Neugier viele Fragen.",
+    "translation": "내 딸은 순수한 호기심으로 많은 질문을 던졌다.",
+    "cloze": "Neugier",
+    "keyPoints": "Use of 'aus' with dative for motivation.",
+    "vocabIds": [
+      "de-neugier"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-en-20261129-04-warm-laughter-filled-the",
+    "legacyKey": "English:Warm laughter filled the kitchen during dinner.",
+    "pairId": "20261129-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Warm laughter filled the kitchen during dinner.",
+    "translation": "저녁 식사 시간 동안 주방에 따뜻한 웃음소리가 가득 찼다.",
+    "cloze": "laughter",
+    "keyPoints": "Past simple tense of 'fill' with emotional context.",
+    "vocabIds": [
+      "en-laughter"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-de-20261129-04-herzliches-gelaechter-erf",
+    "legacyKey": "German:Herzliches Gelächter erfüllte die Küche beim Abendessen.",
+    "pairId": "20261129-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Herzliches Gelächter erfüllte die Küche beim Abendessen.",
+    "translation": "저녁 식사 중에 주방을 다정한 웃음소리가 채웠다.",
+    "cloze": "Gelächter",
+    "keyPoints": "Use of 'beim' (bei + dem) for concurrent actions.",
+    "vocabIds": [
+      "de-das-gelaechter"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-en-20261129-05-we-need-to-set-our-prior",
+    "legacyKey": "English:We need to set our priorities for next week on Monday morning.",
+    "pairId": "20261129-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "We need to set our priorities for next week on Monday morning.",
+    "translation": "우리는 월요일 아침에 다음 주 우선순위를 설정해야 합니다.",
+    "cloze": null,
+    "keyPoints": "Expressing necessity with 'need to'.",
+    "vocabIds": [
+      "en-priority"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-de-20261129-05-wir-muessen-am-montagmorg",
+    "legacyKey": "German:Wir müssen am Montagmorgen unsere Zielsetzungen für die nächste Woche festlegen.",
+    "pairId": "20261129-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Wir müssen am Montagmorgen unsere Zielsetzungen für die nächste Woche festlegen.",
+    "translation": "우리는 월요일 아침에 다음 주 목표 설정을 확정해야 합니다.",
+    "cloze": "Zielsetzungen",
+    "keyPoints": "Modal verb 'müssen' paired with separable verb 'festlegen'.",
+    "vocabIds": [
+      "de-zielsetzung"
+    ],
+    "date": "2026-11-29"
+  },
+  {
     "id": "s-en-20261128-01-we-attached-a-trailer-to",
     "legacyKey": "English:We attached a trailer to the bicycle to carry extra gear for our weekend trip.",
     "pairId": "20261128-01",

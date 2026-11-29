@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261129-01-the-rain-is-cool-today",
+    "legacyKey": "English:The rain is cool today.",
+    "pairId": "kid-20261129-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "nature",
+    "tags": [
+      "nature"
+    ],
+    "sentence": "The rain is cool today.",
+    "translation": "오늘 비가 시원해요.",
+    "cloze": "rain",
+    "keyPoints": "rain은 하늘에서 내리는 비를 뜻해요.",
+    "vocabIds": [
+      "en-vocab-rain",
+      "en-vocab-wet"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-en-kid-20261129-02-coco-takes-a-rest-on-the",
+    "legacyKey": "English:Coco takes a rest on the sofa.",
+    "pairId": "kid-20261129-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "home",
+    "tags": [
+      "home"
+    ],
+    "sentence": "Coco takes a rest on the sofa.",
+    "translation": "코코가 소파 위에서 휴식을 취해요.",
+    "cloze": "sofa",
+    "keyPoints": "sofa는 편하게 앉는 가구예요.",
+    "vocabIds": [
+      "en-vocab-sofa",
+      "en-vocab-rest"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "id": "s-en-kid-20261129-03-you-are-very-kind-to-hel",
+    "legacyKey": "English:You are very kind to help me.",
+    "pairId": "kid-20261129-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "politeness",
+    "tags": [
+      "politeness"
+    ],
+    "sentence": "You are very kind to help me.",
+    "translation": "저를 도와주셔서 정말 친절하시네요.",
+    "cloze": "kind",
+    "keyPoints": "kind는 마음이 착하고 친절함을 나타내요.",
+    "vocabIds": [
+      "en-vocab-help",
+      "en-vocab-kind"
+    ],
+    "date": "2026-11-29"
+  },
+  {
     "id": "s-en-kid-20261128-01-coco-sees-a-funny-monkey",
     "legacyKey": "English:Coco sees a funny monkey with a yellow banana.",
     "pairId": "kid-20261128-01",

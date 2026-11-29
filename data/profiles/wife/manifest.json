@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T04:34:34.369Z",
+  "updatedAt": "2026-11-29T03:31:46.955Z",
   "counts": {
-    "vocab": 48,
-    "sentences": 24,
-    "pairs": 24
+    "vocab": 54,
+    "sentences": 27,
+    "pairs": 27
   },
   "languages": [
     "English",
@@ -17,9 +17,11 @@
   ],
   "tags": [
     "activity",
+    "advice",
     "agreement",
     "cafe",
     "checkout",
+    "cleaning",
     "clothes",
     "conversation",
     "daily",
@@ -27,6 +29,7 @@
     "drink",
     "emotion",
     "encouragement",
+    "expression",
     "family",
     "feeling",
     "food",
@@ -39,7 +42,9 @@
     "hotel",
     "idiom",
     "kitchen",
+    "life",
     "menu",
+    "mood",
     "nature",
     "order",
     "ordering",
@@ -58,17 +63,17 @@
     "weekend",
     "work"
   ],
-  "latestDate": "2026-11-28",
+  "latestDate": "2026-11-29",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-08-30",
+    "cutoffIso": "2026-08-31",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-11",
-        "vocabCount": 48,
-        "sentenceCount": 24
+        "vocabCount": 54,
+        "sentenceCount": 27
       }
     ]
   }
