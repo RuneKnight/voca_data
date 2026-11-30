@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261130-01-coco-wake-up-and-drink",
+    "legacyKey": "English:Coco, wake up and drink sweet milk.",
+    "pairId": "kid-20261130-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Coco, wake up and drink sweet milk.",
+    "translation": "코코야, 일어나서 달콤한 우유를 마시렴.",
+    "cloze": "wake up",
+    "keyPoints": "아침에 일어날 때 쓰는 'wake up'과 맛있는 'milk'를 배워요.",
+    "vocabIds": [
+      "en-vocab-morning-01",
+      "en-vocab-morning-02"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-en-kid-20261130-02-look-at-the-colorful-boo",
+    "legacyKey": "English:Look at the colorful book and read with me.",
+    "pairId": "kid-20261130-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "school",
+    "tags": [
+      "school"
+    ],
+    "sentence": "Look at the colorful book and read with me.",
+    "translation": "알록달록한 책을 보고 나와 함께 읽어보자.",
+    "cloze": "read",
+    "keyPoints": "글을 읽을 때 쓰는 동사 'read'와 공부할 때 쓰는 'book'을 알아봐요.",
+    "vocabIds": [
+      "en-vocab-school-01",
+      "en-vocab-school-02"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-en-kid-20261130-03-coco-wants-to-eat-a-fres",
+    "legacyKey": "English:Coco wants to eat a fresh apple.",
+    "pairId": "kid-20261130-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "snack",
+    "tags": [
+      "snack"
+    ],
+    "sentence": "Coco wants to eat a fresh apple.",
+    "translation": "코코는 신선한 사과를 먹고 싶어 해요.",
+    "cloze": "apple",
+    "keyPoints": "맛있는 과일 'apple'과 음식을 먹을 때 쓰는 'eat'을 익혀요.",
+    "vocabIds": [
+      "en-vocab-snack-01",
+      "en-vocab-snack-02"
+    ],
+    "date": "2026-11-30"
+  },
+  {
     "id": "s-en-kid-20261129-01-the-rain-is-cool-today",
     "legacyKey": "English:The rain is cool today.",
     "pairId": "kid-20261129-01",

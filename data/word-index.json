@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:31:41.020Z",
+  "updatedAt": "2026-11-30T03:58:47.575Z",
   "counts": {
-    "vocab": 592,
-    "sentences": 398,
-    "englishVocab": 259,
-    "germanVocab": 333
+    "vocab": 602,
+    "sentences": 408,
+    "englishVocab": 264,
+    "germanVocab": 338
   },
   "words": {
     "English": [
+      "monolith",
+      "modularize",
+      "provisioning",
+      "escalate",
+      "notebook",
       "pulse",
       "posture",
       "curiosity",
@@ -270,6 +275,11 @@
       "relaxing"
     ],
     "German": [
+      "der Monolith",
+      "die Serverbereitstellung",
+      "der Konsens",
+      "eskalieren",
+      "das Notizbuch",
       "der Puls",
       "die Körperhaltung",
       "die Neugier",
@@ -607,6 +617,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-11-30",
+      "lang": "English",
+      "sentence": "We should modularize the legacy monolith to improve scalability."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "German",
+      "sentence": "Wir sollten den Altsystem-Monolithen modularisieren, um die Skalierbarkeit zu verbessern."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "English",
+      "sentence": "Automated provisioning of cloud resources speeds up development cycles."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "German",
+      "sentence": "Die automatisierte Serverbereitstellung beschleunigt die Entwicklungszyklen."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "English",
+      "sentence": "Let us reach a consensus before finalizing the project scope."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "German",
+      "sentence": "Wir sollten einen Konsens erzielen, bevor wir den Projektumfang festlegen."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "English",
+      "sentence": "If the blocker persists, escalate the issue to the engineering manager."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "German",
+      "sentence": "Falls das Problem bestehen bleibt, eskalieren Sie es an den technischen Leiter."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "English",
+      "sentence": "Grab your notebook and coffee before joining the daily standup."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "German",
+      "sentence": "Nimm dein Notizbuch und einen Kaffee, bevor das Daily-Meeting beginnt."
+    },
+    {
       "date": "2026-11-29",
       "lang": "English",
       "sentence": "Take a moment to check your pulse and relax your shoulders."
@@ -705,56 +765,6 @@
       "date": "2026-11-28",
       "lang": "German",
       "sentence": "Wenn wir Schritt für Schritt vorgehen, verliert selbst eine schwere Aufgabe ihren Schrecken."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "With hindsight, our technical debt was the main reason for the delay."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "German",
-      "sentence": "In der Nachbetrachtung war unsere technische Schuld der Hauptgrund für die Verzögerung."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "Let us review the project trajectory before finalising next month's roadmap."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "German",
-      "sentence": "Lass uns die Kurskorrektur im Projektplan vornehmen, bevor der nächste Monat beginnt."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "Stocking up the pantry ensures we have enough food for a quiet weekend at home."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "German",
-      "sentence": "Wir füllen den Vorratsschrank auf, um für das ruhige Wochenende gerüstet zu sein."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "Preparing a slow meal on Saturday brings a pleasant anticipation for the evening."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "German",
-      "sentence": "Die Vorfreude auf das entspannte Kochen am Samstagabend macht den Tag besonders."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "Navigating rough terrain during our cycling trip tested our gear thoroughly."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "German",
-      "sentence": "Auf unserer Radtour durch das unwegsame Gelände haben wir jedes Wegstück genossen."
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:31:46.955Z",
+  "updatedAt": "2026-11-30T03:58:53.450Z",
   "counts": {
-    "vocab": 54,
-    "sentences": 27,
-    "pairs": 27
+    "vocab": 60,
+    "sentences": 30,
+    "pairs": 30
   },
   "languages": [
     "English",
@@ -19,6 +19,7 @@
     "activity",
     "advice",
     "agreement",
+    "airport",
     "cafe",
     "checkout",
     "cleaning",
@@ -43,12 +44,14 @@
     "idiom",
     "kitchen",
     "life",
+    "lifestyle",
     "menu",
     "mood",
     "nature",
     "order",
     "ordering",
     "plans",
+    "polite",
     "relax",
     "relaxation",
     "request",
@@ -63,17 +66,17 @@
     "weekend",
     "work"
   ],
-  "latestDate": "2026-11-29",
+  "latestDate": "2026-11-30",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-08-31",
+    "cutoffIso": "2026-09-01",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-11",
-        "vocabCount": 54,
-        "sentenceCount": 27
+        "vocabCount": 60,
+        "sentenceCount": 30
       }
     ]
   }

@@ -1,5 +1,205 @@
 [
   {
+    "id": "en-monolith",
+    "legacyKey": "English:monolith",
+    "lang": "English",
+    "level": "B1",
+    "word": "monolith",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "거대한 단일 시스템",
+    "example": "We need to split this monolith into microservices.",
+    "tags": [
+      "architecture",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-01"
+  },
+  {
+    "id": "de-monolith",
+    "legacyKey": "German:der Monolith",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Monolith",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Monolithen)",
+    "gender": "der",
+    "plural": "die Monolithen",
+    "meaning": "모놀리스 (거대 단일 시스템)",
+    "example": "Die Aufteilung des Monolithen erfordert viel Zeit.",
+    "tags": [
+      "architecture",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-01"
+  },
+  {
+    "id": "en-modularize",
+    "legacyKey": "English:modularize",
+    "lang": "English",
+    "level": "B1",
+    "word": "modularize",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "모듈화하다",
+    "example": "Modularize the codebase before adding new features.",
+    "tags": [
+      "codebase",
+      "design"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-01"
+  },
+  {
+    "id": "en-provisioning",
+    "legacyKey": "English:provisioning",
+    "lang": "English",
+    "level": "B1",
+    "word": "provisioning",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "프로비저닝 (자원 할당 및 설정)",
+    "example": "Automated server provisioning saves a lot of time.",
+    "tags": [
+      "devops",
+      "infrastructure"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-02"
+  },
+  {
+    "id": "de-bereitstellung",
+    "legacyKey": "German:die Serverbereitstellung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Serverbereitstellung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Serverbereitstellungen)",
+    "gender": "die",
+    "plural": "die Serverbereitstellungen",
+    "meaning": "서버 프로비저닝",
+    "example": "Die automatisierte Serverbereitstellung läuft reibungslos.",
+    "tags": [
+      "devops",
+      "infrastructure"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-02"
+  },
+  {
+    "id": "de-konsens",
+    "legacyKey": "German:der Konsens",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Konsens",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Konsense)",
+    "gender": "der",
+    "plural": "die Konsense",
+    "meaning": "합의",
+    "example": "Wir müssen einen Konsens über das weitere Vorgehen finden.",
+    "tags": [
+      "collaboration",
+      "decision"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-03"
+  },
+  {
+    "id": "en-escalate",
+    "legacyKey": "English:escalate",
+    "lang": "English",
+    "level": "B1",
+    "word": "escalate",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(문제 등을) 상위 단계로 보고하다, 악화되다",
+    "example": "Escalate the bug to the senior team immediately.",
+    "tags": [
+      "workflow",
+      "support"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-04"
+  },
+  {
+    "id": "de-eskalieren",
+    "legacyKey": "German:eskalieren",
+    "lang": "German",
+    "level": "B1",
+    "word": "eskalieren",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(문제를) 상위 부서로 넘기다",
+    "example": "Bitte eskalieren Sie das Problem an den Support.",
+    "tags": [
+      "workflow",
+      "support"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-04"
+  },
+  {
+    "id": "en-notebook",
+    "legacyKey": "English:notebook",
+    "lang": "English",
+    "level": "A2",
+    "word": "notebook",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "공책, 노트북",
+    "example": "I jotted down my ideas in a notebook.",
+    "tags": [
+      "desk",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-05"
+  },
+  {
+    "id": "de-notizbuch",
+    "legacyKey": "German:das Notizbuch",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Notizbuch",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Notizbücher)",
+    "gender": "das",
+    "plural": "die Notizbücher",
+    "meaning": "공책",
+    "example": "Ich lege mein Notizbuch auf den Tisch.",
+    "tags": [
+      "desk",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "20261130-05"
+  },
+  {
     "id": "en-pulse",
     "legacyKey": "English:pulse",
     "lang": "English",

@@ -1,5 +1,196 @@
 [
   {
+    "id": "s-en-20261130-01-we-should-modularize-the",
+    "legacyKey": "English:We should modularize the legacy monolith to improve scalability.",
+    "pairId": "20261130-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "We should modularize the legacy monolith to improve scalability.",
+    "translation": "확장성을 개선하기 위해 레거시 모놀리스를 모듈화해야 합니다.",
+    "cloze": "modularize",
+    "keyPoints": "Use 'modularize' when breaking down tightly coupled software into independent components.",
+    "vocabIds": [
+      "en-monolith",
+      "en-modularize"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-de-20261130-01-wir-sollten-den-altsyste",
+    "legacyKey": "German:Wir sollten den Altsystem-Monolithen modularisieren, um die Skalierbarkeit zu verbessern.",
+    "pairId": "20261130-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "Wir sollten den Altsystem-Monolithen modularisieren, um die Skalierbarkeit zu verbessern.",
+    "translation": "확장성을 개선하기 위해 레거시 모놀리스를 모듈화해야 합니다.",
+    "cloze": "modularisieren",
+    "keyPoints": "Use 'modularisieren' for structuring software into self-contained modules.",
+    "vocabIds": [
+      "de-monolith"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-en-20261130-02-automated-provisioning-o",
+    "legacyKey": "English:Automated provisioning of cloud resources speeds up development cycles.",
+    "pairId": "20261130-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "development",
+    "tags": [
+      "development"
+    ],
+    "sentence": "Automated provisioning of cloud resources speeds up development cycles.",
+    "translation": "클라우드 리소스의 자동화된 프로비저닝은 개발 주기를 가속화합니다.",
+    "cloze": "provisioning",
+    "keyPoints": "Refers to setting up IT infrastructure.",
+    "vocabIds": [
+      "en-provisioning"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-de-20261130-02-die-automatisierte-serve",
+    "legacyKey": "German:Die automatisierte Serverbereitstellung beschleunigt die Entwicklungszyklen.",
+    "pairId": "20261130-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "development",
+    "tags": [
+      "development"
+    ],
+    "sentence": "Die automatisierte Serverbereitstellung beschleunigt die Entwicklungszyklen.",
+    "translation": "서버의 자동화된 프로비저닝은 개발 주기를 가속화합니다.",
+    "cloze": "Serverbereitstellung",
+    "keyPoints": "Compound noun combining 'Server' and 'Bereitstellung'.",
+    "vocabIds": [
+      "de-bereitstellung"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-en-20261130-03-let-us-reach-a-consensus",
+    "legacyKey": "English:Let us reach a consensus before finalizing the project scope.",
+    "pairId": "20261130-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "meeting",
+    "tags": [
+      "meeting"
+    ],
+    "sentence": "Let us reach a consensus before finalizing the project scope.",
+    "translation": "프로젝트 범위를 최종 확정하기 전에 합의에 도달합시다.",
+    "cloze": "consensus",
+    "keyPoints": "Useful phrase: 'reach a consensus'.",
+    "vocabIds": [
+      "en-consensus"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-de-20261130-03-wir-sollten-einen-konsen",
+    "legacyKey": "German:Wir sollten einen Konsens erzielen, bevor wir den Projektumfang festlegen.",
+    "pairId": "20261130-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "meeting",
+    "tags": [
+      "meeting"
+    ],
+    "sentence": "Wir sollten einen Konsens erzielen, bevor wir den Projektumfang festlegen.",
+    "translation": "프로젝트 범위를 결정하기 전에 합의를 도출해야 합니다.",
+    "cloze": "Konsens erzielen",
+    "keyPoints": "Common collocation is 'einen Konsens erzielen'.",
+    "vocabIds": [
+      "de-konsens"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-en-20261130-04-if-the-blocker-persists",
+    "legacyKey": "English:If the blocker persists, escalate the issue to the engineering manager.",
+    "pairId": "20261130-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "collaboration",
+    "tags": [
+      "collaboration"
+    ],
+    "sentence": "If the blocker persists, escalate the issue to the engineering manager.",
+    "translation": "블로커가 지속되면 해당 이슈를 엔지니어링 매니저에게 에스컬레이션하세요.",
+    "cloze": "escalate",
+    "keyPoints": "Used when a problem requires higher-level intervention.",
+    "vocabIds": [
+      "en-escalate"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-de-20261130-04-falls-das-problem-besteh",
+    "legacyKey": "German:Falls das Problem bestehen bleibt, eskalieren Sie es an den technischen Leiter.",
+    "pairId": "20261130-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "collaboration",
+    "tags": [
+      "collaboration"
+    ],
+    "sentence": "Falls das Problem bestehen bleibt, eskalieren Sie es an den technischen Leiter.",
+    "translation": "문제가 지속되면 기술 책임자에게 해당 문제를 보고하세요.",
+    "cloze": "eskalieren",
+    "keyPoints": "Used in corporate communication for forwarding critical issues.",
+    "vocabIds": [
+      "de-eskalieren"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-en-20261130-05-grab-your-notebook-and-c",
+    "legacyKey": "English:Grab your notebook and coffee before joining the daily standup.",
+    "pairId": "20261130-05",
+    "lang": "English",
+    "level": "A2",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Grab your notebook and coffee before joining the daily standup.",
+    "translation": "데일리스탠업에 참여하기 전에 공책과 커피를 챙기세요.",
+    "cloze": "notebook",
+    "keyPoints": "Simple everyday office items.",
+    "vocabIds": [
+      "en-notebook"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-de-20261130-05-nimm-dein-notizbuch-und",
+    "legacyKey": "German:Nimm dein Notizbuch und einen Kaffee, bevor das Daily-Meeting beginnt.",
+    "pairId": "20261130-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Nimm dein Notizbuch und einen Kaffee, bevor das Daily-Meeting beginnt.",
+    "translation": "데일 미팅이 시작되기 전에 공책과 커피를 가져가세요.",
+    "cloze": "Notizbuch",
+    "keyPoints": "Neuter noun 'das Notizbuch', plural 'die Notizbücher'.",
+    "vocabIds": [
+      "de-notizbuch"
+    ],
+    "date": "2026-11-30"
+  },
+  {
     "id": "s-en-20261129-01-take-a-moment-to-check-y",
     "legacyKey": "English:Take a moment to check your pulse and relax your shoulders.",
     "pairId": "20261129-01",

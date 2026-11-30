@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:31:41.020Z",
+  "updatedAt": "2026-11-30T03:58:47.575Z",
   "counts": {
-    "vocab": 592,
-    "sentences": 398,
-    "pairs": 193
+    "vocab": 602,
+    "sentences": 408,
+    "pairs": 198
   },
   "languages": [
     "English",
@@ -23,17 +23,25 @@
     "adverb",
     "analysis",
     "analytics",
+    "architecture",
     "backend",
     "body",
     "cafe",
     "chores",
     "code",
+    "codebase",
+    "collaboration",
     "cooking",
     "cycling",
     "daily",
+    "decision",
     "deployment",
+    "design",
+    "desk",
     "dev",
     "developer",
+    "development",
+    "devops",
     "dining",
     "drinks",
     "emotion",
@@ -45,8 +53,10 @@
     "household",
     "idiom",
     "incident",
+    "infrastructure",
     "lifestyle",
     "management",
+    "meeting",
     "mindset",
     "morning",
     "nature",
@@ -69,24 +79,26 @@
     "safety",
     "sports",
     "storage",
+    "support",
     "transport",
     "travel",
     "verbs",
     "weekend",
     "wellness",
-    "work"
+    "work",
+    "workflow"
   ],
-  "latestDate": "2026-11-29",
+  "latestDate": "2026-11-30",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-08-31",
+    "cutoffIso": "2026-09-01",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-11",
-        "vocabCount": 100,
-        "sentenceCount": 90
+        "vocabCount": 110,
+        "sentenceCount": 100
       },
       {
         "month": "2026-10",

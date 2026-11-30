@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-board",
+    "legacyKey": "English:board",
+    "lang": "English",
+    "level": "A2",
+    "word": "board",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "비행기에 탑승하다",
+    "example": "Passengers are now ready to board the plane.",
+    "tags": [
+      "travel",
+      "airport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "wife-20261130-01"
+  },
+  {
+    "id": "en-vocab-gate",
+    "legacyKey": "English:gate",
+    "lang": "English",
+    "level": "A2",
+    "word": "gate",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "탑승구",
+    "example": "Our flight leaves from gate twelve.",
+    "tags": [
+      "travel",
+      "airport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "wife-20261130-01"
+  },
+  {
+    "id": "en-vocab-routine",
+    "legacyKey": "English:routine",
+    "lang": "English",
+    "level": "B1",
+    "word": "routine",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "일상, 일과",
+    "example": "Morning routines help me start the day fresh.",
+    "tags": [
+      "daily",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "wife-20261130-02"
+  },
+  {
+    "id": "en-vocab-energize",
+    "legacyKey": "English:energize",
+    "lang": "English",
+    "level": "B1",
+    "word": "energize",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "활력을 주다",
+    "example": "A good stretch can energize your body.",
+    "tags": [
+      "health",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "wife-20261130-02"
+  },
+  {
+    "id": "en-vocab-appreciate",
+    "legacyKey": "English:appreciate",
+    "lang": "English",
+    "level": "A2",
+    "word": "appreciate",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "고마워하다, 진상을 알아주다",
+    "example": "I really appreciate your kind help.",
+    "tags": [
+      "social",
+      "polite"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "wife-20261130-03"
+  },
+  {
+    "id": "en-vocab-support",
+    "legacyKey": "English:support",
+    "lang": "English",
+    "level": "A2",
+    "word": "support",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "지원, 지지",
+    "example": "Thank you for your constant support.",
+    "tags": [
+      "social",
+      "encouragement"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-11-30",
+    "pairId": "wife-20261130-03"
+  },
+  {
     "id": "en-vocab-declutter",
     "legacyKey": "English:declutter",
     "lang": "English",

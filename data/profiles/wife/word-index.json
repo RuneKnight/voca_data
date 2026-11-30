@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:31:46.955Z",
+  "updatedAt": "2026-11-30T03:58:53.449Z",
   "counts": {
-    "vocab": 54,
-    "sentences": 27,
-    "englishVocab": 54,
+    "vocab": 60,
+    "sentences": 30,
+    "englishVocab": 60,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "board",
+      "gate",
+      "routine",
+      "energize",
+      "appreciate",
+      "support",
       "declutter",
       "spotless",
       "recharge",
@@ -67,6 +73,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-11-30",
+      "lang": "English",
+      "sentence": "We need to go to gate twenty before we board our flight."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "English",
+      "sentence": "Establishing a simple morning routine can energize your whole day."
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "English",
+      "sentence": "I truly appreciate your warm support during this busy week."
+    },
     {
       "date": "2026-11-29",
       "lang": "English",

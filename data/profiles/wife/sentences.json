@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261130-01-we-need-to-go-to-gate-tw",
+    "legacyKey": "English:We need to go to gate twenty before we board our flight.",
+    "pairId": "wife-20261130-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "airport",
+    "tags": [
+      "airport"
+    ],
+    "sentence": "We need to go to gate twenty before we board our flight.",
+    "translation": "비행기에 탑승하기 전에 20번 탑승구로 가야 합니다.",
+    "cloze": "board",
+    "keyPoints": "공항에서 탑승구 이동과 비행기 탑승을 안내할 때 유용하게 쓰이는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-board",
+      "en-vocab-gate"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-en-wife-20261130-02-establishing-a-simple-mo",
+    "legacyKey": "English:Establishing a simple morning routine can energize your whole day.",
+    "pairId": "wife-20261130-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "routine",
+    "tags": [
+      "routine"
+    ],
+    "sentence": "Establishing a simple morning routine can energize your whole day.",
+    "translation": "간단한 아침 일과를 만드는 것은 하루 종일 활력을 줄 수 있습니다.",
+    "cloze": "morning routine",
+    "keyPoints": "일상 속에서 활력을 불어넣는 습관이나 루틴을 이야기할 때 자주 쓰이는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-routine",
+      "en-vocab-energize"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "id": "s-en-wife-20261130-03-i-truly-appreciate-your",
+    "legacyKey": "English:I truly appreciate your warm support during this busy week.",
+    "pairId": "wife-20261130-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "conversation",
+    "tags": [
+      "conversation"
+    ],
+    "sentence": "I truly appreciate your warm support during this busy week.",
+    "translation": "이번 바쁜 주 동안 보내주신 따뜻한 지지에 진심으로 감사드립니다.",
+    "cloze": "appreciate",
+    "keyPoints": "상대방의 도움이나 격려에 대해 깊은 감사를 표현할 때 사용하는 자연스러운 문장입니다.",
+    "vocabIds": [
+      "en-vocab-appreciate",
+      "en-vocab-support"
+    ],
+    "date": "2026-11-30"
+  },
+  {
     "id": "s-en-wife-20261129-01-i-want-to-take-some-time",
     "legacyKey": "English:I want to take some time to declutter the bedroom so it feels spotless.",
     "pairId": "wife-20261129-01",
