@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-stop",
+    "legacyKey": "English:stop",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "stop",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "멈추다, 서다",
+    "example": "The yellow bus will stop here.",
+    "tags": [
+      "school",
+      "bus"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "kid-20261201-01"
+  },
+  {
+    "id": "en-vocab-wave",
+    "legacyKey": "English:wave",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "wave",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "손을 흔들다",
+    "example": "Coco will wave goodbye.",
+    "tags": [
+      "greeting",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "kid-20261201-01"
+  },
+  {
+    "id": "en-vocab-desk",
+    "legacyKey": "English:desk",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "desk",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "책상",
+    "example": "Put your bag on the desk.",
+    "tags": [
+      "school",
+      "room"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "kid-20261201-02"
+  },
+  {
+    "id": "en-vocab-draw",
+    "legacyKey": "English:draw",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "draw",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "그리다",
+    "example": "Let us draw a cute dog.",
+    "tags": [
+      "art",
+      "study"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "kid-20261201-02"
+  },
+  {
+    "id": "en-vocab-run",
+    "legacyKey": "English:run",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "run",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "달리다",
+    "example": "Puppies love to run fast.",
+    "tags": [
+      "action",
+      "play"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "kid-20261201-03"
+  },
+  {
+    "id": "en-vocab-find",
+    "legacyKey": "English:find",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "find",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "찾다",
+    "example": "Can you find my toy?",
+    "tags": [
+      "game",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "kid-20261201-03"
+  },
+  {
     "id": "en-vocab-morning-01",
     "legacyKey": "English:wake",
     "lang": "English",

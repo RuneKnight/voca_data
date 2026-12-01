@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:58:53.449Z",
+  "updatedAt": "2026-12-01T11:33:16.147Z",
   "counts": {
-    "vocab": 60,
-    "sentences": 30,
-    "englishVocab": 60,
+    "vocab": 66,
+    "sentences": 33,
+    "englishVocab": 66,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "reservation",
+      "confirm",
+      "hustle",
+      "priority",
+      "curious",
+      "spot",
       "board",
       "gate",
       "routine",
@@ -73,6 +79,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-01",
+      "lang": "English",
+      "sentence": "I would like to check in and confirm my reservation for a double room."
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "English",
+      "sentence": "Stepping away from the daily hustle is my top priority today."
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "English",
+      "sentence": "I am curious to find a quiet coffee spot in this neighborhood."
+    },
     {
       "date": "2026-11-30",
       "lang": "English",
@@ -207,21 +228,6 @@
       "date": "2026-11-20",
       "lang": "English",
       "sentence": "I am running a few minutes late, so please go ahead and order first."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "The weather feels crisp today, so I grabbed a light cardigan before heading out."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "Do you happen to have this jacket in a slightly smaller size?"
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "Let us catch up over dinner sometime next week when you are free."
     }
   ]
 }

@@ -1,5 +1,245 @@
 [
   {
+    "id": "en-canary-analysis",
+    "legacyKey": "English:canary analysis",
+    "lang": "English",
+    "level": "B1",
+    "word": "canary analysis",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "카나리 배포 후 지표를 분석하는 과정",
+    "example": "We need to run a canary analysis before full deployment.",
+    "tags": [
+      "deployment",
+      "metrics"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-01"
+  },
+  {
+    "id": "de-metrik-01",
+    "legacyKey": "German:die Metrik",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Metrik",
+    "pos": "noun",
+    "posDetail": "Feminin (die Metriken)",
+    "gender": "die",
+    "plural": "die Metriken",
+    "meaning": "메트릭, 지표",
+    "example": "Die Metrik zeigt einen ungewöhnlichen Anstieg.",
+    "tags": [
+      "monitoring",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-01"
+  },
+  {
+    "id": "de-auswerten-01",
+    "legacyKey": "German:auswerten",
+    "lang": "German",
+    "level": "B2",
+    "word": "auswerten",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "평가하다, 분석하다",
+    "example": "Wir müssen die Testergebnisse sorgfältig auswerten.",
+    "tags": [
+      "analysis",
+      "process"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-01"
+  },
+  {
+    "id": "en-mitigation-step",
+    "legacyKey": "English:mitigation step",
+    "lang": "English",
+    "level": "B1",
+    "word": "mitigation step",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "완화 조치 단계",
+    "example": "The first mitigation step is isolating the affected node.",
+    "tags": [
+      "incident",
+      "security"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-02"
+  },
+  {
+    "id": "de-schadensbegrenzung-01",
+    "legacyKey": "German:die Schadensbegrenzung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Schadensbegrenzung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Schadensbegrenzungen)",
+    "gender": "die",
+    "plural": "die Schadensbegrenzungen",
+    "meaning": "피해 최소화, 손실 방지 조치",
+    "example": "Schnelle Schadensbegrenzung ist jetzt unsere Priorität.",
+    "tags": [
+      "incident",
+      "management"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-02"
+  },
+  {
+    "id": "en-catch-up",
+    "legacyKey": "English:catch up",
+    "lang": "English",
+    "level": "A2",
+    "word": "catch up",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "안부를 묻다, 밀린 이야기를 나누다",
+    "example": "Let's grab coffee and catch up.",
+    "tags": [
+      "social",
+      "conversation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-03"
+  },
+  {
+    "id": "de-begegnung-01",
+    "legacyKey": "German:die Begegnung",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Begegnung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Begegnungen)",
+    "gender": "die",
+    "plural": "die Begegnungen",
+    "meaning": "만남, 조우",
+    "example": "Es war eine überraschende Begegnung im Flur.",
+    "tags": [
+      "social",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-03"
+  },
+  {
+    "id": "en-tidy-desk",
+    "legacyKey": "English:tidy desk",
+    "lang": "English",
+    "level": "A2",
+    "word": "tidy desk",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "정돈된 책상",
+    "example": "A tidy desk helps me focus better.",
+    "tags": [
+      "workspace",
+      "habit"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-04"
+  },
+  {
+    "id": "de-arbeitsplatz-01",
+    "legacyKey": "German:der Arbeitsplatz",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Arbeitsplatz",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Arbeitsplätze)",
+    "gender": "der",
+    "plural": "die Arbeitsplätze",
+    "meaning": "근무지, 책상 자리",
+    "example": "Bitte verlassen Sie einen sauberen Arbeitsplatz.",
+    "tags": [
+      "office",
+      "workspace"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-04"
+  },
+  {
+    "id": "en-pedal-stroke",
+    "legacyKey": "English:pedal stroke",
+    "lang": "English",
+    "level": "B1",
+    "word": "pedal stroke",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "자전거 페달 밟기 동작",
+    "example": "Smooth pedal strokes improve cycling efficiency.",
+    "tags": [
+      "cycling",
+      "fitness"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-05"
+  },
+  {
+    "id": "de-trittfrequenz-01",
+    "legacyKey": "German:die Trittfrequenz",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Trittfrequenz",
+    "pos": "noun",
+    "posDetail": "Feminin (die Trittfrequenzen)",
+    "gender": "die",
+    "plural": "die Trittfrequenzen",
+    "meaning": "케이던스, 페달링 회전수",
+    "example": "Eine hohe Trittfrequenz schont die Gelenke.",
+    "tags": [
+      "cycling",
+      "sports"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-05"
+  },
+  {
+    "id": "de-treten-01",
+    "legacyKey": "German:treten",
+    "lang": "German",
+    "level": "B1",
+    "word": "treten",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "발로 밟다, 페달을 젓다",
+    "example": "Man muss kräftig in die Pedale treten.",
+    "tags": [
+      "cycling",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-01",
+    "pairId": "20261201-05"
+  },
+  {
     "id": "en-monolith",
     "legacyKey": "English:monolith",
     "lang": "English",

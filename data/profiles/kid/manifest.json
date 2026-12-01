@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:58:59.093Z",
+  "updatedAt": "2026-12-01T11:33:21.872Z",
   "counts": {
-    "vocab": 60,
-    "sentences": 30,
-    "pairs": 30
+    "vocab": 66,
+    "sentences": 33,
+    "pairs": 33
   },
   "languages": [
     "English",
@@ -22,6 +22,7 @@
     "art",
     "bag",
     "bedroom",
+    "bus",
     "classroom",
     "colors",
     "craft",
@@ -34,6 +35,7 @@
     "fruit",
     "furniture",
     "game",
+    "greeting",
     "home",
     "item",
     "kindness",
@@ -53,7 +55,9 @@
     "playtime",
     "politeness",
     "rest",
+    "room",
     "school",
+    "schoolbus",
     "sharing",
     "sky",
     "snack",
@@ -69,13 +73,18 @@
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-01",
+    "cutoffIso": "2026-09-02",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
+      {
+        "month": "2026-12",
+        "vocabCount": 6,
+        "sentenceCount": 3
+      },
       {
         "month": "2026-11",
         "vocabCount": 60,

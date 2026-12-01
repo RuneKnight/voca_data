@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:58:59.093Z",
+  "updatedAt": "2026-12-01T11:33:21.872Z",
   "counts": {
-    "vocab": 60,
-    "sentences": 30,
-    "englishVocab": 60,
+    "vocab": 66,
+    "sentences": 33,
+    "englishVocab": 66,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "stop",
+      "wave",
+      "desk",
+      "draw",
+      "run",
+      "find",
       "wake",
       "milk",
       "book",
@@ -73,6 +79,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-01",
+      "lang": "English",
+      "sentence": "The big bus will stop and Coco can wave."
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "English",
+      "sentence": "Sit at the small desk and draw a picture."
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "English",
+      "sentence": "Run fast and find a red ball."
+    },
     {
       "date": "2026-11-30",
       "lang": "English",
@@ -207,21 +228,6 @@
       "date": "2026-11-20",
       "lang": "English",
       "sentence": "These sweet strawberries taste yummy after lunch."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "Look at the bright rainbow in the blue sky after the rain."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "We built a tall tower with wooden blocks on the rug."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "A friendly turtle walks slowly near the quiet pond."
     }
   ]
 }

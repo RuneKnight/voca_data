@@ -1,5 +1,197 @@
 [
   {
+    "id": "s-en-20261201-01-let-us-review-the-canary",
+    "legacyKey": "English:Let us review the canary analysis to check error rates.",
+    "pairId": "20261201-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "backend",
+    "tags": [
+      "backend"
+    ],
+    "sentence": "Let us review the canary analysis to check error rates.",
+    "translation": "오류율을 확인하기 위해 카나리 분석 결과를 검토합시다.",
+    "cloze": "canary analysis",
+    "keyPoints": "Use 'review' for checking details and 'canary analysis' for early release checks.",
+    "vocabIds": [
+      "en-canary-analysis"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-de-20261201-01-lassen-sie-uns-die-metri",
+    "legacyKey": "German:Lassen Sie uns die Metrik auswerten, bevor wir fortfahren.",
+    "pairId": "20261201-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "backend",
+    "tags": [
+      "backend"
+    ],
+    "sentence": "Lassen Sie uns die Metrik auswerten, bevor wir fortfahren.",
+    "translation": "계속 진행하기 전에 메트릭을 분석합시다.",
+    "cloze": "die Metrik auswerten",
+    "keyPoints": "Combining 'Metrik' with 'auswerten' is common in monitoring and analytics.",
+    "vocabIds": [
+      "de-metrik-01",
+      "de-auswerten-01"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-en-20261201-02-executing-a-quick-mitiga",
+    "legacyKey": "English:Executing a quick mitigation step prevents further system failure.",
+    "pairId": "20261201-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "incident",
+    "tags": [
+      "incident"
+    ],
+    "sentence": "Executing a quick mitigation step prevents further system failure.",
+    "translation": "신속한 완화 조치 실행은 추가 시스템 장애를 방지합니다.",
+    "cloze": "mitigation step",
+    "keyPoints": "Useful expression for emergency response contexts.",
+    "vocabIds": [
+      "en-mitigation-step"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-de-20261201-02-wir-muessen-sofort-massnah",
+    "legacyKey": "German:Wir müssen sofort Maßnahmen zur Schadensbegrenzung einleiten.",
+    "pairId": "20261201-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "incident",
+    "tags": [
+      "incident"
+    ],
+    "sentence": "Wir müssen sofort Maßnahmen zur Schadensbegrenzung einleiten.",
+    "translation": "우리는 즉시 피해 최소화 조치를 착수해야 합니다.",
+    "cloze": "Schadensbegrenzung",
+    "keyPoints": "Key compound noun for crisis management in IT.",
+    "vocabIds": [
+      "de-schadensbegrenzung-01"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-en-20261201-03-we-can-catch-up-during-t",
+    "legacyKey": "English:We can catch up during the lunch break.",
+    "pairId": "20261201-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "We can catch up during the lunch break.",
+    "translation": "점심 시간에 만나서 이야기 나눌 수 있어요.",
+    "cloze": "catch up",
+    "keyPoints": "Very common phrasal verb for social interactions.",
+    "vocabIds": [
+      "en-catch-up"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-de-20261201-03-ich-freue-mich-auf-unser",
+    "legacyKey": "German:Ich freue mich auf unsere nächste Begegnung.",
+    "pairId": "20261201-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "Ich freue mich auf unsere nächste Begegnung.",
+    "translation": "우리의 다음 만남이 기대됩니다.",
+    "cloze": "Begegnung",
+    "keyPoints": "Useful noun to express meeting someone.",
+    "vocabIds": [
+      "de-begegnung-01"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-en-20261201-04-please-leave-your-tidy-d",
+    "legacyKey": "English:Please leave your tidy desk before logging off.",
+    "pairId": "20261201-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "Please leave your tidy desk before logging off.",
+    "translation": "로그오프하기 전에 책상을 정돈해 주세요.",
+    "cloze": "tidy desk",
+    "keyPoints": "Basic adjective-noun combination for office environments.",
+    "vocabIds": [
+      "en-tidy-desk"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-de-20261201-04-jeder-mitarbeiter-haelt-s",
+    "legacyKey": "German:Jeder Mitarbeiter hält seinen Arbeitsplatz sauber.",
+    "pairId": "20261201-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "Jeder Mitarbeiter hält seinen Arbeitsplatz sauber.",
+    "translation": "모든 직원이 자신의 근무지를 깨끗하게 유지합니다.",
+    "cloze": "Arbeitsplatz",
+    "keyPoints": "Standard workplace vocabulary.",
+    "vocabIds": [
+      "de-arbeitsplatz-01"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-en-20261201-05-maintain-a-steady-pedal",
+    "legacyKey": "English:Maintain a steady pedal stroke during the uphill climb.",
+    "pairId": "20261201-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "sports",
+    "tags": [
+      "sports"
+    ],
+    "sentence": "Maintain a steady pedal stroke during the uphill climb.",
+    "translation": "오르막길을 오를 때 일정한 페달링을 유지하세요.",
+    "cloze": "pedal stroke",
+    "keyPoints": "Essential cycling terminology for performance.",
+    "vocabIds": [
+      "en-pedal-stroke"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-de-20261201-05-achten-sie-auf-eine-glei",
+    "legacyKey": "German:Achten Sie auf eine gleichmäßige Trittfrequenz.",
+    "pairId": "20261201-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "sports",
+    "tags": [
+      "sports"
+    ],
+    "sentence": "Achten Sie auf eine gleichmäßige Trittfrequenz.",
+    "translation": "고른 케이던스를 유지하도록 주의하세요.",
+    "cloze": "Trittfrequenz",
+    "keyPoints": "Key bicycle training term in German.",
+    "vocabIds": [
+      "de-trittfrequenz-01",
+      "de-treten-01"
+    ],
+    "date": "2026-12-01"
+  },
+  {
     "id": "s-en-20261130-01-we-should-modularize-the",
     "legacyKey": "English:We should modularize the legacy monolith to improve scalability.",
     "pairId": "20261130-01",

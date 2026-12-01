@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261201-01-i-would-like-to-check-in",
+    "legacyKey": "English:I would like to check in and confirm my reservation for a double room.",
+    "pairId": "wife-20261201-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "hotel",
+    "tags": [
+      "hotel"
+    ],
+    "sentence": "I would like to check in and confirm my reservation for a double room.",
+    "translation": "체크인하고 더블룸 예약을 확인하고 싶습니다.",
+    "cloze": "confirm my reservation",
+    "keyPoints": "호텔 프런트에서 예약을 확인하며 체크인을 요청할 때 사용하는 정중한 표현입니다.",
+    "vocabIds": [
+      "en-vocab-reservation",
+      "en-vocab-confirm"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-en-wife-20261201-02-stepping-away-from-the-d",
+    "legacyKey": "English:Stepping away from the daily hustle is my top priority today.",
+    "pairId": "wife-20261201-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "Stepping away from the daily hustle is my top priority today.",
+    "translation": "일상의 분주함에서 벗어나는 것이 오늘 나의 최우선 과제이다.",
+    "cloze": "daily hustle",
+    "keyPoints": "바쁜 일상에서 잠시 벗어나 여유를 찾고 싶을 때 쓸 수 있는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-hustle",
+      "en-vocab-priority"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "id": "s-en-wife-20261201-03-i-am-curious-to-find-a-q",
+    "legacyKey": "English:I am curious to find a quiet coffee spot in this neighborhood.",
+    "pairId": "wife-20261201-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "I am curious to find a quiet coffee spot in this neighborhood.",
+    "translation": "이 동네에서 조용한 커피숍을 찾고 싶어 궁금하다.",
+    "cloze": "coffee spot",
+    "keyPoints": "새로운 지역을 탐방하며 마음에 드는 장소를 찾고 싶을 때 유용합니다.",
+    "vocabIds": [
+      "en-vocab-curious",
+      "en-vocab-spot"
+    ],
+    "date": "2026-12-01"
+  },
+  {
     "id": "s-en-wife-20261130-01-we-need-to-go-to-gate-tw",
     "legacyKey": "English:We need to go to gate twenty before we board our flight.",
     "pairId": "wife-20261130-01",
