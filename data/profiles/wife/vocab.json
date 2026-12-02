@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-discount",
+    "legacyKey": "English:discount",
+    "lang": "English",
+    "level": "B1",
+    "word": "discount",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "할인",
+    "example": "Is there any discount available for this item?",
+    "tags": [
+      "shopping",
+      "price"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "wife-20261203-01"
+  },
+  {
+    "id": "en-vocab-receipt",
+    "legacyKey": "English:receipt",
+    "lang": "English",
+    "level": "A2",
+    "word": "receipt",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "영수증",
+    "example": "Please keep your receipt in case you need to return it.",
+    "tags": [
+      "shopping",
+      "customer"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "wife-20261203-01"
+  },
+  {
+    "id": "en-vocab-intersection",
+    "legacyKey": "English:intersection",
+    "lang": "English",
+    "level": "B1",
+    "word": "intersection",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "교차로",
+    "example": "Turn left at the next intersection.",
+    "tags": [
+      "travel",
+      "directions"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "wife-20261203-02"
+  },
+  {
+    "id": "en-vocab-landmark",
+    "legacyKey": "English:landmark",
+    "lang": "English",
+    "level": "B1",
+    "word": "landmark",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "랜드마크, 주요 명소",
+    "example": "The big museum is a good landmark to find the cafe.",
+    "tags": [
+      "travel",
+      "navigation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "wife-20261203-02"
+  },
+  {
+    "id": "en-vocab-habit",
+    "legacyKey": "English:habit",
+    "lang": "English",
+    "level": "A2",
+    "word": "habit",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "습관",
+    "example": "Reading before bed is a great habit.",
+    "tags": [
+      "lifestyle",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "wife-20261203-03"
+  },
+  {
+    "id": "en-vocab-focus",
+    "legacyKey": "English:focus",
+    "lang": "English",
+    "level": "B1",
+    "word": "focus",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "집중하다",
+    "example": "I need quiet time to focus on my work.",
+    "tags": [
+      "work",
+      "productivity"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "wife-20261203-03"
+  },
+  {
     "id": "en-vocab-reservation",
     "legacyKey": "English:reservation",
     "lang": "English",

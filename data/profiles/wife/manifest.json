@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:33:16.147Z",
+  "updatedAt": "2026-12-02T18:00:56.237Z",
   "counts": {
-    "vocab": 66,
-    "sentences": 33,
-    "pairs": 33
+    "vocab": 72,
+    "sentences": 36,
+    "pairs": 36
   },
   "languages": [
     "English",
@@ -27,6 +27,7 @@
     "cleaning",
     "clothes",
     "conversation",
+    "customer",
     "daily",
     "directions",
     "drink",
@@ -51,11 +52,14 @@
     "mindset",
     "mood",
     "nature",
+    "navigation",
     "order",
     "ordering",
     "place",
     "plans",
     "polite",
+    "price",
+    "productivity",
     "relax",
     "relaxation",
     "request",
@@ -70,17 +74,17 @@
     "weekend",
     "work"
   ],
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-03",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-02",
+    "cutoffIso": "2026-09-04",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 6,
-        "sentenceCount": 3
+        "vocabCount": 12,
+        "sentenceCount": 6
       },
       {
         "month": "2026-11",

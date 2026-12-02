@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261203-01-coco-opens-the-picnic-ba",
+    "legacyKey": "English:Coco opens the picnic basket for juice.",
+    "pairId": "kid-20261203-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "picnic",
+    "tags": [
+      "picnic"
+    ],
+    "sentence": "Coco opens the picnic basket for juice.",
+    "translation": "코코가 주스를 위해 피크닉 바구니를 열어요.",
+    "cloze": "picnic basket",
+    "keyPoints": "피크닉 바구니를 열고 주스를 마시는 상황에서 쓰이는 표현이에요.",
+    "vocabIds": [
+      "en-basket",
+      "en-picnic-juice"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-en-kid-20261203-02-coco-eats-a-purple-grape",
+    "legacyKey": "English:Coco eats a purple grape and a green melon.",
+    "pairId": "kid-20261203-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "fruits",
+    "tags": [
+      "fruits"
+    ],
+    "sentence": "Coco eats a purple grape and a green melon.",
+    "translation": "코코가 보라색 포도와 초록색 멜론을 먹어요.",
+    "cloze": "purple grape",
+    "keyPoints": "좋아하는 과일의 색깔과 이름을 함께 말할 때 유용한 표현이에요.",
+    "vocabIds": [
+      "en-fruit-grape",
+      "en-fruit-melon"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-en-kid-20261203-03-coco-gives-a-half-to-his",
+    "legacyKey": "English:Coco gives a half to his friend and they smile.",
+    "pairId": "kid-20261203-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "sharing",
+    "tags": [
+      "sharing"
+    ],
+    "sentence": "Coco gives a half to his friend and they smile.",
+    "translation": "코코가 친구에게 절반을 주고 그들은 미소 지어요.",
+    "cloze": "gives a half",
+    "keyPoints": "맛있는 음식을 친구와 나누고 기뻐하는 따뜻한 마음을 표현해요.",
+    "vocabIds": [
+      "en-share-half",
+      "en-share-smile"
+    ],
+    "date": "2026-12-03"
+  },
+  {
     "id": "s-en-kid-20261201-01-the-big-bus-will-stop-an",
     "legacyKey": "English:The big bus will stop and Coco can wave.",
     "pairId": "kid-20261201-01",

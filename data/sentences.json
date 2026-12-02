@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261203-01-we-need-to-monitor-the-t",
+    "legacyKey": "English:We need to monitor the throughput to ensure system efficiency.",
+    "pairId": "20261203-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "analytics",
+    "tags": [
+      "analytics"
+    ],
+    "sentence": "We need to monitor the throughput to ensure system efficiency.",
+    "translation": "시스템 효율성을 보장하기 위해 처리량을 모니터링해야 합니다.",
+    "cloze": "throughput",
+    "keyPoints": "Focus on system monitoring vocabulary.",
+    "vocabIds": [
+      "en-throughput"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-de-20261203-01-wir-muessen-den-datendurc",
+    "legacyKey": "German:Wir müssen den Datendurchsatz überwachen, um die Systemeffizienz sicherzustellen.",
+    "pairId": "20261203-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "analytics",
+    "tags": [
+      "analytics"
+    ],
+    "sentence": "Wir müssen den Datendurchsatz überwachen, um die Systemeffizienz sicherzustellen.",
+    "translation": "시스템 효율성을 보장하기 위해 데이터 처리량을 모니터링해야 합니다.",
+    "cloze": "Datendurchsatz",
+    "keyPoints": "Use of 'überwachen' and compound noun 'Datendurchsatz'.",
+    "vocabIds": [
+      "de-durchsatz-opt"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-en-20261203-02-an-unexpected-index-scan",
+    "legacyKey": "English:An unexpected index scan slowed down the database query.",
+    "pairId": "20261203-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "database",
+    "tags": [
+      "database"
+    ],
+    "sentence": "An unexpected index scan slowed down the database query.",
+    "translation": "예상치 못한 인덱스 스캔으로 인해 데이터베이스 쿼리가 느려졌습니다.",
+    "cloze": "index scan",
+    "keyPoints": "Discussing database performance bottlenecks.",
+    "vocabIds": [
+      "en-index-scan"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-de-20261203-02-eine-unerwartete-indexsu",
+    "legacyKey": "German:Eine unerwartete Indexsuche verlangsamte die Datenbankabfrage.",
+    "pairId": "20261203-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "database",
+    "tags": [
+      "database"
+    ],
+    "sentence": "Eine unerwartete Indexsuche verlangsamte die Datenbankabfrage.",
+    "translation": "예상치 못한 인덱스 검색으로 인해 데이터베이스 쿼리가 느려졌습니다.",
+    "cloze": "Indexsuche",
+    "keyPoints": "Technical vocabulary in German database contexts.",
+    "vocabIds": [
+      "de-indexsuche"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-en-20261203-03-i-need-to-run-to-the-pos",
+    "legacyKey": "English:I need to run to the post office before it closes.",
+    "pairId": "20261203-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "errand",
+    "tags": [
+      "errand"
+    ],
+    "sentence": "I need to run to the post office before it closes.",
+    "translation": "문을 닫기 전에 우체국에 다녀와야 합니다.",
+    "cloze": "post office",
+    "keyPoints": "Common daily errands.",
+    "vocabIds": [
+      "en-post-office"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-de-20261203-03-ich-muss-zum-postamt-geh",
+    "legacyKey": "German:Ich muss zum Postamt gehen, bevor es schließt.",
+    "pairId": "20261203-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "errand",
+    "tags": [
+      "errand"
+    ],
+    "sentence": "Ich muss zum Postamt gehen, bevor es schließt.",
+    "translation": "문을 닫기 전에 우체국에 가야 합니다.",
+    "cloze": "Postamt",
+    "keyPoints": "Dative case with preposition 'zu'.",
+    "vocabIds": [
+      "de-postamt"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-en-20261203-04-let-us-pick-up-some-fres",
+    "legacyKey": "English:Let us pick up some fresh bread from the local bakery.",
+    "pairId": "20261203-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "grocery",
+    "tags": [
+      "grocery"
+    ],
+    "sentence": "Let us pick up some fresh bread from the local bakery.",
+    "translation": "동네 빵집에서 신선한 빵을 좀 사자.",
+    "cloze": "bakery",
+    "keyPoints": "Shopping for daily necessities.",
+    "vocabIds": [
+      "en-bakery"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-de-20261203-04-lass-uns-frisches-brot-i",
+    "legacyKey": "German:Lass uns frisches Brot in der örtlichen Bäckerei holen.",
+    "pairId": "20261203-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "grocery",
+    "tags": [
+      "grocery"
+    ],
+    "sentence": "Lass uns frisches Brot in der örtlichen Bäckerei holen.",
+    "translation": "지역 빵집에서 신선한 빵을 사오자.",
+    "cloze": "Bäckerei",
+    "keyPoints": "Expressing plans with 'Lass uns'.",
+    "vocabIds": [
+      "de-baeckerei"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-en-20261203-05-i-want-to-finish-one-mor",
+    "legacyKey": "English:I want to finish one more chapter before going to bed.",
+    "pairId": "20261203-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "reading",
+    "tags": [
+      "reading"
+    ],
+    "sentence": "I want to finish one more chapter before going to bed.",
+    "translation": "자기 전에 한 챕터만 더 끝내고 싶어요.",
+    "cloze": "chapter",
+    "keyPoints": "Talking about reading habits.",
+    "vocabIds": [
+      "en-chapter"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-de-20261203-05-ich-moechte-noch-ein-kapi",
+    "legacyKey": "German:Ich möchte noch ein Kapitel zu Ende lesen, bevor ich schlafen gehe.",
+    "pairId": "20261203-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "reading",
+    "tags": [
+      "reading"
+    ],
+    "sentence": "Ich möchte noch ein Kapitel zu Ende lesen, bevor ich schlafen gehe.",
+    "translation": "자기 전에 한 챕터를 더 다 읽고 싶습니다.",
+    "cloze": "Kapitel",
+    "keyPoints": "Use of infinitive clause with 'bevor'.",
+    "vocabIds": [
+      "de-kapitel"
+    ],
+    "date": "2026-12-03"
+  },
+  {
     "id": "s-en-20261201-01-let-us-review-the-canary",
     "legacyKey": "English:Let us review the canary analysis to check error rates.",
     "pairId": "20261201-01",

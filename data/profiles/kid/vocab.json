@@ -1,5 +1,105 @@
 [
   {
+    "id": "en-picnic-juice",
+    "legacyKey": "English:juice",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "juice",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "주스",
+    "example": "I drink sweet juice.",
+    "tags": [
+      "drink",
+      "picnic"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "kid-20261203-01"
+  },
+  {
+    "id": "en-fruit-grape",
+    "legacyKey": "English:grape",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "grape",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "포도",
+    "example": "Coco likes a purple grape.",
+    "tags": [
+      "fruit",
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "kid-20261203-02"
+  },
+  {
+    "id": "en-fruit-melon",
+    "legacyKey": "English:melon",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "melon",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "멜론",
+    "example": "The big melon is green.",
+    "tags": [
+      "fruit",
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "kid-20261203-02"
+  },
+  {
+    "id": "en-share-half",
+    "legacyKey": "English:half",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "half",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "절반",
+    "example": "Take this half.",
+    "tags": [
+      "sharing",
+      "friend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "kid-20261203-03"
+  },
+  {
+    "id": "en-share-smile",
+    "legacyKey": "English:smile",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "smile",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "미소 짓다",
+    "example": "We smile together.",
+    "tags": [
+      "friend",
+      "emotion"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "kid-20261203-03"
+  },
+  {
     "id": "en-vocab-stop",
     "legacyKey": "English:stop",
     "lang": "English",

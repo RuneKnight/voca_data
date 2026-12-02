@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:33:16.147Z",
+  "updatedAt": "2026-12-02T18:00:56.236Z",
   "counts": {
-    "vocab": 66,
-    "sentences": 33,
-    "englishVocab": 66,
+    "vocab": 72,
+    "sentences": 36,
+    "englishVocab": 72,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "discount",
+      "receipt",
+      "intersection",
+      "landmark",
+      "habit",
+      "focus",
       "reservation",
       "confirm",
       "hustle",
@@ -79,6 +85,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "Could you please apply the discount and give me the receipt?"
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "Walk straight until you see the big intersection near the landmark."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "Building a morning habit helps me focus better throughout the day."
+    },
     {
       "date": "2026-12-01",
       "lang": "English",
@@ -213,21 +234,6 @@
       "date": "2026-11-22",
       "lang": "English",
       "sentence": "I am feeling kind of exhausted, so I think I will call it a day early."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "Could I get an iced oat latte with less ice, please?"
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "Is it possible to check in a little earlier or leave our luggage here?"
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "I am running a few minutes late, so please go ahead and order first."
     }
   ]
 }

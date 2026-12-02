@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:33:21.872Z",
+  "updatedAt": "2026-12-02T18:01:01.592Z",
   "counts": {
-    "vocab": 66,
-    "sentences": 33,
-    "pairs": 33
+    "vocab": 71,
+    "sentences": 36,
+    "pairs": 36
   },
   "languages": [
     "English",
@@ -31,8 +31,10 @@
     "emotions",
     "feeling",
     "food",
+    "friend",
     "friendship",
     "fruit",
+    "fruits",
     "furniture",
     "game",
     "greeting",
@@ -73,17 +75,17 @@
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-03",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-02",
+    "cutoffIso": "2026-09-04",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 6,
-        "sentenceCount": 3
+        "vocabCount": 11,
+        "sentenceCount": 6
       },
       {
         "month": "2026-11",

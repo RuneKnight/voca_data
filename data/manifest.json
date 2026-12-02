@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:33:10.298Z",
+  "updatedAt": "2026-12-02T18:00:50.535Z",
   "counts": {
-    "vocab": 614,
-    "sentences": 418,
-    "pairs": 203
+    "vocab": 623,
+    "sentences": 428,
+    "pairs": 208
   },
   "languages": [
     "English",
@@ -36,6 +36,7 @@
     "cooking",
     "cycling",
     "daily",
+    "database",
     "decision",
     "deployment",
     "design",
@@ -47,12 +48,15 @@
     "dining",
     "drinks",
     "emotion",
+    "errand",
     "family",
     "fitness",
     "food",
+    "grocery",
     "habit",
     "health",
     "hiking",
+    "hobby",
     "home",
     "household",
     "idiom",
@@ -98,17 +102,23 @@
     "workflow",
     "workspace"
   ],
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-03",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-02",
-    "recent": null,
-    "archiveMonths": [],
+    "cutoffIso": "2026-09-04",
+    "recent": "recent.json",
+    "archiveMonths": [
+      {
+        "month": "2026-09",
+        "vocabCount": 7,
+        "sentenceCount": 6
+      }
+    ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 12,
-        "sentenceCount": 10
+        "vocabCount": 21,
+        "sentenceCount": 20
       },
       {
         "month": "2026-11",

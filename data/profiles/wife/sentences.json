@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261203-01-could-you-please-apply-t",
+    "legacyKey": "English:Could you please apply the discount and give me the receipt?",
+    "pairId": "wife-20261203-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "shopping",
+    "tags": [
+      "shopping"
+    ],
+    "sentence": "Could you please apply the discount and give me the receipt?",
+    "translation": "할인을 적용해주시고 영수증을 주시겠어요?",
+    "cloze": "discount",
+    "keyPoints": "물건을 살 때 계산과 영수증 발급을 정중하게 요청하는 실생활 필수 표현입니다.",
+    "vocabIds": [
+      "en-vocab-discount",
+      "en-vocab-receipt"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-en-wife-20261203-02-walk-straight-until-you",
+    "legacyKey": "English:Walk straight until you see the big intersection near the landmark.",
+    "pairId": "wife-20261203-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "directions",
+    "tags": [
+      "directions"
+    ],
+    "sentence": "Walk straight until you see the big intersection near the landmark.",
+    "translation": "랜드마크 근처에 있는 큰 교차로가 보일 때까지 직진하세요.",
+    "cloze": "intersection",
+    "keyPoints": "길을 물어보거나 안내를 받을 때 교차로와 주변 건물을 활용하는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-intersection",
+      "en-vocab-landmark"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "id": "s-en-wife-20261203-03-building-a-morning-habit",
+    "legacyKey": "English:Building a morning habit helps me focus better throughout the day.",
+    "pairId": "wife-20261203-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "routine",
+    "tags": [
+      "routine"
+    ],
+    "sentence": "Building a morning habit helps me focus better throughout the day.",
+    "translation": "아침 습관을 기르는 것은 하루 종일 더 집중하는 데 도움이 됩니다.",
+    "cloze": "habit",
+    "keyPoints": "일상에서 좋은 습관을 형성하고 집중력을 높이는 루틴에 관해 이야기할 때 씁니다.",
+    "vocabIds": [
+      "en-vocab-habit",
+      "en-vocab-focus"
+    ],
+    "date": "2026-12-03"
+  },
+  {
     "id": "s-en-wife-20261201-01-i-would-like-to-check-in",
     "legacyKey": "English:I would like to check in and confirm my reservation for a double room.",
     "pairId": "wife-20261201-01",

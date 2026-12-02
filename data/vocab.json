@@ -1,5 +1,176 @@
 [
   {
+    "id": "de-durchsatz-opt",
+    "legacyKey": "German:der Datendurchsatz",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Datendurchsatz",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Datendurchsätze)",
+    "gender": "der",
+    "plural": "die Datendurchsätze",
+    "meaning": "데이터 처리량",
+    "example": "Wir müssen den Datendurchsatz optimieren.",
+    "tags": [
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-01"
+  },
+  {
+    "id": "en-index-scan",
+    "legacyKey": "English:index scan",
+    "lang": "English",
+    "level": "B1",
+    "word": "index scan",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "인덱스 스캔",
+    "example": "The slow query caused a full index scan.",
+    "tags": [
+      "database"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-02"
+  },
+  {
+    "id": "de-indexsuche",
+    "legacyKey": "German:die Indexsuche",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Indexsuche",
+    "pos": "noun",
+    "posDetail": "Feminin (die Indexsuchen)",
+    "gender": "die",
+    "plural": "die Indexsuchen",
+    "meaning": "인덱스 검색",
+    "example": "Die langsame Abfrage erfordert eine Indexsuche.",
+    "tags": [
+      "database"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-02"
+  },
+  {
+    "id": "en-post-office",
+    "legacyKey": "English:post office",
+    "lang": "English",
+    "level": "A2",
+    "word": "post office",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "우체국",
+    "example": "I must visit the post office.",
+    "tags": [
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-03"
+  },
+  {
+    "id": "de-postamt",
+    "legacyKey": "German:das Postamt",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Postamt",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Postämter)",
+    "gender": "das",
+    "plural": "die Postämter",
+    "meaning": "우체국",
+    "example": "Ich gehe zum Postamt.",
+    "tags": [
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-03"
+  },
+  {
+    "id": "en-bakery",
+    "legacyKey": "English:bakery",
+    "lang": "English",
+    "level": "A2",
+    "word": "bakery",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "빵집",
+    "example": "The bakery smells nice.",
+    "tags": [
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-04"
+  },
+  {
+    "id": "de-baeckerei",
+    "legacyKey": "German:die Bäckerei",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Bäckerei",
+    "pos": "noun",
+    "posDetail": "Feminin (die Bäckereien)",
+    "gender": "die",
+    "plural": "die Bäckereien",
+    "meaning": "빵집",
+    "example": "Die Bäckerei hat frisches Brot.",
+    "tags": [
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-04"
+  },
+  {
+    "id": "en-chapter",
+    "legacyKey": "English:chapter",
+    "lang": "English",
+    "level": "A2",
+    "word": "chapter",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "장, 챕터",
+    "example": "Read this chapter carefully.",
+    "tags": [
+      "hobby"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-05"
+  },
+  {
+    "id": "de-kapitel",
+    "legacyKey": "German:das Kapitel",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Kapitel",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Kapitel)",
+    "gender": "das",
+    "plural": "die Kapitel",
+    "meaning": "장, 챕터",
+    "example": "Das Kapitel war sehr spannend.",
+    "tags": [
+      "hobby"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-03",
+    "pairId": "20261203-05"
+  },
+  {
     "id": "en-canary-analysis",
     "legacyKey": "English:canary analysis",
     "lang": "English",

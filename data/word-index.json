@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:33:10.297Z",
+  "updatedAt": "2026-12-02T18:00:50.534Z",
   "counts": {
-    "vocab": 614,
-    "sentences": 418,
-    "englishVocab": 269,
-    "germanVocab": 345
+    "vocab": 623,
+    "sentences": 428,
+    "englishVocab": 273,
+    "germanVocab": 350
   },
   "words": {
     "English": [
+      "index scan",
+      "post office",
+      "bakery",
+      "chapter",
       "canary analysis",
       "mitigation step",
       "catch up",
@@ -280,6 +284,11 @@
       "relaxing"
     ],
     "German": [
+      "der Datendurchsatz",
+      "die Indexsuche",
+      "das Postamt",
+      "die Bäckerei",
+      "das Kapitel",
       "die Metrik",
       "auswerten",
       "die Schadensbegrenzung",
@@ -629,6 +638,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "We need to monitor the throughput to ensure system efficiency."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "German",
+      "sentence": "Wir müssen den Datendurchsatz überwachen, um die Systemeffizienz sicherzustellen."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "An unexpected index scan slowed down the database query."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "German",
+      "sentence": "Eine unerwartete Indexsuche verlangsamte die Datenbankabfrage."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "I need to run to the post office before it closes."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "German",
+      "sentence": "Ich muss zum Postamt gehen, bevor es schließt."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "Let us pick up some fresh bread from the local bakery."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "German",
+      "sentence": "Lass uns frisches Brot in der örtlichen Bäckerei holen."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "I want to finish one more chapter before going to bed."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "German",
+      "sentence": "Ich möchte noch ein Kapitel zu Ende lesen, bevor ich schlafen gehe."
+    },
+    {
       "date": "2026-12-01",
       "lang": "English",
       "sentence": "Let us review the canary analysis to check error rates."
@@ -727,56 +786,6 @@
       "date": "2026-11-30",
       "lang": "German",
       "sentence": "Nimm dein Notizbuch und einen Kaffee, bevor das Daily-Meeting beginnt."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "Take a moment to check your pulse and relax your shoulders."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "German",
-      "sentence": "Nimm dir einen Moment Zeit, um den Puls zu messen und die Schultern zu entspannen."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "Maintaining good posture while working at the desk is essential."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "German",
-      "sentence": "Das Halten einer guten Körperhaltung am Schreibtisch ist von großer Bedeutung."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "My daughter asked a lot of questions out of pure curiosity."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "German",
-      "sentence": "Meine Tochter stellte aus purem Jux und Neugier viele Fragen."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "Warm laughter filled the kitchen during dinner."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "German",
-      "sentence": "Herzliches Gelächter erfüllte die Küche beim Abendessen."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "We need to set our priorities for next week on Monday morning."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "German",
-      "sentence": "Wir müssen am Montagmorgen unsere Zielsetzungen für die nächste Woche festlegen."
     }
   ]
 }

@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:33:21.872Z",
+  "updatedAt": "2026-12-02T18:01:01.592Z",
   "counts": {
-    "vocab": 66,
-    "sentences": 33,
-    "englishVocab": 66,
+    "vocab": 71,
+    "sentences": 36,
+    "englishVocab": 71,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "juice",
+      "grape",
+      "melon",
+      "half",
+      "smile",
       "stop",
       "wave",
       "desk",
@@ -79,6 +84,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "Coco opens the picnic basket for juice."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "Coco eats a purple grape and a green melon."
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "English",
+      "sentence": "Coco gives a half to his friend and they smile."
+    },
     {
       "date": "2026-12-01",
       "lang": "English",
@@ -213,21 +233,6 @@
       "date": "2026-11-22",
       "lang": "English",
       "sentence": "Coco wags his tail and says thank you for the cookie."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "The little puppy likes to chase the red ball in the park."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "I share my colored pencils with my best friend at school."
-    },
-    {
-      "date": "2026-11-20",
-      "lang": "English",
-      "sentence": "These sweet strawberries taste yummy after lunch."
     }
   ]
 }
