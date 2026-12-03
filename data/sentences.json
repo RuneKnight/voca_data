@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261204-01-during-today-s-retrospec",
+    "legacyKey": "English:During today's retrospective, we thoroughly analyzed the unexpected bottleneck.",
+    "pairId": "20261204-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "retrospective",
+    "tags": [
+      "retrospective"
+    ],
+    "sentence": "During today's retrospective, we thoroughly analyzed the unexpected bottleneck.",
+    "translation": "오늘 회고 회의에서 우리는 예상치 못한 병목 현상을 철저히 분석했습니다.",
+    "cloze": "unexpected bottleneck",
+    "keyPoints": "Use of retrospective and bottleneck in engineering context.",
+    "vocabIds": [
+      "en-bottleneck"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-01-waehrend-der-heutigen-ret",
+    "legacyKey": "German:Während der heutigen Retrospektive haben wir den unerwarteten Engpass gründlich analysiert.",
+    "pairId": "20261204-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "retrospective",
+    "tags": [
+      "retrospective"
+    ],
+    "sentence": "Während der heutigen Retrospektive haben wir den unerwarteten Engpass gründlich analysiert.",
+    "translation": "오늘의 회고 회의 동안 우리는 예상치 못한 병목 현상을 철저히 분석했습니다.",
+    "cloze": "unerwarteten Engpass",
+    "keyPoints": "Verwendung von Retrospektive und Engpass im Arbeitskontext.",
+    "vocabIds": [
+      "de-der-engpass"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-20261204-02-let-us-outline-the-next",
+    "legacyKey": "English:Let us outline the next milestone for our upcoming sprint.",
+    "pairId": "20261204-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Let us outline the next milestone for our upcoming sprint.",
+    "translation": "다가오는 스프린트를 위한 다음 이정표를 개략적으로 설명합시다.",
+    "cloze": "next milestone",
+    "keyPoints": "Structuring project planning phases.",
+    "vocabIds": [
+      "en-milestone"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-02-lassen-sie-uns-den-naechs",
+    "legacyKey": "German:Lassen Sie uns den nächsten Meilenstein für unseren kommenden Sprint skizzieren.",
+    "pairId": "20261204-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Lassen Sie uns den nächsten Meilenstein für unseren kommenden Sprint skizzieren.",
+    "translation": "다가오는 스프린트를 위한 다음 이정표를 개략적으로 설명합시다.",
+    "cloze": "nächsten Meilenstein",
+    "keyPoints": "Strukturierung von Projektplanungsphasen.",
+    "vocabIds": [
+      "de-der-meilenstein"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-20261204-03-we-need-to-gather-all-ca",
+    "legacyKey": "English:We need to gather all camping gear before heading out this weekend.",
+    "pairId": "20261204-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "We need to gather all camping gear before heading out this weekend.",
+    "translation": "이번 주말에 출발하기 전에 모든 캠핑 장비를 모아야 합니다.",
+    "cloze": "gather all camping gear",
+    "keyPoints": "Phrases for organizing weekend trips.",
+    "vocabIds": [
+      "en-vocab-03-2"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-03-wir-muessen-die-gesamte-c",
+    "legacyKey": "German:Wir müssen die gesamte Campingausrüstung besorgen, bevor wir an diesem Wochenende aufbrechen.",
+    "pairId": "20261204-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Wir müssen die gesamte Campingausrüstung besorgen, bevor wir an diesem Wochenende aufbrechen.",
+    "translation": "이번 주말에 출발하기 전에 모든 캠핑 장비를 마련해야 합니다.",
+    "cloze": "gesamte Campingausrüstung besorgen",
+    "keyPoints": "Ausdrücke zur Organisation von Wochenendausflügen.",
+    "vocabIds": [
+      "de-besorgen"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-20261204-04-checking-the-weekend-for",
+    "legacyKey": "English:Checking the weekend forecast helps us plan outdoor activities.",
+    "pairId": "20261204-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Checking the weekend forecast helps us plan outdoor activities.",
+    "translation": "주말 예보를 확인하는 것은 야외 활동을 계획하는 데 도움이 됩니다.",
+    "cloze": "weekend forecast",
+    "keyPoints": "Talking about weather predictions.",
+    "vocabIds": [
+      "en-vocab-04-2"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-04-das-ueberpruefen-der-woche",
+    "legacyKey": "German:Das Überprüfen der Wochenendvorhersage hilft uns, Outdoor-Aktivitäten zu planen.",
+    "pairId": "20261204-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Das Überprüfen der Wochenendvorhersage hilft uns, Outdoor-Aktivitäten zu planen.",
+    "translation": "주말 예보를 확인하는 것은 야외 활동을 계획하는 데 도움이 됩니다.",
+    "cloze": "Wochenendvorhersage",
+    "keyPoints": "Über Wettervorhersagen sprechen.",
+    "vocabIds": [
+      "de-vocab-04-2"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-20261204-05-we-optimized-our-cycling",
+    "legacyKey": "English:We optimized our cycling itinerary to avoid steep hills.",
+    "pairId": "20261204-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "travel",
+    "tags": [
+      "travel"
+    ],
+    "sentence": "We optimized our cycling itinerary to avoid steep hills.",
+    "translation": "우리는 가파른 언덕을 피하기 위해 자전거 여행 일정을 최적화했습니다.",
+    "cloze": "cycling itinerary",
+    "keyPoints": "Describing travel planning and routes.",
+    "vocabIds": [
+      "en-vocab-05-2"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-05-wir-haben-unsere-radtour",
+    "legacyKey": "German:Wir haben unsere Radtour-Reiseroute optimiert, um steile Hügel zu vermeiden.",
+    "pairId": "20261204-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "travel",
+    "tags": [
+      "travel"
+    ],
+    "sentence": "Wir haben unsere Radtour-Reiseroute optimiert, um steile Hügel zu vermeiden.",
+    "translation": "우리는 가파른 언덕을 피하기 위해 자전거 여행 일정을 최적화했습니다.",
+    "cloze": "Radtour-Reiseroute",
+    "keyPoints": "Beschreibung von Reiseplanung und Routen.",
+    "vocabIds": [
+      "de-vocab-05-2"
+    ],
+    "date": "2026-12-04"
+  },
+  {
     "id": "s-en-20261203-01-we-need-to-monitor-the-t",
     "legacyKey": "English:We need to monitor the throughput to ensure system efficiency.",
     "pairId": "20261203-01",

@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:01:01.592Z",
+  "updatedAt": "2026-12-03T22:00:05.792Z",
   "counts": {
-    "vocab": 71,
-    "sentences": 36,
-    "englishVocab": 71,
+    "vocab": 77,
+    "sentences": 39,
+    "englishVocab": 77,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "seesaw",
+      "up",
+      "kick",
+      "goal",
+      "party",
+      "soon",
       "juice",
       "grape",
       "melon",
@@ -84,6 +90,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Coco goes up on the seesaw."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Coco can kick the small ball."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "The weekend is coming soon."
+    },
     {
       "date": "2026-12-03",
       "lang": "English",
@@ -218,21 +239,6 @@
       "date": "2026-11-24",
       "lang": "English",
       "sentence": "Coco climbs up and has fun on the slide."
-    },
-    {
-      "date": "2026-11-22",
-      "lang": "English",
-      "sentence": "Coco smells a sunny yellow flower."
-    },
-    {
-      "date": "2026-11-22",
-      "lang": "English",
-      "sentence": "Coco rests his head on a soft pillow."
-    },
-    {
-      "date": "2026-11-22",
-      "lang": "English",
-      "sentence": "Coco wags his tail and says thank you for the cookie."
     }
   ]
 }

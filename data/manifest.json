@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:00:50.535Z",
+  "updatedAt": "2026-12-03T21:59:45.749Z",
   "counts": {
-    "vocab": 623,
-    "sentences": 428,
-    "pairs": 208
+    "vocab": 628,
+    "sentences": 438,
+    "pairs": 213
   },
   "languages": [
     "English",
@@ -78,6 +78,7 @@
     "performance",
     "phrasal-verb",
     "planning",
+    "prep",
     "preparation",
     "process",
     "reading",
@@ -86,6 +87,7 @@
     "relaxation",
     "restaurant",
     "retroactive",
+    "retrospective",
     "routine",
     "safety",
     "security",
@@ -96,29 +98,30 @@
     "transport",
     "travel",
     "verbs",
+    "weather",
     "weekend",
     "wellness",
     "work",
     "workflow",
     "workspace"
   ],
-  "latestDate": "2026-12-03",
+  "latestDate": "2026-12-04",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-04",
+    "cutoffIso": "2026-09-05",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 7,
-        "sentenceCount": 6
+        "vocabCount": 13,
+        "sentenceCount": 12
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 21,
-        "sentenceCount": 20
+        "vocabCount": 26,
+        "sentenceCount": 30
       },
       {
         "month": "2026-11",

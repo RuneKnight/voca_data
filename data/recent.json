@@ -1,6 +1,106 @@
 {
-  "cutoffIso": "2026-09-04",
+  "cutoffIso": "2026-09-05",
   "vocab": [
+    {
+      "id": "en-vocab-03-2",
+      "legacyKey": "English:gather",
+      "lang": "English",
+      "level": "B1",
+      "word": "gather",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "모으다, 모이다",
+      "example": "We will gather all necessary supplies before Friday evening.",
+      "tags": [
+        "weekend",
+        "prep"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-04",
+      "pairId": "20261204-03"
+    },
+    {
+      "id": "en-vocab-04-2",
+      "legacyKey": "English:forecast",
+      "lang": "English",
+      "level": "A2",
+      "word": "forecast",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "예보, 예측",
+      "example": "The weather forecast looks promising for our barbecue.",
+      "tags": [
+        "weekend",
+        "weather"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-04",
+      "pairId": "20261204-04"
+    },
+    {
+      "id": "de-vocab-04-2",
+      "legacyKey": "German:die Wettervorhersage",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Wettervorhersage",
+      "pos": "noun",
+      "posDetail": "Feminin (die Wettervorhersagen)",
+      "gender": "die",
+      "plural": "die Wettervorhersagen",
+      "meaning": "일기예보",
+      "example": "Die Wettervorhersage sieht für unser Grillen vielversprechend aus.",
+      "tags": [
+        "weekend",
+        "weather"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-04",
+      "pairId": "20261204-04"
+    },
+    {
+      "id": "en-vocab-05-2",
+      "legacyKey": "English:itinerary",
+      "lang": "English",
+      "level": "B1",
+      "word": "itinerary",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "여행 일정표",
+      "example": "Please review the travel itinerary before our departure.",
+      "tags": [
+        "travel",
+        "cycling"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-04",
+      "pairId": "20261204-05"
+    },
+    {
+      "id": "de-vocab-05-2",
+      "legacyKey": "German:der Reiseroute",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Reiseroute",
+      "pos": "noun",
+      "posDetail": "Feminin (die Reiserouten)",
+      "gender": "die",
+      "plural": "die Reiserouten",
+      "meaning": "여행 경로, 일정",
+      "example": "Bitte überprüfen Sie die Reiseroute vor unserer Abreise.",
+      "tags": [
+        "travel",
+        "cycling"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-04",
+      "pairId": "20261204-05"
+    },
     {
       "id": "de-durchsatz-opt",
       "legacyKey": "German:der Datendurchsatz",
@@ -15201,168 +15301,6 @@
       "Date": "2026-09-07"
     },
     {
-      "id": "en-schedule",
-      "legacyKey": "English:schedule",
-      "lang": "English",
-      "level": "A2",
-      "word": "schedule",
-      "posDetail": "Noun / Verb",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "일정; 일정을 잡다",
-      "example": "tight schedule",
-      "tags": [
-        "work"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-04",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "schedule",
-      "Part of Speech / Gender": "Noun / Verb",
-      "Meaning": "일정; 일정을 잡다",
-      "Collocation / Example": "tight schedule",
-      "Review Status": "New",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "en-solution",
-      "legacyKey": "English:solution",
-      "lang": "English",
-      "level": "A2",
-      "word": "solution",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "해결책, 방안",
-      "example": "practical solution",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-04",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "solution",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "해결책, 방안",
-      "Collocation / Example": "practical solution",
-      "Review Status": "New",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "en-follow-up",
-      "legacyKey": "English:follow up",
-      "lang": "English",
-      "level": "A2",
-      "word": "follow up",
-      "posDetail": "Phrasal Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "후속 조치하다, 연락하다",
-      "example": "follow up with the client",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-04",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "follow up",
-      "Part of Speech / Gender": "Phrasal Verb",
-      "Meaning": "후속 조치하다, 연락하다",
-      "Collocation / Example": "follow up with the client",
-      "Review Status": "New",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "de-die-frist",
-      "legacyKey": "German:die Frist",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Frist",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "기한, 마감일",
-      "example": "eine Frist einhalten",
-      "tags": [
-        "work"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-04",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Frist",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "기한, 마감일",
-      "Collocation / Example": "eine Frist einhalten",
-      "Review Status": "New",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "de-zuverlaessig",
-      "legacyKey": "German:zuverlässig",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "zuverlässig",
-      "posDetail": "Adjektiv",
-      "pos": "adj",
-      "gender": null,
-      "plural": null,
-      "meaning": "믿을 수 있는, 확실한",
-      "example": "zuverlässige Kollegen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-04",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "zuverlässig",
-      "Part of Speech / Gender": "Adjektiv",
-      "Meaning": "믿을 수 있는, 확실한",
-      "Collocation / Example": "zuverlässige Kollegen",
-      "Review Status": "New",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "de-beruecksichtigen",
-      "legacyKey": "German:berücksichtigen",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "berücksichtigen",
-      "posDetail": "Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "고려하다, 참작하다",
-      "example": "alle Aspekte berücksichtigen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-04",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "berücksichtigen",
-      "Part of Speech / Gender": "Verb",
-      "Meaning": "고려하다, 참작하다",
-      "Collocation / Example": "alle Aspekte berücksichtigen",
-      "Review Status": "New",
-      "Date": "2026-09-04"
-    },
-    {
       "id": "en-integrity",
       "legacyKey": "English:integrity",
       "lang": "English",
@@ -15823,6 +15761,196 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261204-01-during-today-s-retrospec",
+      "legacyKey": "English:During today's retrospective, we thoroughly analyzed the unexpected bottleneck.",
+      "pairId": "20261204-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "retrospective",
+      "tags": [
+        "retrospective"
+      ],
+      "sentence": "During today's retrospective, we thoroughly analyzed the unexpected bottleneck.",
+      "translation": "오늘 회고 회의에서 우리는 예상치 못한 병목 현상을 철저히 분석했습니다.",
+      "cloze": "unexpected bottleneck",
+      "keyPoints": "Use of retrospective and bottleneck in engineering context.",
+      "vocabIds": [
+        "en-bottleneck"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-de-20261204-01-waehrend-der-heutigen-ret",
+      "legacyKey": "German:Während der heutigen Retrospektive haben wir den unerwarteten Engpass gründlich analysiert.",
+      "pairId": "20261204-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "retrospective",
+      "tags": [
+        "retrospective"
+      ],
+      "sentence": "Während der heutigen Retrospektive haben wir den unerwarteten Engpass gründlich analysiert.",
+      "translation": "오늘의 회고 회의 동안 우리는 예상치 못한 병목 현상을 철저히 분석했습니다.",
+      "cloze": "unerwarteten Engpass",
+      "keyPoints": "Verwendung von Retrospektive und Engpass im Arbeitskontext.",
+      "vocabIds": [
+        "de-der-engpass"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-en-20261204-02-let-us-outline-the-next",
+      "legacyKey": "English:Let us outline the next milestone for our upcoming sprint.",
+      "pairId": "20261204-02",
+      "lang": "English",
+      "level": "A2",
+      "topic": "planning",
+      "tags": [
+        "planning"
+      ],
+      "sentence": "Let us outline the next milestone for our upcoming sprint.",
+      "translation": "다가오는 스프린트를 위한 다음 이정표를 개략적으로 설명합시다.",
+      "cloze": "next milestone",
+      "keyPoints": "Structuring project planning phases.",
+      "vocabIds": [
+        "en-milestone"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-de-20261204-02-lassen-sie-uns-den-naechs",
+      "legacyKey": "German:Lassen Sie uns den nächsten Meilenstein für unseren kommenden Sprint skizzieren.",
+      "pairId": "20261204-02",
+      "lang": "German",
+      "level": "B1",
+      "topic": "planning",
+      "tags": [
+        "planning"
+      ],
+      "sentence": "Lassen Sie uns den nächsten Meilenstein für unseren kommenden Sprint skizzieren.",
+      "translation": "다가오는 스프린트를 위한 다음 이정표를 개략적으로 설명합시다.",
+      "cloze": "nächsten Meilenstein",
+      "keyPoints": "Strukturierung von Projektplanungsphasen.",
+      "vocabIds": [
+        "de-der-meilenstein"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-en-20261204-03-we-need-to-gather-all-ca",
+      "legacyKey": "English:We need to gather all camping gear before heading out this weekend.",
+      "pairId": "20261204-03",
+      "lang": "English",
+      "level": "B1",
+      "topic": "weekend",
+      "tags": [
+        "weekend"
+      ],
+      "sentence": "We need to gather all camping gear before heading out this weekend.",
+      "translation": "이번 주말에 출발하기 전에 모든 캠핑 장비를 모아야 합니다.",
+      "cloze": "gather all camping gear",
+      "keyPoints": "Phrases for organizing weekend trips.",
+      "vocabIds": [
+        "en-vocab-03-2"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-de-20261204-03-wir-muessen-die-gesamte-c",
+      "legacyKey": "German:Wir müssen die gesamte Campingausrüstung besorgen, bevor wir an diesem Wochenende aufbrechen.",
+      "pairId": "20261204-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "weekend",
+      "tags": [
+        "weekend"
+      ],
+      "sentence": "Wir müssen die gesamte Campingausrüstung besorgen, bevor wir an diesem Wochenende aufbrechen.",
+      "translation": "이번 주말에 출발하기 전에 모든 캠핑 장비를 마련해야 합니다.",
+      "cloze": "gesamte Campingausrüstung besorgen",
+      "keyPoints": "Ausdrücke zur Organisation von Wochenendausflügen.",
+      "vocabIds": [
+        "de-besorgen"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-en-20261204-04-checking-the-weekend-for",
+      "legacyKey": "English:Checking the weekend forecast helps us plan outdoor activities.",
+      "pairId": "20261204-04",
+      "lang": "English",
+      "level": "A2",
+      "topic": "weekend",
+      "tags": [
+        "weekend"
+      ],
+      "sentence": "Checking the weekend forecast helps us plan outdoor activities.",
+      "translation": "주말 예보를 확인하는 것은 야외 활동을 계획하는 데 도움이 됩니다.",
+      "cloze": "weekend forecast",
+      "keyPoints": "Talking about weather predictions.",
+      "vocabIds": [
+        "en-vocab-04-2"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-de-20261204-04-das-ueberpruefen-der-woche",
+      "legacyKey": "German:Das Überprüfen der Wochenendvorhersage hilft uns, Outdoor-Aktivitäten zu planen.",
+      "pairId": "20261204-04",
+      "lang": "German",
+      "level": "B1",
+      "topic": "weekend",
+      "tags": [
+        "weekend"
+      ],
+      "sentence": "Das Überprüfen der Wochenendvorhersage hilft uns, Outdoor-Aktivitäten zu planen.",
+      "translation": "주말 예보를 확인하는 것은 야외 활동을 계획하는 데 도움이 됩니다.",
+      "cloze": "Wochenendvorhersage",
+      "keyPoints": "Über Wettervorhersagen sprechen.",
+      "vocabIds": [
+        "de-vocab-04-2"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-en-20261204-05-we-optimized-our-cycling",
+      "legacyKey": "English:We optimized our cycling itinerary to avoid steep hills.",
+      "pairId": "20261204-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "travel"
+      ],
+      "sentence": "We optimized our cycling itinerary to avoid steep hills.",
+      "translation": "우리는 가파른 언덕을 피하기 위해 자전거 여행 일정을 최적화했습니다.",
+      "cloze": "cycling itinerary",
+      "keyPoints": "Describing travel planning and routes.",
+      "vocabIds": [
+        "en-vocab-05-2"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "id": "s-de-20261204-05-wir-haben-unsere-radtour",
+      "legacyKey": "German:Wir haben unsere Radtour-Reiseroute optimiert, um steile Hügel zu vermeiden.",
+      "pairId": "20261204-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "travel",
+      "tags": [
+        "travel"
+      ],
+      "sentence": "Wir haben unsere Radtour-Reiseroute optimiert, um steile Hügel zu vermeiden.",
+      "translation": "우리는 가파른 언덕을 피하기 위해 자전거 여행 일정을 최적화했습니다.",
+      "cloze": "Radtour-Reiseroute",
+      "keyPoints": "Beschreibung von Reiseplanung und Routen.",
+      "vocabIds": [
+        "de-vocab-05-2"
+      ],
+      "date": "2026-12-04"
+    },
     {
       "id": "s-en-20261203-01-we-need-to-monitor-the-t",
       "legacyKey": "English:We need to monitor the throughput to ensure system efficiency.",
@@ -25506,152 +25634,6 @@
       "Translation": "몇 차례 지연이 있었음에도 불구하고, 고객과의 조율은 궁극적으로 원활하게 진행되었습니다.",
       "Key Points": "die Abstimmung (조율), reibungslos (순조로운)",
       "Date": "2026-09-06"
-    },
-    {
-      "id": "s-en-20260904-01-i-will-follow-up-with-th",
-      "legacyKey": "English:I will follow up with the client regarding the contract details tomorrow morning.",
-      "pairId": "20260904-01",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "I will follow up with the client regarding the contract details tomorrow morning.",
-      "translation": "내일 아침 계약 세부사항과 관련해 고객에게 후속 연락을 취하겠습니다.",
-      "cloze": "follow up with",
-      "keyPoints": "follow up with (~에게 후속 연락을 취하다), regarding (~에 관하여)",
-      "vocabIds": [
-        "en-follow-up",
-        "en-contract"
-      ],
-      "date": "2026-09-04",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "I will follow up with the client regarding the contract details tomorrow morning.",
-      "Translation": "내일 아침 계약 세부사항과 관련해 고객에게 후속 연락을 취하겠습니다.",
-      "Key Points": "follow up with (~에게 후속 연락을 취하다), regarding (~에 관하여)",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "s-en-20260904-02-could-you-give-me-a-hand",
-      "legacyKey": "English:Could you give me a hand with preparing the slides for the presentation?",
-      "pairId": "20260904-02",
-      "lang": "English",
-      "level": "A2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Could you give me a hand with preparing the slides for the presentation?",
-      "translation": "발표 슬라이드 준비하는 것 좀 도와주실 수 있나요?",
-      "cloze": null,
-      "keyPoints": "give someone a hand (~를 돕다), prepare (준비하다)",
-      "vocabIds": [],
-      "date": "2026-09-04",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "Could you give me a hand with preparing the slides for the presentation?",
-      "Translation": "발표 슬라이드 준비하는 것 좀 도와주실 수 있나요?",
-      "Key Points": "give someone a hand (~를 돕다), prepare (준비하다)",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "s-en-20260904-03-i-usually-take-a-quick-w",
-      "legacyKey": "English:I usually take a quick walk during my lunch break to clear my head.",
-      "pairId": "20260904-03",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "I usually take a quick walk during my lunch break to clear my head.",
-      "translation": "저는 보통 머리를 식히기 위해 점심시간 동안 가볍게 산책을 해요.",
-      "cloze": "lunch break",
-      "keyPoints": "lunch break (점심시간), clear one's head (머리를 식히다)",
-      "vocabIds": [],
-      "date": "2026-09-04",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "I usually take a quick walk during my lunch break to clear my head.",
-      "Translation": "저는 보통 머리를 식히기 위해 점심시간 동안 가볍게 산책을 해요.",
-      "Key Points": "lunch break (점심시간), clear one's head (머리를 식히다)",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "s-de-20260904-01-es-waere-ratsam-vor-der",
-      "legacyKey": "German:Es wäre ratsam, vor der Unterzeichnung des Vertrags alle Bedingungen noch einmal eingehend zu prüfen.",
-      "pairId": "20260904-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Es wäre ratsam, vor der Unterzeichnung des Vertrags alle Bedingungen noch einmal eingehend zu prüfen.",
-      "translation": "계약서에 서명하기 전에 모든 조건을 다시 한번 면밀히 검토하는 것이 바람직합니다.",
-      "cloze": null,
-      "keyPoints": "ratsam sein (바람직하다), eingehend prüfen (면밀히 검토하다)",
-      "vocabIds": [],
-      "date": "2026-09-04",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Es wäre ratsam, vor der Unterzeichnung des Vertrags alle Bedingungen noch einmal eingehend zu prüfen.",
-      "Translation": "계약서에 서명하기 전에 모든 조건을 다시 한번 면밀히 검토하는 것이 바람직합니다.",
-      "Key Points": "ratsam sein (바람직하다), eingehend prüfen (면밀히 검토하다)",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "s-de-20260904-02-obwohl-die-frist-sehr-kn",
-      "legacyKey": "German:Obwohl die Frist sehr knapp bemessen ist, bin ich zuversichtlich, dass wir das Projekt rechtzeitig abschließen können.",
-      "pairId": "20260904-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Obwohl die Frist sehr knapp bemessen ist, bin ich zuversichtlich, dass wir das Projekt rechtzeitig abschließen können.",
-      "translation": "기한이 매우 빠듯하게 잡혀 있음에도 불구하고, 저는 우리가 프로젝트를 제시간에 완료할 수 있을 것이라 확신합니다.",
-      "cloze": null,
-      "keyPoints": "knapp bemessen sein (빠듯하다), zuversichtlich sein (확신하다)",
-      "vocabIds": [
-        "de-die-frist",
-        "de-abschliessen"
-      ],
-      "date": "2026-09-04",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Obwohl die Frist sehr knapp bemessen ist, bin ich zuversichtlich, dass wir das Projekt rechtzeitig abschließen können.",
-      "Translation": "기한이 매우 빠듯하게 잡혀 있음에도 불구하고, 저는 우리가 프로젝트를 제시간에 완료할 수 있을 것이라 확신합니다.",
-      "Key Points": "knapp bemessen sein (빠듯하다), zuversichtlich sein (확신하다)",
-      "Date": "2026-09-04"
-    },
-    {
-      "id": "s-de-20260904-03-wir-sollten-die-zustaendi",
-      "legacyKey": "German:Wir sollten die Zuständigkeiten innerhalb des Teams klarer verteilen, um Missverständnisse in Zukunft zu vermeiden.",
-      "pairId": "20260904-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Wir sollten die Zuständigkeiten innerhalb des Teams klarer verteilen, um Missverständnisse in Zukunft zu vermeiden.",
-      "translation": "앞으로 오해를 방지하기 위해, 우리는 팀 내 업무 책임을 보다 명확하게 분배해야 합니다.",
-      "cloze": "die Zuständigkeit",
-      "keyPoints": "die Zuständigkeit (소관 업무), verteilen (분배하다)",
-      "vocabIds": [
-        "de-die-zustaendigkeit"
-      ],
-      "date": "2026-09-04",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Wir sollten die Zuständigkeiten innerhalb des Teams klarer verteilen, um Missverständnisse in Zukunft zu vermeiden.",
-      "Translation": "앞으로 오해를 방지하기 위해, 우리는 팀 내 업무 책임을 보다 명확하게 분배해야 합니다.",
-      "Key Points": "die Zuständigkeit (소관 업무), verteilen (분배하다)",
-      "Date": "2026-09-04"
     },
     {
       "id": "s-en-20261030-01-we-initiated-a-deploymen",

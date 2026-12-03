@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261204-01-coco-goes-up-on-the-sees",
+    "legacyKey": "English:Coco goes up on the seesaw.",
+    "pairId": "kid-20261204-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "playground",
+    "tags": [
+      "playground"
+    ],
+    "sentence": "Coco goes up on the seesaw.",
+    "translation": "코코가 시소를 타고 위로 올라가요.",
+    "cloze": "seesaw",
+    "keyPoints": "seesaw는 시소를 뜻해요. up은 위로라는 뜻이에요.",
+    "vocabIds": [
+      "en-vocab-seesaw",
+      "en-vocab-up"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-kid-20261204-02-coco-can-kick-the-small",
+    "legacyKey": "English:Coco can kick the small ball.",
+    "pairId": "kid-20261204-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "play",
+    "tags": [
+      "play"
+    ],
+    "sentence": "Coco can kick the small ball.",
+    "translation": "코코는 작은 공을 찰 수 있어요.",
+    "cloze": "kick",
+    "keyPoints": "kick은 발로 공을 찰 때 쓰는 말이에요.",
+    "vocabIds": [
+      "en-vocab-kick",
+      "en-vocab-goal"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-kid-20261204-03-the-weekend-is-coming-so",
+    "legacyKey": "English:The weekend is coming soon.",
+    "pairId": "kid-20261204-03",
+    "lang": "English",
+    "level": "A1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "The weekend is coming soon.",
+    "translation": "즐거운 주말이 곧 다가와요.",
+    "cloze": "soon",
+    "keyPoints": "soon은 머지않아 '곧' 일어날 일을 말할 때 써요.",
+    "vocabIds": [
+      "en-vocab-party",
+      "en-vocab-soon"
+    ],
+    "date": "2026-12-04"
+  },
+  {
     "id": "s-en-kid-20261203-01-coco-opens-the-picnic-ba",
     "legacyKey": "English:Coco opens the picnic basket for juice.",
     "pairId": "kid-20261203-01",

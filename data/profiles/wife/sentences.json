@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261204-01-could-you-please-review",
+    "legacyKey": "English:Could you please review my final bill and let me know when the airport shuttle leaves?",
+    "pairId": "wife-20261204-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "sentence": "Could you please review my final bill and let me know when the airport shuttle leaves?",
+    "translation": "마지막 청구서를 확인해 주시고 공항 셔틀이 언제 출발하는지 알려주시겠어요?",
+    "cloze": "final bill",
+    "keyPoints": "호텔 체크아웃 시 요금 정산과 교통편을 한 번에 묻는 유용한 표현입니다.",
+    "vocabIds": [
+      "en-vocab-checkout-1",
+      "en-vocab-checkout-2"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-wife-20261204-02-i-plan-to-spend-my-quiet",
+    "legacyKey": "English:I plan to spend my quiet Sunday doing laundry and clearing out my inbox.",
+    "pairId": "wife-20261204-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "I plan to spend my quiet Sunday doing laundry and clearing out my inbox.",
+    "translation": "이번 조용한 일요일에는 빨래를 하고 받은 편지함을 정리할 계획이에요.",
+    "cloze": "doing laundry",
+    "keyPoints": "주말 집안일과 개인적인 일정을 차분하게 설명할 때 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-weekend-1",
+      "en-vocab-weekend-2"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-wife-20261204-03-trying-out-a-pottery-cla",
+    "legacyKey": "English:Trying out a pottery class turned out to be surprisingly therapeutic for my mind.",
+    "pairId": "wife-20261204-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "hobby",
+    "tags": [
+      "hobby"
+    ],
+    "sentence": "Trying out a pottery class turned out to be surprisingly therapeutic for my mind.",
+    "translation": "도예 수업을 들어본 것은 생각외로 마음을 치유하는 데 큰 도움이 되었어요.",
+    "cloze": "therapeutic",
+    "keyPoints": "새로운 취미 활동이 주는 긍정적인 심리적 효과를 표현할 때 유용합니다.",
+    "vocabIds": [
+      "en-vocab-hobby-1",
+      "en-vocab-hobby-2"
+    ],
+    "date": "2026-12-04"
+  },
+  {
     "id": "s-en-wife-20261203-01-could-you-please-apply-t",
     "legacyKey": "English:Could you please apply the discount and give me the receipt?",
     "pairId": "wife-20261203-01",

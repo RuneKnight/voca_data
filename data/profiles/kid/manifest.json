@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:01:01.592Z",
+  "updatedAt": "2026-12-03T22:00:05.792Z",
   "counts": {
-    "vocab": 71,
-    "sentences": 36,
-    "pairs": 36
+    "vocab": 77,
+    "sentences": 39,
+    "pairs": 39
   },
   "languages": [
     "English",
@@ -26,9 +26,11 @@
     "classroom",
     "colors",
     "craft",
+    "direction",
     "drink",
     "emotion",
     "emotions",
+    "event",
     "feeling",
     "food",
     "friend",
@@ -68,6 +70,7 @@
     "state",
     "study",
     "taste",
+    "time",
     "toy",
     "transport",
     "verbs",
@@ -75,17 +78,17 @@
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-12-03",
+  "latestDate": "2026-12-04",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-04",
+    "cutoffIso": "2026-09-05",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 11,
-        "sentenceCount": 6
+        "vocabCount": 17,
+        "sentenceCount": 9
       },
       {
         "month": "2026-11",

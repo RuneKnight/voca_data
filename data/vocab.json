@@ -1,5 +1,105 @@
 [
   {
+    "id": "en-vocab-03-2",
+    "legacyKey": "English:gather",
+    "lang": "English",
+    "level": "B1",
+    "word": "gather",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "모으다, 모이다",
+    "example": "We will gather all necessary supplies before Friday evening.",
+    "tags": [
+      "weekend",
+      "prep"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "20261204-03"
+  },
+  {
+    "id": "en-vocab-04-2",
+    "legacyKey": "English:forecast",
+    "lang": "English",
+    "level": "A2",
+    "word": "forecast",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "예보, 예측",
+    "example": "The weather forecast looks promising for our barbecue.",
+    "tags": [
+      "weekend",
+      "weather"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "20261204-04"
+  },
+  {
+    "id": "de-vocab-04-2",
+    "legacyKey": "German:die Wettervorhersage",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Wettervorhersage",
+    "pos": "noun",
+    "posDetail": "Feminin (die Wettervorhersagen)",
+    "gender": "die",
+    "plural": "die Wettervorhersagen",
+    "meaning": "일기예보",
+    "example": "Die Wettervorhersage sieht für unser Grillen vielversprechend aus.",
+    "tags": [
+      "weekend",
+      "weather"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "20261204-04"
+  },
+  {
+    "id": "en-vocab-05-2",
+    "legacyKey": "English:itinerary",
+    "lang": "English",
+    "level": "B1",
+    "word": "itinerary",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "여행 일정표",
+    "example": "Please review the travel itinerary before our departure.",
+    "tags": [
+      "travel",
+      "cycling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "20261204-05"
+  },
+  {
+    "id": "de-vocab-05-2",
+    "legacyKey": "German:der Reiseroute",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Reiseroute",
+    "pos": "noun",
+    "posDetail": "Feminin (die Reiserouten)",
+    "gender": "die",
+    "plural": "die Reiserouten",
+    "meaning": "여행 경로, 일정",
+    "example": "Bitte überprüfen Sie die Reiseroute vor unserer Abreise.",
+    "tags": [
+      "travel",
+      "cycling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "20261204-05"
+  },
+  {
     "id": "de-durchsatz-opt",
     "legacyKey": "German:der Datendurchsatz",
     "lang": "German",

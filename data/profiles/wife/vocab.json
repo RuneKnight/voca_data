@@ -1,5 +1,124 @@
 [
   {
+    "id": "en-vocab-checkout-1",
+    "legacyKey": "English:bill",
+    "lang": "English",
+    "level": "B1",
+    "word": "bill",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "청구서",
+    "example": "Could you please check my bill before I pay?",
+    "tags": [
+      "travel",
+      "hotel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-01"
+  },
+  {
+    "id": "en-vocab-checkout-2",
+    "legacyKey": "English:shuttle",
+    "lang": "English",
+    "level": "A2",
+    "word": "shuttle",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "셔틀버스",
+    "example": "Is there a free shuttle bus to the airport?",
+    "tags": [
+      "travel",
+      "transportation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-01"
+  },
+  {
+    "id": "en-vocab-weekend-1",
+    "legacyKey": "English:laundry",
+    "lang": "English",
+    "level": "A2",
+    "word": "laundry",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "빨랫감",
+    "example": "I need to do my laundry this weekend.",
+    "tags": [
+      "chores",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-02"
+  },
+  {
+    "id": "en-vocab-weekend-2",
+    "legacyKey": "English:catchup",
+    "lang": "English",
+    "level": "B1",
+    "word": "catchup",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "따라잡기, 미뤄둔 일 처리",
+    "example": "Sunday is a good day for a laundry catchup.",
+    "tags": [
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-02"
+  },
+  {
+    "id": "en-vocab-hobby-1",
+    "legacyKey": "English:pottery",
+    "lang": "English",
+    "level": "B1",
+    "word": "pottery",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "도예",
+    "example": "She took up pottery as a new hobby.",
+    "tags": [
+      "craft",
+      "hobby"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-03"
+  },
+  {
+    "id": "en-vocab-hobby-2",
+    "legacyKey": "English:therapeutic",
+    "lang": "English",
+    "level": "B1",
+    "word": "therapeutic",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "치유가 되는, 마음이 편안해지는",
+    "example": "Painting can be very therapeutic after a long week.",
+    "tags": [
+      "feeling",
+      "wellness"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-03"
+  },
+  {
     "id": "en-vocab-discount",
     "legacyKey": "English:discount",
     "lang": "English",

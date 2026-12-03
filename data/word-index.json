@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:00:50.534Z",
+  "updatedAt": "2026-12-03T21:59:45.748Z",
   "counts": {
-    "vocab": 623,
-    "sentences": 428,
-    "englishVocab": 273,
-    "germanVocab": 350
+    "vocab": 628,
+    "sentences": 438,
+    "englishVocab": 276,
+    "germanVocab": 352
   },
   "words": {
     "English": [
+      "gather",
+      "forecast",
+      "itinerary",
       "index scan",
       "post office",
       "bakery",
@@ -284,6 +287,8 @@
       "relaxing"
     ],
     "German": [
+      "die Wettervorhersage",
+      "der Reiseroute",
       "der Datendurchsatz",
       "die Indexsuche",
       "das Postamt",
@@ -638,6 +643,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "During today's retrospective, we thoroughly analyzed the unexpected bottleneck."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Während der heutigen Retrospektive haben wir den unerwarteten Engpass gründlich analysiert."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Let us outline the next milestone for our upcoming sprint."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Lassen Sie uns den nächsten Meilenstein für unseren kommenden Sprint skizzieren."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "We need to gather all camping gear before heading out this weekend."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Wir müssen die gesamte Campingausrüstung besorgen, bevor wir an diesem Wochenende aufbrechen."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Checking the weekend forecast helps us plan outdoor activities."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Das Überprüfen der Wochenendvorhersage hilft uns, Outdoor-Aktivitäten zu planen."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "We optimized our cycling itinerary to avoid steep hills."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Wir haben unsere Radtour-Reiseroute optimiert, um steile Hügel zu vermeiden."
+    },
+    {
       "date": "2026-12-03",
       "lang": "English",
       "sentence": "We need to monitor the throughput to ensure system efficiency."
@@ -736,56 +791,6 @@
       "date": "2026-12-01",
       "lang": "German",
       "sentence": "Achten Sie auf eine gleichmäßige Trittfrequenz."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "We should modularize the legacy monolith to improve scalability."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "German",
-      "sentence": "Wir sollten den Altsystem-Monolithen modularisieren, um die Skalierbarkeit zu verbessern."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "Automated provisioning of cloud resources speeds up development cycles."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "German",
-      "sentence": "Die automatisierte Serverbereitstellung beschleunigt die Entwicklungszyklen."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "Let us reach a consensus before finalizing the project scope."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "German",
-      "sentence": "Wir sollten einen Konsens erzielen, bevor wir den Projektumfang festlegen."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "If the blocker persists, escalate the issue to the engineering manager."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "German",
-      "sentence": "Falls das Problem bestehen bleibt, eskalieren Sie es an den technischen Leiter."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "Grab your notebook and coffee before joining the daily standup."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "German",
-      "sentence": "Nimm dein Notizbuch und einen Kaffee, bevor das Daily-Meeting beginnt."
     }
   ]
 }

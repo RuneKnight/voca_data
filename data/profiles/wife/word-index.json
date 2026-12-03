@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:00:56.236Z",
+  "updatedAt": "2026-12-03T21:59:53.511Z",
   "counts": {
-    "vocab": 72,
-    "sentences": 36,
-    "englishVocab": 72,
+    "vocab": 78,
+    "sentences": 39,
+    "englishVocab": 78,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "bill",
+      "shuttle",
+      "laundry",
+      "catchup",
+      "pottery",
+      "therapeutic",
       "discount",
       "receipt",
       "intersection",
@@ -85,6 +91,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Could you please review my final bill and let me know when the airport shuttle leaves?"
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "I plan to spend my quiet Sunday doing laundry and clearing out my inbox."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Trying out a pottery class turned out to be surprisingly therapeutic for my mind."
+    },
     {
       "date": "2026-12-03",
       "lang": "English",
@@ -219,21 +240,6 @@
       "date": "2026-11-24",
       "lang": "English",
       "sentence": "Do you have any good restaurants you can recommend in this neighborhood?"
-    },
-    {
-      "date": "2026-11-22",
-      "lang": "English",
-      "sentence": "I just want to wrap myself in a cozy blanket and unwind on the sofa."
-    },
-    {
-      "date": "2026-11-22",
-      "lang": "English",
-      "sentence": "The evening breeze feels so refreshing after a warm afternoon."
-    },
-    {
-      "date": "2026-11-22",
-      "lang": "English",
-      "sentence": "I am feeling kind of exhausted, so I think I will call it a day early."
     }
   ]
 }

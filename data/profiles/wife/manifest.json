@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:00:56.237Z",
+  "updatedAt": "2026-12-03T21:59:53.511Z",
   "counts": {
-    "vocab": 72,
-    "sentences": 36,
-    "pairs": 36
+    "vocab": 78,
+    "sentences": 39,
+    "pairs": 39
   },
   "languages": [
     "English",
@@ -23,10 +23,12 @@
     "airport",
     "cafe",
     "checkout",
+    "chores",
     "city",
     "cleaning",
     "clothes",
     "conversation",
+    "craft",
     "customer",
     "daily",
     "directions",
@@ -69,22 +71,24 @@
     "service",
     "shopping",
     "social",
+    "transportation",
     "travel",
     "weather",
     "weekend",
+    "wellness",
     "work"
   ],
-  "latestDate": "2026-12-03",
+  "latestDate": "2026-12-04",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-04",
+    "cutoffIso": "2026-09-05",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 12,
-        "sentenceCount": 6
+        "vocabCount": 18,
+        "sentenceCount": 9
       },
       {
         "month": "2026-11",
