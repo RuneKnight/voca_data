@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:59:53.511Z",
+  "updatedAt": "2026-12-04T11:33:49.175Z",
   "counts": {
-    "vocab": 78,
-    "sentences": 39,
+    "vocab": 84,
+    "sentences": 42,
     "pairs": 39
   },
   "languages": [
@@ -21,12 +21,14 @@
     "advice",
     "agreement",
     "airport",
+    "business",
     "cafe",
     "checkout",
     "chores",
     "city",
     "cleaning",
     "clothes",
+    "communication",
     "conversation",
     "craft",
     "customer",
@@ -39,15 +41,18 @@
     "family",
     "feeling",
     "food",
+    "furniture",
     "general",
     "grocery",
     "habit",
     "health",
     "hobby",
     "home",
+    "homemaking",
     "hotel",
     "idiom",
     "kitchen",
+    "leisure",
     "life",
     "lifestyle",
     "menu",
@@ -87,8 +92,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 18,
-        "sentenceCount": 9
+        "vocabCount": 24,
+        "sentenceCount": 12
       },
       {
         "month": "2026-11",

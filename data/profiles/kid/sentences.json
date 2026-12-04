@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261204-01-coco-plays-tag-and-runs",
+    "legacyKey": "English:Coco plays tag and runs fast!",
+    "pairId": "kid-20261204-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "playground",
+    "tags": [
+      "playground"
+    ],
+    "sentence": "Coco plays tag and runs fast!",
+    "translation": "코코는 술래잡기를 하고 빠르게 달려요!",
+    "cloze": "tag",
+    "keyPoints": "친구들과 함께 하는 '술래잡기(tag)'와 빠르다는 뜻의 'fast'를 배워요.",
+    "vocabIds": [
+      "en-vocab-tag",
+      "en-vocab-fast"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-kid-20261204-02-throw-the-disc-for-coco",
+    "legacyKey": "English:Throw the disc for Coco!",
+    "pairId": "kid-20261204-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "sports",
+    "tags": [
+      "sports"
+    ],
+    "sentence": "Throw the disc for Coco!",
+    "translation": "코코를 위해 원반을 던져주세요!",
+    "cloze": "disc",
+    "keyPoints": "물건을 '던지다(throw)'와 장난감 '원반(disc)'을 익혀요.",
+    "vocabIds": [
+      "en-vocab-throw",
+      "en-vocab-disc"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-kid-20261204-03-the-weekend-will-be-so-f",
+    "legacyKey": "English:The weekend will be so fun.",
+    "pairId": "kid-20261204-03",
+    "lang": "English",
+    "level": "A1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "The weekend will be so fun.",
+    "translation": "주말은 정말 재미있을 거예요.",
+    "cloze": "weekend",
+    "keyPoints": "즐거운 '주말(weekend)'과 '재미있는(fun)' 감정을 표현해 봐요.",
+    "vocabIds": [
+      "en-vocab-weekend",
+      "en-vocab-fun"
+    ],
+    "date": "2026-12-04"
+  },
+  {
     "id": "s-en-kid-20261204-01-coco-goes-up-on-the-sees",
     "legacyKey": "English:Coco goes up on the seesaw.",
     "pairId": "kid-20261204-01",

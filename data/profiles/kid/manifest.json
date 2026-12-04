@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T22:00:05.792Z",
+  "updatedAt": "2026-12-04T11:33:54.634Z",
   "counts": {
-    "vocab": 77,
-    "sentences": 39,
+    "vocab": 83,
+    "sentences": 42,
     "pairs": 39
   },
   "languages": [
@@ -67,6 +67,7 @@
     "snack",
     "social",
     "sport",
+    "sports",
     "state",
     "study",
     "taste",
@@ -87,8 +88,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 17,
-        "sentenceCount": 9
+        "vocabCount": 23,
+        "sentenceCount": 12
       },
       {
         "month": "2026-11",

@@ -1,5 +1,121 @@
 [
   {
+    "id": "en-vocab-tag",
+    "legacyKey": "English:tag",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "tag",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "술래잡기",
+    "example": "Coco likes to play tag.",
+    "tags": [
+      "playground",
+      "game"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "kid-20261204-01"
+  },
+  {
+    "id": "en-vocab-fast",
+    "legacyKey": "English:fast",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "fast",
+    "pos": "adv",
+    "posDetail": "Adverb",
+    "gender": null,
+    "plural": null,
+    "meaning": "빠르게",
+    "example": "Coco runs so fast!",
+    "tags": [
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "kid-20261204-01"
+  },
+  {
+    "id": "en-vocab-throw",
+    "legacyKey": "English:throw",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "throw",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "던지다",
+    "example": "Throw the disc to Coco.",
+    "tags": [
+      "action",
+      "play"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "kid-20261204-02"
+  },
+  {
+    "id": "en-vocab-disc",
+    "legacyKey": "English:disc",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "disc",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "원반",
+    "example": "Coco catches the red disc.",
+    "tags": [
+      "toy"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "kid-20261204-02"
+  },
+  {
+    "id": "en-vocab-weekend",
+    "legacyKey": "English:weekend",
+    "lang": "English",
+    "level": "A1",
+    "word": "weekend",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "주말",
+    "example": "I love the weekend.",
+    "tags": [
+      "time"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "kid-20261204-03"
+  },
+  {
+    "id": "en-vocab-fun",
+    "legacyKey": "English:fun",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "fun",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "재미있는",
+    "example": "Today is so fun.",
+    "tags": [
+      "feeling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "kid-20261204-03"
+  },
+  {
     "id": "en-vocab-seesaw",
     "legacyKey": "English:seesaw",
     "lang": "English",

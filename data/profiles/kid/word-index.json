@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T22:00:05.792Z",
+  "updatedAt": "2026-12-04T11:33:54.634Z",
   "counts": {
-    "vocab": 77,
-    "sentences": 39,
-    "englishVocab": 77,
+    "vocab": 83,
+    "sentences": 42,
+    "englishVocab": 83,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "tag",
+      "fast",
+      "throw",
+      "disc",
+      "weekend",
+      "fun",
       "seesaw",
       "up",
       "kick",
@@ -90,6 +96,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Coco plays tag and runs fast!"
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Throw the disc for Coco!"
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "The weekend will be so fun."
+    },
     {
       "date": "2026-12-04",
       "lang": "English",
@@ -224,21 +245,6 @@
       "date": "2026-11-25",
       "lang": "English",
       "sentence": "Coco feels very happy today."
-    },
-    {
-      "date": "2026-11-24",
-      "lang": "English",
-      "sentence": "Coco wears a big backpack and waits for the school bus."
-    },
-    {
-      "date": "2026-11-24",
-      "lang": "English",
-      "sentence": "Coco puts glue on the paper to make a nice card."
-    },
-    {
-      "date": "2026-11-24",
-      "lang": "English",
-      "sentence": "Coco climbs up and has fun on the slide."
     }
   ]
 }

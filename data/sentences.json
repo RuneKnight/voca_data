@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261204-01-let-us-analyze-the-bottl",
+    "legacyKey": "English:Let us analyze the bottleneck that slowed down our recent sprint.",
+    "pairId": "20261204-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "retrospective",
+    "tags": [
+      "retrospective"
+    ],
+    "sentence": "Let us analyze the bottleneck that slowed down our recent sprint.",
+    "translation": "최근 스프린트를 지연시킨 병목 현상을 분석해 봅시다.",
+    "cloze": "bottleneck",
+    "keyPoints": "Use 'bottleneck' to refer to a point of congestion in a process.",
+    "vocabIds": [
+      "en-bottleneck"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-01-lassen-sie-uns-den-engpa",
+    "legacyKey": "German:Lassen Sie uns den Engpass analysieren, der unseren letzten Sprint verlangsamt hat.",
+    "pairId": "20261204-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "retrospective",
+    "tags": [
+      "retrospective"
+    ],
+    "sentence": "Lassen Sie uns den Engpass analysieren, der unseren letzten Sprint verlangsamt hat.",
+    "translation": "최근 스프린트를 지연시킨 병목 현상을 분석해 봅시다.",
+    "cloze": "Engpass",
+    "keyPoints": "Use 'der Engpass' (plural: die Engpässe) for operational blocks.",
+    "vocabIds": [
+      "de-der-engpass"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-20261204-02-we-must-set-a-new-milest",
+    "legacyKey": "English:We must set a new milestone for the upcoming project phase.",
+    "pairId": "20261204-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "We must set a new milestone for the upcoming project phase.",
+    "translation": "다가오는 프로젝트 단계를 위해 새로운 이정표를 설정해야 합니다.",
+    "cloze": "milestone",
+    "keyPoints": "Essential business term for major project goals.",
+    "vocabIds": [
+      "en-milestone"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-02-wir-muessen-einen-neuen-m",
+    "legacyKey": "German:Wir müssen einen neuen Meilenstein für die kommende Projektphase festlegen.",
+    "pairId": "20261204-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Wir müssen einen neuen Meilenstein für die kommende Projektphase festlegen.",
+    "translation": "다가오는 프로젝트 단계를 위해 새로운 이정표를 설정해야 합니다.",
+    "cloze": "Meilenstein",
+    "keyPoints": "Compound word 'Meilenstein' uses masculine article 'der'.",
+    "vocabIds": [
+      "de-der-meilenstein"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-20261204-03-i-will-buy-enough-provis",
+    "legacyKey": "English:I will buy enough provisions before the grocery store closes for Sunday.",
+    "pairId": "20261204-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "I will buy enough provisions before the grocery store closes for Sunday.",
+    "translation": "일요일에 식료품점이 문을 닫기 전에 충분한 식량을 살 것입니다.",
+    "cloze": "provisions",
+    "keyPoints": "Use 'provisions' when stocking up for a trip or weekend.",
+    "vocabIds": [
+      "en-pantry"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-03-ich-werde-genuegend-vorrae",
+    "legacyKey": "German:Ich werde genügend Vorräte kaufen, bevor das Lebensmittelgeschäft für den Sonntag schließt.",
+    "pairId": "20261204-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Ich werde genügend Vorräte kaufen, bevor das Lebensmittelgeschäft für den Sonntag schließt.",
+    "translation": "일요일에 식료품점이 문을 닫기 전에 충분한 식량을 살 것입니다.",
+    "cloze": "Vorräte",
+    "keyPoints": "Plural noun 'die Vorräte' represents supplies.",
+    "vocabIds": [
+      "de-vorrat"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-20261204-04-our-relaxed-schedule-for",
+    "legacyKey": "English:Our relaxed schedule for Saturday includes a long walk in the park.",
+    "pairId": "20261204-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Our relaxed schedule for Saturday includes a long walk in the park.",
+    "translation": "토요일의 여유로운 일정에는 공원에서의 긴 산책이 포함되어 있습니다.",
+    "cloze": "schedule",
+    "keyPoints": "Simple term for daily or weekend timelines.",
+    "vocabIds": [
+      "en-schedule"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-04-unser-entspannter-zeitpl",
+    "legacyKey": "German:Unser entspannter Zeitplan für den Samstag beinhaltet einen langen Spaziergang im Park.",
+    "pairId": "20261204-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Unser entspannter Zeitplan für den Samstag beinhaltet einen langen Spaziergang im Park.",
+    "translation": "토요일의 여유로운 일정에는 공원에서의 긴 산책이 포함되어 있습니다.",
+    "cloze": "Zeitplan",
+    "keyPoints": "'der Zeitplan' combines time ('Zeit') and plan ('Plan').",
+    "vocabIds": [
+      "de-zeitplan"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-20261204-05-adjust-your-gear-properl",
+    "legacyKey": "English:Adjust your gear properly before riding up the rocky mountain trail.",
+    "pairId": "20261204-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Adjust your gear properly before riding up the rocky mountain trail.",
+    "translation": "바위가 많은 산길을 오르기 전에 기어를 올바르게 조절하세요.",
+    "cloze": "gear",
+    "keyPoints": "Essential vocabulary for biking mechanics and outdoor activities.",
+    "vocabIds": [
+      "en-gear"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-de-20261204-05-stelle-deine-gangschaltu",
+    "legacyKey": "German:Stelle deine Gangschaltung richtig ein, bevor du den felsigen Bergweg hinauffährst.",
+    "pairId": "20261204-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Stelle deine Gangschaltung richtig ein, bevor du den felsigen Bergweg hinauffährst.",
+    "translation": "바위가 많은 산길을 오르기 전에 변속기를 올바르게 조절하세요.",
+    "cloze": "Gangschaltung",
+    "keyPoints": "Feminine noun 'die Gangschaltung' is used for bike gears.",
+    "vocabIds": [
+      "de-gangschaltung"
+    ],
+    "date": "2026-12-04"
+  },
+  {
     "id": "s-en-20261204-01-during-today-s-retrospec",
     "legacyKey": "English:During today's retrospective, we thoroughly analyzed the unexpected bottleneck.",
     "pairId": "20261204-01",

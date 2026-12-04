@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261204-01-i-would-like-to-use-the",
+    "legacyKey": "English:I would like to use the express checkout and have the receipt forwarded to my email.",
+    "pairId": "wife-20261204-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "sentence": "I would like to use the express checkout and have the receipt forwarded to my email.",
+    "translation": "익스프레스 체크아웃을 이용하고 영수증은 제 이메일로 보내주셨으면 합니다.",
+    "cloze": "express checkout",
+    "keyPoints": "호텔 프런트에서 줄을 서지 않고 빠르게 퇴실 처리를 요청할 때 유용한 표현입니다.",
+    "vocabIds": [
+      "en-express-checkout",
+      "en-forward"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-wife-20261204-02-i-am-going-to-tidy-up-th",
+    "legacyKey": "English:I am going to tidy up the living room and organize my desk today.",
+    "pairId": "wife-20261204-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "homemaking",
+    "tags": [
+      "homemaking"
+    ],
+    "sentence": "I am going to tidy up the living room and organize my desk today.",
+    "translation": "오늘 거실을 좀 정리하고 책상도 정돈할 예정이에요.",
+    "cloze": "tidy up",
+    "keyPoints": "주말이나 여유로운 시간에 주변 물건을 깔끔하게 치울 때 자주 쓰는 일상 표현입니다.",
+    "vocabIds": [
+      "en-tidy-up",
+      "en-organize"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "id": "s-en-wife-20261204-03-i-plan-to-relax-on-the-c",
+    "legacyKey": "English:I plan to relax on the couch and catch up on some reading tonight.",
+    "pairId": "wife-20261204-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "leisure",
+    "tags": [
+      "leisure"
+    ],
+    "sentence": "I plan to relax on the couch and catch up on some reading tonight.",
+    "translation": "오늘 밤에는 소파에 편하게 기대어 밀린 독서를 좀 할 계획이에요.",
+    "cloze": "catch up on",
+    "keyPoints": "그동안 미뤄두었던 독서나 취미 생활을 한꺼번에 보충하며 쉴 때 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-catch-up-2",
+      "en-couch"
+    ],
+    "date": "2026-12-04"
+  },
+  {
     "id": "s-en-wife-20261204-01-could-you-please-review",
     "legacyKey": "English:Could you please review my final bill and let me know when the airport shuttle leaves?",
     "pairId": "wife-20261204-01",

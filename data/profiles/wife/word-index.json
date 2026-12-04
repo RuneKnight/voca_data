@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:59:53.511Z",
+  "updatedAt": "2026-12-04T11:33:49.175Z",
   "counts": {
-    "vocab": 78,
-    "sentences": 39,
-    "englishVocab": 78,
+    "vocab": 84,
+    "sentences": 42,
+    "englishVocab": 84,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "express checkout",
+      "forward",
+      "tidy up",
+      "organize",
+      "catch up on",
+      "couch",
       "bill",
       "shuttle",
       "laundry",
@@ -91,6 +97,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "I would like to use the express checkout and have the receipt forwarded to my email."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "I am going to tidy up the living room and organize my desk today."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "I plan to relax on the couch and catch up on some reading tonight."
+    },
     {
       "date": "2026-12-04",
       "lang": "English",
@@ -225,21 +246,6 @@
       "date": "2026-11-25",
       "lang": "English",
       "sentence": "Don't worry about the sudden delay; everything will work out and we can reschedule our dinner."
-    },
-    {
-      "date": "2026-11-24",
-      "lang": "English",
-      "sentence": "Is it possible to get a room upgrade with a complimentary breakfast?"
-    },
-    {
-      "date": "2026-11-24",
-      "lang": "English",
-      "sentence": "Could you please send some extra towels to our room?"
-    },
-    {
-      "date": "2026-11-24",
-      "lang": "English",
-      "sentence": "Do you have any good restaurants you can recommend in this neighborhood?"
     }
   ]
 }

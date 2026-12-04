@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-express-checkout",
+    "legacyKey": "English:express checkout",
+    "lang": "English",
+    "level": "B1",
+    "word": "express checkout",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "신속 퇴실 서비스, 프런트를 거치지 않고 빠르게 체크아웃하는 것",
+    "example": "Can I use the express checkout for my room?",
+    "tags": [
+      "hotel",
+      "travel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-01"
+  },
+  {
+    "id": "en-forward",
+    "legacyKey": "English:forward",
+    "lang": "English",
+    "level": "B1",
+    "word": "forward",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "전송하다, 전달하다",
+    "example": "Please forward the invoice to my email address.",
+    "tags": [
+      "communication",
+      "business"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-01"
+  },
+  {
+    "id": "en-tidy-up",
+    "legacyKey": "English:tidy up",
+    "lang": "English",
+    "level": "A2",
+    "word": "tidy up",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "정리하다, 정돈하다",
+    "example": "Let us tidy up the living room before guests arrive.",
+    "tags": [
+      "daily",
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-02"
+  },
+  {
+    "id": "en-organize",
+    "legacyKey": "English:organize",
+    "lang": "English",
+    "level": "B1",
+    "word": "organize",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "체계적으로 정리하다, 조직하다",
+    "example": "I need to organize my closet this weekend.",
+    "tags": [
+      "daily",
+      "productivity"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-02"
+  },
+  {
+    "id": "en-catch-up-2",
+    "legacyKey": "English:catch up on",
+    "lang": "English",
+    "level": "B1",
+    "word": "catch up on",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "~을 밀린 것부터 처리하다, 보충하다",
+    "example": "I want to catch up on my favorite TV shows tonight.",
+    "tags": [
+      "hobby",
+      "relaxation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-03"
+  },
+  {
+    "id": "en-couch",
+    "legacyKey": "English:couch",
+    "lang": "English",
+    "level": "A2",
+    "word": "couch",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "소파",
+    "example": "She fell asleep on the couch while reading a book.",
+    "tags": [
+      "home",
+      "furniture"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-04",
+    "pairId": "wife-20261204-03"
+  },
+  {
     "id": "en-vocab-checkout-1",
     "legacyKey": "English:bill",
     "lang": "English",

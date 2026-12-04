@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:59:45.748Z",
+  "updatedAt": "2026-12-04T11:33:43.372Z",
   "counts": {
-    "vocab": 628,
-    "sentences": 438,
-    "englishVocab": 276,
-    "germanVocab": 352
+    "vocab": 633,
+    "sentences": 448,
+    "englishVocab": 278,
+    "germanVocab": 355
   },
   "words": {
     "English": [
+      "provision",
+      "gear",
       "gather",
       "forecast",
       "itinerary",
@@ -287,6 +289,9 @@
       "relaxing"
     ],
     "German": [
+      "der Vorrat",
+      "der Zeitplan",
+      "die Gangschaltung",
       "die Wettervorhersage",
       "der Reiseroute",
       "der Datendurchsatz",
@@ -645,6 +650,56 @@
     {
       "date": "2026-12-04",
       "lang": "English",
+      "sentence": "Let us analyze the bottleneck that slowed down our recent sprint."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Lassen Sie uns den Engpass analysieren, der unseren letzten Sprint verlangsamt hat."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "We must set a new milestone for the upcoming project phase."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Wir müssen einen neuen Meilenstein für die kommende Projektphase festlegen."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "I will buy enough provisions before the grocery store closes for Sunday."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Ich werde genügend Vorräte kaufen, bevor das Lebensmittelgeschäft für den Sonntag schließt."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Our relaxed schedule for Saturday includes a long walk in the park."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Unser entspannter Zeitplan für den Samstag beinhaltet einen langen Spaziergang im Park."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
+      "sentence": "Adjust your gear properly before riding up the rocky mountain trail."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "German",
+      "sentence": "Stelle deine Gangschaltung richtig ein, bevor du den felsigen Bergweg hinauffährst."
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "English",
       "sentence": "During today's retrospective, we thoroughly analyzed the unexpected bottleneck."
     },
     {
@@ -741,56 +796,6 @@
       "date": "2026-12-03",
       "lang": "German",
       "sentence": "Ich möchte noch ein Kapitel zu Ende lesen, bevor ich schlafen gehe."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "Let us review the canary analysis to check error rates."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "German",
-      "sentence": "Lassen Sie uns die Metrik auswerten, bevor wir fortfahren."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "Executing a quick mitigation step prevents further system failure."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "German",
-      "sentence": "Wir müssen sofort Maßnahmen zur Schadensbegrenzung einleiten."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "We can catch up during the lunch break."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "German",
-      "sentence": "Ich freue mich auf unsere nächste Begegnung."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "Please leave your tidy desk before logging off."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "German",
-      "sentence": "Jeder Mitarbeiter hält seinen Arbeitsplatz sauber."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "Maintain a steady pedal stroke during the uphill climb."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "German",
-      "sentence": "Achten Sie auf eine gleichmäßige Trittfrequenz."
     }
   ]
 }

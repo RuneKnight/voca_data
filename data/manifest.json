@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:59:45.749Z",
+  "updatedAt": "2026-12-04T11:33:43.373Z",
   "counts": {
-    "vocab": 628,
-    "sentences": 438,
+    "vocab": 633,
+    "sentences": 448,
     "pairs": 213
   },
   "languages": [
@@ -91,6 +91,7 @@
     "routine",
     "safety",
     "security",
+    "shopping",
     "social",
     "sports",
     "storage",
@@ -120,8 +121,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 26,
-        "sentenceCount": 30
+        "vocabCount": 31,
+        "sentenceCount": 40
       },
       {
         "month": "2026-11",
