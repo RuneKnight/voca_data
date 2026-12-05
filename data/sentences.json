@@ -1,5 +1,201 @@
 [
   {
+    "id": "s-en-20261205-01-before-riding-along-the",
+    "legacyKey": "English:Before riding along the canal, I pumped up the front wheel and oiled the chain.",
+    "pairId": "20261205-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Before riding along the canal, I pumped up the front wheel and oiled the chain.",
+    "translation": "운하를 따라 달리기 전에 나는 앞바퀴에 공기를 넣고 체인에 기름을 쳤다.",
+    "cloze": "pumped up",
+    "keyPoints": "'pump up'은 자전거 바퀴나 튜브에 바람을 넣을 때 자주 쓰는 구동사입니다.",
+    "vocabIds": [
+      "en-pump-up"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-de-20261205-01-bevor-ich-am-kanal-entla",
+    "legacyKey": "German:Bevor ich am Kanal entlangfuhr, pumpte ich das Vorderrad auf und ölte die Kette.",
+    "pairId": "20261205-01",
+    "lang": "German",
+    "level": "B1",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Bevor ich am Kanal entlangfuhr, pumpte ich das Vorderrad auf und ölte die Kette.",
+    "translation": "운하를 따라 달리기 전에 나는 앞바퀴에 공기를 넣고 체인에 기름을 쳤다.",
+    "cloze": "pumpte ich das Vorderrad auf",
+    "keyPoints": "분리동사 'aufpumpen'의 과거 시제 활용과 후치 전치사 'entlang'의 쓰임에 유의하세요.",
+    "vocabIds": [
+      "de-die-kette",
+      "de-aufpumpen"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-en-20261205-02-as-twilight-approached",
+    "legacyKey": "English:As twilight approached, we pitched the waterproof tent on the quiet meadow.",
+    "pairId": "20261205-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "outdoor",
+    "tags": [
+      "outdoor"
+    ],
+    "sentence": "As twilight approached, we pitched the waterproof tent on the quiet meadow.",
+    "translation": "어스름이 깔릴 무렵, 우리는 조용한 목초지 위에 방수 텐트를 쳤다.",
+    "cloze": "pitched",
+    "keyPoints": "'pitch a tent'는 야영 시 텐트를 치는 행위를 표현하는 가장 자연스러운 연어입니다.",
+    "vocabIds": [
+      "en-pitch-tent"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-de-20261205-02-als-die-daemmerung-herein",
+    "legacyKey": "German:Als die Dämmerung hereinbrach, bauten wir das wasserdichte Zelt auf der ruhigen Wiese auf.",
+    "pairId": "20261205-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "outdoor",
+    "tags": [
+      "outdoor"
+    ],
+    "sentence": "Als die Dämmerung hereinbrach, bauten wir das wasserdichte Zelt auf der ruhigen Wiese auf.",
+    "translation": "어스름이 깔릴 무렵, 우리는 조용한 목초지 위에 방수 텐트를 쳤다.",
+    "cloze": "bauten wir das wasserdichte Zelt auf",
+    "keyPoints": "'die Dämmerung bricht herein'은 어둠이 내릴 때를 묘사하는 전형적인 표현이며, 'aufbauen'은 설치하다를 뜻합니다.",
+    "vocabIds": [
+      "de-daemmerung",
+      "de-zelt"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-en-20261205-03-i-ordered-a-warm-cappucc",
+    "legacyKey": "English:I ordered a warm cappuccino with oat milk and asked for a fresh cinnamon roll.",
+    "pairId": "20261205-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "I ordered a warm cappuccino with oat milk and asked for a fresh cinnamon roll.",
+    "translation": "나는 귀리 우유가 들어간 따뜻한 카푸치노를 주문하고 갓 구운 시나몬 롤을 요청했다.",
+    "cloze": "cinnamon roll",
+    "keyPoints": "'ask for ~'는 상점이나 식당에서 메뉴나 물품을 추가로 요청할 때 간단하고 유용합니다.",
+    "vocabIds": [
+      "en-oat-milk"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-de-20261205-03-ich-bestellte-einen-warm",
+    "legacyKey": "German:Ich bestellte einen warmen Cappuccino mit Hafermilch und bat um eine frische Zimtschnecke.",
+    "pairId": "20261205-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "Ich bestellte einen warmen Cappuccino mit Hafermilch und bat um eine frische Zimtschnecke.",
+    "translation": "나는 귀리 우유가 들어간 따뜻한 카푸치노를 주문하고 갓 구운 시나몬 롤을 요청했다.",
+    "cloze": "bat um eine frische Zimtschnecke",
+    "keyPoints": "'bitten um + 4격(Akkusativ)'은 격식을 갖춰 정중히 무언가를 청할 때 쓰는 구문입니다.",
+    "vocabIds": [
+      "de-hafermilch",
+      "de-zimtschnecke"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-en-20261205-04-we-decided-to-split-the",
+    "legacyKey": "English:We decided to split the bill and leave a generous tip for the polite server.",
+    "pairId": "20261205-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "dining",
+    "tags": [
+      "dining"
+    ],
+    "sentence": "We decided to split the bill and leave a generous tip for the polite server.",
+    "translation": "우리는 각자 계산하기로 하고 정중한 직원에게 넉넉한 팁을 남기기로 했다.",
+    "cloze": "split the bill",
+    "keyPoints": "'split the bill'은 식사 후 비용을 분할하여 정산할 때 사용하는 핵심 생활영어 표현입니다.",
+    "vocabIds": [
+      "en-split-the-bill"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-de-20261205-04-wir-beschlossen-getrenn",
+    "legacyKey": "German:Wir beschlossen, getrennt zu zahlen und der höflichen Bedienung ein großzügiges Trinkgeld zu geben.",
+    "pairId": "20261205-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "dining",
+    "tags": [
+      "dining"
+    ],
+    "sentence": "Wir beschlossen, getrennt zu zahlen und der höflichen Bedienung ein großzügiges Trinkgeld zu geben.",
+    "translation": "우리는 각자 계산하기로 하고 정중한 직원에게 넉넉한 팁을 주기로 했다.",
+    "cloze": "getrennt zu zahlen",
+    "keyPoints": "독일어권 식당에서 결제 시 '각자 계산할게요'는 항상 'getrennt zahlen'을 사용합니다.",
+    "vocabIds": [
+      "de-getrennt-zahlen",
+      "de-trinkgeld"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-en-20261205-05-instead-of-rushing-into",
+    "legacyKey": "English:Instead of rushing into a major decision, I prefer to sleep on it tonight.",
+    "pairId": "20261205-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "Instead of rushing into a major decision, I prefer to sleep on it tonight.",
+    "translation": "중대한 결정을 성급히 내리기보다는 오늘 밤 하룻밤 자면서 신중히 고민하고 싶다.",
+    "cloze": "sleep on it",
+    "keyPoints": "'sleep on it'은 서둘러 결론을 내리지 않고 하루 여유를 두고 심사숙고하겠다는 의미의 관용구입니다.",
+    "vocabIds": [
+      "en-sleep-on-it",
+      "en-rush-into"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-de-20261205-05-anstatt-eine-voreilige-e",
+    "legacyKey": "German:Anstatt eine voreilige Entscheidung zu treffen, möchte ich heute lieber eine Nacht darüber schlafen.",
+    "pairId": "20261205-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "Anstatt eine voreilige Entscheidung zu treffen, möchte ich heute lieber eine Nacht darüber schlafen.",
+    "translation": "성급한 결정을 내리기보다는 오늘 밤 차라리 하룻밤 자면서 신중히 생각해 보고 싶다.",
+    "cloze": "eine Nacht darüber schlafen",
+    "keyPoints": "'eine Nacht darüber schlafen'은 영어의 'sleep on it'과 완벽히 대응하는 독일어 일상 관용 표현입니다.",
+    "vocabIds": [
+      "de-nacht-drueber-schlafen",
+      "de-voreilig"
+    ],
+    "date": "2026-12-05"
+  },
+  {
     "id": "s-en-20261204-01-let-us-analyze-the-bottl",
     "legacyKey": "English:Let us analyze the bottleneck that slowed down our recent sprint.",
     "pairId": "20261204-01",

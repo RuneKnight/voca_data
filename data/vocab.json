@@ -1,5 +1,265 @@
 [
   {
+    "id": "en-pitch-tent",
+    "legacyKey": "English:pitch",
+    "lang": "English",
+    "level": "B1",
+    "word": "pitch",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(텐트를) 치다, 설치하다",
+    "example": "We decided to pitch the tent here.",
+    "tags": [
+      "outdoor",
+      "camping"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-02"
+  },
+  {
+    "id": "de-daemmerung",
+    "legacyKey": "German:die Dämmerung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Dämmerung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Dämmerungen)",
+    "gender": "die",
+    "plural": "die Dämmerungen",
+    "meaning": "어스름, 황혼",
+    "example": "In der Dämmerung bauten wir das Lager auf.",
+    "tags": [
+      "outdoor",
+      "nature"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-02"
+  },
+  {
+    "id": "de-zelt",
+    "legacyKey": "German:das Zelt",
+    "lang": "German",
+    "level": "A2",
+    "word": "das Zelt",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Zelte)",
+    "gender": "das",
+    "plural": "die Zelte",
+    "meaning": "텐트, 천막",
+    "example": "Das Zelt schützt vor nächtlicher Kälte.",
+    "tags": [
+      "outdoor",
+      "equipment"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-02"
+  },
+  {
+    "id": "en-oat-milk",
+    "legacyKey": "English:oat milk",
+    "lang": "English",
+    "level": "A2",
+    "word": "oat milk",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "귀리 우유, 오트 밀크",
+    "example": "Do you serve coffee with oat milk?",
+    "tags": [
+      "cafe",
+      "drink"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-03"
+  },
+  {
+    "id": "de-hafermilch",
+    "legacyKey": "German:die Hafermilch",
+    "lang": "German",
+    "level": "A2",
+    "word": "die Hafermilch",
+    "pos": "noun",
+    "posDetail": "Feminin",
+    "gender": "die",
+    "plural": null,
+    "meaning": "귀리 우유",
+    "example": "Ich trinke meinen Cappuccino immer mit Hafermilch.",
+    "tags": [
+      "cafe",
+      "beverage"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-03"
+  },
+  {
+    "id": "de-zimtschnecke",
+    "legacyKey": "German:die Zimtschnecke",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Zimtschnecke",
+    "pos": "noun",
+    "posDetail": "Feminin (die Zimtschnecken)",
+    "gender": "die",
+    "plural": "die Zimtschnecken",
+    "meaning": "시나몬 롤, 계피 롤빵",
+    "example": "Zum Kaffee esse ich gerne eine Zimtschnecke.",
+    "tags": [
+      "cafe",
+      "pastry"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-03"
+  },
+  {
+    "id": "en-split-the-bill",
+    "legacyKey": "English:split the bill",
+    "lang": "English",
+    "level": "B1",
+    "word": "split the bill",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "계산서를 각자 나누다, 더치페이하다",
+    "example": "Can we split the bill into two parts?",
+    "tags": [
+      "dining",
+      "payment"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-04"
+  },
+  {
+    "id": "de-getrennt-zahlen",
+    "legacyKey": "German:getrennt zahlen",
+    "lang": "German",
+    "level": "A2",
+    "word": "getrennt zahlen",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "각자 계산하다",
+    "example": "Können wir bitte getrennt zahlen?",
+    "tags": [
+      "dining",
+      "payment"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-04"
+  },
+  {
+    "id": "de-trinkgeld",
+    "legacyKey": "German:das Trinkgeld",
+    "lang": "German",
+    "level": "A2",
+    "word": "das Trinkgeld",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Trinkgelder)",
+    "gender": "das",
+    "plural": "die Trinkgelder",
+    "meaning": "팁, 봉사료",
+    "example": "Sie ließ ein großzügiges Trinkgeld auf dem Tisch liegen.",
+    "tags": [
+      "dining",
+      "service"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-04"
+  },
+  {
+    "id": "en-sleep-on-it",
+    "legacyKey": "English:sleep on it",
+    "lang": "English",
+    "level": "B1",
+    "word": "sleep on it",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "하룻밤 자며 신중히 생각하다",
+    "example": "Don't rush into anything; sleep on it first.",
+    "tags": [
+      "idiom",
+      "decision"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-05"
+  },
+  {
+    "id": "en-rush-into",
+    "legacyKey": "English:rush into",
+    "lang": "English",
+    "level": "B1",
+    "word": "rush into",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "성급하게 뛰어들다, 서두르다",
+    "example": "Try not to rush into important decisions.",
+    "tags": [
+      "phrase",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-05"
+  },
+  {
+    "id": "de-nacht-drueber-schlafen",
+    "legacyKey": "German:eine Nacht darüber schlafen",
+    "lang": "German",
+    "level": "B1",
+    "word": "eine Nacht darüber schlafen",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "하룻밤 자며 곰곰이 생각하다",
+    "example": "Ich möchte erst noch eine Nacht darüber schlafen.",
+    "tags": [
+      "idiom",
+      "decision"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-05"
+  },
+  {
+    "id": "de-voreilig",
+    "legacyKey": "German:voreilig",
+    "lang": "German",
+    "level": "B2",
+    "word": "voreilig",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "경솔한, 성급한",
+    "example": "Treffen Sie keine voreiligen Schlüsse.",
+    "tags": [
+      "idiom",
+      "description"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "20261205-05"
+  },
+  {
     "id": "en-pantry",
     "legacyKey": "English:provision",
     "lang": "English",

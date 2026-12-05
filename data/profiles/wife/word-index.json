@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:33:49.175Z",
+  "updatedAt": "2026-12-05T04:08:10.582Z",
   "counts": {
-    "vocab": 84,
-    "sentences": 42,
-    "englishVocab": 84,
+    "vocab": 90,
+    "sentences": 45,
+    "englishVocab": 90,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "iced americano",
+      "split the bill",
+      "stargazing",
+      "bonfire",
+      "avocado toast",
+      "patio",
       "express checkout",
       "forward",
       "tidy up",
@@ -97,6 +103,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "Could we please split the bill for the two iced americanos we just ordered?"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "We are planning to set up a nice bonfire in the yard and do some stargazing tonight."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "Let us grab some fresh avocado toast together on the sunny patio this Sunday morning."
+    },
     {
       "date": "2026-12-04",
       "lang": "English",
@@ -231,21 +252,6 @@
       "date": "2026-11-26",
       "lang": "English",
       "sentence": "I feel like I accomplished a lot today, which makes me happy."
-    },
-    {
-      "date": "2026-11-25",
-      "lang": "English",
-      "sentence": "Could you substitute oat milk for regular milk in my iced latte, and what is your signature pastry?"
-    },
-    {
-      "date": "2026-11-25",
-      "lang": "English",
-      "sentence": "After a long and busy week, I just want to stay home and wind down completely."
-    },
-    {
-      "date": "2026-11-25",
-      "lang": "English",
-      "sentence": "Don't worry about the sudden delay; everything will work out and we can reschedule our dinner."
     }
   ]
 }

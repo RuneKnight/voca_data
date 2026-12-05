@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:33:43.373Z",
+  "updatedAt": "2026-12-05T04:08:02.761Z",
   "counts": {
-    "vocab": 633,
-    "sentences": 448,
-    "pairs": 213
+    "vocab": 646,
+    "sentences": 458,
+    "pairs": 218
   },
   "languages": [
     "English",
@@ -26,8 +26,10 @@
     "analytics",
     "architecture",
     "backend",
+    "beverage",
     "body",
     "cafe",
+    "camping",
     "chores",
     "code",
     "codebase",
@@ -39,6 +41,7 @@
     "database",
     "decision",
     "deployment",
+    "description",
     "design",
     "desk",
     "dev",
@@ -46,8 +49,10 @@
     "development",
     "devops",
     "dining",
+    "drink",
     "drinks",
     "emotion",
+    "equipment",
     "errand",
     "family",
     "fitness",
@@ -75,8 +80,11 @@
     "opinion",
     "outdoor",
     "outing",
+    "pastry",
+    "payment",
     "performance",
     "phrasal-verb",
+    "phrase",
     "planning",
     "prep",
     "preparation",
@@ -91,6 +99,7 @@
     "routine",
     "safety",
     "security",
+    "service",
     "shopping",
     "social",
     "sports",
@@ -106,10 +115,10 @@
     "workflow",
     "workspace"
   ],
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-05",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-05",
+    "cutoffIso": "2026-09-06",
     "recent": "recent.json",
     "archiveMonths": [
       {
@@ -121,8 +130,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 31,
-        "sentenceCount": 40
+        "vocabCount": 44,
+        "sentenceCount": 50
       },
       {
         "month": "2026-11",

@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-01-2",
+    "legacyKey": "English:iced americano",
+    "lang": "English",
+    "level": "A2",
+    "word": "iced americano",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "얼음이 든 아메리카노 커피",
+    "example": "I would like to order a large iced americano with one pump of vanilla syrup.",
+    "tags": [
+      "cafe",
+      "drink"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "wife-20261205-01"
+  },
+  {
+    "id": "en-vocab-02-2",
+    "legacyKey": "English:split the bill",
+    "lang": "English",
+    "level": "B1",
+    "word": "split the bill",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "각자 계산하다,치르다",
+    "example": "Let us split the bill since we both ordered different pastries.",
+    "tags": [
+      "social",
+      "payment"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "wife-20261205-01"
+  },
+  {
+    "id": "en-vocab-03-2",
+    "legacyKey": "English:stargazing",
+    "lang": "English",
+    "level": "B1",
+    "word": "stargazing",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "별 관측하기",
+    "example": "We drove out to the countryside for some weekend stargazing.",
+    "tags": [
+      "hobby",
+      "weekend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "wife-20261205-02"
+  },
+  {
+    "id": "en-vocab-04-2",
+    "legacyKey": "English:bonfire",
+    "lang": "English",
+    "level": "A2",
+    "word": "bonfire",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "모닥불",
+    "example": "The family gathered around the warm bonfire in the backyard.",
+    "tags": [
+      "family",
+      "outdoor"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "wife-20261205-02"
+  },
+  {
+    "id": "en-vocab-05-2",
+    "legacyKey": "English:avocado toast",
+    "lang": "English",
+    "level": "B1",
+    "word": "avocado toast",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "아보카도 토스트",
+    "example": "Avocado toast with a poached egg is my absolute favorite breakfast.",
+    "tags": [
+      "food",
+      "brunch"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "wife-20261205-03"
+  },
+  {
+    "id": "en-vocab-06-2",
+    "legacyKey": "English:patio",
+    "lang": "English",
+    "level": "A2",
+    "word": "patio",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "테라스, 야외 좌석",
+    "example": "Sitting on the sunny patio makes weekend mornings feel extra special.",
+    "tags": [
+      "place",
+      "cafe"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-05",
+    "pairId": "wife-20261205-03"
+  },
+  {
     "id": "en-express-checkout",
     "legacyKey": "English:express checkout",
     "lang": "English",

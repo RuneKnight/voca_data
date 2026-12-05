@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:33:43.372Z",
+  "updatedAt": "2026-12-05T04:08:02.760Z",
   "counts": {
-    "vocab": 633,
-    "sentences": 448,
-    "englishVocab": 278,
-    "germanVocab": 355
+    "vocab": 646,
+    "sentences": 458,
+    "englishVocab": 283,
+    "germanVocab": 363
   },
   "words": {
     "English": [
+      "pitch",
+      "oat milk",
+      "split the bill",
+      "sleep on it",
+      "rush into",
       "provision",
       "gear",
       "gather",
@@ -289,6 +294,14 @@
       "relaxing"
     ],
     "German": [
+      "die Dämmerung",
+      "das Zelt",
+      "die Hafermilch",
+      "die Zimtschnecke",
+      "getrennt zahlen",
+      "das Trinkgeld",
+      "eine Nacht darüber schlafen",
+      "voreilig",
       "der Vorrat",
       "der Zeitplan",
       "die Gangschaltung",
@@ -648,6 +661,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "Before riding along the canal, I pumped up the front wheel and oiled the chain."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "German",
+      "sentence": "Bevor ich am Kanal entlangfuhr, pumpte ich das Vorderrad auf und ölte die Kette."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "As twilight approached, we pitched the waterproof tent on the quiet meadow."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "German",
+      "sentence": "Als die Dämmerung hereinbrach, bauten wir das wasserdichte Zelt auf der ruhigen Wiese auf."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "I ordered a warm cappuccino with oat milk and asked for a fresh cinnamon roll."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "German",
+      "sentence": "Ich bestellte einen warmen Cappuccino mit Hafermilch und bat um eine frische Zimtschnecke."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "We decided to split the bill and leave a generous tip for the polite server."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "German",
+      "sentence": "Wir beschlossen, getrennt zu zahlen und der höflichen Bedienung ein großzügiges Trinkgeld zu geben."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "Instead of rushing into a major decision, I prefer to sleep on it tonight."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "German",
+      "sentence": "Anstatt eine voreilige Entscheidung zu treffen, möchte ich heute lieber eine Nacht darüber schlafen."
+    },
+    {
       "date": "2026-12-04",
       "lang": "English",
       "sentence": "Let us analyze the bottleneck that slowed down our recent sprint."
@@ -746,56 +809,6 @@
       "date": "2026-12-04",
       "lang": "German",
       "sentence": "Wir haben unsere Radtour-Reiseroute optimiert, um steile Hügel zu vermeiden."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "We need to monitor the throughput to ensure system efficiency."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "German",
-      "sentence": "Wir müssen den Datendurchsatz überwachen, um die Systemeffizienz sicherzustellen."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "An unexpected index scan slowed down the database query."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "German",
-      "sentence": "Eine unerwartete Indexsuche verlangsamte die Datenbankabfrage."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "I need to run to the post office before it closes."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "German",
-      "sentence": "Ich muss zum Postamt gehen, bevor es schließt."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "Let us pick up some fresh bread from the local bakery."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "German",
-      "sentence": "Lass uns frisches Brot in der örtlichen Bäckerei holen."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "I want to finish one more chapter before going to bed."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "German",
-      "sentence": "Ich möchte noch ein Kapitel zu Ende lesen, bevor ich schlafen gehe."
     }
   ]
 }

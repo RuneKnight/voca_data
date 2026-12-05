@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:33:49.175Z",
+  "updatedAt": "2026-12-05T04:08:10.582Z",
   "counts": {
-    "vocab": 84,
-    "sentences": 42,
-    "pairs": 39
+    "vocab": 90,
+    "sentences": 45,
+    "pairs": 42
   },
   "languages": [
     "English",
@@ -21,6 +21,7 @@
     "advice",
     "agreement",
     "airport",
+    "brunch",
     "business",
     "cafe",
     "checkout",
@@ -62,6 +63,8 @@
     "navigation",
     "order",
     "ordering",
+    "outdoor",
+    "payment",
     "place",
     "plans",
     "polite",
@@ -83,17 +86,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-05",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-05",
+    "cutoffIso": "2026-09-06",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 24,
-        "sentenceCount": 12
+        "vocabCount": 30,
+        "sentenceCount": 15
       },
       {
         "month": "2026-11",

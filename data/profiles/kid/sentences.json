@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261205-01-coco-and-dad-look-at-the",
+    "legacyKey": "English:Coco and dad look at the big lion.",
+    "pairId": "kid-20261205-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "zoo",
+    "tags": [
+      "zoo"
+    ],
+    "sentence": "Coco and dad look at the big lion.",
+    "translation": "코코와 아빠가 커다란 사자를 봐요.",
+    "cloze": "look",
+    "keyPoints": "look at은 '~를 보다'라는 뜻이에요.",
+    "vocabIds": [
+      "en-vocab-lion",
+      "en-vocab-look"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-en-kid-20261205-02-coco-has-a-small-blue-ca",
+    "legacyKey": "English:Coco has a small blue car.",
+    "pairId": "kid-20261205-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "colors",
+    "tags": [
+      "colors"
+    ],
+    "sentence": "Coco has a small blue car.",
+    "translation": "코코는 작은 파란색 자동차를 가지고 있어요.",
+    "cloze": "blue",
+    "keyPoints": "blue는 파란색을 뜻하는 쉬운 단어예요.",
+    "vocabIds": [
+      "en-vocab-blue",
+      "en-vocab-car"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-en-kid-20261205-03-coco-likes-to-sing-and-d",
+    "legacyKey": "English:Coco likes to sing and dance.",
+    "pairId": "kid-20261205-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "play",
+    "tags": [
+      "play"
+    ],
+    "sentence": "Coco likes to sing and dance.",
+    "translation": "코코는 노래하고 춤추는 것을 좋아해요.",
+    "cloze": "dance",
+    "keyPoints": "sing은 노래하다, dance는 춤추다라는 뜻이에요.",
+    "vocabIds": [
+      "en-vocab-sing",
+      "en-vocab-dance"
+    ],
+    "date": "2026-12-05"
+  },
+  {
     "id": "s-en-kid-20261204-01-coco-plays-tag-and-runs",
     "legacyKey": "English:Coco plays tag and runs fast!",
     "pairId": "kid-20261204-01",

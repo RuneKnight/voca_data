@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261205-01-could-we-please-split-th",
+    "legacyKey": "English:Could we please split the bill for the two iced americanos we just ordered?",
+    "pairId": "wife-20261205-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "Could we please split the bill for the two iced americanos we just ordered?",
+    "translation": "방금 주문한 아이스 아메리카노 두 잔 값은 각자 계산해도 될까요?",
+    "cloze": "split the bill",
+    "keyPoints": "카페에서 계산할 때 친구나 동행인과 각자 지불하고 싶을 때 쓰는 매우 실용적인 표현입니다.",
+    "vocabIds": [
+      "en-vocab-01-2",
+      "en-vocab-02-2"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-en-wife-20261205-02-we-are-planning-to-set-u",
+    "legacyKey": "English:We are planning to set up a nice bonfire in the yard and do some stargazing tonight.",
+    "pairId": "wife-20261205-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "We are planning to set up a nice bonfire in the yard and do some stargazing tonight.",
+    "translation": "오늘 밤 마당에 멋진 모닥불을 피우고 별 구경을 할 계획이에요.",
+    "cloze": "stargazing",
+    "keyPoints": "주말 가족이나 친구들과 야외 활동을 이야기할 때 자주 쓰는 포근한 분위기의 표현입니다.",
+    "vocabIds": [
+      "en-vocab-03-2",
+      "en-vocab-04-2"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "id": "s-en-wife-20261205-03-let-us-grab-some-fresh-a",
+    "legacyKey": "English:Let us grab some fresh avocado toast together on the sunny patio this Sunday morning.",
+    "pairId": "wife-20261205-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "brunch",
+    "tags": [
+      "brunch"
+    ],
+    "sentence": "Let us grab some fresh avocado toast together on the sunny patio this Sunday morning.",
+    "translation": "이번 주 일요일 아침에 햇살 가득한 테라스에서 신선한 아보카도 토스트를 함께 먹어요.",
+    "cloze": "avocado toast",
+    "keyPoints": "주말 브런치 약속을 잡을 때 메뉴와 장소를 자연스럽게 제안하는 대화 표현입니다.",
+    "vocabIds": [
+      "en-vocab-05-2",
+      "en-vocab-06-2"
+    ],
+    "date": "2026-12-05"
+  },
+  {
     "id": "s-en-wife-20261204-01-i-would-like-to-use-the",
     "legacyKey": "English:I would like to use the express checkout and have the receipt forwarded to my email.",
     "pairId": "wife-20261204-01",

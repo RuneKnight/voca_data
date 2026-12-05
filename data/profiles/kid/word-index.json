@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:33:54.634Z",
+  "updatedAt": "2026-12-05T04:08:18.133Z",
   "counts": {
-    "vocab": 83,
-    "sentences": 42,
-    "englishVocab": 83,
+    "vocab": 89,
+    "sentences": 45,
+    "englishVocab": 89,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "lion",
+      "look",
+      "blue",
+      "car",
+      "sing",
+      "dance",
       "tag",
       "fast",
       "throw",
@@ -96,6 +102,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "Coco and dad look at the big lion."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "Coco has a small blue car."
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "English",
+      "sentence": "Coco likes to sing and dance."
+    },
     {
       "date": "2026-12-04",
       "lang": "English",
@@ -230,21 +251,6 @@
       "date": "2026-11-26",
       "lang": "English",
       "sentence": "He gives food to his friend to eat together."
-    },
-    {
-      "date": "2026-11-25",
-      "lang": "English",
-      "sentence": "Coco meets a cute duck by the pond."
-    },
-    {
-      "date": "2026-11-25",
-      "lang": "English",
-      "sentence": "A small squirrel climbs up the big tree."
-    },
-    {
-      "date": "2026-11-25",
-      "lang": "English",
-      "sentence": "Coco feels very happy today."
     }
   ]
 }

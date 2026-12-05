@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:33:54.634Z",
+  "updatedAt": "2026-12-05T04:08:18.133Z",
   "counts": {
-    "vocab": 83,
-    "sentences": 42,
-    "pairs": 39
+    "vocab": 89,
+    "sentences": 45,
+    "pairs": 42
   },
   "languages": [
     "English",
@@ -24,6 +24,7 @@
     "bedroom",
     "bus",
     "classroom",
+    "color",
     "colors",
     "craft",
     "direction",
@@ -37,6 +38,7 @@
     "friendship",
     "fruit",
     "fruits",
+    "fun",
     "furniture",
     "game",
     "greeting",
@@ -46,6 +48,7 @@
     "lunch",
     "manner",
     "morning",
+    "music",
     "nature",
     "night",
     "number",
@@ -79,17 +82,17 @@
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-05",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-05",
+    "cutoffIso": "2026-09-06",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 23,
-        "sentenceCount": 12
+        "vocabCount": 29,
+        "sentenceCount": 15
       },
       {
         "month": "2026-11",
