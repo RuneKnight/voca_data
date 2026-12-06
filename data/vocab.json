@@ -1,5 +1,324 @@
 [
   {
+    "id": "en-bedtime",
+    "legacyKey": "English:bedtime",
+    "lang": "English",
+    "level": "A2",
+    "word": "bedtime",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "취침 시간",
+    "example": "It is already past my bedtime.",
+    "tags": [
+      "health",
+      "sleep"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-01"
+  },
+  {
+    "id": "en-fall-asleep",
+    "legacyKey": "English:fall asleep",
+    "lang": "English",
+    "level": "A2",
+    "word": "fall asleep",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "잠들다",
+    "example": "I usually fall asleep within ten minutes after reading.",
+    "tags": [
+      "health",
+      "sleep"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-01"
+  },
+  {
+    "id": "de-schlafengehen",
+    "legacyKey": "German:das Schlafengehen",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Schlafengehen",
+    "pos": "noun",
+    "posDetail": "Neutrum",
+    "gender": "das",
+    "plural": null,
+    "meaning": "취침, 잠자리에 듦",
+    "example": "Vor dem Schlafengehen lese ich gerne ein paar Seiten.",
+    "tags": [
+      "health",
+      "sleep"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-01"
+  },
+  {
+    "id": "de-einschlafen",
+    "legacyKey": "German:einschlafen",
+    "lang": "German",
+    "level": "B1",
+    "word": "einschlafen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "잠들다",
+    "example": "Gestern konnte ich wegen der Stille sofort einschlafen.",
+    "tags": [
+      "health",
+      "sleep"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-01"
+  },
+  {
+    "id": "en-chilly",
+    "legacyKey": "English:chilly",
+    "lang": "English",
+    "level": "B1",
+    "word": "chilly",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "쌀쌀한",
+    "example": "The evening air was chilly but pleasant.",
+    "tags": [
+      "weather",
+      "wellness"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-02"
+  },
+  {
+    "id": "de-nacken",
+    "legacyKey": "German:der Nacken",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Nacken",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Nacken)",
+    "gender": "der",
+    "plural": "die Nacken",
+    "meaning": "목덜미, 목 뒤쪽",
+    "example": "Mein Nacken fühlt sich nach der Bildschirmarbeit viel besser an.",
+    "tags": [
+      "body",
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-02"
+  },
+  {
+    "id": "de-lockern",
+    "legacyKey": "German:lockern",
+    "lang": "German",
+    "level": "B1",
+    "word": "lockern",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(긴장·근육을) 풀다",
+    "example": "Leichte Bewegung kann die Schultern wirksam lockern.",
+    "tags": [
+      "health",
+      "wellness"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-02"
+  },
+  {
+    "id": "en-laundry",
+    "legacyKey": "English:laundry",
+    "lang": "English",
+    "level": "A2",
+    "word": "laundry",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "세탁물, 빨래",
+    "example": "I need to fold the laundry before leaving the apartment.",
+    "tags": [
+      "household",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-03"
+  },
+  {
+    "id": "de-waesche",
+    "legacyKey": "German:die Wäsche",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Wäsche",
+    "pos": "noun",
+    "posDetail": "Feminin",
+    "gender": "die",
+    "plural": null,
+    "meaning": "빨래, 세탁물",
+    "example": "Die saubere Wäsche duftet nach frischer Seife.",
+    "tags": [
+      "household",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-03"
+  },
+  {
+    "id": "de-fensterbank",
+    "legacyKey": "German:die Fensterbank",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Fensterbank",
+    "pos": "noun",
+    "posDetail": "Feminin (die Fensterbänke)",
+    "gender": "die",
+    "plural": "die Fensterbänke",
+    "meaning": "창틀",
+    "example": "Auf der Fensterbank stehen mehrere kleine Grünpflanzen.",
+    "tags": [
+      "household",
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-03"
+  },
+  {
+    "id": "en-secret-recipe",
+    "legacyKey": "English:secret recipe",
+    "lang": "English",
+    "level": "B1",
+    "word": "secret recipe",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "비법 조리법",
+    "example": "My grandmother never wrote down her secret recipe.",
+    "tags": [
+      "food",
+      "family"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-04"
+  },
+  {
+    "id": "de-geheimrezept",
+    "legacyKey": "German:das Geheimrezept",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Geheimrezept",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Geheimrezepte)",
+    "gender": "das",
+    "plural": "die Geheimrezepte",
+    "meaning": "비법 요리법, 비밀 레시피",
+    "example": "Das Geheimrezept wird seit Generationen in unserer Familie weitergegeben.",
+    "tags": [
+      "food",
+      "family"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-04"
+  },
+  {
+    "id": "de-verraten",
+    "legacyKey": "German:verraten",
+    "lang": "German",
+    "level": "B1",
+    "word": "verraten",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(비밀·정보를) 알려주다, 누설하다",
+    "example": "Kannst du mir den geheimen Trick verraten?",
+    "tags": [
+      "communication"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-04"
+  },
+  {
+    "id": "en-uninterrupted",
+    "legacyKey": "English:uninterrupted",
+    "lang": "English",
+    "level": "B1",
+    "word": "uninterrupted",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "중단 없는, 방해받지 않는",
+    "example": "I managed to get three uninterrupted hours of coding today.",
+    "tags": [
+      "work",
+      "planning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-05"
+  },
+  {
+    "id": "de-bevorstehend",
+    "legacyKey": "German:bevorstehend",
+    "lang": "German",
+    "level": "B2",
+    "word": "bevorstehend",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "임박한, 곧 다가오는",
+    "example": "Alle Vorbereitungen für das bevorstehende Projekt laufen nach Plan.",
+    "tags": [
+      "work",
+      "planning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-05"
+  },
+  {
+    "id": "de-freihalten",
+    "legacyKey": "German:freihalten",
+    "lang": "German",
+    "level": "B2",
+    "word": "freihalten",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(시간·자리를) 비워두다, 확보하다",
+    "example": "Ich möchte mir den Vormittag für die Architekturplanung freihalten.",
+    "tags": [
+      "work",
+      "planning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "20261206-05"
+  },
+  {
     "id": "en-pitch-tent",
     "legacyKey": "English:pitch",
     "lang": "English",

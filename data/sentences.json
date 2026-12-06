@@ -1,5 +1,201 @@
 [
   {
+    "id": "s-en-20261206-01-i-turned-off-all-monitor",
+    "legacyKey": "English:I turned off all monitors an hour before bedtime, which helped me fall asleep much faster.",
+    "pairId": "20261206-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "sleep",
+    "tags": [
+      "sleep"
+    ],
+    "sentence": "I turned off all monitors an hour before bedtime, which helped me fall asleep much faster.",
+    "translation": "취침 한 시간 전에 모든 모니터를 껐더니 훨씬 더 빨리 잠들 수 있었습니다.",
+    "cloze": "bedtime",
+    "keyPoints": "bedtime은 취침 시간을 가리키며, fall asleep은 잠이 드는 동작 변화를 나타냅니다.",
+    "vocabIds": [
+      "en-bedtime",
+      "en-fall-asleep"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-de-20261206-01-ich-habe-eine-stunde-vor",
+    "legacyKey": "German:Ich habe eine Stunde vor dem Schlafengehen alle Bildschirme ausgeschaltet, was mir half, viel schneller einzuschlafen.",
+    "pairId": "20261206-01",
+    "lang": "German",
+    "level": "B1",
+    "topic": "sleep",
+    "tags": [
+      "sleep"
+    ],
+    "sentence": "Ich habe eine Stunde vor dem Schlafengehen alle Bildschirme ausgeschaltet, was mir half, viel schneller einzuschlafen.",
+    "translation": "취침 한 시간 전에 모든 화면을 껐더니 훨씬 더 빨리 잠드는 데 도움이 되었습니다.",
+    "cloze": "dem Schlafengehen",
+    "keyPoints": "vor dem Schlafengehen은 명사화된 Schlafengehen을 활용한 표현이며 einschlafen은 분리동사입니다.",
+    "vocabIds": [
+      "de-schlafengehen",
+      "de-einschlafen"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-en-20261206-02-a-walk-in-the-chilly-win",
+    "legacyKey": "English:A walk in the chilly winter air helped loosen the tightness in my neck after hours of debugging.",
+    "pairId": "20261206-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "wellness",
+    "tags": [
+      "wellness"
+    ],
+    "sentence": "A walk in the chilly winter air helped loosen the tightness in my neck after hours of debugging.",
+    "translation": "몇 시간 동안 디버깅을 한 뒤 쌀쌀한 겨울 공기를 쐬며 산책했더니 목의 뻐근함이 풀렸습니다.",
+    "cloze": "chilly",
+    "keyPoints": "chilly는 기분 좋게 서늘하거나 쌀쌀함을 묘사하며, loosen the tightness는 긴장을 완화한다는 뜻입니다.",
+    "vocabIds": [
+      "en-chilly"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-de-20261206-02-ein-spaziergang-an-der-k",
+    "legacyKey": "German:Ein Spaziergang an der kühlen Winterluft half mir, meinen steifen Nacken nach dem stundenlangen Debuggen zu lockern.",
+    "pairId": "20261206-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "wellness",
+    "tags": [
+      "wellness"
+    ],
+    "sentence": "Ein Spaziergang an der kühlen Winterluft half mir, meinen steifen Nacken nach dem stundenlangen Debuggen zu lockern.",
+    "translation": "서늘한 겨울 공기를 마시며 산책을 했더니 장시간 디버깅 후 굳어 있던 목을 푸는 데 도움이 되었습니다.",
+    "cloze": "Winterluft",
+    "keyPoints": "an der kühlen Winterluft처럼 전치사 an과 3격을 함께 쓰며, lockern은 뭉친 근육을 완화할 때 자주 쓰입니다.",
+    "vocabIds": [
+      "de-nacken",
+      "de-lockern"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-en-20261206-03-on-quiet-saturday-mornin",
+    "legacyKey": "English:On quiet Saturday mornings, we usually fold the clean laundry together and water the windowsill plants.",
+    "pairId": "20261206-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "household",
+    "tags": [
+      "household"
+    ],
+    "sentence": "On quiet Saturday mornings, we usually fold the clean laundry together and water the windowsill plants.",
+    "translation": "조용한 토요일 아침에는 보통 함께 깨끗한 빨래를 개고 창틀 화분에 물을 줍니다.",
+    "cloze": "laundry",
+    "keyPoints": "fold the laundry는 빨래를 개다라는 뜻이며, windowsill plants는 창틀 위의 화초들을 가리킵니다.",
+    "vocabIds": [
+      "en-laundry"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-de-20261206-03-an-ruhigen-samstagmorgen",
+    "legacyKey": "German:An ruhigen Samstagmorgen falten wir gewöhnlich gemeinsam die saubere Wäsche zusammen und gießen die Pflanzen auf der Fensterbank.",
+    "pairId": "20261206-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "household",
+    "tags": [
+      "household"
+    ],
+    "sentence": "An ruhigen Samstagmorgen falten wir gewöhnlich gemeinsam die saubere Wäsche zusammen und gießen die Pflanzen auf der Fensterbank.",
+    "translation": "한가로운 토요일 아침에 우리는 보통 깨끗한 빨래를 함께 개고 창틀 위의 식물들에 물을 줍니다.",
+    "cloze": "Wäsche",
+    "keyPoints": "zusammenfalten은 분리동사로 옷이나 빨래를 갤 때 쓰이며, auf der Fensterbank는 위치를 나타내는 3격 구문입니다.",
+    "vocabIds": [
+      "de-waesche",
+      "de-fensterbank"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-en-20261206-04-during-our-weekly-family",
+    "legacyKey": "English:During our weekly family call, my mother shared her secret recipe for homemade apple pie.",
+    "pairId": "20261206-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "During our weekly family call, my mother shared her secret recipe for homemade apple pie.",
+    "translation": "매주 드리는 가족 안부 전화에서 어머니께서는 직접 구운 사과 파이의 비밀 레시피를 알려주셨습니다.",
+    "cloze": "secret recipe",
+    "keyPoints": "secret recipe는 특별한 조리 비법을 의미하며, homemade는 시판 제품이 아닌 집에서 직접 만든 것을 뜻합니다.",
+    "vocabIds": [
+      "en-secret-recipe"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-de-20261206-04-waehrend-unseres-woechentl",
+    "legacyKey": "German:Während unseres wöchentlichen Familiengesprächs verriet mir meine Mutter ihr Geheimrezept für hausgemachten Apfelkuchen.",
+    "pairId": "20261206-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Während unseres wöchentlichen Familiengesprächs verriet mir meine Mutter ihr Geheimrezept für hausgemachten Apfelkuchen.",
+    "translation": "매주 나누는 가족 통화에서 어머니께서는 집에서 만든 사과 파이 비법 레시피를 제게 알려주셨습니다.",
+    "cloze": "Geheimrezept",
+    "keyPoints": "verraten은 비밀이나 소중한 정보를 털어놓을 때 유용하며 während 뒤에는 2격(Genitiv)이 이어집니다.",
+    "vocabIds": [
+      "de-geheimrezept",
+      "de-verraten"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-en-20261206-05-to-prepare-for-next-week",
+    "legacyKey": "English:To prepare for next week's software release, I reserved two uninterrupted hours every morning for focused development.",
+    "pairId": "20261206-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "To prepare for next week's software release, I reserved two uninterrupted hours every morning for focused development.",
+    "translation": "다음 주 소프트웨어 릴리스를 준비하기 위해, 매일 아침 집중 개발을 위한 방해 없는 두 시간을 비워 두었습니다.",
+    "cloze": "uninterrupted",
+    "keyPoints": "uninterrupted는 중간에 끊김 없이 지속되는 시간을 뜻하여 딥워크(deep work) 계획에 적합합니다.",
+    "vocabIds": [
+      "en-uninterrupted"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-de-20261206-05-um-die-bevorstehende-sof",
+    "legacyKey": "German:Um die bevorstehende Software-Veröffentlichung vorzubereiten, habe ich mir für nächste Woche jeden Morgen zwei ungestörte Stunden für konzentriertes Entwickeln freigehalten.",
+    "pairId": "20261206-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Um die bevorstehende Software-Veröffentlichung vorzubereiten, habe ich mir für nächste Woche jeden Morgen zwei ungestörte Stunden für konzentriertes Entwickeln freigehalten.",
+    "translation": "곧 다가올 소프트웨어 출시를 준비하기 위해, 다음 주 매일 아침 집중 개발을 위한 방해 없는 두 시간을 비워 두었습니다.",
+    "cloze": "ungestörte",
+    "keyPoints": "sich Zeit freihalten은 특정 목적을 위해 일정을 확보해 두는 유용한 숙어이며 ungestört는 방해받지 않는 상태를 나타냅니다.",
+    "vocabIds": [
+      "de-bevorstehend",
+      "de-freihalten"
+    ],
+    "date": "2026-12-06"
+  },
+  {
     "id": "s-en-20261205-01-before-riding-along-the",
     "legacyKey": "English:Before riding along the canal, I pumped up the front wheel and oiled the chain.",
     "pairId": "20261205-01",

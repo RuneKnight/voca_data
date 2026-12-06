@@ -1,6 +1,325 @@
 {
-  "cutoffIso": "2026-09-06",
+  "cutoffIso": "2026-09-07",
   "vocab": [
+    {
+      "id": "en-bedtime",
+      "legacyKey": "English:bedtime",
+      "lang": "English",
+      "level": "A2",
+      "word": "bedtime",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "취침 시간",
+      "example": "It is already past my bedtime.",
+      "tags": [
+        "health",
+        "sleep"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-01"
+    },
+    {
+      "id": "en-fall-asleep",
+      "legacyKey": "English:fall asleep",
+      "lang": "English",
+      "level": "A2",
+      "word": "fall asleep",
+      "pos": "phrase",
+      "posDetail": "Phrase",
+      "gender": null,
+      "plural": null,
+      "meaning": "잠들다",
+      "example": "I usually fall asleep within ten minutes after reading.",
+      "tags": [
+        "health",
+        "sleep"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-01"
+    },
+    {
+      "id": "de-schlafengehen",
+      "legacyKey": "German:das Schlafengehen",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Schlafengehen",
+      "pos": "noun",
+      "posDetail": "Neutrum",
+      "gender": "das",
+      "plural": null,
+      "meaning": "취침, 잠자리에 듦",
+      "example": "Vor dem Schlafengehen lese ich gerne ein paar Seiten.",
+      "tags": [
+        "health",
+        "sleep"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-01"
+    },
+    {
+      "id": "de-einschlafen",
+      "legacyKey": "German:einschlafen",
+      "lang": "German",
+      "level": "B1",
+      "word": "einschlafen",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "잠들다",
+      "example": "Gestern konnte ich wegen der Stille sofort einschlafen.",
+      "tags": [
+        "health",
+        "sleep"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-01"
+    },
+    {
+      "id": "en-chilly",
+      "legacyKey": "English:chilly",
+      "lang": "English",
+      "level": "B1",
+      "word": "chilly",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "쌀쌀한",
+      "example": "The evening air was chilly but pleasant.",
+      "tags": [
+        "weather",
+        "wellness"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-02"
+    },
+    {
+      "id": "de-nacken",
+      "legacyKey": "German:der Nacken",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Nacken",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Nacken)",
+      "gender": "der",
+      "plural": "die Nacken",
+      "meaning": "목덜미, 목 뒤쪽",
+      "example": "Mein Nacken fühlt sich nach der Bildschirmarbeit viel besser an.",
+      "tags": [
+        "body",
+        "health"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-02"
+    },
+    {
+      "id": "de-lockern",
+      "legacyKey": "German:lockern",
+      "lang": "German",
+      "level": "B1",
+      "word": "lockern",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(긴장·근육을) 풀다",
+      "example": "Leichte Bewegung kann die Schultern wirksam lockern.",
+      "tags": [
+        "health",
+        "wellness"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-02"
+    },
+    {
+      "id": "en-laundry",
+      "legacyKey": "English:laundry",
+      "lang": "English",
+      "level": "A2",
+      "word": "laundry",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "세탁물, 빨래",
+      "example": "I need to fold the laundry before leaving the apartment.",
+      "tags": [
+        "household",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-03"
+    },
+    {
+      "id": "de-waesche",
+      "legacyKey": "German:die Wäsche",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Wäsche",
+      "pos": "noun",
+      "posDetail": "Feminin",
+      "gender": "die",
+      "plural": null,
+      "meaning": "빨래, 세탁물",
+      "example": "Die saubere Wäsche duftet nach frischer Seife.",
+      "tags": [
+        "household",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-03"
+    },
+    {
+      "id": "de-fensterbank",
+      "legacyKey": "German:die Fensterbank",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Fensterbank",
+      "pos": "noun",
+      "posDetail": "Feminin (die Fensterbänke)",
+      "gender": "die",
+      "plural": "die Fensterbänke",
+      "meaning": "창틀",
+      "example": "Auf der Fensterbank stehen mehrere kleine Grünpflanzen.",
+      "tags": [
+        "household",
+        "home"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-03"
+    },
+    {
+      "id": "en-secret-recipe",
+      "legacyKey": "English:secret recipe",
+      "lang": "English",
+      "level": "B1",
+      "word": "secret recipe",
+      "pos": "phrase",
+      "posDetail": "Phrase",
+      "gender": null,
+      "plural": null,
+      "meaning": "비법 조리법",
+      "example": "My grandmother never wrote down her secret recipe.",
+      "tags": [
+        "food",
+        "family"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-04"
+    },
+    {
+      "id": "de-geheimrezept",
+      "legacyKey": "German:das Geheimrezept",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Geheimrezept",
+      "pos": "noun",
+      "posDetail": "Neutrum (die Geheimrezepte)",
+      "gender": "das",
+      "plural": "die Geheimrezepte",
+      "meaning": "비법 요리법, 비밀 레시피",
+      "example": "Das Geheimrezept wird seit Generationen in unserer Familie weitergegeben.",
+      "tags": [
+        "food",
+        "family"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-04"
+    },
+    {
+      "id": "de-verraten",
+      "legacyKey": "German:verraten",
+      "lang": "German",
+      "level": "B1",
+      "word": "verraten",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(비밀·정보를) 알려주다, 누설하다",
+      "example": "Kannst du mir den geheimen Trick verraten?",
+      "tags": [
+        "communication"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-04"
+    },
+    {
+      "id": "en-uninterrupted",
+      "legacyKey": "English:uninterrupted",
+      "lang": "English",
+      "level": "B1",
+      "word": "uninterrupted",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "중단 없는, 방해받지 않는",
+      "example": "I managed to get three uninterrupted hours of coding today.",
+      "tags": [
+        "work",
+        "planning"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-05"
+    },
+    {
+      "id": "de-bevorstehend",
+      "legacyKey": "German:bevorstehend",
+      "lang": "German",
+      "level": "B2",
+      "word": "bevorstehend",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "임박한, 곧 다가오는",
+      "example": "Alle Vorbereitungen für das bevorstehende Projekt laufen nach Plan.",
+      "tags": [
+        "work",
+        "planning"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-05"
+    },
+    {
+      "id": "de-freihalten",
+      "legacyKey": "German:freihalten",
+      "lang": "German",
+      "level": "B2",
+      "word": "freihalten",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(시간·자리를) 비워두다, 확보하다",
+      "example": "Ich möchte mir den Vormittag für die Architekturplanung freihalten.",
+      "tags": [
+        "work",
+        "planning"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-06",
+      "pairId": "20261206-05"
+    },
     {
       "id": "en-pitch-tent",
       "legacyKey": "English:pitch",
@@ -16122,6 +16441,202 @@
   ],
   "sentences": [
     {
+      "id": "s-en-20261206-01-i-turned-off-all-monitor",
+      "legacyKey": "English:I turned off all monitors an hour before bedtime, which helped me fall asleep much faster.",
+      "pairId": "20261206-01",
+      "lang": "English",
+      "level": "A2",
+      "topic": "sleep",
+      "tags": [
+        "sleep"
+      ],
+      "sentence": "I turned off all monitors an hour before bedtime, which helped me fall asleep much faster.",
+      "translation": "취침 한 시간 전에 모든 모니터를 껐더니 훨씬 더 빨리 잠들 수 있었습니다.",
+      "cloze": "bedtime",
+      "keyPoints": "bedtime은 취침 시간을 가리키며, fall asleep은 잠이 드는 동작 변화를 나타냅니다.",
+      "vocabIds": [
+        "en-bedtime",
+        "en-fall-asleep"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-de-20261206-01-ich-habe-eine-stunde-vor",
+      "legacyKey": "German:Ich habe eine Stunde vor dem Schlafengehen alle Bildschirme ausgeschaltet, was mir half, viel schneller einzuschlafen.",
+      "pairId": "20261206-01",
+      "lang": "German",
+      "level": "B1",
+      "topic": "sleep",
+      "tags": [
+        "sleep"
+      ],
+      "sentence": "Ich habe eine Stunde vor dem Schlafengehen alle Bildschirme ausgeschaltet, was mir half, viel schneller einzuschlafen.",
+      "translation": "취침 한 시간 전에 모든 화면을 껐더니 훨씬 더 빨리 잠드는 데 도움이 되었습니다.",
+      "cloze": "dem Schlafengehen",
+      "keyPoints": "vor dem Schlafengehen은 명사화된 Schlafengehen을 활용한 표현이며 einschlafen은 분리동사입니다.",
+      "vocabIds": [
+        "de-schlafengehen",
+        "de-einschlafen"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-en-20261206-02-a-walk-in-the-chilly-win",
+      "legacyKey": "English:A walk in the chilly winter air helped loosen the tightness in my neck after hours of debugging.",
+      "pairId": "20261206-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "wellness",
+      "tags": [
+        "wellness"
+      ],
+      "sentence": "A walk in the chilly winter air helped loosen the tightness in my neck after hours of debugging.",
+      "translation": "몇 시간 동안 디버깅을 한 뒤 쌀쌀한 겨울 공기를 쐬며 산책했더니 목의 뻐근함이 풀렸습니다.",
+      "cloze": "chilly",
+      "keyPoints": "chilly는 기분 좋게 서늘하거나 쌀쌀함을 묘사하며, loosen the tightness는 긴장을 완화한다는 뜻입니다.",
+      "vocabIds": [
+        "en-chilly"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-de-20261206-02-ein-spaziergang-an-der-k",
+      "legacyKey": "German:Ein Spaziergang an der kühlen Winterluft half mir, meinen steifen Nacken nach dem stundenlangen Debuggen zu lockern.",
+      "pairId": "20261206-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "wellness",
+      "tags": [
+        "wellness"
+      ],
+      "sentence": "Ein Spaziergang an der kühlen Winterluft half mir, meinen steifen Nacken nach dem stundenlangen Debuggen zu lockern.",
+      "translation": "서늘한 겨울 공기를 마시며 산책을 했더니 장시간 디버깅 후 굳어 있던 목을 푸는 데 도움이 되었습니다.",
+      "cloze": "Winterluft",
+      "keyPoints": "an der kühlen Winterluft처럼 전치사 an과 3격을 함께 쓰며, lockern은 뭉친 근육을 완화할 때 자주 쓰입니다.",
+      "vocabIds": [
+        "de-nacken",
+        "de-lockern"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-en-20261206-03-on-quiet-saturday-mornin",
+      "legacyKey": "English:On quiet Saturday mornings, we usually fold the clean laundry together and water the windowsill plants.",
+      "pairId": "20261206-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "household",
+      "tags": [
+        "household"
+      ],
+      "sentence": "On quiet Saturday mornings, we usually fold the clean laundry together and water the windowsill plants.",
+      "translation": "조용한 토요일 아침에는 보통 함께 깨끗한 빨래를 개고 창틀 화분에 물을 줍니다.",
+      "cloze": "laundry",
+      "keyPoints": "fold the laundry는 빨래를 개다라는 뜻이며, windowsill plants는 창틀 위의 화초들을 가리킵니다.",
+      "vocabIds": [
+        "en-laundry"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-de-20261206-03-an-ruhigen-samstagmorgen",
+      "legacyKey": "German:An ruhigen Samstagmorgen falten wir gewöhnlich gemeinsam die saubere Wäsche zusammen und gießen die Pflanzen auf der Fensterbank.",
+      "pairId": "20261206-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "household",
+      "tags": [
+        "household"
+      ],
+      "sentence": "An ruhigen Samstagmorgen falten wir gewöhnlich gemeinsam die saubere Wäsche zusammen und gießen die Pflanzen auf der Fensterbank.",
+      "translation": "한가로운 토요일 아침에 우리는 보통 깨끗한 빨래를 함께 개고 창틀 위의 식물들에 물을 줍니다.",
+      "cloze": "Wäsche",
+      "keyPoints": "zusammenfalten은 분리동사로 옷이나 빨래를 갤 때 쓰이며, auf der Fensterbank는 위치를 나타내는 3격 구문입니다.",
+      "vocabIds": [
+        "de-waesche",
+        "de-fensterbank"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-en-20261206-04-during-our-weekly-family",
+      "legacyKey": "English:During our weekly family call, my mother shared her secret recipe for homemade apple pie.",
+      "pairId": "20261206-04",
+      "lang": "English",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "family"
+      ],
+      "sentence": "During our weekly family call, my mother shared her secret recipe for homemade apple pie.",
+      "translation": "매주 드리는 가족 안부 전화에서 어머니께서는 직접 구운 사과 파이의 비밀 레시피를 알려주셨습니다.",
+      "cloze": "secret recipe",
+      "keyPoints": "secret recipe는 특별한 조리 비법을 의미하며, homemade는 시판 제품이 아닌 집에서 직접 만든 것을 뜻합니다.",
+      "vocabIds": [
+        "en-secret-recipe"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-de-20261206-04-waehrend-unseres-woechentl",
+      "legacyKey": "German:Während unseres wöchentlichen Familiengesprächs verriet mir meine Mutter ihr Geheimrezept für hausgemachten Apfelkuchen.",
+      "pairId": "20261206-04",
+      "lang": "German",
+      "level": "B2",
+      "topic": "family",
+      "tags": [
+        "family"
+      ],
+      "sentence": "Während unseres wöchentlichen Familiengesprächs verriet mir meine Mutter ihr Geheimrezept für hausgemachten Apfelkuchen.",
+      "translation": "매주 나누는 가족 통화에서 어머니께서는 집에서 만든 사과 파이 비법 레시피를 제게 알려주셨습니다.",
+      "cloze": "Geheimrezept",
+      "keyPoints": "verraten은 비밀이나 소중한 정보를 털어놓을 때 유용하며 während 뒤에는 2격(Genitiv)이 이어집니다.",
+      "vocabIds": [
+        "de-geheimrezept",
+        "de-verraten"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-en-20261206-05-to-prepare-for-next-week",
+      "legacyKey": "English:To prepare for next week's software release, I reserved two uninterrupted hours every morning for focused development.",
+      "pairId": "20261206-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "planning",
+      "tags": [
+        "planning"
+      ],
+      "sentence": "To prepare for next week's software release, I reserved two uninterrupted hours every morning for focused development.",
+      "translation": "다음 주 소프트웨어 릴리스를 준비하기 위해, 매일 아침 집중 개발을 위한 방해 없는 두 시간을 비워 두었습니다.",
+      "cloze": "uninterrupted",
+      "keyPoints": "uninterrupted는 중간에 끊김 없이 지속되는 시간을 뜻하여 딥워크(deep work) 계획에 적합합니다.",
+      "vocabIds": [
+        "en-uninterrupted"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "id": "s-de-20261206-05-um-die-bevorstehende-sof",
+      "legacyKey": "German:Um die bevorstehende Software-Veröffentlichung vorzubereiten, habe ich mir für nächste Woche jeden Morgen zwei ungestörte Stunden für konzentriertes Entwickeln freigehalten.",
+      "pairId": "20261206-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "planning",
+      "tags": [
+        "planning"
+      ],
+      "sentence": "Um die bevorstehende Software-Veröffentlichung vorzubereiten, habe ich mir für nächste Woche jeden Morgen zwei ungestörte Stunden für konzentriertes Entwickeln freigehalten.",
+      "translation": "곧 다가올 소프트웨어 출시를 준비하기 위해, 다음 주 매일 아침 집중 개발을 위한 방해 없는 두 시간을 비워 두었습니다.",
+      "cloze": "ungestörte",
+      "keyPoints": "sich Zeit freihalten은 특정 목적을 위해 일정을 확보해 두는 유용한 숙어이며 ungestört는 방해받지 않는 상태를 나타냅니다.",
+      "vocabIds": [
+        "de-bevorstehend",
+        "de-freihalten"
+      ],
+      "date": "2026-12-06"
+    },
+    {
       "id": "s-en-20261205-01-before-riding-along-the",
       "legacyKey": "English:Before riding along the canal, I pumped up the front wheel and oiled the chain.",
       "pairId": "20261205-01",
@@ -26277,109 +26792,6 @@
       "Translation": "빠듯한 일정에도 불구하고, 전체 팀은 솔루션을 제때 제공하기 위해 대단히 헌신적으로 진행했습니다.",
       "Key Points": "engagiert vorgehen (헌신적으로 임하다), bereitstellen (제공하다)",
       "Date": "2026-09-10"
-    },
-    {
-      "id": "s-en-20260906-01-i-will-follow-up-with-th",
-      "legacyKey": "English:I will follow up with the customer next Monday to finalize the plan.",
-      "pairId": "20260906-01",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "I will follow up with the customer next Monday to finalize the plan.",
-      "translation": "계획을 마무리 짓기 위해 다음 주 월요일에 고객에게 후속 연락을 취하겠습니다.",
-      "cloze": "finalize",
-      "keyPoints": "finalize (마무리 짓다), customer (고객)",
-      "vocabIds": [
-        "en-finalize",
-        "en-follow-up"
-      ],
-      "date": "2026-09-06",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "I will follow up with the customer next Monday to finalize the plan.",
-      "Translation": "계획을 마무리 짓기 위해 다음 주 월요일에 고객에게 후속 연락을 취하겠습니다.",
-      "Key Points": "finalize (마무리 짓다), customer (고객)",
-      "Date": "2026-09-06"
-    },
-    {
-      "id": "s-de-20260906-01-ich-waere-ihnen-sehr-verb",
-      "legacyKey": "German:Ich wäre Ihnen sehr verbunden, wenn Sie mir die neuen Unterlagen bezüglich des Projekts weiterleiten könnten.",
-      "pairId": "20260906-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Ich wäre Ihnen sehr verbunden, wenn Sie mir die neuen Unterlagen bezüglich des Projekts weiterleiten könnten.",
-      "translation": "프로젝트와 관련된 새로운 서류들을 제게 전달해 주실 수 있다면 정말 감사하겠습니다.",
-      "cloze": "weiterleiten",
-      "keyPoints": "verbunden sein (감사하다), weiterleiten (전달하다)",
-      "vocabIds": [
-        "de-weiterleiten"
-      ],
-      "date": "2026-09-06",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Ich wäre Ihnen sehr verbunden, wenn Sie mir die neuen Unterlagen bezüglich des Projekts weiterleiten könnten.",
-      "Translation": "프로젝트와 관련된 새로운 서류들을 제게 전달해 주실 수 있다면 정말 감사하겠습니다.",
-      "Key Points": "verbunden sein (감사하다), weiterleiten (전달하다)",
-      "Date": "2026-09-06"
-    },
-    {
-      "id": "s-de-2026-09-06-wir-sollten-vor-dem-naech",
-      "legacyKey": "German:Wir sollten vor dem nächsten Termin Rücksprache halten, um eine endgültige Entscheidung zu treffen.",
-      "pairId": null,
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Wir sollten vor dem nächsten Termin Rücksprache halten, um eine endgültige Entscheidung zu treffen.",
-      "translation": "최종 결정을 내리기 위해, 우리는 다음 일정 전에 사전 협의를 거쳐야 합니다.",
-      "cloze": "Rücksprache halten",
-      "keyPoints": "Rücksprache halten (상의하다), eine Entscheidung treffen (결정을 내리다)",
-      "vocabIds": [
-        "de-die-ruecksprache",
-        "de-die-entscheidung"
-      ],
-      "date": "2026-09-06",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Wir sollten vor dem nächsten Termin Rücksprache halten, um eine endgültige Entscheidung zu treffen.",
-      "Translation": "최종 결정을 내리기 위해, 우리는 다음 일정 전에 사전 협의를 거쳐야 합니다.",
-      "Key Points": "Rücksprache halten (상의하다), eine Entscheidung treffen (결정을 내리다)",
-      "Date": "2026-09-06"
-    },
-    {
-      "id": "s-de-2026-09-06-obwohl-es-einige-verzoege",
-      "legacyKey": "German:Obwohl es einige Verzögerungen gab, verlief die Abstimmung mit dem Kunden letztlich reibungslos.",
-      "pairId": null,
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Obwohl es einige Verzögerungen gab, verlief die Abstimmung mit dem Kunden letztlich reibungslos.",
-      "translation": "몇 차례 지연이 있었음에도 불구하고, 고객과의 조율은 궁극적으로 원활하게 진행되었습니다.",
-      "cloze": "die Abstimmung",
-      "keyPoints": "die Abstimmung (조율), reibungslos (순조로운)",
-      "vocabIds": [
-        "de-reibungslos",
-        "de-die-verzoegerung"
-      ],
-      "date": "2026-09-06",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Obwohl es einige Verzögerungen gab, verlief die Abstimmung mit dem Kunden letztlich reibungslos.",
-      "Translation": "몇 차례 지연이 있었음에도 불구하고, 고객과의 조율은 궁극적으로 원활하게 진행되었습니다.",
-      "Key Points": "die Abstimmung (조율), reibungslos (순조로운)",
-      "Date": "2026-09-06"
     },
     {
       "id": "s-en-20261030-01-we-initiated-a-deploymen",

@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:08:02.760Z",
+  "updatedAt": "2026-12-06T03:43:49.859Z",
   "counts": {
-    "vocab": 646,
-    "sentences": 458,
-    "englishVocab": 283,
-    "germanVocab": 363
+    "vocab": 662,
+    "sentences": 468,
+    "englishVocab": 289,
+    "germanVocab": 373
   },
   "words": {
     "English": [
+      "bedtime",
+      "fall asleep",
+      "chilly",
+      "laundry",
+      "secret recipe",
+      "uninterrupted",
       "pitch",
       "oat milk",
       "split the bill",
@@ -294,6 +300,16 @@
       "relaxing"
     ],
     "German": [
+      "das Schlafengehen",
+      "einschlafen",
+      "der Nacken",
+      "lockern",
+      "die Wäsche",
+      "die Fensterbank",
+      "das Geheimrezept",
+      "verraten",
+      "bevorstehend",
+      "freihalten",
       "die Dämmerung",
       "das Zelt",
       "die Hafermilch",
@@ -661,6 +677,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "I turned off all monitors an hour before bedtime, which helped me fall asleep much faster."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "German",
+      "sentence": "Ich habe eine Stunde vor dem Schlafengehen alle Bildschirme ausgeschaltet, was mir half, viel schneller einzuschlafen."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "A walk in the chilly winter air helped loosen the tightness in my neck after hours of debugging."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "German",
+      "sentence": "Ein Spaziergang an der kühlen Winterluft half mir, meinen steifen Nacken nach dem stundenlangen Debuggen zu lockern."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "On quiet Saturday mornings, we usually fold the clean laundry together and water the windowsill plants."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "German",
+      "sentence": "An ruhigen Samstagmorgen falten wir gewöhnlich gemeinsam die saubere Wäsche zusammen und gießen die Pflanzen auf der Fensterbank."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "During our weekly family call, my mother shared her secret recipe for homemade apple pie."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "German",
+      "sentence": "Während unseres wöchentlichen Familiengesprächs verriet mir meine Mutter ihr Geheimrezept für hausgemachten Apfelkuchen."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "To prepare for next week's software release, I reserved two uninterrupted hours every morning for focused development."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "German",
+      "sentence": "Um die bevorstehende Software-Veröffentlichung vorzubereiten, habe ich mir für nächste Woche jeden Morgen zwei ungestörte Stunden für konzentriertes Entwickeln freigehalten."
+    },
+    {
       "date": "2026-12-05",
       "lang": "English",
       "sentence": "Before riding along the canal, I pumped up the front wheel and oiled the chain."
@@ -759,56 +825,6 @@
       "date": "2026-12-04",
       "lang": "German",
       "sentence": "Stelle deine Gangschaltung richtig ein, bevor du den felsigen Bergweg hinauffährst."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "During today's retrospective, we thoroughly analyzed the unexpected bottleneck."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Während der heutigen Retrospektive haben wir den unerwarteten Engpass gründlich analysiert."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Let us outline the next milestone for our upcoming sprint."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Lassen Sie uns den nächsten Meilenstein für unseren kommenden Sprint skizzieren."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "We need to gather all camping gear before heading out this weekend."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Wir müssen die gesamte Campingausrüstung besorgen, bevor wir an diesem Wochenende aufbrechen."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Checking the weekend forecast helps us plan outdoor activities."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Das Überprüfen der Wochenendvorhersage hilft uns, Outdoor-Aktivitäten zu planen."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "We optimized our cycling itinerary to avoid steep hills."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Wir haben unsere Radtour-Reiseroute optimiert, um steile Hügel zu vermeiden."
     }
   ]
 }

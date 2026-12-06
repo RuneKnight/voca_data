@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:08:02.761Z",
+  "updatedAt": "2026-12-06T03:43:49.859Z",
   "counts": {
-    "vocab": 646,
-    "sentences": 458,
-    "pairs": 218
+    "vocab": 662,
+    "sentences": 468,
+    "pairs": 223
   },
   "languages": [
     "English",
@@ -34,6 +34,7 @@
     "code",
     "codebase",
     "collaboration",
+    "communication",
     "conversation",
     "cooking",
     "cycling",
@@ -101,6 +102,7 @@
     "security",
     "service",
     "shopping",
+    "sleep",
     "social",
     "sports",
     "storage",
@@ -115,23 +117,23 @@
     "workflow",
     "workspace"
   ],
-  "latestDate": "2026-12-05",
+  "latestDate": "2026-12-06",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-06",
+    "cutoffIso": "2026-09-07",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
         "vocabCount": 13,
-        "sentenceCount": 12
+        "sentenceCount": 16
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 44,
-        "sentenceCount": 50
+        "vocabCount": 60,
+        "sentenceCount": 60
       },
       {
         "month": "2026-11",

@@ -1,5 +1,105 @@
 [
   {
+    "id": "en-vocab-stretchy",
+    "legacyKey": "English:stretchy",
+    "lang": "English",
+    "level": "B1",
+    "word": "stretchy",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "몸이 찌뿌둥해 가볍게 스트레칭하는",
+    "example": "I did some light stretching this morning to feel awake.",
+    "tags": [
+      "morning",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "wife-20261206-01"
+  },
+  {
+    "id": "en-vocab-warmtea",
+    "legacyKey": "English:warm herbal tea",
+    "lang": "English",
+    "level": "A2",
+    "word": "warm herbal tea",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "따뜻한 허브티",
+    "example": "Drinking warm herbal tea helps me start the day calmly.",
+    "tags": [
+      "morning",
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "wife-20261206-01"
+  },
+  {
+    "id": "en-vocab-softmusic",
+    "legacyKey": "English:soft music",
+    "lang": "English",
+    "level": "A2",
+    "word": "soft music",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "부드러운 음악",
+    "example": "I love playing soft music in the background at night.",
+    "tags": [
+      "evening",
+      "relax"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "wife-20261206-02"
+  },
+  {
+    "id": "en-vocab-dimlight",
+    "legacyKey": "English:dim the lights",
+    "lang": "English",
+    "level": "B1",
+    "word": "dim the lights",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "은은하게 조명을 낮추다",
+    "example": "Let's dim the lights to create a cozy atmosphere.",
+    "tags": [
+      "evening",
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "wife-20261206-02"
+  },
+  {
+    "id": "en-vocab-taketime",
+    "legacyKey": "English:take your time",
+    "lang": "English",
+    "level": "A2",
+    "word": "take your time",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "서두르지 말고 천천히 해",
+    "example": "Take your time, there is no need to rush.",
+    "tags": [
+      "idiom",
+      "comfort"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "wife-20261206-03"
+  },
+  {
     "id": "en-vocab-01-2",
     "legacyKey": "English:iced americano",
     "lang": "English",

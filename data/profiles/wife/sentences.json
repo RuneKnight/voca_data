@@ -1,5 +1,64 @@
 [
   {
+    "id": "s-en-wife-20261206-01-i-like-to-sip-warm-herba",
+    "legacyKey": "English:I like to sip warm herbal tea while doing a gentle stretch in the living room.",
+    "pairId": "wife-20261206-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "I like to sip warm herbal tea while doing a gentle stretch in the living room.",
+    "translation": "거실에서 가벼운 스트레칭을 하며 따뜻한 허브티를 마시는 것을 좋아해요.",
+    "cloze": "warm herbal tea",
+    "keyPoints": "아침 시간 여유롭게 차를 마시며 몸을 푸는 일상을 표현하는 묘사 문장입니다.",
+    "vocabIds": [
+      "en-vocab-stretchy",
+      "en-vocab-warmtea"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-en-wife-20261206-02-let-s-dim-the-lights-and",
+    "legacyKey": "English:Let's dim the lights and listen to some soft music to finish the day peacefully.",
+    "pairId": "wife-20261206-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "evening",
+    "tags": [
+      "evening"
+    ],
+    "sentence": "Let's dim the lights and listen to some soft music to finish the day peacefully.",
+    "translation": "오늘 하루를 평화롭게 마무리하기 위해 조명을 낮추고 부드러운 음악을 듣자.",
+    "cloze": "dim the lights",
+    "keyPoints": "저녁 시간에 아늑한 분위기를 조성할 때 유용하게 쓰이는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-softmusic",
+      "en-vocab-dimlight"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-en-wife-20261206-03-take-your-time-and-do-it",
+    "legacyKey": "English:Take your time and do it at your own pace without any pressure.",
+    "pairId": "wife-20261206-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "Take your time and do it at your own pace without any pressure.",
+    "translation": "압박감 갖지 말고 너의 페이스에 맞춰 천천히 해.",
+    "cloze": "Take your time",
+    "keyPoints": "상대방을 배려하며 서두르지 않도록 안심시켜 줄 때 쓰는 따뜻한 관용 표현입니다.",
+    "vocabIds": [
+      "en-vocab-taketime"
+    ],
+    "date": "2026-12-06"
+  },
+  {
     "id": "s-en-wife-20261205-01-could-we-please-split-th",
     "legacyKey": "English:Could we please split the bill for the two iced americanos we just ordered?",
     "pairId": "wife-20261205-01",

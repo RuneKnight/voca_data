@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:08:10.582Z",
+  "updatedAt": "2026-12-06T03:43:55.836Z",
   "counts": {
-    "vocab": 90,
-    "sentences": 45,
-    "englishVocab": 90,
+    "vocab": 95,
+    "sentences": 48,
+    "englishVocab": 95,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "stretchy",
+      "warm herbal tea",
+      "soft music",
+      "dim the lights",
+      "take your time",
       "iced americano",
       "split the bill",
       "stargazing",
@@ -103,6 +108,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "I like to sip warm herbal tea while doing a gentle stretch in the living room."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "Let's dim the lights and listen to some soft music to finish the day peacefully."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "Take your time and do it at your own pace without any pressure."
+    },
     {
       "date": "2026-12-05",
       "lang": "English",
@@ -237,21 +257,6 @@
       "date": "2026-11-27",
       "lang": "English",
       "sentence": "I need to drop by the supermarket to stock up on some groceries for next week."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "Excuse me, could you tell me where the fitting room is?"
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "Go straight for two blocks and then turn left at the traffic light."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "I feel like I accomplished a lot today, which makes me happy."
     }
   ]
 }

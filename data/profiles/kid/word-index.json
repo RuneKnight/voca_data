@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T04:08:18.133Z",
+  "updatedAt": "2026-12-06T03:44:02.305Z",
   "counts": {
-    "vocab": 89,
-    "sentences": 45,
-    "englishVocab": 89,
+    "vocab": 95,
+    "sentences": 48,
+    "englishVocab": 95,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "wind",
+      "cold",
+      "blanket",
+      "warm",
+      "sorry",
+      "friend",
       "lion",
       "look",
       "blue",
@@ -102,6 +108,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "The wind is cold today."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "Coco has a warm blanket."
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "English",
+      "sentence": "Coco says sorry to a friend."
+    },
     {
       "date": "2026-12-05",
       "lang": "English",
@@ -236,21 +257,6 @@
       "date": "2026-11-27",
       "lang": "English",
       "sentence": "Coco dreams under a bright star."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "Coco opens a big basket on the grass."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "He sees a sandwich and sweet grapes."
-    },
-    {
-      "date": "2026-11-26",
-      "lang": "English",
-      "sentence": "He gives food to his friend to eat together."
     }
   ]
 }

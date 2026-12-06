@@ -355,6 +355,109 @@
   ],
   "sentences": [
     {
+      "id": "s-en-20260906-01-i-will-follow-up-with-th",
+      "legacyKey": "English:I will follow up with the customer next Monday to finalize the plan.",
+      "pairId": "20260906-01",
+      "lang": "English",
+      "level": "A2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "I will follow up with the customer next Monday to finalize the plan.",
+      "translation": "계획을 마무리 짓기 위해 다음 주 월요일에 고객에게 후속 연락을 취하겠습니다.",
+      "cloze": "finalize",
+      "keyPoints": "finalize (마무리 짓다), customer (고객)",
+      "vocabIds": [
+        "en-finalize",
+        "en-follow-up"
+      ],
+      "date": "2026-09-06",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "I will follow up with the customer next Monday to finalize the plan.",
+      "Translation": "계획을 마무리 짓기 위해 다음 주 월요일에 고객에게 후속 연락을 취하겠습니다.",
+      "Key Points": "finalize (마무리 짓다), customer (고객)",
+      "Date": "2026-09-06"
+    },
+    {
+      "id": "s-de-20260906-01-ich-waere-ihnen-sehr-verb",
+      "legacyKey": "German:Ich wäre Ihnen sehr verbunden, wenn Sie mir die neuen Unterlagen bezüglich des Projekts weiterleiten könnten.",
+      "pairId": "20260906-01",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Ich wäre Ihnen sehr verbunden, wenn Sie mir die neuen Unterlagen bezüglich des Projekts weiterleiten könnten.",
+      "translation": "프로젝트와 관련된 새로운 서류들을 제게 전달해 주실 수 있다면 정말 감사하겠습니다.",
+      "cloze": "weiterleiten",
+      "keyPoints": "verbunden sein (감사하다), weiterleiten (전달하다)",
+      "vocabIds": [
+        "de-weiterleiten"
+      ],
+      "date": "2026-09-06",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Ich wäre Ihnen sehr verbunden, wenn Sie mir die neuen Unterlagen bezüglich des Projekts weiterleiten könnten.",
+      "Translation": "프로젝트와 관련된 새로운 서류들을 제게 전달해 주실 수 있다면 정말 감사하겠습니다.",
+      "Key Points": "verbunden sein (감사하다), weiterleiten (전달하다)",
+      "Date": "2026-09-06"
+    },
+    {
+      "id": "s-de-2026-09-06-wir-sollten-vor-dem-naech",
+      "legacyKey": "German:Wir sollten vor dem nächsten Termin Rücksprache halten, um eine endgültige Entscheidung zu treffen.",
+      "pairId": null,
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "Wir sollten vor dem nächsten Termin Rücksprache halten, um eine endgültige Entscheidung zu treffen.",
+      "translation": "최종 결정을 내리기 위해, 우리는 다음 일정 전에 사전 협의를 거쳐야 합니다.",
+      "cloze": "Rücksprache halten",
+      "keyPoints": "Rücksprache halten (상의하다), eine Entscheidung treffen (결정을 내리다)",
+      "vocabIds": [
+        "de-die-ruecksprache",
+        "de-die-entscheidung"
+      ],
+      "date": "2026-09-06",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Wir sollten vor dem nächsten Termin Rücksprache halten, um eine endgültige Entscheidung zu treffen.",
+      "Translation": "최종 결정을 내리기 위해, 우리는 다음 일정 전에 사전 협의를 거쳐야 합니다.",
+      "Key Points": "Rücksprache halten (상의하다), eine Entscheidung treffen (결정을 내리다)",
+      "Date": "2026-09-06"
+    },
+    {
+      "id": "s-de-2026-09-06-obwohl-es-einige-verzoege",
+      "legacyKey": "German:Obwohl es einige Verzögerungen gab, verlief die Abstimmung mit dem Kunden letztlich reibungslos.",
+      "pairId": null,
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Obwohl es einige Verzögerungen gab, verlief die Abstimmung mit dem Kunden letztlich reibungslos.",
+      "translation": "몇 차례 지연이 있었음에도 불구하고, 고객과의 조율은 궁극적으로 원활하게 진행되었습니다.",
+      "cloze": "die Abstimmung",
+      "keyPoints": "die Abstimmung (조율), reibungslos (순조로운)",
+      "vocabIds": [
+        "de-reibungslos",
+        "de-die-verzoegerung"
+      ],
+      "date": "2026-09-06",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Obwohl es einige Verzögerungen gab, verlief die Abstimmung mit dem Kunden letztlich reibungslos.",
+      "Translation": "몇 차례 지연이 있었음에도 불구하고, 고객과의 조율은 궁극적으로 원활하게 진행되었습니다.",
+      "Key Points": "die Abstimmung (조율), reibungslos (순조로운)",
+      "Date": "2026-09-06"
+    },
+    {
       "id": "s-en-20260904-01-i-will-follow-up-with-th",
       "legacyKey": "English:I will follow up with the client regarding the contract details tomorrow morning.",
       "pairId": "20260904-01",

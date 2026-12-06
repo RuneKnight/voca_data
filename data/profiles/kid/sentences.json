@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261206-01-the-wind-is-cold-today",
+    "legacyKey": "English:The wind is cold today.",
+    "pairId": "kid-20261206-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "nature",
+    "tags": [
+      "nature"
+    ],
+    "sentence": "The wind is cold today.",
+    "translation": "오늘 바람이 차가워요.",
+    "cloze": "wind",
+    "keyPoints": "wind(바람)와 cold(추운)를 사용해 날씨를 표현해요.",
+    "vocabIds": [
+      "en-vocab-wind",
+      "en-vocab-cold"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-en-kid-20261206-02-coco-has-a-warm-blanket",
+    "legacyKey": "English:Coco has a warm blanket.",
+    "pairId": "kid-20261206-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "home",
+    "tags": [
+      "home"
+    ],
+    "sentence": "Coco has a warm blanket.",
+    "translation": "코코에게는 따뜻한 담요가 있어요.",
+    "cloze": "blanket",
+    "keyPoints": "blanket(담요)과 warm(따뜻한)으로 집에서 포근하게 쉬는 모습을 배워요.",
+    "vocabIds": [
+      "en-vocab-blanket",
+      "en-vocab-warm"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "id": "s-en-kid-20261206-03-coco-says-sorry-to-a-fri",
+    "legacyKey": "English:Coco says sorry to a friend.",
+    "pairId": "kid-20261206-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "polite",
+    "tags": [
+      "polite"
+    ],
+    "sentence": "Coco says sorry to a friend.",
+    "translation": "코코가 친구에게 미안하다고 말해요.",
+    "cloze": "sorry",
+    "keyPoints": "sorry(미안한)를 사용해 친구에게 사과하는 바른 인성을 배워요.",
+    "vocabIds": [
+      "en-vocab-sorry",
+      "en-vocab-friend"
+    ],
+    "date": "2026-12-06"
+  },
+  {
     "id": "s-en-kid-20261205-01-coco-and-dad-look-at-the",
     "legacyKey": "English:Coco and dad look at the big lion.",
     "pairId": "kid-20261205-01",

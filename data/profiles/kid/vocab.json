@@ -1,5 +1,120 @@
 [
   {
+    "id": "en-vocab-wind",
+    "legacyKey": "English:wind",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "wind",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "바람",
+    "example": "The wind blows softly.",
+    "tags": [
+      "nature",
+      "weather"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "kid-20261206-01"
+  },
+  {
+    "id": "en-vocab-cold",
+    "legacyKey": "English:cold",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "cold",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "추운",
+    "example": "Today is cold.",
+    "tags": [
+      "weather"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "kid-20261206-01"
+  },
+  {
+    "id": "en-vocab-blanket",
+    "legacyKey": "English:blanket",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "blanket",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "담요",
+    "example": "Coco needs a blanket.",
+    "tags": [
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "kid-20261206-02"
+  },
+  {
+    "id": "en-vocab-warm",
+    "legacyKey": "English:warm",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "warm",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "따뜻한",
+    "example": "The blanket is warm.",
+    "tags": [
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "kid-20261206-02"
+  },
+  {
+    "id": "en-vocab-sorry",
+    "legacyKey": "English:sorry",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "sorry",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "미안한",
+    "example": "I am sorry.",
+    "tags": [
+      "polite"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "kid-20261206-03"
+  },
+  {
+    "id": "en-vocab-friend",
+    "legacyKey": "English:friend",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "friend",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "친구",
+    "example": "You are my friend.",
+    "tags": [
+      "social"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-06",
+    "pairId": "kid-20261206-03"
+  },
+  {
     "id": "en-vocab-lion",
     "legacyKey": "English:lion",
     "lang": "English",
