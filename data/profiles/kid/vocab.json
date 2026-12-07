@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-morning-1",
+    "legacyKey": "English:morning",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "morning",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "아침",
+    "example": "Good morning, Coco!",
+    "tags": [
+      "morning",
+      "greeting"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "kid-20261207-01"
+  },
+  {
+    "id": "en-vocab-morning-2",
+    "legacyKey": "English:stretch",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "stretch",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "기지개를 켜다",
+    "example": "Coco, stretch your arms!",
+    "tags": [
+      "action",
+      "body"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "kid-20261207-01"
+  },
+  {
+    "id": "en-vocab-school-1",
+    "legacyKey": "English:paint",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "paint",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "물감으로 그리다",
+    "example": "Let's paint a picture.",
+    "tags": [
+      "art",
+      "school"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "kid-20261207-02"
+  },
+  {
+    "id": "en-vocab-school-2",
+    "legacyKey": "English:crayon",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "crayon",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "크레용",
+    "example": "Pass me the yellow crayon.",
+    "tags": [
+      "school",
+      "supplies"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "kid-20261207-02"
+  },
+  {
+    "id": "en-vocab-snack-1",
+    "legacyKey": "English:cheese",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "cheese",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "치즈",
+    "example": "I like cheese.",
+    "tags": [
+      "food",
+      "snack"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "kid-20261207-03"
+  },
+  {
+    "id": "en-vocab-snack-2",
+    "legacyKey": "English:taste",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "taste",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "맛을 보다",
+    "example": "Taste this yummy cheese.",
+    "tags": [
+      "food",
+      "sense"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "kid-20261207-03"
+  },
+  {
     "id": "en-vocab-wind",
     "legacyKey": "English:wind",
     "lang": "English",

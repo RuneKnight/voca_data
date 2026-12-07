@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T03:44:02.305Z",
+  "updatedAt": "2026-12-07T04:02:43.198Z",
   "counts": {
-    "vocab": 95,
-    "sentences": 48,
-    "englishVocab": 95,
+    "vocab": 101,
+    "sentences": 51,
+    "englishVocab": 101,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "morning",
+      "stretch",
+      "paint",
+      "crayon",
+      "cheese",
+      "taste",
       "wind",
       "cold",
       "blanket",
@@ -108,6 +114,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "Good morning, Coco. Time to stretch!"
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "Let us paint with a red crayon."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "Taste this nice cheese snack."
+    },
     {
       "date": "2026-12-06",
       "lang": "English",
@@ -242,21 +263,6 @@
       "date": "2026-11-28",
       "lang": "English",
       "sentence": "Coco likes to hide in a big paper box."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "Coco rides the swing and laughs."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "Coco runs to catch the red ball."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "Coco dreams under a bright star."
     }
   ]
 }

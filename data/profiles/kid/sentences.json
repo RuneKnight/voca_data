@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261207-01-good-morning-coco-time",
+    "legacyKey": "English:Good morning, Coco. Time to stretch!",
+    "pairId": "kid-20261207-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Good morning, Coco. Time to stretch!",
+    "translation": "좋은 아침이야, 코코. 기지개 켤 시간이야!",
+    "cloze": "stretch",
+    "keyPoints": "아침 인사와 몸을 움직이는 표현을 배워요.",
+    "vocabIds": [
+      "en-vocab-morning-1",
+      "en-vocab-morning-2"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-en-kid-20261207-02-let-us-paint-with-a-red",
+    "legacyKey": "English:Let us paint with a red crayon.",
+    "pairId": "kid-20261207-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "school",
+    "tags": [
+      "school"
+    ],
+    "sentence": "Let us paint with a red crayon.",
+    "translation": "빨간색 크레용으로 그림을 그려보자.",
+    "cloze": "paint",
+    "keyPoints": "학교 미술 시간에 쓰는 도구와 행동을 표현해요.",
+    "vocabIds": [
+      "en-vocab-school-1",
+      "en-vocab-school-2"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-en-kid-20261207-03-taste-this-nice-cheese-s",
+    "legacyKey": "English:Taste this nice cheese snack.",
+    "pairId": "kid-20261207-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "snack",
+    "tags": [
+      "snack"
+    ],
+    "sentence": "Taste this nice cheese snack.",
+    "translation": "이 맛있는 치즈 간식을 맛보렴.",
+    "cloze": "cheese",
+    "keyPoints": "간식 시간을 표현하는 맛있는 단어들을 배워요.",
+    "vocabIds": [
+      "en-vocab-snack-1",
+      "en-vocab-snack-2"
+    ],
+    "date": "2026-12-07"
+  },
+  {
     "id": "s-en-kid-20261206-01-the-wind-is-cold-today",
     "legacyKey": "English:The wind is cold today.",
     "pairId": "kid-20261206-01",

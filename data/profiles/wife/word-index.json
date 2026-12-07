@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T03:43:55.836Z",
+  "updatedAt": "2026-12-07T04:02:37.748Z",
   "counts": {
-    "vocab": 95,
-    "sentences": 48,
-    "englishVocab": 95,
+    "vocab": 101,
+    "sentences": 51,
+    "englishVocab": 101,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "aisle seat",
+      "overhead bin",
+      "stretch",
+      "hydrate",
+      "errand",
+      "hardware store",
       "stretchy",
       "warm herbal tea",
       "soft music",
@@ -108,6 +114,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "Excuse me, could you please help me lift my suitcase into the overhead bin?"
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "I usually drink a big glass of water first thing in the morning to hydrate."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "I need to run a quick errand at the hardware store before it starts raining."
+    },
     {
       "date": "2026-12-06",
       "lang": "English",
@@ -242,21 +263,6 @@
       "date": "2026-11-28",
       "lang": "English",
       "sentence": "Something in the oven smells absolutely delicious today."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "Could I leave my bags in storage for a few hours after I check out?"
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "I just want to sleep in and enjoy a relaxing brunch this weekend."
-    },
-    {
-      "date": "2026-11-27",
-      "lang": "English",
-      "sentence": "I need to drop by the supermarket to stock up on some groceries for next week."
     }
   ]
 }

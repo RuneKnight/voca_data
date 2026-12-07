@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261207-01-excuse-me-could-you-ple",
+    "legacyKey": "English:Excuse me, could you please help me lift my suitcase into the overhead bin?",
+    "pairId": "wife-20261207-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "airport",
+    "tags": [
+      "airport"
+    ],
+    "sentence": "Excuse me, could you please help me lift my suitcase into the overhead bin?",
+    "translation": "실례합니다, 제 여행 가방을 머리 위 짐칸에 올리는 것 좀 도와주시겠어요?",
+    "cloze": "overhead bin",
+    "keyPoints": "비행기 안에서 승무원이나 주변 승객에게 정중하게 짐 올리는 도움을 요청할 때 쓰는 유용한 표현입니다.",
+    "vocabIds": [
+      "en-vocab-01-3",
+      "en-vocab-02-3"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-en-wife-20261207-02-i-usually-drink-a-big-gl",
+    "legacyKey": "English:I usually drink a big glass of water first thing in the morning to hydrate.",
+    "pairId": "wife-20261207-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "I usually drink a big glass of water first thing in the morning to hydrate.",
+    "translation": "저는 수분을 보충하기 위해 보통 아침에 눈뜨자마자 커다란 물 한 잔을 마십니다.",
+    "cloze": "hydrate",
+    "keyPoints": "기상 직후의 건강 습관을 이야기할 때 자주 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-03-3",
+      "en-vocab-04-3"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-en-wife-20261207-03-i-need-to-run-a-quick-er",
+    "legacyKey": "English:I need to run a quick errand at the hardware store before it starts raining.",
+    "pairId": "wife-20261207-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "errands",
+    "tags": [
+      "errands"
+    ],
+    "sentence": "I need to run a quick errand at the hardware store before it starts raining.",
+    "translation": "비가 오기 전에 철물점에 들러서 간단한 볼일을 봐야 해요.",
+    "cloze": "errand",
+    "keyPoints": "일상적인 볼일을 보러 나간다고 말할 때 'run an errand' 패턴을 활용해 보세요.",
+    "vocabIds": [
+      "en-vocab-05-3",
+      "en-vocab-06-3"
+    ],
+    "date": "2026-12-07"
+  },
+  {
     "id": "s-en-wife-20261206-01-i-like-to-sip-warm-herba",
     "legacyKey": "English:I like to sip warm herbal tea while doing a gentle stretch in the living room.",
     "pairId": "wife-20261206-01",

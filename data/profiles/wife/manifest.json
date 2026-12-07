@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T03:43:55.836Z",
+  "updatedAt": "2026-12-07T04:02:37.749Z",
   "counts": {
-    "vocab": 95,
-    "sentences": 48,
-    "pairs": 45
+    "vocab": 101,
+    "sentences": 51,
+    "pairs": 48
   },
   "languages": [
     "English",
@@ -39,10 +39,12 @@
     "drink",
     "emotion",
     "encouragement",
+    "errands",
     "evening",
     "expression",
     "family",
     "feeling",
+    "flight",
     "food",
     "furniture",
     "general",
@@ -64,6 +66,7 @@
     "morning",
     "nature",
     "navigation",
+    "neighborhood",
     "order",
     "ordering",
     "outdoor",
@@ -89,17 +92,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-06",
+  "latestDate": "2026-12-07",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-07",
+    "cutoffIso": "2026-09-08",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 35,
-        "sentenceCount": 18
+        "vocabCount": 41,
+        "sentenceCount": 21
       },
       {
         "month": "2026-11",

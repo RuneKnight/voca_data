@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-01-3",
+    "legacyKey": "English:aisle seat",
+    "lang": "English",
+    "level": "B1",
+    "word": "aisle seat",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "복도 쪽 좌석",
+    "example": "I always prefer an aisle seat on long flights.",
+    "tags": [
+      "travel",
+      "flight"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "wife-20261207-01"
+  },
+  {
+    "id": "en-vocab-02-3",
+    "legacyKey": "English:overhead bin",
+    "lang": "English",
+    "level": "A2",
+    "word": "overhead bin",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "머리 위 짐칸",
+    "example": "Please place your bag in the overhead bin.",
+    "tags": [
+      "travel",
+      "flight"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "wife-20261207-01"
+  },
+  {
+    "id": "en-vocab-03-3",
+    "legacyKey": "English:stretch",
+    "lang": "English",
+    "level": "A2",
+    "word": "stretch",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "스트레칭하다, 몸을 풀다",
+    "example": "It feels great to stretch every morning.",
+    "tags": [
+      "routine",
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "wife-20261207-02"
+  },
+  {
+    "id": "en-vocab-04-3",
+    "legacyKey": "English:hydrate",
+    "lang": "English",
+    "level": "B1",
+    "word": "hydrate",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "수분을 섭취하다",
+    "example": "Remember to hydrate throughout the day.",
+    "tags": [
+      "health",
+      "habit"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "wife-20261207-02"
+  },
+  {
+    "id": "en-vocab-05-3",
+    "legacyKey": "English:errand",
+    "lang": "English",
+    "level": "B1",
+    "word": "errand",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "심부름, 볼일",
+    "example": "I have a few errands to run this afternoon.",
+    "tags": [
+      "daily",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "wife-20261207-03"
+  },
+  {
+    "id": "en-vocab-06-3",
+    "legacyKey": "English:hardware store",
+    "lang": "English",
+    "level": "A2",
+    "word": "hardware store",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "철물점",
+    "example": "I need to stop by the hardware store.",
+    "tags": [
+      "shopping",
+      "neighborhood"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "wife-20261207-03"
+  },
+  {
     "id": "en-vocab-stretchy",
     "legacyKey": "English:stretchy",
     "lang": "English",

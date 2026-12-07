@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T03:44:02.305Z",
+  "updatedAt": "2026-12-07T04:02:43.198Z",
   "counts": {
-    "vocab": 95,
-    "sentences": 48,
-    "pairs": 45
+    "vocab": 101,
+    "sentences": 51,
+    "pairs": 48
   },
   "languages": [
     "English",
@@ -22,6 +22,7 @@
     "art",
     "bag",
     "bedroom",
+    "body",
     "bus",
     "classroom",
     "color",
@@ -66,6 +67,7 @@
     "room",
     "school",
     "schoolbus",
+    "sense",
     "sharing",
     "sky",
     "snack",
@@ -74,6 +76,7 @@
     "sports",
     "state",
     "study",
+    "supplies",
     "taste",
     "time",
     "toy",
@@ -83,17 +86,17 @@
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-12-06",
+  "latestDate": "2026-12-07",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-07",
+    "cutoffIso": "2026-09-08",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 35,
-        "sentenceCount": 18
+        "vocabCount": 41,
+        "sentenceCount": 21
       },
       {
         "month": "2026-11",

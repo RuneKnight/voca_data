@@ -1,5 +1,145 @@
 [
   {
+    "id": "en-shard",
+    "legacyKey": "English:shard",
+    "lang": "English",
+    "level": "B1",
+    "word": "shard",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "데이터베이스를 수평 분할하다",
+    "example": "We need to shard the user table before the migration.",
+    "tags": [
+      "database",
+      "scaling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "20261207-01"
+  },
+  {
+    "id": "de-datenschicht",
+    "legacyKey": "German:die Datenschicht",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Datenschicht",
+    "pos": "noun",
+    "posDetail": "Feminin (die Datenschichten)",
+    "gender": "die",
+    "plural": "die Datenschichten",
+    "meaning": "데이터 레이어, 데이터 계층",
+    "example": "Wir müssen die Datenschicht optimieren, um die Latenz zu reduzieren.",
+    "tags": [
+      "architecture",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "20261207-01"
+  },
+  {
+    "id": "en-deprecate",
+    "legacyKey": "English:deprecate",
+    "lang": "English",
+    "level": "B1",
+    "word": "deprecate",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "더 이상 사용하지 않다(기능 폐지 예정)",
+    "example": "We will deprecate the old API endpoint next quarter.",
+    "tags": [
+      "api",
+      "maintenance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "20261207-02"
+  },
+  {
+    "id": "de-schnittstelle",
+    "legacyKey": "German:die Altlast",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Altlast",
+    "pos": "noun",
+    "posDetail": "Feminin (die Altlasten)",
+    "gender": "die",
+    "plural": "die Altlasten",
+    "meaning": "레거시 코드, 기술 부채",
+    "example": "Diese Altlast im Code bereitet uns ständige Probleme.",
+    "tags": [
+      "code",
+      "refactoring"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "20261207-02"
+  },
+  {
+    "id": "en-delegate",
+    "legacyKey": "English:delegate",
+    "lang": "English",
+    "level": "A2",
+    "word": "delegate",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "위임하다, 맡기다",
+    "example": "Feel free to delegate tasks to junior developers.",
+    "tags": [
+      "management",
+      "teamwork"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "20261207-04"
+  },
+  {
+    "id": "en-focus",
+    "legacyKey": "English:focus",
+    "lang": "English",
+    "level": "A2",
+    "word": "focus",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "집중하다",
+    "example": "I need some quiet time to focus on coding.",
+    "tags": [
+      "routine",
+      "productivity"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "20261207-05"
+  },
+  {
+    "id": "de-tasse",
+    "legacyKey": "German:die Tasse",
+    "lang": "German",
+    "level": "A2",
+    "word": "die Tasse",
+    "pos": "noun",
+    "posDetail": "Feminin (die Tassen)",
+    "gender": "die",
+    "plural": "die Tassen",
+    "meaning": "컵, 잔",
+    "example": "Eine Tasse warmer Tee am Morgen tut gut.",
+    "tags": [
+      "routine",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-07",
+    "pairId": "20261207-05"
+  },
+  {
     "id": "en-bedtime",
     "legacyKey": "English:bedtime",
     "lang": "English",

@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261207-01-we-decided-to-shard-the",
+    "legacyKey": "English:We decided to shard the database to improve performance across the data layer.",
+    "pairId": "20261207-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "We decided to shard the database to improve performance across the data layer.",
+    "translation": "우리는 데이터 계층 전반의 성능을 개선하기 위해 데이터베이스를 샤딩하기로 결정했습니다.",
+    "cloze": "shard",
+    "keyPoints": "Use 'shard' to describe horizontal database partitioning.",
+    "vocabIds": [
+      "en-shard"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-de-20261207-01-wir-haben-beschlossen-d",
+    "legacyKey": "German:Wir haben beschlossen, die Datenbank zu partitionieren, um die Datenschicht zu entlasten.",
+    "pairId": "20261207-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "Wir haben beschlossen, die Datenbank zu partitionieren, um die Datenschicht zu entlasten.",
+    "translation": "우리는 데이터 레이어의 부하를 줄이기 위해 데이터베이스를 파티셔닝하기로 결정했습니다.",
+    "cloze": null,
+    "keyPoints": "Use 'die Datenschicht' for database or software data layers.",
+    "vocabIds": [
+      "de-datenschicht"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-en-20261207-02-please-deprecate-the-leg",
+    "legacyKey": "English:Please deprecate the legacy authentication method by the end of this month.",
+    "pairId": "20261207-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "development",
+    "tags": [
+      "development"
+    ],
+    "sentence": "Please deprecate the legacy authentication method by the end of this month.",
+    "translation": "이번 달 말까지 레거시 인증 방식을 더 이상 사용하지 않도록 처리해 주세요.",
+    "cloze": "deprecate",
+    "keyPoints": "Standard software engineering term for phasing out old features.",
+    "vocabIds": [
+      "en-deprecate"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-de-20261207-02-wir-muessen-diese-technis",
+    "legacyKey": "German:Wir müssen diese technische Altlast schrittweise entfernen.",
+    "pairId": "20261207-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "development",
+    "tags": [
+      "development"
+    ],
+    "sentence": "Wir müssen diese technische Altlast schrittweise entfernen.",
+    "translation": "우리는 이 기술적 부채를 단계적으로 제거해야 합니다.",
+    "cloze": "Altlast",
+    "keyPoints": "Refers to legacy burden or technical debt in software.",
+    "vocabIds": [
+      "de-schnittstelle"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-en-20261207-03-let-us-build-a-consensus",
+    "legacyKey": "English:Let us build a consensus on the implementation details before starting.",
+    "pairId": "20261207-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "meeting",
+    "tags": [
+      "meeting"
+    ],
+    "sentence": "Let us build a consensus on the implementation details before starting.",
+    "translation": "시작하기 전에 구현 세부 사항에 대한 합의를 도출합시다.",
+    "cloze": "consensus",
+    "keyPoints": "Use 'consensus' when gathering team alignment.",
+    "vocabIds": [
+      "en-consensus"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-de-20261207-03-wir-haben-eine-klare-ver",
+    "legacyKey": "German:Wir haben eine klare Vereinbarung über die Fristen getroffen.",
+    "pairId": "20261207-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "meeting",
+    "tags": [
+      "meeting"
+    ],
+    "sentence": "Wir haben eine klare Vereinbarung über die Fristen getroffen.",
+    "translation": "우리는 마감일에 대해 명확한 합의를 도출했습니다.",
+    "cloze": "Vereinbarung",
+    "keyPoints": "Expresses formal agreement in business contexts.",
+    "vocabIds": [
+      "de-die-vereinbarung"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-en-20261207-04-do-not-hesitate-to-deleg",
+    "legacyKey": "English:Do not hesitate to delegate some of your workload to the team.",
+    "pairId": "20261207-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "collaboration",
+    "tags": [
+      "collaboration"
+    ],
+    "sentence": "Do not hesitate to delegate some of your workload to the team.",
+    "translation": "업무 부담의 일부를 팀원들에게 주저 말고 위임하세요.",
+    "cloze": "delegate",
+    "keyPoints": "Essential verb for task distribution.",
+    "vocabIds": [
+      "en-delegate"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-de-20261207-04-klaeren-wir-die-genaue-zu",
+    "legacyKey": "German:Klären wir die genaue Zuständigkeit für dieses Bugfixing.",
+    "pairId": "20261207-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "collaboration",
+    "tags": [
+      "collaboration"
+    ],
+    "sentence": "Klären wir die genaue Zuständigkeit für dieses Bugfixing.",
+    "translation": "이 버그 수정을 위한 정확한 담당 부서를 명확히 합시다.",
+    "cloze": "Zuständigkeit",
+    "keyPoints": "Used to discuss areas of responsibility and ownership.",
+    "vocabIds": [
+      "de-die-zustaendigkeit"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-en-20261207-05-i-like-to-grab-a-cup-of",
+    "legacyKey": "English:I like to grab a cup of tea and focus on deep work in the morning.",
+    "pairId": "20261207-05",
+    "lang": "English",
+    "level": "A2",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "I like to grab a cup of tea and focus on deep work in the morning.",
+    "translation": "나는 아침에 차 한 잔을 마시며 몰입 업무에 집중하는 것을 좋아한다.",
+    "cloze": "focus",
+    "keyPoints": "Simple structure for describing morning habits.",
+    "vocabIds": [
+      "en-focus"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "id": "s-de-20261207-05-mit-einer-tasse-kaffee-s",
+    "legacyKey": "German:Mit einer Tasse Kaffee starte ich ruhig in den Arbeitstag.",
+    "pairId": "20261207-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Mit einer Tasse Kaffee starte ich ruhig in den Arbeitstag.",
+    "translation": "나는 커피 한 잔과 함께 차분하게 업무 일을 시작한다.",
+    "cloze": "Tasse",
+    "keyPoints": "Common everyday vocabulary for starting the day.",
+    "vocabIds": [
+      "de-tasse"
+    ],
+    "date": "2026-12-07"
+  },
+  {
     "id": "s-en-20261206-01-i-turned-off-all-monitor",
     "legacyKey": "English:I turned off all monitors an hour before bedtime, which helped me fall asleep much faster.",
     "pairId": "20261206-01",

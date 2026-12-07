@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T03:43:49.859Z",
+  "updatedAt": "2026-12-07T04:02:31.776Z",
   "counts": {
-    "vocab": 662,
-    "sentences": 468,
-    "englishVocab": 289,
-    "germanVocab": 373
+    "vocab": 669,
+    "sentences": 478,
+    "englishVocab": 293,
+    "germanVocab": 376
   },
   "words": {
     "English": [
+      "shard",
+      "deprecate",
+      "delegate",
+      "focus",
       "bedtime",
       "fall asleep",
       "chilly",
@@ -300,6 +304,9 @@
       "relaxing"
     ],
     "German": [
+      "die Datenschicht",
+      "die Altlast",
+      "die Tasse",
       "das Schlafengehen",
       "einschlafen",
       "der Nacken",
@@ -677,6 +684,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "We decided to shard the database to improve performance across the data layer."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "German",
+      "sentence": "Wir haben beschlossen, die Datenbank zu partitionieren, um die Datenschicht zu entlasten."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "Please deprecate the legacy authentication method by the end of this month."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "German",
+      "sentence": "Wir müssen diese technische Altlast schrittweise entfernen."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "Let us build a consensus on the implementation details before starting."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "German",
+      "sentence": "Wir haben eine klare Vereinbarung über die Fristen getroffen."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "Do not hesitate to delegate some of your workload to the team."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "German",
+      "sentence": "Klären wir die genaue Zuständigkeit für dieses Bugfixing."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "English",
+      "sentence": "I like to grab a cup of tea and focus on deep work in the morning."
+    },
+    {
+      "date": "2026-12-07",
+      "lang": "German",
+      "sentence": "Mit einer Tasse Kaffee starte ich ruhig in den Arbeitstag."
+    },
+    {
       "date": "2026-12-06",
       "lang": "English",
       "sentence": "I turned off all monitors an hour before bedtime, which helped me fall asleep much faster."
@@ -775,56 +832,6 @@
       "date": "2026-12-05",
       "lang": "German",
       "sentence": "Anstatt eine voreilige Entscheidung zu treffen, möchte ich heute lieber eine Nacht darüber schlafen."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Let us analyze the bottleneck that slowed down our recent sprint."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Lassen Sie uns den Engpass analysieren, der unseren letzten Sprint verlangsamt hat."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "We must set a new milestone for the upcoming project phase."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Wir müssen einen neuen Meilenstein für die kommende Projektphase festlegen."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "I will buy enough provisions before the grocery store closes for Sunday."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Ich werde genügend Vorräte kaufen, bevor das Lebensmittelgeschäft für den Sonntag schließt."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Our relaxed schedule for Saturday includes a long walk in the park."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Unser entspannter Zeitplan für den Samstag beinhaltet einen langen Spaziergang im Park."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Adjust your gear properly before riding up the rocky mountain trail."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "German",
-      "sentence": "Stelle deine Gangschaltung richtig ein, bevor du den felsigen Bergweg hinauffährst."
     }
   ]
 }
