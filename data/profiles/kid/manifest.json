@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:02:43.198Z",
+  "updatedAt": "2026-12-08T08:02:33.061Z",
   "counts": {
-    "vocab": 101,
-    "sentences": 51,
-    "pairs": 48
+    "vocab": 107,
+    "sentences": 54,
+    "pairs": 51
   },
   "languages": [
     "English",
@@ -24,10 +24,12 @@
     "bedroom",
     "body",
     "bus",
+    "class",
     "classroom",
     "color",
     "colors",
     "craft",
+    "desc",
     "direction",
     "drink",
     "emotion",
@@ -64,9 +66,11 @@
     "polite",
     "politeness",
     "rest",
+    "road",
     "room",
     "school",
     "schoolbus",
+    "schoolpath",
     "sense",
     "sharing",
     "sky",
@@ -79,6 +83,7 @@
     "supplies",
     "taste",
     "time",
+    "tool",
     "toy",
     "transport",
     "verbs",
@@ -86,17 +91,17 @@
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-08",
+    "cutoffIso": "2026-09-09",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 41,
-        "sentenceCount": 21
+        "vocabCount": 47,
+        "sentenceCount": 24
       },
       {
         "month": "2026-11",

@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261208-01-coco-walks-to-school-and",
+    "legacyKey": "English:Coco walks to school and helps to cross the safe road.",
+    "pairId": "kid-20261208-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "schoolpath",
+    "tags": [
+      "schoolpath"
+    ],
+    "sentence": "Coco walks to school and helps to cross the safe road.",
+    "translation": "코코는 학교로 걸어가며 안전한 길을 건너는 것을 도와요.",
+    "cloze": "safe road",
+    "keyPoints": "학교 가는 길에 안전하게 길을 건너는 모습을 표현하는 기초 문장이에요.",
+    "vocabIds": [
+      "en-vocab-crossing",
+      "en-vocab-safe"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-en-kid-20261208-02-coco-takes-scissors-and",
+    "legacyKey": "English:Coco takes scissors and listens to the teacher nicely.",
+    "pairId": "kid-20261208-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "classroom",
+    "tags": [
+      "classroom"
+    ],
+    "sentence": "Coco takes scissors and listens to the teacher nicely.",
+    "translation": "코코는 가위를 챙기고 선생님 말씀에 예쁘게 귀를 기울여요.",
+    "cloze": "scissors",
+    "keyPoints": "교실 수업 시간에 필요한 도구와 태도를 배우는 문장이에요.",
+    "vocabIds": [
+      "en-vocab-scissors",
+      "en-vocab-listen"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-en-kid-20261208-03-coco-makes-a-bubble-and",
+    "legacyKey": "English:Coco makes a bubble and tries to pop it with a paw.",
+    "pairId": "kid-20261208-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "playtime",
+    "tags": [
+      "playtime"
+    ],
+    "sentence": "Coco makes a bubble and tries to pop it with a paw.",
+    "translation": "코코는 비눗방울을 만들고 발로 터뜨리려고 해요.",
+    "cloze": "bubble",
+    "keyPoints": "일상 놀이 시간에 비눗방울을 가지고 노는 재미있는 표현이에요.",
+    "vocabIds": [
+      "en-vocab-bubble",
+      "en-vocab-pop"
+    ],
+    "date": "2026-12-08"
+  },
+  {
     "id": "s-en-kid-20261207-01-good-morning-coco-time",
     "legacyKey": "English:Good morning, Coco. Time to stretch!",
     "pairId": "kid-20261207-01",

@@ -1,6 +1,186 @@
 {
-  "cutoffIso": "2026-09-08",
+  "cutoffIso": "2026-09-09",
   "vocab": [
+    {
+      "id": "de-drosselung",
+      "legacyKey": "German:die Drosselung",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Drosselung",
+      "pos": "noun",
+      "posDetail": "Feminin (die Drosselungen)",
+      "gender": "die",
+      "plural": "die Drosselungen",
+      "meaning": "limiting or reducing flow/rate",
+      "example": "Die Drosselung des Traffics verhindert den Systemabsturz.",
+      "tags": [
+        "backend",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-01"
+    },
+    {
+      "id": "en-outage",
+      "legacyKey": "English:outage",
+      "lang": "English",
+      "level": "B1",
+      "word": "outage",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "a period when a service is unavailable",
+      "example": "The database outage lasted for twenty minutes.",
+      "tags": [
+        "incident",
+        "operations"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-02"
+    },
+    {
+      "id": "de-stromausfall",
+      "legacyKey": "German:der Stromausfall",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Stromausfall",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Stromausfälle)",
+      "gender": "der",
+      "plural": "die Stromausfälle",
+      "meaning": "power failure or outage",
+      "example": "Der Stromausfall hat das Rechenzentrum getroffen.",
+      "tags": [
+        "incident",
+        "operations"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-02"
+    },
+    {
+      "id": "en-bookshelf",
+      "legacyKey": "English:bookshelf",
+      "lang": "English",
+      "level": "A2",
+      "word": "bookshelf",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "a shelf or unit for holding books",
+      "example": "He organized his books on the wooden bookshelf.",
+      "tags": [
+        "home",
+        "furniture"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-03"
+    },
+    {
+      "id": "de-buecherregal",
+      "legacyKey": "German:das Bücherregal",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Bücherregal",
+      "pos": "noun",
+      "posDetail": "Neutrum (die Bücherregale)",
+      "gender": "das",
+      "plural": "die Bücherregale",
+      "meaning": "shelf for books",
+      "example": "Das Bücherregal steht im Wohnzimmer.",
+      "tags": [
+        "home",
+        "furniture"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-03"
+    },
+    {
+      "id": "en-umbrella",
+      "legacyKey": "English:umbrella",
+      "lang": "English",
+      "level": "A2",
+      "word": "umbrella",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "device used for protection against rain",
+      "example": "Don't forget to take your umbrella today.",
+      "tags": [
+        "weather",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-04"
+    },
+    {
+      "id": "de-regenschirm",
+      "legacyKey": "German:der Regenschirm",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Regenschirm",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Regenschirme)",
+      "gender": "der",
+      "plural": "die Regenschirme",
+      "meaning": "umbrella for rain",
+      "example": "Ich habe meinen Regenschirm im Büro vergessen.",
+      "tags": [
+        "weather",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-04"
+    },
+    {
+      "id": "en-waterbottle",
+      "legacyKey": "English:water bottle",
+      "lang": "English",
+      "level": "A2",
+      "word": "water bottle",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "container for carrying drinking water",
+      "example": "Fill your water bottle before the long ride.",
+      "tags": [
+        "cycling",
+        "gear"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-05"
+    },
+    {
+      "id": "de-trinkflasche",
+      "legacyKey": "German:die Trinkflasche",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Trinkflasche",
+      "pos": "noun",
+      "posDetail": "Feminin (die Trinkflaschen)",
+      "gender": "die",
+      "plural": "die Trinkflaschen",
+      "meaning": "bottle for sports drinks or water",
+      "example": "Die Trinkflasche passt perfekt in den Halter am Fahrrad.",
+      "tags": [
+        "cycling",
+        "gear"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-08",
+      "pairId": "20261208-05"
+    },
     {
       "id": "en-shard",
       "legacyKey": "English:shard",
@@ -15769,222 +15949,6 @@
       "Date": "2026-09-09"
     },
     {
-      "id": "en-agreement",
-      "legacyKey": "English:agreement",
-      "lang": "English",
-      "level": "A2",
-      "word": "agreement",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "합의, 동의",
-      "example": "reach an agreement",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-08",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "agreement",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "합의, 동의",
-      "Collocation / Example": "reach an agreement",
-      "Review Status": "New",
-      "Date": "2026-09-08"
-    },
-    {
-      "id": "en-contract",
-      "legacyKey": "English:contract",
-      "lang": "English",
-      "level": "A2",
-      "word": "contract",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "계약, 계약서",
-      "example": "sign a contract",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-08",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "contract",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "계약, 계약서",
-      "Collocation / Example": "sign a contract",
-      "Review Status": "New",
-      "Date": "2026-09-08"
-    },
-    {
-      "id": "en-arrange",
-      "legacyKey": "English:arrange",
-      "lang": "English",
-      "level": "A2",
-      "word": "arrange",
-      "posDetail": "Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "마련하다, 주선하다",
-      "example": "arrange a call",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-08",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "arrange",
-      "Part of Speech / Gender": "Verb",
-      "Meaning": "마련하다, 주선하다",
-      "Collocation / Example": "arrange a call",
-      "Review Status": "New",
-      "Date": "2026-09-08"
-    },
-    {
-      "id": "en-update",
-      "legacyKey": "English:update",
-      "lang": "English",
-      "level": "A2",
-      "word": "update",
-      "posDetail": "Noun / Verb",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "최신 정보; 갱신하다",
-      "example": "give a brief update",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-08",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "update",
-      "Part of Speech / Gender": "Noun / Verb",
-      "Meaning": "최신 정보; 갱신하다",
-      "Collocation / Example": "give a brief update",
-      "Review Status": "New",
-      "Date": "2026-09-08"
-    },
-    {
-      "id": "de-die-entscheidung",
-      "legacyKey": "German:die Entscheidung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Entscheidung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "결정, 판단",
-      "example": "eine Entscheidung treffen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-08",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Entscheidung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "결정, 판단",
-      "Collocation / Example": "eine Entscheidung treffen",
-      "Review Status": "New",
-      "Date": "2026-09-08"
-    },
-    {
-      "id": "de-das-risiko",
-      "legacyKey": "German:das Risiko",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "das Risiko",
-      "posDetail": "Neutrum (die Risiken)",
-      "pos": "noun",
-      "gender": "das",
-      "plural": "die Risiken",
-      "meaning": "위험, 리스크",
-      "example": "ein Risiko eingehen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-08",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "das Risiko",
-      "Part of Speech / Gender": "Neutrum (die Risiken)",
-      "Meaning": "위험, 리스크",
-      "Collocation / Example": "ein Risiko eingehen",
-      "Review Status": "New",
-      "Date": "2026-09-08"
-    },
-    {
-      "id": "de-die-verfuegung",
-      "legacyKey": "German:die Verfügung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Verfügung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "처분, 이용",
-      "example": "zur Verfügung stehen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-08",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Verfügung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "처분, 이용",
-      "Collocation / Example": "zur Verfügung stehen",
-      "Review Status": "New",
-      "Date": "2026-09-08"
-    },
-    {
-      "id": "de-abwaegen",
-      "legacyKey": "German:abwägen",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "abwägen",
-      "posDetail": "Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "신중히 저울질하다",
-      "example": "Risiken abwägen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-08",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "abwägen",
-      "Part of Speech / Gender": "Verb",
-      "Meaning": "신중히 저울질하다",
-      "Collocation / Example": "Risiken abwägen",
-      "Review Status": "New",
-      "Date": "2026-09-08"
-    },
-    {
       "id": "en-integrity",
       "legacyKey": "English:integrity",
       "lang": "English",
@@ -16445,6 +16409,196 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261208-01-we-must-configure-reques",
+      "legacyKey": "English:We must configure request throttling to prevent the server from crashing.",
+      "pairId": "20261208-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "backend",
+      "tags": [
+        "backend"
+      ],
+      "sentence": "We must configure request throttling to prevent the server from crashing.",
+      "translation": "서버 다운을 방지하기 위해 요청 제한을 설정해야 합니다.",
+      "cloze": "request throttling",
+      "keyPoints": "Use of 'throttling' in backend engineering for rate limiting.",
+      "vocabIds": [
+        "en-throttling"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-de-20261208-01-wir-muessen-die-drosselun",
+      "legacyKey": "German:Wir müssen die Drosselung der Anfragen konfigurieren, um einen Serverabsturz zu verhindern.",
+      "pairId": "20261208-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "backend",
+      "tags": [
+        "backend"
+      ],
+      "sentence": "Wir müssen die Drosselung der Anfragen konfigurieren, um einen Serverabsturz zu verhindern.",
+      "translation": "서버 다운을 방지하기 위해 요청 제한을 설정해야 합니다.",
+      "cloze": "die Drosselung",
+      "keyPoints": "Application of 'die Drosselung' in high-load scenarios.",
+      "vocabIds": [
+        "de-drosselung"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-en-20261208-02-the-unexpected-outage-af",
+      "legacyKey": "English:The unexpected outage affected multiple microservices this morning.",
+      "pairId": "20261208-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "incident",
+      "tags": [
+        "incident"
+      ],
+      "sentence": "The unexpected outage affected multiple microservices this morning.",
+      "translation": "오늘 아침 예상치 못한 장애가 여러 마이크로서비스에 영향을 미쳤습니다.",
+      "cloze": "unexpected outage",
+      "keyPoints": "Describing system disruptions using 'outage'.",
+      "vocabIds": [
+        "en-outage"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-de-20261208-02-der-unerwartete-stromaus",
+      "legacyKey": "German:Der unerwartete Stromausfall hat heute Morgen mehrere Mikroservices beeinträchtigt.",
+      "pairId": "20261208-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "incident",
+      "tags": [
+        "incident"
+      ],
+      "sentence": "Der unerwartete Stromausfall hat heute Morgen mehrere Mikroservices beeinträchtigt.",
+      "translation": "오늘 아침 예상치 못한 장애가 여러 마이크로서비스에 영향을 미쳤습니다.",
+      "cloze": "unerwartete Stromausfall",
+      "keyPoints": "Using 'der Stromausfall' or general outage terms in technical contexts.",
+      "vocabIds": [
+        "de-stromausfall"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-en-20261208-03-she-cleaned-the-dust-off",
+      "legacyKey": "English:She cleaned the dust off the top shelf of the bookshelf.",
+      "pairId": "20261208-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "She cleaned the dust off the top shelf of the bookshelf.",
+      "translation": "그녀는 책장의 맨윗칸 먼지를 닦아냈습니다.",
+      "cloze": "bookshelf",
+      "keyPoints": "Everyday vocabulary related to apartment living.",
+      "vocabIds": [
+        "en-bookshelf"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-de-20261208-03-sie-hat-den-staub-von-de",
+      "legacyKey": "German:Sie hat den Staub von der obersten Platte des Bücherregals gewischt.",
+      "pairId": "20261208-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Sie hat den Staub von der obersten Platte des Bücherregals gewischt.",
+      "translation": "그녀는 책장의 맨윗칸 먼지를 닦아냈습니다.",
+      "cloze": "Bücherregals",
+      "keyPoints": "Genitive case usage with 'des Bücherregals'.",
+      "vocabIds": [
+        "de-buecherregal"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-en-20261208-04-remember-to-pack-an-umbr",
+      "legacyKey": "English:Remember to pack an umbrella because it might rain later.",
+      "pairId": "20261208-04",
+      "lang": "English",
+      "level": "A2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Remember to pack an umbrella because it might rain later.",
+      "translation": "이후에 비가 올 수도 있으니 우산을 챙기세요.",
+      "cloze": "umbrella",
+      "keyPoints": "Basic preparation expressions for weather changes.",
+      "vocabIds": [
+        "en-umbrella"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-de-20261208-04-denk-daran-einen-regens",
+      "legacyKey": "German:Denk daran, einen Regenschirm einzupacken, da es später regnen könnte.",
+      "pairId": "20261208-04",
+      "lang": "German",
+      "level": "B1",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Denk daran, einen Regenschirm einzupacken, da es später regnen könnte.",
+      "translation": "이후에 비가 올 수도 있으니 우산을 챙기세요.",
+      "cloze": "Regenschirm",
+      "keyPoints": "Using 'Denk daran' followed by an infinitive clause with 'zu'.",
+      "vocabIds": [
+        "de-regenschirm"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-en-20261208-05-clip-your-water-bottle-s",
+      "legacyKey": "English:Clip your water bottle securely into the bicycle frame mount.",
+      "pairId": "20261208-05",
+      "lang": "English",
+      "level": "A2",
+      "topic": "sports",
+      "tags": [
+        "sports"
+      ],
+      "sentence": "Clip your water bottle securely into the bicycle frame mount.",
+      "translation": "자전거 프레임 거치대에 물병을 단단히 고정하세요.",
+      "cloze": "water bottle",
+      "keyPoints": "Bicyling accessory terminology.",
+      "vocabIds": [
+        "en-waterbottle"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "id": "s-de-20261208-05-klemmen-sie-ihre-trinkfl",
+      "legacyKey": "German:Klemmen Sie Ihre Trinkflasche sicher in die Halterung am Fahrradrahmen.",
+      "pairId": "20261208-05",
+      "lang": "German",
+      "level": "B1",
+      "topic": "sports",
+      "tags": [
+        "sports"
+      ],
+      "sentence": "Klemmen Sie Ihre Trinkflasche sicher in die Halterung am Fahrradrahmen.",
+      "translation": "자전거 프레임 거치대에 물병을 단단히 고정하세요.",
+      "cloze": "Trinkflasche",
+      "keyPoints": "Polite imperative form with 'Sie' and cycling equipment vocabulary.",
+      "vocabIds": [
+        "de-trinkflasche"
+      ],
+      "date": "2026-12-08"
+    },
     {
       "id": "s-en-20261207-01-we-decided-to-shard-the",
       "legacyKey": "English:We decided to shard the database to improve performance across the data layer.",

@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:02:31.776Z",
+  "updatedAt": "2026-12-08T08:02:21.385Z",
   "counts": {
-    "vocab": 669,
-    "sentences": 478,
-    "englishVocab": 293,
-    "germanVocab": 376
+    "vocab": 678,
+    "sentences": 488,
+    "englishVocab": 297,
+    "germanVocab": 381
   },
   "words": {
     "English": [
+      "outage",
+      "bookshelf",
+      "umbrella",
+      "water bottle",
       "shard",
       "deprecate",
       "delegate",
@@ -304,6 +308,11 @@
       "relaxing"
     ],
     "German": [
+      "die Drosselung",
+      "der Stromausfall",
+      "das Bücherregal",
+      "der Regenschirm",
+      "die Trinkflasche",
       "die Datenschicht",
       "die Altlast",
       "die Tasse",
@@ -684,6 +693,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "We must configure request throttling to prevent the server from crashing."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "German",
+      "sentence": "Wir müssen die Drosselung der Anfragen konfigurieren, um einen Serverabsturz zu verhindern."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "The unexpected outage affected multiple microservices this morning."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "German",
+      "sentence": "Der unerwartete Stromausfall hat heute Morgen mehrere Mikroservices beeinträchtigt."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "She cleaned the dust off the top shelf of the bookshelf."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "German",
+      "sentence": "Sie hat den Staub von der obersten Platte des Bücherregals gewischt."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "Remember to pack an umbrella because it might rain later."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "German",
+      "sentence": "Denk daran, einen Regenschirm einzupacken, da es später regnen könnte."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "Clip your water bottle securely into the bicycle frame mount."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "German",
+      "sentence": "Klemmen Sie Ihre Trinkflasche sicher in die Halterung am Fahrradrahmen."
+    },
+    {
       "date": "2026-12-07",
       "lang": "English",
       "sentence": "We decided to shard the database to improve performance across the data layer."
@@ -782,56 +841,6 @@
       "date": "2026-12-06",
       "lang": "German",
       "sentence": "Um die bevorstehende Software-Veröffentlichung vorzubereiten, habe ich mir für nächste Woche jeden Morgen zwei ungestörte Stunden für konzentriertes Entwickeln freigehalten."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "Before riding along the canal, I pumped up the front wheel and oiled the chain."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "German",
-      "sentence": "Bevor ich am Kanal entlangfuhr, pumpte ich das Vorderrad auf und ölte die Kette."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "As twilight approached, we pitched the waterproof tent on the quiet meadow."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "German",
-      "sentence": "Als die Dämmerung hereinbrach, bauten wir das wasserdichte Zelt auf der ruhigen Wiese auf."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "I ordered a warm cappuccino with oat milk and asked for a fresh cinnamon roll."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "German",
-      "sentence": "Ich bestellte einen warmen Cappuccino mit Hafermilch und bat um eine frische Zimtschnecke."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "We decided to split the bill and leave a generous tip for the polite server."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "German",
-      "sentence": "Wir beschlossen, getrennt zu zahlen und der höflichen Bedienung ein großzügiges Trinkgeld zu geben."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "Instead of rushing into a major decision, I prefer to sleep on it tonight."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "German",
-      "sentence": "Anstatt eine voreilige Entscheidung zu treffen, möchte ich heute lieber eine Nacht darüber schlafen."
     }
   ]
 }

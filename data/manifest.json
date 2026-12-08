@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:02:31.776Z",
+  "updatedAt": "2026-12-08T08:02:21.386Z",
   "counts": {
-    "vocab": 669,
-    "sentences": 478,
-    "pairs": 228
+    "vocab": 678,
+    "sentences": 488,
+    "pairs": 233
   },
   "languages": [
     "English",
@@ -59,6 +59,8 @@
     "family",
     "fitness",
     "food",
+    "furniture",
+    "gear",
     "grocery",
     "habit",
     "health",
@@ -80,6 +82,7 @@
     "nature",
     "noun",
     "office",
+    "operations",
     "opinion",
     "outdoor",
     "outing",
@@ -123,23 +126,23 @@
     "workflow",
     "workspace"
   ],
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-08",
+    "cutoffIso": "2026-09-09",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 18,
+        "vocabCount": 26,
         "sentenceCount": 16
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 67,
-        "sentenceCount": 70
+        "vocabCount": 76,
+        "sentenceCount": 80
       },
       {
         "month": "2026-11",

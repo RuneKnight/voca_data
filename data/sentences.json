@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261208-01-we-must-configure-reques",
+    "legacyKey": "English:We must configure request throttling to prevent the server from crashing.",
+    "pairId": "20261208-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "backend",
+    "tags": [
+      "backend"
+    ],
+    "sentence": "We must configure request throttling to prevent the server from crashing.",
+    "translation": "서버 다운을 방지하기 위해 요청 제한을 설정해야 합니다.",
+    "cloze": "request throttling",
+    "keyPoints": "Use of 'throttling' in backend engineering for rate limiting.",
+    "vocabIds": [
+      "en-throttling"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-de-20261208-01-wir-muessen-die-drosselun",
+    "legacyKey": "German:Wir müssen die Drosselung der Anfragen konfigurieren, um einen Serverabsturz zu verhindern.",
+    "pairId": "20261208-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "backend",
+    "tags": [
+      "backend"
+    ],
+    "sentence": "Wir müssen die Drosselung der Anfragen konfigurieren, um einen Serverabsturz zu verhindern.",
+    "translation": "서버 다운을 방지하기 위해 요청 제한을 설정해야 합니다.",
+    "cloze": "die Drosselung",
+    "keyPoints": "Application of 'die Drosselung' in high-load scenarios.",
+    "vocabIds": [
+      "de-drosselung"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-en-20261208-02-the-unexpected-outage-af",
+    "legacyKey": "English:The unexpected outage affected multiple microservices this morning.",
+    "pairId": "20261208-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "incident",
+    "tags": [
+      "incident"
+    ],
+    "sentence": "The unexpected outage affected multiple microservices this morning.",
+    "translation": "오늘 아침 예상치 못한 장애가 여러 마이크로서비스에 영향을 미쳤습니다.",
+    "cloze": "unexpected outage",
+    "keyPoints": "Describing system disruptions using 'outage'.",
+    "vocabIds": [
+      "en-outage"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-de-20261208-02-der-unerwartete-stromaus",
+    "legacyKey": "German:Der unerwartete Stromausfall hat heute Morgen mehrere Mikroservices beeinträchtigt.",
+    "pairId": "20261208-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "incident",
+    "tags": [
+      "incident"
+    ],
+    "sentence": "Der unerwartete Stromausfall hat heute Morgen mehrere Mikroservices beeinträchtigt.",
+    "translation": "오늘 아침 예상치 못한 장애가 여러 마이크로서비스에 영향을 미쳤습니다.",
+    "cloze": "unerwartete Stromausfall",
+    "keyPoints": "Using 'der Stromausfall' or general outage terms in technical contexts.",
+    "vocabIds": [
+      "de-stromausfall"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-en-20261208-03-she-cleaned-the-dust-off",
+    "legacyKey": "English:She cleaned the dust off the top shelf of the bookshelf.",
+    "pairId": "20261208-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "She cleaned the dust off the top shelf of the bookshelf.",
+    "translation": "그녀는 책장의 맨윗칸 먼지를 닦아냈습니다.",
+    "cloze": "bookshelf",
+    "keyPoints": "Everyday vocabulary related to apartment living.",
+    "vocabIds": [
+      "en-bookshelf"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-de-20261208-03-sie-hat-den-staub-von-de",
+    "legacyKey": "German:Sie hat den Staub von der obersten Platte des Bücherregals gewischt.",
+    "pairId": "20261208-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "Sie hat den Staub von der obersten Platte des Bücherregals gewischt.",
+    "translation": "그녀는 책장의 맨윗칸 먼지를 닦아냈습니다.",
+    "cloze": "Bücherregals",
+    "keyPoints": "Genitive case usage with 'des Bücherregals'.",
+    "vocabIds": [
+      "de-buecherregal"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-en-20261208-04-remember-to-pack-an-umbr",
+    "legacyKey": "English:Remember to pack an umbrella because it might rain later.",
+    "pairId": "20261208-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "Remember to pack an umbrella because it might rain later.",
+    "translation": "이후에 비가 올 수도 있으니 우산을 챙기세요.",
+    "cloze": "umbrella",
+    "keyPoints": "Basic preparation expressions for weather changes.",
+    "vocabIds": [
+      "en-umbrella"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-de-20261208-04-denk-daran-einen-regens",
+    "legacyKey": "German:Denk daran, einen Regenschirm einzupacken, da es später regnen könnte.",
+    "pairId": "20261208-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "Denk daran, einen Regenschirm einzupacken, da es später regnen könnte.",
+    "translation": "이후에 비가 올 수도 있으니 우산을 챙기세요.",
+    "cloze": "Regenschirm",
+    "keyPoints": "Using 'Denk daran' followed by an infinitive clause with 'zu'.",
+    "vocabIds": [
+      "de-regenschirm"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-en-20261208-05-clip-your-water-bottle-s",
+    "legacyKey": "English:Clip your water bottle securely into the bicycle frame mount.",
+    "pairId": "20261208-05",
+    "lang": "English",
+    "level": "A2",
+    "topic": "sports",
+    "tags": [
+      "sports"
+    ],
+    "sentence": "Clip your water bottle securely into the bicycle frame mount.",
+    "translation": "자전거 프레임 거치대에 물병을 단단히 고정하세요.",
+    "cloze": "water bottle",
+    "keyPoints": "Bicyling accessory terminology.",
+    "vocabIds": [
+      "en-waterbottle"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-de-20261208-05-klemmen-sie-ihre-trinkfl",
+    "legacyKey": "German:Klemmen Sie Ihre Trinkflasche sicher in die Halterung am Fahrradrahmen.",
+    "pairId": "20261208-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "sports",
+    "tags": [
+      "sports"
+    ],
+    "sentence": "Klemmen Sie Ihre Trinkflasche sicher in die Halterung am Fahrradrahmen.",
+    "translation": "자전거 프레임 거치대에 물병을 단단히 고정하세요.",
+    "cloze": "Trinkflasche",
+    "keyPoints": "Polite imperative form with 'Sie' and cycling equipment vocabulary.",
+    "vocabIds": [
+      "de-trinkflasche"
+    ],
+    "date": "2026-12-08"
+  },
+  {
     "id": "s-en-20261207-01-we-decided-to-shard-the",
     "legacyKey": "English:We decided to shard the database to improve performance across the data layer.",
     "pairId": "20261207-01",

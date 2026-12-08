@@ -1,5 +1,25 @@
 [
   {
+    "id": "en-vocab-002",
+    "legacyKey": "English:vacant",
+    "lang": "English",
+    "level": "A2",
+    "word": "vacant",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "비어 있는",
+    "example": "Are there any vacant rooms with an ocean view?",
+    "tags": [
+      "hotel",
+      "travel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "wife-20261208-01"
+  },
+  {
     "id": "en-vocab-01-3",
     "legacyKey": "English:aisle seat",
     "lang": "English",

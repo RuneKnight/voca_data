@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-crossing",
+    "legacyKey": "English:cross",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "cross",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "길을 건너다",
+    "example": "Coco helps to cross the street.",
+    "tags": [
+      "action",
+      "school"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "kid-20261208-01"
+  },
+  {
+    "id": "en-vocab-safe",
+    "legacyKey": "English:safe",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "safe",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "안전한",
+    "example": "We walk on the safe road.",
+    "tags": [
+      "desc",
+      "road"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "kid-20261208-01"
+  },
+  {
+    "id": "en-vocab-scissors",
+    "legacyKey": "English:scissors",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "scissors",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "가위",
+    "example": "Use scissors carefully.",
+    "tags": [
+      "tool",
+      "class"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "kid-20261208-02"
+  },
+  {
+    "id": "en-vocab-listen",
+    "legacyKey": "English:listen",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "listen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "귀를 기울이다, 듣다",
+    "example": "Listen to the teacher.",
+    "tags": [
+      "study",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "kid-20261208-02"
+  },
+  {
+    "id": "en-vocab-bubble",
+    "legacyKey": "English:bubble",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "bubble",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "비눗방울",
+    "example": "Blow a big bubble.",
+    "tags": [
+      "play",
+      "toy"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "kid-20261208-03"
+  },
+  {
+    "id": "en-vocab-pop",
+    "legacyKey": "English:pop",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "pop",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "터뜨리다",
+    "example": "Pop the little bubble.",
+    "tags": [
+      "action",
+      "fun"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "kid-20261208-03"
+  },
+  {
     "id": "en-vocab-morning-1",
     "legacyKey": "English:morning",
     "lang": "English",

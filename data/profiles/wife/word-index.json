@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:02:37.748Z",
+  "updatedAt": "2026-12-08T08:02:27.406Z",
   "counts": {
-    "vocab": 101,
-    "sentences": 51,
-    "englishVocab": 101,
+    "vocab": 102,
+    "sentences": 54,
+    "englishVocab": 102,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "vacant",
       "aisle seat",
       "overhead bin",
       "stretch",
@@ -114,6 +115,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "Hello, we would like to extend our stay for another night if a room is vacant."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "I need to finish a quick errand before we catch up for dinner."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "Taking an evening stroll after dinner feels so refreshing and peaceful."
+    },
     {
       "date": "2026-12-07",
       "lang": "English",
@@ -248,21 +264,6 @@
       "date": "2026-11-29",
       "lang": "English",
       "sentence": "There is no rush today, so let us just take it easy."
-    },
-    {
-      "date": "2026-11-28",
-      "lang": "English",
-      "sentence": "Could I have a medium decaf latte to go, please?"
-    },
-    {
-      "date": "2026-11-28",
-      "lang": "English",
-      "sentence": "How about taking a gentle stroll by the river this afternoon?"
-    },
-    {
-      "date": "2026-11-28",
-      "lang": "English",
-      "sentence": "Something in the oven smells absolutely delicious today."
     }
   ]
 }

@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T04:02:43.198Z",
+  "updatedAt": "2026-12-08T08:02:33.061Z",
   "counts": {
-    "vocab": 101,
-    "sentences": 51,
-    "englishVocab": 101,
+    "vocab": 107,
+    "sentences": 54,
+    "englishVocab": 107,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "cross",
+      "safe",
+      "scissors",
+      "listen",
+      "bubble",
+      "pop",
       "morning",
       "stretch",
       "paint",
@@ -114,6 +120,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "Coco walks to school and helps to cross the safe road."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "Coco takes scissors and listens to the teacher nicely."
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "English",
+      "sentence": "Coco makes a bubble and tries to pop it with a paw."
+    },
     {
       "date": "2026-12-07",
       "lang": "English",
@@ -248,21 +269,6 @@
       "date": "2026-11-29",
       "lang": "English",
       "sentence": "You are very kind to help me."
-    },
-    {
-      "date": "2026-11-28",
-      "lang": "English",
-      "sentence": "Coco sees a funny monkey with a yellow banana."
-    },
-    {
-      "date": "2026-11-28",
-      "lang": "English",
-      "sentence": "Coco has three red balloons in the sky."
-    },
-    {
-      "date": "2026-11-28",
-      "lang": "English",
-      "sentence": "Coco likes to hide in a big paper box."
     }
   ]
 }

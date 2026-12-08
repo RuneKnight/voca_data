@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261208-01-hello-we-would-like-to",
+    "legacyKey": "English:Hello, we would like to extend our stay for another night if a room is vacant.",
+    "pairId": "wife-20261208-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "hotel",
+    "tags": [
+      "hotel"
+    ],
+    "sentence": "Hello, we would like to extend our stay for another night if a room is vacant.",
+    "translation": "안녕하세요, 방이 비어 있다면 숙박을 하루 더 연장하고 싶습니다.",
+    "cloze": "extend our stay",
+    "keyPoints": "호텔 체크인 및 연장 요청 상황에서 자연스럽게 쓸 수 있는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-extend",
+      "en-vocab-002"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-en-wife-20261208-02-i-need-to-finish-a-quick",
+    "legacyKey": "English:I need to finish a quick errand before we catch up for dinner.",
+    "pairId": "wife-20261208-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "daily",
+    "tags": [
+      "daily"
+    ],
+    "sentence": "I need to finish a quick errand before we catch up for dinner.",
+    "translation": "저녁 먹으러 만나기 전에 간단한 볼일을 좀 끝내야 해요.",
+    "cloze": "finish a quick errand",
+    "keyPoints": "일상 속에서 바쁜 일정을 조율할 때 유용한 표현입니다.",
+    "vocabIds": [
+      "en-vocab-05-3",
+      "en-catch-up"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "id": "s-en-wife-20261208-03-taking-an-evening-stroll",
+    "legacyKey": "English:Taking an evening stroll after dinner feels so refreshing and peaceful.",
+    "pairId": "wife-20261208-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "lifestyle",
+    "tags": [
+      "lifestyle"
+    ],
+    "sentence": "Taking an evening stroll after dinner feels so refreshing and peaceful.",
+    "translation": "저녁 식사 후에 산책을 하는 것은 정말 상쾌하고 평화롭게 느껴집니다.",
+    "cloze": "evening stroll",
+    "keyPoints": "여유로운 저녁 일상을 묘사할 때 자주 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-refreshing-01",
+      "en-vocab-03"
+    ],
+    "date": "2026-12-08"
+  },
+  {
     "id": "s-en-wife-20261207-01-excuse-me-could-you-ple",
     "legacyKey": "English:Excuse me, could you please help me lift my suitcase into the overhead bin?",
     "pairId": "wife-20261207-01",

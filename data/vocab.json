@@ -1,5 +1,185 @@
 [
   {
+    "id": "de-drosselung",
+    "legacyKey": "German:die Drosselung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Drosselung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Drosselungen)",
+    "gender": "die",
+    "plural": "die Drosselungen",
+    "meaning": "limiting or reducing flow/rate",
+    "example": "Die Drosselung des Traffics verhindert den Systemabsturz.",
+    "tags": [
+      "backend",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-01"
+  },
+  {
+    "id": "en-outage",
+    "legacyKey": "English:outage",
+    "lang": "English",
+    "level": "B1",
+    "word": "outage",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "a period when a service is unavailable",
+    "example": "The database outage lasted for twenty minutes.",
+    "tags": [
+      "incident",
+      "operations"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-02"
+  },
+  {
+    "id": "de-stromausfall",
+    "legacyKey": "German:der Stromausfall",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Stromausfall",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Stromausfälle)",
+    "gender": "der",
+    "plural": "die Stromausfälle",
+    "meaning": "power failure or outage",
+    "example": "Der Stromausfall hat das Rechenzentrum getroffen.",
+    "tags": [
+      "incident",
+      "operations"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-02"
+  },
+  {
+    "id": "en-bookshelf",
+    "legacyKey": "English:bookshelf",
+    "lang": "English",
+    "level": "A2",
+    "word": "bookshelf",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "a shelf or unit for holding books",
+    "example": "He organized his books on the wooden bookshelf.",
+    "tags": [
+      "home",
+      "furniture"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-03"
+  },
+  {
+    "id": "de-buecherregal",
+    "legacyKey": "German:das Bücherregal",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Bücherregal",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Bücherregale)",
+    "gender": "das",
+    "plural": "die Bücherregale",
+    "meaning": "shelf for books",
+    "example": "Das Bücherregal steht im Wohnzimmer.",
+    "tags": [
+      "home",
+      "furniture"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-03"
+  },
+  {
+    "id": "en-umbrella",
+    "legacyKey": "English:umbrella",
+    "lang": "English",
+    "level": "A2",
+    "word": "umbrella",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "device used for protection against rain",
+    "example": "Don't forget to take your umbrella today.",
+    "tags": [
+      "weather",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-04"
+  },
+  {
+    "id": "de-regenschirm",
+    "legacyKey": "German:der Regenschirm",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Regenschirm",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Regenschirme)",
+    "gender": "der",
+    "plural": "die Regenschirme",
+    "meaning": "umbrella for rain",
+    "example": "Ich habe meinen Regenschirm im Büro vergessen.",
+    "tags": [
+      "weather",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-04"
+  },
+  {
+    "id": "en-waterbottle",
+    "legacyKey": "English:water bottle",
+    "lang": "English",
+    "level": "A2",
+    "word": "water bottle",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "container for carrying drinking water",
+    "example": "Fill your water bottle before the long ride.",
+    "tags": [
+      "cycling",
+      "gear"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-05"
+  },
+  {
+    "id": "de-trinkflasche",
+    "legacyKey": "German:die Trinkflasche",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Trinkflasche",
+    "pos": "noun",
+    "posDetail": "Feminin (die Trinkflaschen)",
+    "gender": "die",
+    "plural": "die Trinkflaschen",
+    "meaning": "bottle for sports drinks or water",
+    "example": "Die Trinkflasche passt perfekt in den Halter am Fahrrad.",
+    "tags": [
+      "cycling",
+      "gear"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-08",
+    "pairId": "20261208-05"
+  },
+  {
     "id": "en-shard",
     "legacyKey": "English:shard",
     "lang": "English",
