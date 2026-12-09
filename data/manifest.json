@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:02:21.386Z",
+  "updatedAt": "2026-12-09T07:30:58.095Z",
   "counts": {
-    "vocab": 678,
-    "sentences": 488,
-    "pairs": 233
+    "vocab": 688,
+    "sentences": 498,
+    "pairs": 238
   },
   "languages": [
     "English",
@@ -34,6 +34,7 @@
     "chores",
     "code",
     "codebase",
+    "coding",
     "collaboration",
     "communication",
     "conversation",
@@ -50,6 +51,7 @@
     "developer",
     "development",
     "devops",
+    "diet",
     "dining",
     "drink",
     "drinks",
@@ -104,6 +106,7 @@
     "restaurant",
     "retroactive",
     "retrospective",
+    "review",
     "routine",
     "safety",
     "scaling",
@@ -124,25 +127,26 @@
     "wellness",
     "work",
     "workflow",
+    "workplace",
     "workspace"
   ],
-  "latestDate": "2026-12-08",
+  "latestDate": "2026-12-09",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-09",
+    "cutoffIso": "2026-09-10",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 26,
+        "vocabCount": 31,
         "sentenceCount": 16
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 76,
-        "sentenceCount": 80
+        "vocabCount": 86,
+        "sentenceCount": 90
       },
       {
         "month": "2026-11",

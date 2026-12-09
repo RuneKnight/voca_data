@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:02:33.061Z",
+  "updatedAt": "2026-12-09T07:33:02.452Z",
   "counts": {
-    "vocab": 107,
-    "sentences": 54,
-    "englishVocab": 107,
+    "vocab": 112,
+    "sentences": 57,
+    "englishVocab": 112,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "bird",
+      "leaf",
+      "small",
+      "glad",
+      "heart",
       "cross",
       "safe",
       "scissors",
@@ -120,6 +125,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "Coco sees a cute bird sing a song."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "Coco finds a small green leaf."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "Coco feels glad with new friends."
+    },
     {
       "date": "2026-12-08",
       "lang": "English",
@@ -254,21 +274,6 @@
       "date": "2026-11-30",
       "lang": "English",
       "sentence": "Coco wants to eat a fresh apple."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "The rain is cool today."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "Coco takes a rest on the sofa."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "You are very kind to help me."
     }
   ]
 }

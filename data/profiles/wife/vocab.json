@@ -1,5 +1,185 @@
 [
   {
+    "id": "en-dairy-free",
+    "legacyKey": "English:dairy-free",
+    "lang": "English",
+    "level": "A2",
+    "word": "dairy-free",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "유제품이 들어있지 않은",
+    "example": "Do you have any dairy-free options for the latte?",
+    "tags": [
+      "travel",
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-01"
+  },
+  {
+    "id": "en-syrup",
+    "legacyKey": "English:syrup",
+    "lang": "English",
+    "level": "A2",
+    "word": "syrup",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "시럽",
+    "example": "Could you add a pump of vanilla syrup?",
+    "tags": [
+      "travel",
+      "cafe"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-01"
+  },
+  {
+    "id": "en-for-here",
+    "legacyKey": "English:for here",
+    "lang": "English",
+    "level": "A2",
+    "word": "for here",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "매장 내 취식용으로, 마시고 갈",
+    "example": "Is this order for here or to go?",
+    "tags": [
+      "travel",
+      "cafe"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-01"
+  },
+  {
+    "id": "en-succulent",
+    "legacyKey": "English:succulent",
+    "lang": "English",
+    "level": "B1",
+    "word": "succulent",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "다육식물",
+    "example": "This small succulent thrives near the window.",
+    "tags": [
+      "daily",
+      "hobby"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-02"
+  },
+  {
+    "id": "en-water",
+    "legacyKey": "English:water",
+    "lang": "English",
+    "level": "A2",
+    "word": "water",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "물을 주다",
+    "example": "Remember to water the plants every Saturday.",
+    "tags": [
+      "daily",
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-02"
+  },
+  {
+    "id": "en-sunlight",
+    "legacyKey": "English:sunlight",
+    "lang": "English",
+    "level": "A2",
+    "word": "sunlight",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "햇볕, 햇빛",
+    "example": "Indoor plants need enough natural sunlight to grow.",
+    "tags": [
+      "daily",
+      "nature"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-02"
+  },
+  {
+    "id": "en-scented-candle",
+    "legacyKey": "English:scented candle",
+    "lang": "English",
+    "level": "B1",
+    "word": "scented candle",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "향초",
+    "example": "Lighting a scented candle helps create a relaxing mood.",
+    "tags": [
+      "daily",
+      "relaxation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-03"
+  },
+  {
+    "id": "en-calm",
+    "legacyKey": "English:calm",
+    "lang": "English",
+    "level": "A2",
+    "word": "calm",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "차분한, 고요한",
+    "example": "She felt calm after listening to the waves.",
+    "tags": [
+      "daily",
+      "emotion"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-03"
+  },
+  {
+    "id": "en-set-the-mood",
+    "legacyKey": "English:set the mood",
+    "lang": "English",
+    "level": "B1",
+    "word": "set the mood",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "분위기를 조성하다",
+    "example": "Soft jazz music will set the mood for dinner.",
+    "tags": [
+      "daily",
+      "expression"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "wife-20261209-03"
+  },
+  {
     "id": "en-vocab-002",
     "legacyKey": "English:vacant",
     "lang": "English",

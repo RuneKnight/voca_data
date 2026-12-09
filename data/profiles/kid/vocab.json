@@ -1,5 +1,105 @@
 [
   {
+    "id": "en-vocab-001",
+    "legacyKey": "English:bird",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "bird",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "하늘을 나는 작은 동물인 새를 뜻해요.",
+    "example": "A little bird sings on the branch.",
+    "tags": [
+      "animal",
+      "nature"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "kid-20261209-01"
+  },
+  {
+    "id": "en-vocab-003",
+    "legacyKey": "English:leaf",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "leaf",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "초록색 나무 나뭇잎을 뜻해요.",
+    "example": "A green leaf falls down.",
+    "tags": [
+      "nature",
+      "plant"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "kid-20261209-02"
+  },
+  {
+    "id": "en-vocab-004",
+    "legacyKey": "English:small",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "small",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "크기가 작다는 뜻이에요.",
+    "example": "A small frog jumps.",
+    "tags": [
+      "size",
+      "desc"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "kid-20261209-02"
+  },
+  {
+    "id": "en-vocab-005",
+    "legacyKey": "English:glad",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "glad",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "마음이 기쁘고 좋을 때 쓰는 말이에요.",
+    "example": "I am glad to see you.",
+    "tags": [
+      "emotion",
+      "feeling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "kid-20261209-03"
+  },
+  {
+    "id": "en-vocab-006",
+    "legacyKey": "English:heart",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "heart",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "사랑과 마음을 상징하는 심장이에요.",
+    "example": "Coco has a big heart.",
+    "tags": [
+      "body",
+      "feeling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "kid-20261209-03"
+  },
+  {
     "id": "en-vocab-crossing",
     "legacyKey": "English:cross",
     "lang": "English",

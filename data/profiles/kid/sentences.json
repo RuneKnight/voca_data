@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261209-01-coco-sees-a-cute-bird-si",
+    "legacyKey": "English:Coco sees a cute bird sing a song.",
+    "pairId": "kid-20261209-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "park",
+    "tags": [
+      "park"
+    ],
+    "sentence": "Coco sees a cute bird sing a song.",
+    "translation": "코코는 귀여운 새가 노래를 부르는 것을 봐요.",
+    "cloze": "cute bird",
+    "keyPoints": "동물 친구를 만났을 때 쓰는 기초 표현과 동작 단어를 배워요.",
+    "vocabIds": [
+      "en-vocab-001",
+      "en-vocab-sing"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-en-kid-20261209-02-coco-finds-a-small-green",
+    "legacyKey": "English:Coco finds a small green leaf.",
+    "pairId": "kid-20261209-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "nature",
+    "tags": [
+      "nature"
+    ],
+    "sentence": "Coco finds a small green leaf.",
+    "translation": "코코가 작고 초록색인 나뭇잎을 찾아내요.",
+    "cloze": "small green leaf",
+    "keyPoints": "자연 속 물건의 크기와 색상을 함께 표현하는 방법을 익혀요.",
+    "vocabIds": [
+      "en-vocab-003",
+      "en-vocab-004"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-en-kid-20261209-03-coco-feels-glad-with-new",
+    "legacyKey": "English:Coco feels glad with new friends.",
+    "pairId": "kid-20261209-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "emotion",
+    "tags": [
+      "emotion"
+    ],
+    "sentence": "Coco feels glad with new friends.",
+    "translation": "코코는 새로운 친구들과 함께 기뻐요.",
+    "cloze": "feels glad",
+    "keyPoints": "친구들과 놀면서 느끼는 따뜻하고 기쁜 감정을 표현해 봐요.",
+    "vocabIds": [
+      "en-vocab-005",
+      "en-vocab-006"
+    ],
+    "date": "2026-12-09"
+  },
+  {
     "id": "s-en-kid-20261208-01-coco-walks-to-school-and",
     "legacyKey": "English:Coco walks to school and helps to cross the safe road.",
     "pairId": "kid-20261208-01",

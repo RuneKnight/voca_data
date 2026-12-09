@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:02:33.061Z",
+  "updatedAt": "2026-12-09T07:33:02.452Z",
   "counts": {
-    "vocab": 107,
-    "sentences": 54,
-    "pairs": 51
+    "vocab": 112,
+    "sentences": 57,
+    "pairs": 54
   },
   "languages": [
     "English",
@@ -59,6 +59,7 @@
     "park",
     "party",
     "picnic",
+    "plant",
     "plants",
     "play",
     "playground",
@@ -73,6 +74,7 @@
     "schoolpath",
     "sense",
     "sharing",
+    "size",
     "sky",
     "snack",
     "social",
@@ -91,17 +93,17 @@
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-12-08",
+  "latestDate": "2026-12-09",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-09",
+    "cutoffIso": "2026-09-10",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 47,
-        "sentenceCount": 24
+        "vocabCount": 52,
+        "sentenceCount": 27
       },
       {
         "month": "2026-11",

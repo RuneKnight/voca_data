@@ -1,5 +1,205 @@
 [
   {
+    "id": "en-canary-2",
+    "legacyKey": "English:rollout",
+    "lang": "English",
+    "level": "B1",
+    "word": "rollout",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "배포, 출시",
+    "example": "We need to monitor the rollout closely.",
+    "tags": [
+      "deployment",
+      "devops"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-01"
+  },
+  {
+    "id": "de-rollout",
+    "legacyKey": "German:die Inbetriebnahme",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Inbetriebnahme",
+    "pos": "noun",
+    "posDetail": "Feminin (die Inbetriebnahmen)",
+    "gender": "die",
+    "plural": "die Inbetriebnahmen",
+    "meaning": "가동 개시, 시운전",
+    "example": "Die Inbetriebnahme verlief reibungslos.",
+    "tags": [
+      "deployment",
+      "devops"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-01"
+  },
+  {
+    "id": "en-refactor",
+    "legacyKey": "English:code cleanup",
+    "lang": "English",
+    "level": "B1",
+    "word": "code cleanup",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "코드 정리",
+    "example": "Let us do a quick code cleanup before merging.",
+    "tags": [
+      "coding",
+      "review"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-02"
+  },
+  {
+    "id": "de-code",
+    "legacyKey": "German:die Code-Formatierung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Code-Formatierung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Code-Formatierungen)",
+    "gender": "die",
+    "plural": "die Code-Formatierungen",
+    "meaning": "코드 포맷팅, 코드 형식화",
+    "example": "Achten Sie auf die saubere Code-Formatierung.",
+    "tags": [
+      "coding",
+      "review"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-02"
+  },
+  {
+    "id": "en-hesitate",
+    "legacyKey": "English:hesitate",
+    "lang": "English",
+    "level": "A2",
+    "word": "hesitate",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "망설이다",
+    "example": "Do not hesitate to ask questions.",
+    "tags": [
+      "communication",
+      "emotion"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-03"
+  },
+  {
+    "id": "de-zoegern",
+    "legacyKey": "German:zögern",
+    "lang": "German",
+    "level": "B1",
+    "word": "zögern",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "망설이다, 주저하다",
+    "example": "Sie zögerte keine Sekunde bei der Antwort.",
+    "tags": [
+      "communication",
+      "emotion"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-03"
+  },
+  {
+    "id": "en-frustrated",
+    "legacyKey": "English:frustrated",
+    "lang": "English",
+    "level": "B1",
+    "word": "frustrated",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "좌절한, 불만스러운",
+    "example": "He felt frustrated by the repeated bugs.",
+    "tags": [
+      "emotion",
+      "workplace"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-04"
+  },
+  {
+    "id": "de-frustriert",
+    "legacyKey": "German:frustriert",
+    "lang": "German",
+    "level": "B1",
+    "word": "frustriert",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "좌절감을 느끼는, 실망한",
+    "example": "Manchmal ist man über langsame Ladezeiten frustriert.",
+    "tags": [
+      "emotion",
+      "workplace"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-04"
+  },
+  {
+    "id": "en-vitamin",
+    "legacyKey": "English:immunity",
+    "lang": "English",
+    "level": "A2",
+    "word": "immunity",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "면역력",
+    "example": "Eating citrus fruits helps boost your immunity.",
+    "tags": [
+      "health",
+      "diet"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-05"
+  },
+  {
+    "id": "de-immunsystem",
+    "legacyKey": "German:das Immunsystem",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Immunsystem",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Immunsysteme)",
+    "gender": "das",
+    "plural": "die Immunsysteme",
+    "meaning": "면역 체계",
+    "example": "Gesunde Ernährung stärkt das Immunsystem.",
+    "tags": [
+      "health",
+      "diet"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-09",
+    "pairId": "20261209-05"
+  },
+  {
     "id": "de-drosselung",
     "legacyKey": "German:die Drosselung",
     "lang": "German",

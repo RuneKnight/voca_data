@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261209-01-the-new-feature-rollout",
+    "legacyKey": "English:The new feature rollout caused an unexpected spike in CPU usage.",
+    "pairId": "20261209-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "deployment",
+    "tags": [
+      "deployment"
+    ],
+    "sentence": "The new feature rollout caused an unexpected spike in CPU usage.",
+    "translation": "새 기능 배포로 인해 CPU 사용량이 예상치 못하게 급증했습니다.",
+    "cloze": "rollout",
+    "keyPoints": "Use 'rollout' to describe the release of a new feature or system update.",
+    "vocabIds": [
+      "en-canary-2"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-de-20261209-01-die-inbetriebnahme-des-n",
+    "legacyKey": "German:Die Inbetriebnahme des neuen Systems verursachte einen unerwarteten Anstieg der CPU-Auslastung.",
+    "pairId": "20261209-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "deployment",
+    "tags": [
+      "deployment"
+    ],
+    "sentence": "Die Inbetriebnahme des neuen Systems verursachte einen unerwarteten Anstieg der CPU-Auslastung.",
+    "translation": "새 시스템의 가동 개시는 CPU 사용량의 예상치 못한 증가를 야기했습니다.",
+    "cloze": "Inbetriebnahme",
+    "keyPoints": "Use 'die Inbetriebnahme' for bringing a system or machine into operation.",
+    "vocabIds": [
+      "de-rollout"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-en-20261209-02-please-review-this-pull",
+    "legacyKey": "English:Please review this pull request and focus on the code cleanup part.",
+    "pairId": "20261209-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "review",
+    "tags": [
+      "review"
+    ],
+    "sentence": "Please review this pull request and focus on the code cleanup part.",
+    "translation": "이 풀 리퀘스트를 검토하고 코드 정리 부분에 집중해 주세요.",
+    "cloze": "code cleanup",
+    "keyPoints": "A useful phrase during code reviews to suggest readability improvements.",
+    "vocabIds": [
+      "en-refactor"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-de-20261209-02-bitte-ueberpruefen-sie-die",
+    "legacyKey": "German:Bitte überprüfen Sie diesen Pull Request und achten Sie auf die Code-Formatierung.",
+    "pairId": "20261209-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "review",
+    "tags": [
+      "review"
+    ],
+    "sentence": "Bitte überprüfen Sie diesen Pull Request und achten Sie auf die Code-Formatierung.",
+    "translation": "이 풀 리퀘스트를 검토하고 코드 포맷팅에 주의해 주세요.",
+    "cloze": "Code-Formatierung",
+    "keyPoints": "Compound noun related to maintaining consistent code style.",
+    "vocabIds": [
+      "de-code"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-en-20261209-03-i-hesitate-to-agree-with",
+    "legacyKey": "English:I hesitate to agree with this proposal without seeing the benchmarks.",
+    "pairId": "20261209-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "opinion",
+    "tags": [
+      "opinion"
+    ],
+    "sentence": "I hesitate to agree with this proposal without seeing the benchmarks.",
+    "translation": "성능 측정 결과를 보기 전에는 이 제안에 동의하기가 망설여집니다.",
+    "cloze": "hesitate",
+    "keyPoints": "Express doubt or reservation politely using 'hesitate'.",
+    "vocabIds": [
+      "en-hesitate"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-de-20261209-03-ich-zoegere-diesem-vorsc",
+    "legacyKey": "German:Ich zögere, diesem Vorschlag zuzustimmen, ohne die Leistungstests zu sehen.",
+    "pairId": "20261209-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "opinion",
+    "tags": [
+      "opinion"
+    ],
+    "sentence": "Ich zögere, diesem Vorschlag zuzustimmen, ohne die Leistungstests zu sehen.",
+    "translation": "성능 테스트를 보지 않고 이 제안에 동의하는 것을 주저합니다.",
+    "cloze": null,
+    "keyPoints": "Verb 'zögern' is often followed by a zu-infinitive clause.",
+    "vocabIds": [
+      "de-zoegern"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-en-20261209-04-it-is-completely-normal",
+    "legacyKey": "English:It is completely normal to feel frustrated when tests fail intermittently.",
+    "pairId": "20261209-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "emotion",
+    "tags": [
+      "emotion"
+    ],
+    "sentence": "It is completely normal to feel frustrated when tests fail intermittently.",
+    "translation": "테스트가 간헐적으로 실패할 때 좌절감을 느끼는 것은 지극히 정상입니다.",
+    "cloze": "frustrated",
+    "keyPoints": "Adjective to express annoyance or exasperation with recurring issues.",
+    "vocabIds": [
+      "en-frustrated"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-de-20261209-04-es-ist-voellig-normal-fr",
+    "legacyKey": "German:Es ist völlig normal, frustriert zu sein, wenn Tests gelegentlich fehlschlagen.",
+    "pairId": "20261209-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "emotion",
+    "tags": [
+      "emotion"
+    ],
+    "sentence": "Es ist völlig normal, frustriert zu sein, wenn Tests gelegentlich fehlschlagen.",
+    "translation": "테스트가 가끔 실패할 때 좌절감을 느끼는 것은 완전히 정상입니다.",
+    "cloze": "frustriert",
+    "keyPoints": "Use 'frustriert sein' to describe a state of frustration.",
+    "vocabIds": [
+      "de-frustriert"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-en-20261209-05-drinking-enough-water-an",
+    "legacyKey": "English:Drinking enough water and eating fresh fruits protect your immunity during winter.",
+    "pairId": "20261209-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Drinking enough water and eating fresh fruits protect your immunity during winter.",
+    "translation": "충분한 물을 마시고 신선한 과일을 먹는 것은 겨울철 면역력을 지켜줍니다.",
+    "cloze": "immunity",
+    "keyPoints": "Vocabulary related to wellness and health maintenance.",
+    "vocabIds": [
+      "en-vitamin"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-de-20261209-05-ausreichend-wasser-zu-tr",
+    "legacyKey": "German:Ausreichend Wasser zu trinken und frisches Obst zu essen stärken im Winter das Immunsystem.",
+    "pairId": "20261209-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Ausreichend Wasser zu trinken und frisches Obst zu essen stärken im Winter das Immunsystem.",
+    "translation": "충분한 물을 마시고 신선한 과일을 먹는 것은 겨울철 면역 체계를 강화합니다.",
+    "cloze": "Immunsystem",
+    "keyPoints": "Neuter noun 'das Immunsystem' combined with the verb 'stärken'.",
+    "vocabIds": [
+      "de-immunsystem"
+    ],
+    "date": "2026-12-09"
+  },
+  {
     "id": "s-en-20261208-01-we-must-configure-reques",
     "legacyKey": "English:We must configure request throttling to prevent the server from crashing.",
     "pairId": "20261208-01",

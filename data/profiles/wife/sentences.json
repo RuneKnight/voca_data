@@ -1,5 +1,68 @@
 [
   {
+    "id": "s-en-wife-20261209-01-could-i-get-a-cappuccino",
+    "legacyKey": "English:Could I get a cappuccino with dairy-free milk and one pump of vanilla syrup, for here please?",
+    "pairId": "wife-20261209-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "Could I get a cappuccino with dairy-free milk and one pump of vanilla syrup, for here please?",
+    "translation": "카푸치노를 유제품 없는 우유로 바꾸고 바닐라 시럽 한 펌프 넣어서 매장에서 마실 수 있게 해주시겠어요?",
+    "cloze": "dairy-free",
+    "keyPoints": "카페에서 우유 옵션 변경(dairy-free milk) 및 시럽 추가, 매장 이용(for here) 표현을 자연스럽게 묶어 주문하는 실전 회화입니다.",
+    "vocabIds": [
+      "en-dairy-free",
+      "en-syrup",
+      "en-for-here"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-en-wife-20261209-02-i-usually-water-my-succu",
+    "legacyKey": "English:I usually water my succulent once every two weeks so it gets enough sunlight without rotting.",
+    "pairId": "wife-20261209-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "gardening",
+    "tags": [
+      "gardening"
+    ],
+    "sentence": "I usually water my succulent once every two weeks so it gets enough sunlight without rotting.",
+    "translation": "다육식물이 썩지 않고 충분한 햇빛을 받을 수 있도록 보통 2주에 한 번씩 물을 줘요.",
+    "cloze": "water my succulent",
+    "keyPoints": "'water'는 동사로 '물을 주다'라는 의미로 쓰이며, 빈도를 나타내는 'once every two weeks'와 결합해 일상 식물 가꾸기 루틴을 전합니다.",
+    "vocabIds": [
+      "en-succulent",
+      "en-water",
+      "en-sunlight"
+    ],
+    "date": "2026-12-09"
+  },
+  {
+    "id": "s-en-wife-20261209-03-lighting-a-scented-candl",
+    "legacyKey": "English:Lighting a scented candle before reading really helps set the mood for a calm night.",
+    "pairId": "wife-20261209-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "evening",
+    "tags": [
+      "evening"
+    ],
+    "sentence": "Lighting a scented candle before reading really helps set the mood for a calm night.",
+    "translation": "책을 읽기 전에 향초를 켜두면 차분한 밤을 위한 분위기를 잡는 데 정말 도움이 돼요.",
+    "cloze": "set the mood",
+    "keyPoints": "'set the mood'는 특정 상황이나 시간대의 분위기를 만들 때 유용한 일상 관용구입니다.",
+    "vocabIds": [
+      "en-scented-candle",
+      "en-calm",
+      "en-set-the-mood"
+    ],
+    "date": "2026-12-09"
+  },
+  {
     "id": "s-en-wife-20261208-01-hello-we-would-like-to",
     "legacyKey": "English:Hello, we would like to extend our stay for another night if a room is vacant.",
     "pairId": "wife-20261208-01",

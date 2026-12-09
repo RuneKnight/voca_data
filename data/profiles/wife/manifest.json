@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:02:27.406Z",
+  "updatedAt": "2026-12-09T07:32:56.233Z",
   "counts": {
-    "vocab": 102,
-    "sentences": 54,
-    "pairs": 51
+    "vocab": 111,
+    "sentences": 57,
+    "pairs": 54
   },
   "languages": [
     "English",
@@ -47,6 +47,7 @@
     "flight",
     "food",
     "furniture",
+    "gardening",
     "general",
     "grocery",
     "habit",
@@ -92,17 +93,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-08",
+  "latestDate": "2026-12-09",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-09",
+    "cutoffIso": "2026-09-10",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 42,
-        "sentenceCount": 24
+        "vocabCount": 51,
+        "sentenceCount": 27
       },
       {
         "month": "2026-11",

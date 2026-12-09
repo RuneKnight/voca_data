@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:02:21.385Z",
+  "updatedAt": "2026-12-09T07:30:58.094Z",
   "counts": {
-    "vocab": 678,
-    "sentences": 488,
-    "englishVocab": 297,
-    "germanVocab": 381
+    "vocab": 688,
+    "sentences": 498,
+    "englishVocab": 302,
+    "germanVocab": 386
   },
   "words": {
     "English": [
+      "rollout",
+      "code cleanup",
+      "hesitate",
+      "frustrated",
+      "immunity",
       "outage",
       "bookshelf",
       "umbrella",
@@ -308,6 +313,11 @@
       "relaxing"
     ],
     "German": [
+      "die Inbetriebnahme",
+      "die Code-Formatierung",
+      "zögern",
+      "frustriert",
+      "das Immunsystem",
       "die Drosselung",
       "der Stromausfall",
       "das Bücherregal",
@@ -693,6 +703,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "The new feature rollout caused an unexpected spike in CPU usage."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "German",
+      "sentence": "Die Inbetriebnahme des neuen Systems verursachte einen unerwarteten Anstieg der CPU-Auslastung."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "Please review this pull request and focus on the code cleanup part."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "German",
+      "sentence": "Bitte überprüfen Sie diesen Pull Request und achten Sie auf die Code-Formatierung."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "I hesitate to agree with this proposal without seeing the benchmarks."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "German",
+      "sentence": "Ich zögere, diesem Vorschlag zuzustimmen, ohne die Leistungstests zu sehen."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "It is completely normal to feel frustrated when tests fail intermittently."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "German",
+      "sentence": "Es ist völlig normal, frustriert zu sein, wenn Tests gelegentlich fehlschlagen."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "Drinking enough water and eating fresh fruits protect your immunity during winter."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "German",
+      "sentence": "Ausreichend Wasser zu trinken und frisches Obst zu essen stärken im Winter das Immunsystem."
+    },
+    {
       "date": "2026-12-08",
       "lang": "English",
       "sentence": "We must configure request throttling to prevent the server from crashing."
@@ -791,56 +851,6 @@
       "date": "2026-12-07",
       "lang": "German",
       "sentence": "Mit einer Tasse Kaffee starte ich ruhig in den Arbeitstag."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "I turned off all monitors an hour before bedtime, which helped me fall asleep much faster."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "German",
-      "sentence": "Ich habe eine Stunde vor dem Schlafengehen alle Bildschirme ausgeschaltet, was mir half, viel schneller einzuschlafen."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "A walk in the chilly winter air helped loosen the tightness in my neck after hours of debugging."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "German",
-      "sentence": "Ein Spaziergang an der kühlen Winterluft half mir, meinen steifen Nacken nach dem stundenlangen Debuggen zu lockern."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "On quiet Saturday mornings, we usually fold the clean laundry together and water the windowsill plants."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "German",
-      "sentence": "An ruhigen Samstagmorgen falten wir gewöhnlich gemeinsam die saubere Wäsche zusammen und gießen die Pflanzen auf der Fensterbank."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "During our weekly family call, my mother shared her secret recipe for homemade apple pie."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "German",
-      "sentence": "Während unseres wöchentlichen Familiengesprächs verriet mir meine Mutter ihr Geheimrezept für hausgemachten Apfelkuchen."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "To prepare for next week's software release, I reserved two uninterrupted hours every morning for focused development."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "German",
-      "sentence": "Um die bevorstehende Software-Veröffentlichung vorzubereiten, habe ich mir für nächste Woche jeden Morgen zwei ungestörte Stunden für konzentriertes Entwickeln freigehalten."
     }
   ]
 }

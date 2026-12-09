@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:02:27.406Z",
+  "updatedAt": "2026-12-09T07:32:56.233Z",
   "counts": {
-    "vocab": 102,
-    "sentences": 54,
-    "englishVocab": 102,
+    "vocab": 111,
+    "sentences": 57,
+    "englishVocab": 111,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "dairy-free",
+      "syrup",
+      "for here",
+      "succulent",
+      "water",
+      "sunlight",
+      "scented candle",
+      "calm",
+      "set the mood",
       "vacant",
       "aisle seat",
       "overhead bin",
@@ -115,6 +124,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "Could I get a cappuccino with dairy-free milk and one pump of vanilla syrup, for here please?"
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "I usually water my succulent once every two weeks so it gets enough sunlight without rotting."
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "English",
+      "sentence": "Lighting a scented candle before reading really helps set the mood for a calm night."
+    },
     {
       "date": "2026-12-08",
       "lang": "English",
@@ -249,21 +273,6 @@
       "date": "2026-11-30",
       "lang": "English",
       "sentence": "I truly appreciate your warm support during this busy week."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "I want to take some time to declutter the bedroom so it feels spotless."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "Spending a peaceful afternoon at home helps me recharge completely."
-    },
-    {
-      "date": "2026-11-29",
-      "lang": "English",
-      "sentence": "There is no rush today, so let us just take it easy."
     }
   ]
 }
