@@ -1,5 +1,205 @@
 [
   {
+    "id": "s-en-20261210-01-a-high-cache-miss-rate-s",
+    "legacyKey": "English:A high cache miss rate slows down the data retrieval process significantly.",
+    "pairId": "20261210-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "benchmarking",
+    "tags": [
+      "benchmarking"
+    ],
+    "sentence": "A high cache miss rate slows down the data retrieval process significantly.",
+    "translation": "높은 캐시 미스율은 데이터 검색 프로세스를 크게 저하시킵니다.",
+    "cloze": "cache miss rate",
+    "keyPoints": "slow down은 ~를 느리게 만들다라는 표현이며, data retrieval은 데이터 인출/검색을 뜻합니다.",
+    "vocabIds": [
+      "en-cache-miss-rate",
+      "en-data-retrieval"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-de-20261210-01-eine-hohe-cache-fehlrate",
+    "legacyKey": "German:Eine hohe Cache-Fehlrate verlangsamt den Datenabrufprozess erheblich.",
+    "pairId": "20261210-01",
+    "lang": "German",
+    "level": "B1",
+    "topic": "benchmarking",
+    "tags": [
+      "benchmarking"
+    ],
+    "sentence": "Eine hohe Cache-Fehlrate verlangsamt den Datenabrufprozess erheblich.",
+    "translation": "높은 캐시 미스율은 데이터 인출 프로세스를 크게 저하시킵니다.",
+    "cloze": "Cache-Fehlrate",
+    "keyPoints": "verlangsamen은 동사로 ~를 느리게 하다를 뜻하며, erheblich는 부사로 상당히/크게라는 의미입니다.",
+    "vocabIds": [
+      "de-cache-fehlrate",
+      "de-datenabruf"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-en-20261210-02-we-should-increase-the-m",
+    "legacyKey": "English:We should increase the memory allocation to prevent an unexpected system crash.",
+    "pairId": "20261210-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "scaling",
+    "tags": [
+      "scaling"
+    ],
+    "sentence": "We should increase the memory allocation to prevent an unexpected system crash.",
+    "translation": "갑작스러운 시스템 다운을 방지하기 위해 메모리 할당량을 늘려야 합니다.",
+    "cloze": "memory allocation",
+    "keyPoints": "increase는 늘리다, prevent는 예방하다라는 의도를 나타냅니다.",
+    "vocabIds": [
+      "en-memory-allocation",
+      "en-system-crash"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-de-20261210-02-wir-sollten-die-speicher",
+    "legacyKey": "German:Wir sollten die Speicherzuweisung erhöhen, um einen unerwarteten Systemabsturz zu vermeiden.",
+    "pairId": "20261210-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "scaling",
+    "tags": [
+      "scaling"
+    ],
+    "sentence": "Wir sollten die Speicherzuweisung erhöhen, um einen unerwarteten Systemabsturz zu vermeiden.",
+    "translation": "예상치 못한 시스템 다운을 방지하기 위해 메모리 할당을 늘려야 합니다.",
+    "cloze": "Speicherzuweisung",
+    "keyPoints": "um ... zu vermeiden 구문은 '~를 피하기 위하여/방지하기 위하여'라는 목적을 표현합니다.",
+    "vocabIds": [
+      "de-speicherzuweisung",
+      "de-systemabsturz"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-en-20261210-03-i-need-to-pick-up-my-pre",
+    "legacyKey": "English:I need to pick up my prescription from the local pharmacy before it closes.",
+    "pairId": "20261210-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "pharmacy",
+    "tags": [
+      "pharmacy"
+    ],
+    "sentence": "I need to pick up my prescription from the local pharmacy before it closes.",
+    "translation": "약국이 문을 닫기 전에 처방전을 받으러 가야 합니다.",
+    "cloze": "prescription",
+    "keyPoints": "pick up은 '챙기다/수령하다', before it closes는 '문 닫기 전에'라는 시간 접속사절입니다.",
+    "vocabIds": [
+      "en-prescription",
+      "en-pharmacy"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-de-20261210-03-ich-muss-mein-rezept-in",
+    "legacyKey": "German:Ich muss mein Rezept in der örtlichen Apotheke abholen, bevor sie schließt.",
+    "pairId": "20261210-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "pharmacy",
+    "tags": [
+      "pharmacy"
+    ],
+    "sentence": "Ich muss mein Rezept in der örtlichen Apotheke abholen, bevor sie schließt.",
+    "translation": "약국이 문을 닫기 전에 동네 약국에서 처방전을 찾아야 합니다.",
+    "cloze": "Apotheke",
+    "keyPoints": "abholen은 분리동사로 '찾다/수령하다'의 뜻이며, bevor는 문장 끝으로 동사를 보내는 접속사입니다.",
+    "vocabIds": [
+      "de-rezept",
+      "de-apotheke"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-en-20261210-04-i-checked-the-bus-schedu",
+    "legacyKey": "English:I checked the bus schedule on my phone so we would not miss the next arrival.",
+    "pairId": "20261210-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "transit",
+    "tags": [
+      "transit"
+    ],
+    "sentence": "I checked the bus schedule on my phone so we would not miss the next arrival.",
+    "translation": "다음 버스 도착을 놓치지 않으려고 휴대폰으로 버스 시간표를 확인했습니다.",
+    "cloze": "bus schedule",
+    "keyPoints": "so (that) 구문으로 목적을 나타내며, miss는 '놓치다'라는 의미입니다.",
+    "vocabIds": [
+      "en-bus-schedule",
+      "en-arrival"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-de-20261210-04-ich-habe-den-busfahrplan",
+    "legacyKey": "German:Ich habe den Busfahrplan auf meinem Handy überprüft, damit wir die nächste Ankunft nicht verpassen.",
+    "pairId": "20261210-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "transit",
+    "tags": [
+      "transit"
+    ],
+    "sentence": "Ich habe den Busfahrplan auf meinem Handy überprüft, damit wir die nächste Ankunft nicht verpassen.",
+    "translation": "다음 버스 도착을 놓치지 않기 위해 휴대폰으로 버스 시간표를 확인했습니다.",
+    "cloze": "Busfahrplan",
+    "keyPoints": "damit 접속사는 목적(~하기 위하여)을 나타내며 부문장의 동사는 맨 뒤로 이동합니다.",
+    "vocabIds": [
+      "de-busfahrplan",
+      "de-ankunft"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-en-20261210-05-i-always-check-the-gloss",
+    "legacyKey": "English:I always check the glossary at the back of the novel when I encounter unfamiliar words.",
+    "pairId": "20261210-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "reading",
+    "tags": [
+      "reading"
+    ],
+    "sentence": "I always check the glossary at the back of the novel when I encounter unfamiliar words.",
+    "translation": "생소한 단어를 만날 때 나는 항상 소설 뒤에 있는 용어집을 찾아봅니다.",
+    "cloze": "glossary",
+    "keyPoints": "at the back of는 '~의 뒤쪽에', encounter는 '(단어를) 마주치다/접하다'입니다.",
+    "vocabIds": [
+      "en-glossary",
+      "en-unfamiliar"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-de-20261210-05-ich-schlage-immer-im-glo",
+    "legacyKey": "German:Ich schlage immer im Glossar am Ende des Romans nach, wenn ich auf unbekannte Wörter stoße.",
+    "pairId": "20261210-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "reading",
+    "tags": [
+      "reading"
+    ],
+    "sentence": "Ich schlage immer im Glossar am Ende des Romans nach, wenn ich auf unbekannte Wörter stoße.",
+    "translation": "생소한 단어를 접할 때 나는 항상 소설 끝에 있는 어휘집을 찾아봅니다.",
+    "cloze": "Glossar",
+    "keyPoints": "nachschlagen은 '(책 등에서) 찾아보다'라는 분리동사이며, auf etwas stoßen은 '~을 마주치다'라는 표현입니다.",
+    "vocabIds": [
+      "de-glossar",
+      "de-unbekannt"
+    ],
+    "date": "2026-12-10"
+  },
+  {
     "id": "s-en-20261209-01-the-new-feature-rollout",
     "legacyKey": "English:The new feature rollout caused an unexpected spike in CPU usage.",
     "pairId": "20261209-01",

@@ -1,6 +1,406 @@
 {
-  "cutoffIso": "2026-09-10",
+  "cutoffIso": "2026-09-11",
   "vocab": [
+    {
+      "id": "en-cache-miss-rate",
+      "legacyKey": "English:cache miss rate",
+      "lang": "English",
+      "level": "B1",
+      "word": "cache miss rate",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "캐시 미스율",
+      "example": "A high cache miss rate can decrease system performance.",
+      "tags": [
+        "performance",
+        "analytics"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-01"
+    },
+    {
+      "id": "de-cache-fehlrate",
+      "legacyKey": "German:die Cache-Fehlrate",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Cache-Fehlrate",
+      "pos": "noun",
+      "posDetail": "Feminin (die Cache-Fehlraten)",
+      "gender": "die",
+      "plural": "die Cache-Fehlraten",
+      "meaning": "캐시 미스율",
+      "example": "Eine hohe Cache-Fehlrate verlangsamt die Datenverarbeitung.",
+      "tags": [
+        "performance",
+        "analytics"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-01"
+    },
+    {
+      "id": "en-data-retrieval",
+      "legacyKey": "English:data retrieval",
+      "lang": "English",
+      "level": "B1",
+      "word": "data retrieval",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "데이터 검색",
+      "example": "Optimizing queries speeds up data retrieval.",
+      "tags": [
+        "database",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-01"
+    },
+    {
+      "id": "de-datenabruf",
+      "legacyKey": "German:der Datenabruf",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Datenabruf",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Datenabrufe)",
+      "gender": "der",
+      "plural": "die Datenabrufe",
+      "meaning": "데이터 인출",
+      "example": "Der Datenabruf dauerte länger als erwartet.",
+      "tags": [
+        "database",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-01"
+    },
+    {
+      "id": "en-memory-allocation",
+      "legacyKey": "English:memory allocation",
+      "lang": "English",
+      "level": "B1",
+      "word": "memory allocation",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "메모리 할당",
+      "example": "Proper memory allocation prevents system crashes.",
+      "tags": [
+        "system",
+        "memory"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-02"
+    },
+    {
+      "id": "de-speicherzuweisung",
+      "legacyKey": "German:die Speicherzuweisung",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Speicherzuweisung",
+      "pos": "noun",
+      "posDetail": "Feminin (die Speicherzuweisungen)",
+      "gender": "die",
+      "plural": "die Speicherzuweisungen",
+      "meaning": "메모리 할당",
+      "example": "Die Speicherzuweisung muss vor dem Neustart angepasst werden.",
+      "tags": [
+        "system",
+        "memory"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-02"
+    },
+    {
+      "id": "en-system-crash",
+      "legacyKey": "English:system crash",
+      "lang": "English",
+      "level": "A2",
+      "word": "system crash",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "시스템 다운",
+      "example": "The server suffered a system crash last night.",
+      "tags": [
+        "system",
+        "stability"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-02"
+    },
+    {
+      "id": "de-systemabsturz",
+      "legacyKey": "German:der Systemabsturz",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Systemabsturz",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Systemabstürze)",
+      "gender": "der",
+      "plural": "die Systemabstürze",
+      "meaning": "시스템 다운",
+      "example": "Der Systemabsturz wurde durch einen Speicherfehler verursacht.",
+      "tags": [
+        "system",
+        "stability"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-02"
+    },
+    {
+      "id": "en-prescription",
+      "legacyKey": "English:prescription",
+      "lang": "English",
+      "level": "A2",
+      "word": "prescription",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "처방전",
+      "example": "The doctor gave me a prescription for medicine.",
+      "tags": [
+        "health",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-03"
+    },
+    {
+      "id": "de-rezept",
+      "legacyKey": "German:das Rezept",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Rezept",
+      "pos": "noun",
+      "posDetail": "Neutrum (die Rezepte)",
+      "gender": "das",
+      "plural": "die Rezepte",
+      "meaning": "처방전",
+      "example": "Ich habe das Rezept beim Arzt abgeholt.",
+      "tags": [
+        "health",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-03"
+    },
+    {
+      "id": "en-pharmacy",
+      "legacyKey": "English:pharmacy",
+      "lang": "English",
+      "level": "A2",
+      "word": "pharmacy",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "약국",
+      "example": "There is a pharmacy right around the corner.",
+      "tags": [
+        "places",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-03"
+    },
+    {
+      "id": "de-apotheke",
+      "legacyKey": "German:die Apotheke",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Apotheke",
+      "pos": "noun",
+      "posDetail": "Feminin (die Apotheken)",
+      "gender": "die",
+      "plural": "die Apotheken",
+      "meaning": "약국",
+      "example": "Die Apotheke hat bis zwanzig Uhr geöffnet.",
+      "tags": [
+        "places",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-03"
+    },
+    {
+      "id": "en-bus-schedule",
+      "legacyKey": "English:bus schedule",
+      "lang": "English",
+      "level": "A2",
+      "word": "bus schedule",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "버스 시간표",
+      "example": "You should check the bus schedule online.",
+      "tags": [
+        "transit",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-04"
+    },
+    {
+      "id": "de-busfahrplan",
+      "legacyKey": "German:der Busfahrplan",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Busfahrplan",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Busfahrpläne)",
+      "gender": "der",
+      "plural": "die Busfahrpläne",
+      "meaning": "버스 운행 시간표",
+      "example": "Der Busfahrplan hat sich diese Woche geändert.",
+      "tags": [
+        "transit",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-04"
+    },
+    {
+      "id": "en-arrival",
+      "legacyKey": "English:arrival",
+      "lang": "English",
+      "level": "A2",
+      "word": "arrival",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "도착",
+      "example": "We are waiting for the arrival of the train.",
+      "tags": [
+        "transit",
+        "time"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-04"
+    },
+    {
+      "id": "de-ankunft",
+      "legacyKey": "German:die Ankunft",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Ankunft",
+      "pos": "noun",
+      "posDetail": "Feminin (die Ankünfte)",
+      "gender": "die",
+      "plural": "die Ankünfte",
+      "meaning": "도착",
+      "example": "Die Ankunft des Busses verspätet sich um fünf Minuten.",
+      "tags": [
+        "transit",
+        "time"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-04"
+    },
+    {
+      "id": "en-glossary",
+      "legacyKey": "English:glossary",
+      "lang": "English",
+      "level": "B1",
+      "word": "glossary",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "용어집",
+      "example": "The glossary explains all difficult terminology.",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-05"
+    },
+    {
+      "id": "de-glossar",
+      "legacyKey": "German:das Glossar",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Glossar",
+      "pos": "noun",
+      "posDetail": "Neutrum (die Glossare)",
+      "gender": "das",
+      "plural": "die Glossare",
+      "meaning": "어휘집",
+      "example": "Am Ende des Buches befindet sich ein nützliches Glossar.",
+      "tags": [
+        "reading",
+        "book"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-05"
+    },
+    {
+      "id": "en-unfamiliar",
+      "legacyKey": "English:unfamiliar",
+      "lang": "English",
+      "level": "B1",
+      "word": "unfamiliar",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "생소한",
+      "example": "She looked up the unfamiliar word in a dictionary.",
+      "tags": [
+        "vocabulary",
+        "reading"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-05"
+    },
+    {
+      "id": "de-unbekannt",
+      "legacyKey": "German:unbekannt",
+      "lang": "German",
+      "level": "B1",
+      "word": "unbekannt",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "알려지지 않은, 생소한",
+      "example": "Das Wort war mir völlig unbekannt.",
+      "tags": [
+        "vocabulary",
+        "reading"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-10",
+      "pairId": "20261210-05"
+    },
     {
       "id": "en-canary-2",
       "legacyKey": "English:rollout",
@@ -15879,141 +16279,6 @@
       "Date": "2026-09-11"
     },
     {
-      "id": "en-layout",
-      "legacyKey": "English:layout",
-      "lang": "English",
-      "level": "A2",
-      "word": "layout",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "배치, 레이아웃",
-      "example": "finalize the layout",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-10",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "layout",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "배치, 레이아웃",
-      "Collocation / Example": "finalize the layout",
-      "Review Status": "New",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "en-finalize",
-      "legacyKey": "English:finalize",
-      "lang": "English",
-      "level": "A2",
-      "word": "finalize",
-      "posDetail": "Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "완결하다, 확정하다",
-      "example": "finalize the plan",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-10",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "finalize",
-      "Part of Speech / Gender": "Verb",
-      "Meaning": "완결하다, 확정하다",
-      "Collocation / Example": "finalize the plan",
-      "Review Status": "New",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "en-discussion",
-      "legacyKey": "English:discussion",
-      "lang": "English",
-      "level": "A2",
-      "word": "discussion",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "논의, 토론",
-      "example": "during discussions",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-10",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "discussion",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "논의, 토론",
-      "Collocation / Example": "during discussions",
-      "Review Status": "New",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "de-die-dokumentation",
-      "legacyKey": "German:die Dokumentation",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Dokumentation",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "문서화, 기록",
-      "example": "genaue Dokumentation",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-10",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Dokumentation",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "문서화, 기록",
-      "Collocation / Example": "genaue Dokumentation",
-      "Review Status": "New",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "de-der-zeitrahmen",
-      "legacyKey": "German:der Zeitrahmen",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "der Zeitrahmen",
-      "posDetail": "Maskulin (-)",
-      "pos": "noun",
-      "gender": "der",
-      "plural": "-",
-      "meaning": "일정 범위, 기한의 틀",
-      "example": "enger Zeitrahmen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-10",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "der Zeitrahmen",
-      "Part of Speech / Gender": "Maskulin (-)",
-      "Meaning": "일정 범위, 기한의 틀",
-      "Collocation / Example": "enger Zeitrahmen",
-      "Review Status": "New",
-      "Date": "2026-09-10"
-    },
-    {
       "id": "en-integrity",
       "legacyKey": "English:integrity",
       "lang": "English",
@@ -16474,6 +16739,206 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261210-01-a-high-cache-miss-rate-s",
+      "legacyKey": "English:A high cache miss rate slows down the data retrieval process significantly.",
+      "pairId": "20261210-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "benchmarking",
+      "tags": [
+        "benchmarking"
+      ],
+      "sentence": "A high cache miss rate slows down the data retrieval process significantly.",
+      "translation": "높은 캐시 미스율은 데이터 검색 프로세스를 크게 저하시킵니다.",
+      "cloze": "cache miss rate",
+      "keyPoints": "slow down은 ~를 느리게 만들다라는 표현이며, data retrieval은 데이터 인출/검색을 뜻합니다.",
+      "vocabIds": [
+        "en-cache-miss-rate",
+        "en-data-retrieval"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-de-20261210-01-eine-hohe-cache-fehlrate",
+      "legacyKey": "German:Eine hohe Cache-Fehlrate verlangsamt den Datenabrufprozess erheblich.",
+      "pairId": "20261210-01",
+      "lang": "German",
+      "level": "B1",
+      "topic": "benchmarking",
+      "tags": [
+        "benchmarking"
+      ],
+      "sentence": "Eine hohe Cache-Fehlrate verlangsamt den Datenabrufprozess erheblich.",
+      "translation": "높은 캐시 미스율은 데이터 인출 프로세스를 크게 저하시킵니다.",
+      "cloze": "Cache-Fehlrate",
+      "keyPoints": "verlangsamen은 동사로 ~를 느리게 하다를 뜻하며, erheblich는 부사로 상당히/크게라는 의미입니다.",
+      "vocabIds": [
+        "de-cache-fehlrate",
+        "de-datenabruf"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-en-20261210-02-we-should-increase-the-m",
+      "legacyKey": "English:We should increase the memory allocation to prevent an unexpected system crash.",
+      "pairId": "20261210-02",
+      "lang": "English",
+      "level": "A2",
+      "topic": "scaling",
+      "tags": [
+        "scaling"
+      ],
+      "sentence": "We should increase the memory allocation to prevent an unexpected system crash.",
+      "translation": "갑작스러운 시스템 다운을 방지하기 위해 메모리 할당량을 늘려야 합니다.",
+      "cloze": "memory allocation",
+      "keyPoints": "increase는 늘리다, prevent는 예방하다라는 의도를 나타냅니다.",
+      "vocabIds": [
+        "en-memory-allocation",
+        "en-system-crash"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-de-20261210-02-wir-sollten-die-speicher",
+      "legacyKey": "German:Wir sollten die Speicherzuweisung erhöhen, um einen unerwarteten Systemabsturz zu vermeiden.",
+      "pairId": "20261210-02",
+      "lang": "German",
+      "level": "B1",
+      "topic": "scaling",
+      "tags": [
+        "scaling"
+      ],
+      "sentence": "Wir sollten die Speicherzuweisung erhöhen, um einen unerwarteten Systemabsturz zu vermeiden.",
+      "translation": "예상치 못한 시스템 다운을 방지하기 위해 메모리 할당을 늘려야 합니다.",
+      "cloze": "Speicherzuweisung",
+      "keyPoints": "um ... zu vermeiden 구문은 '~를 피하기 위하여/방지하기 위하여'라는 목적을 표현합니다.",
+      "vocabIds": [
+        "de-speicherzuweisung",
+        "de-systemabsturz"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-en-20261210-03-i-need-to-pick-up-my-pre",
+      "legacyKey": "English:I need to pick up my prescription from the local pharmacy before it closes.",
+      "pairId": "20261210-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "pharmacy",
+      "tags": [
+        "pharmacy"
+      ],
+      "sentence": "I need to pick up my prescription from the local pharmacy before it closes.",
+      "translation": "약국이 문을 닫기 전에 처방전을 받으러 가야 합니다.",
+      "cloze": "prescription",
+      "keyPoints": "pick up은 '챙기다/수령하다', before it closes는 '문 닫기 전에'라는 시간 접속사절입니다.",
+      "vocabIds": [
+        "en-prescription",
+        "en-pharmacy"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-de-20261210-03-ich-muss-mein-rezept-in",
+      "legacyKey": "German:Ich muss mein Rezept in der örtlichen Apotheke abholen, bevor sie schließt.",
+      "pairId": "20261210-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "pharmacy",
+      "tags": [
+        "pharmacy"
+      ],
+      "sentence": "Ich muss mein Rezept in der örtlichen Apotheke abholen, bevor sie schließt.",
+      "translation": "약국이 문을 닫기 전에 동네 약국에서 처방전을 찾아야 합니다.",
+      "cloze": "Apotheke",
+      "keyPoints": "abholen은 분리동사로 '찾다/수령하다'의 뜻이며, bevor는 문장 끝으로 동사를 보내는 접속사입니다.",
+      "vocabIds": [
+        "de-rezept",
+        "de-apotheke"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-en-20261210-04-i-checked-the-bus-schedu",
+      "legacyKey": "English:I checked the bus schedule on my phone so we would not miss the next arrival.",
+      "pairId": "20261210-04",
+      "lang": "English",
+      "level": "A2",
+      "topic": "transit",
+      "tags": [
+        "transit"
+      ],
+      "sentence": "I checked the bus schedule on my phone so we would not miss the next arrival.",
+      "translation": "다음 버스 도착을 놓치지 않으려고 휴대폰으로 버스 시간표를 확인했습니다.",
+      "cloze": "bus schedule",
+      "keyPoints": "so (that) 구문으로 목적을 나타내며, miss는 '놓치다'라는 의미입니다.",
+      "vocabIds": [
+        "en-bus-schedule",
+        "en-arrival"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-de-20261210-04-ich-habe-den-busfahrplan",
+      "legacyKey": "German:Ich habe den Busfahrplan auf meinem Handy überprüft, damit wir die nächste Ankunft nicht verpassen.",
+      "pairId": "20261210-04",
+      "lang": "German",
+      "level": "B1",
+      "topic": "transit",
+      "tags": [
+        "transit"
+      ],
+      "sentence": "Ich habe den Busfahrplan auf meinem Handy überprüft, damit wir die nächste Ankunft nicht verpassen.",
+      "translation": "다음 버스 도착을 놓치지 않기 위해 휴대폰으로 버스 시간표를 확인했습니다.",
+      "cloze": "Busfahrplan",
+      "keyPoints": "damit 접속사는 목적(~하기 위하여)을 나타내며 부문장의 동사는 맨 뒤로 이동합니다.",
+      "vocabIds": [
+        "de-busfahrplan",
+        "de-ankunft"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-en-20261210-05-i-always-check-the-gloss",
+      "legacyKey": "English:I always check the glossary at the back of the novel when I encounter unfamiliar words.",
+      "pairId": "20261210-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "reading",
+      "tags": [
+        "reading"
+      ],
+      "sentence": "I always check the glossary at the back of the novel when I encounter unfamiliar words.",
+      "translation": "생소한 단어를 만날 때 나는 항상 소설 뒤에 있는 용어집을 찾아봅니다.",
+      "cloze": "glossary",
+      "keyPoints": "at the back of는 '~의 뒤쪽에', encounter는 '(단어를) 마주치다/접하다'입니다.",
+      "vocabIds": [
+        "en-glossary",
+        "en-unfamiliar"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "s-de-20261210-05-ich-schlage-immer-im-glo",
+      "legacyKey": "German:Ich schlage immer im Glossar am Ende des Romans nach, wenn ich auf unbekannte Wörter stoße.",
+      "pairId": "20261210-05",
+      "lang": "German",
+      "level": "B1",
+      "topic": "reading",
+      "tags": [
+        "reading"
+      ],
+      "sentence": "Ich schlage immer im Glossar am Ende des Romans nach, wenn ich auf unbekannte Wörter stoße.",
+      "translation": "생소한 단어를 접할 때 나는 항상 소설 끝에 있는 어휘집을 찾아봅니다.",
+      "cloze": "Glossar",
+      "keyPoints": "nachschlagen은 '(책 등에서) 찾아보다'라는 분리동사이며, auf etwas stoßen은 '~을 마주치다'라는 표현입니다.",
+      "vocabIds": [
+        "de-glossar",
+        "de-unbekannt"
+      ],
+      "date": "2026-12-10"
+    },
     {
       "id": "s-en-20261209-01-the-new-feature-rollout",
       "legacyKey": "English:The new feature rollout caused an unexpected spike in CPU usage.",
@@ -27247,155 +27712,6 @@
       "Translation": "검토 보고서가 나오는 대로, 경영진을 위해 핵심 결과들을 요약 정리하겠습니다.",
       "Key Points": "sobald (~하자마자), vorliegen (제출되다), zusammenfassen (요약하다)",
       "Date": "2026-09-11"
-    },
-    {
-      "id": "s-en-20260910-01-could-you-check-in-with",
-      "legacyKey": "English:Could you check in with the design team before we finalize the layout?",
-      "pairId": "20260910-01",
-      "lang": "English",
-      "level": "A2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Could you check in with the design team before we finalize the layout?",
-      "translation": "레이아웃을 최종 확정하기 전에 디자인 팀에 한번 확인해 주실 수 있나요?",
-      "cloze": "check in with",
-      "keyPoints": "check in with (~에게 확인하다), finalize (확정하다)",
-      "vocabIds": [
-        "en-layout",
-        "en-finalize"
-      ],
-      "date": "2026-09-10",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "Could you check in with the design team before we finalize the layout?",
-      "Translation": "레이아웃을 최종 확정하기 전에 디자인 팀에 한번 확인해 주실 수 있나요?",
-      "Key Points": "check in with (~에게 확인하다), finalize (확정하다)",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "s-en-20260910-02-i-will-set-up-a-brief-ca",
-      "legacyKey": "English:I will set up a brief call so we can go through the feedback together.",
-      "pairId": "20260910-02",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "I will set up a brief call so we can go through the feedback together.",
-      "translation": "피드백을 함께 훑어볼 수 있도록 짧은 통화 일정을 잡겠습니다.",
-      "cloze": "go through",
-      "keyPoints": "set up a call (통화 일정을 잡다), go through (검토하다)",
-      "vocabIds": [],
-      "date": "2026-09-10",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "I will set up a brief call so we can go through the feedback together.",
-      "Translation": "피드백을 함께 훑어볼 수 있도록 짧은 통화 일정을 잡겠습니다.",
-      "Key Points": "set up a call (통화 일정을 잡다), go through (검토하다)",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "s-en-20260910-03-i-prefer-taking-notes-du",
-      "legacyKey": "English:I prefer taking notes during discussions to keep track of key details.",
-      "pairId": "20260910-03",
-      "lang": "English",
-      "level": "A2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "I prefer taking notes during discussions to keep track of key details.",
-      "translation": "저는 주요 세부사항을 놓치지 않기 위해 논의 중에 메모하는 것을 선호합니다.",
-      "cloze": "keep track of",
-      "keyPoints": "take notes (메모하다), keep track of (~을 놓치지 않다)",
-      "vocabIds": [
-        "en-discussion"
-      ],
-      "date": "2026-09-10",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "I prefer taking notes during discussions to keep track of key details.",
-      "Translation": "저는 주요 세부사항을 놓치지 않기 위해 논의 중에 메모하는 것을 선호합니다.",
-      "Key Points": "take notes (메모하다), keep track of (~을 놓치지 않다)",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "s-de-20260910-01-wir-sollten-die-einzelne",
-      "legacyKey": "German:Wir sollten die einzelnen Entwicklungsschritte genau dokumentieren, um eventuelle Fehler rasch nachvollziehen zu können.",
-      "pairId": "20260910-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Wir sollten die einzelnen Entwicklungsschritte genau dokumentieren, um eventuelle Fehler rasch nachvollziehen zu können.",
-      "translation": "혹시 모를 오류를 신속하게 추적할 수 있도록, 우리는 개별 개발 단계를 정확히 문서화해야 합니다.",
-      "cloze": "nachvollziehen",
-      "keyPoints": "nachvollziehen (추적하다), dokumentieren (문서화하다)",
-      "vocabIds": [
-        "de-nachvollziehen"
-      ],
-      "date": "2026-09-10",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Wir sollten die einzelnen Entwicklungsschritte genau dokumentieren, um eventuelle Fehler rasch nachvollziehen zu können.",
-      "Translation": "혹시 모를 오류를 신속하게 추적할 수 있도록, 우리는 개별 개발 단계를 정확히 문서화해야 합니다.",
-      "Key Points": "nachvollziehen (추적하다), dokumentieren (문서화하다)",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "s-de-20260910-02-es-empfiehlt-sich-die-w",
-      "legacyKey": "German:Es empfiehlt sich, die wesentlichen Punkte des Vertrags nochmals gemeinsam durchzugehen, bevor wir die Vereinbarung unterzeichnen.",
-      "pairId": "20260910-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Es empfiehlt sich, die wesentlichen Punkte des Vertrags nochmals gemeinsam durchzugehen, bevor wir die Vereinbarung unterzeichnen.",
-      "translation": "계약서에 서명하기 전에, 계약의 핵심 조항들을 다시 한번 함께 검토하는 것이 권장됩니다.",
-      "cloze": "Es empfiehlt sich",
-      "keyPoints": "es empfiehlt sich (~이 권장되다), unterzeichnen (서명하다)",
-      "vocabIds": [
-        "de-die-vereinbarung"
-      ],
-      "date": "2026-09-10",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Es empfiehlt sich, die wesentlichen Punkte des Vertrags nochmals gemeinsam durchzugehen, bevor wir die Vereinbarung unterzeichnen.",
-      "Translation": "계약서에 서명하기 전에, 계약의 핵심 조항들을 다시 한번 함께 검토하는 것이 권장됩니다.",
-      "Key Points": "es empfiehlt sich (~이 권장되다), unterzeichnen (서명하다)",
-      "Date": "2026-09-10"
-    },
-    {
-      "id": "s-de-20260910-03-trotz-des-engen-zeitrahm",
-      "legacyKey": "German:Trotz des engen Zeitrahmens ist das gesamte Team äußerst engagiert vorgegangen, um die Lösung rechtzeitig bereitzustellen.",
-      "pairId": "20260910-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Trotz des engen Zeitrahmens ist das gesamte Team äußerst engagiert vorgegangen, um die Lösung rechtzeitig bereitzustellen.",
-      "translation": "빠듯한 일정에도 불구하고, 전체 팀은 솔루션을 제때 제공하기 위해 대단히 헌신적으로 진행했습니다.",
-      "cloze": null,
-      "keyPoints": "engagiert vorgehen (헌신적으로 임하다), bereitstellen (제공하다)",
-      "vocabIds": [
-        "de-der-zeitrahmen"
-      ],
-      "date": "2026-09-10",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Trotz des engen Zeitrahmens ist das gesamte Team äußerst engagiert vorgegangen, um die Lösung rechtzeitig bereitzustellen.",
-      "Translation": "빠듯한 일정에도 불구하고, 전체 팀은 솔루션을 제때 제공하기 위해 대단히 헌신적으로 진행했습니다.",
-      "Key Points": "engagiert vorgehen (헌신적으로 임하다), bereitstellen (제공하다)",
-      "Date": "2026-09-10"
     },
     {
       "id": "s-en-20261030-01-we-initiated-a-deploymen",

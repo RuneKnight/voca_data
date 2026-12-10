@@ -1,5 +1,145 @@
 [
   {
+    "id": "en-night-market",
+    "legacyKey": "English:night market",
+    "lang": "English",
+    "level": "A2",
+    "word": "night market",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "야시장",
+    "example": "We visited a night market to buy local snacks.",
+    "tags": [
+      "travel",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "wife-20261210-01"
+  },
+  {
+    "id": "en-handcrafted",
+    "legacyKey": "English:handcrafted",
+    "lang": "English",
+    "level": "B1",
+    "word": "handcrafted",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "수공예의",
+    "example": "She loves buying handcrafted jewelry.",
+    "tags": [
+      "shopping",
+      "gift"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "wife-20261210-01"
+  },
+  {
+    "id": "en-nearby",
+    "legacyKey": "English:nearby",
+    "lang": "English",
+    "level": "A2",
+    "word": "nearby",
+    "pos": "adv",
+    "posDetail": "Adverb",
+    "gender": null,
+    "plural": null,
+    "meaning": "근처에",
+    "example": "There is a quiet park nearby.",
+    "tags": [
+      "directions",
+      "location"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "wife-20261210-01"
+  },
+  {
+    "id": "en-soup",
+    "legacyKey": "English:soup",
+    "lang": "English",
+    "level": "A2",
+    "word": "soup",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "수프",
+    "example": "Hot soup is great on a chilly day.",
+    "tags": [
+      "daily",
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "wife-20261210-02"
+  },
+  {
+    "id": "en-try-out",
+    "legacyKey": "English:try out",
+    "lang": "English",
+    "level": "A2",
+    "word": "try out",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "시도해 보다",
+    "example": "I want to try out this new dish.",
+    "tags": [
+      "daily",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "wife-20261210-02"
+  },
+  {
+    "id": "en-inspiring",
+    "legacyKey": "English:inspiring",
+    "lang": "English",
+    "level": "B1",
+    "word": "inspiring",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "영감을 주는",
+    "example": "She gave an inspiring speech yesterday.",
+    "tags": [
+      "daily",
+      "feeling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "wife-20261210-03"
+  },
+  {
+    "id": "en-sip",
+    "legacyKey": "English:sip",
+    "lang": "English",
+    "level": "B1",
+    "word": "sip",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "조금씩 홀짝이다",
+    "example": "He likes to sip warm tea in the morning.",
+    "tags": [
+      "daily",
+      "drink"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "wife-20261210-03"
+  },
+  {
     "id": "en-dairy-free",
     "legacyKey": "English:dairy-free",
     "lang": "English",

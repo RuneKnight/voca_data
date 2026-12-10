@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:33:02.452Z",
+  "updatedAt": "2026-12-10T11:09:04.941Z",
   "counts": {
-    "vocab": 112,
-    "sentences": 57,
-    "englishVocab": 112,
+    "vocab": 115,
+    "sentences": 60,
+    "englishVocab": 115,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "open",
+      "peach",
+      "slice",
       "bird",
       "leaf",
       "small",
@@ -125,6 +128,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "Coco opens the picnic basket."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "Coco eats a peach slice."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "Coco shares food with a duck."
+    },
     {
       "date": "2026-12-09",
       "lang": "English",
@@ -259,21 +277,6 @@
       "date": "2026-12-01",
       "lang": "English",
       "sentence": "Run fast and find a red ball."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "Coco, wake up and drink sweet milk."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "Look at the colorful book and read with me."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "Coco wants to eat a fresh apple."
     }
   ]
 }

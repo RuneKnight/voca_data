@@ -1,5 +1,63 @@
 [
   {
+    "id": "en-vocab-open-01",
+    "legacyKey": "English:open",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "open",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "열다",
+    "example": "Let us open the box.",
+    "tags": [
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "kid-20261210-01"
+  },
+  {
+    "id": "en-vocab-peach-01",
+    "legacyKey": "English:peach",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "peach",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "복숭아",
+    "example": "I like sweet peach.",
+    "tags": [
+      "food",
+      "fruit"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "kid-20261210-02"
+  },
+  {
+    "id": "en-vocab-slice-01",
+    "legacyKey": "English:slice",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "slice",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "조각",
+    "example": "Give me a slice, please.",
+    "tags": [
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "kid-20261210-02"
+  },
+  {
     "id": "en-vocab-001",
     "legacyKey": "English:bird",
     "lang": "English",

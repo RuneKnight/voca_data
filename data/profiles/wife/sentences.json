@@ -1,5 +1,66 @@
 [
   {
+    "id": "s-en-wife-20261210-01-is-there-a-local-night-m",
+    "legacyKey": "English:Is there a local night market nearby where I can buy handcrafted gifts?",
+    "pairId": "wife-20261210-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "shopping",
+    "tags": [
+      "shopping"
+    ],
+    "sentence": "Is there a local night market nearby where I can buy handcrafted gifts?",
+    "translation": "수공예 선물을 살 수 있는 현지 야시장이 근처에 있나요?",
+    "cloze": "handcrafted",
+    "keyPoints": "'handcrafted'는 '손으로 만든, 수공예의'라는 의미로 여행지에서 독특한 기념품이나 특산품을 언급할 때 자주 사용됩니다.",
+    "vocabIds": [
+      "en-night-market",
+      "en-handcrafted",
+      "en-nearby"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-en-wife-20261210-02-i-am-trying-out-a-new-so",
+    "legacyKey": "English:I am trying out a new soup recipe tonight to keep us warm.",
+    "pairId": "wife-20261210-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cooking",
+    "tags": [
+      "cooking"
+    ],
+    "sentence": "I am trying out a new soup recipe tonight to keep us warm.",
+    "translation": "오늘 밤 우리 몸을 따뜻하게 해 줄 새로운 수프 레시피를 시도해 보는 중이에요.",
+    "cloze": "trying out",
+    "keyPoints": "'try out'은 새로운 요리법이나 활동을 '시도해 보다'라는 뜻으로 편안한 일상 대화에서 즐겨 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-soup",
+      "en-try-out"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-en-wife-20261210-03-i-love-listening-to-an-i",
+    "legacyKey": "English:I love listening to an inspiring podcast while sipping my morning tea.",
+    "pairId": "wife-20261210-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "relaxing",
+    "tags": [
+      "relaxing"
+    ],
+    "sentence": "I love listening to an inspiring podcast while sipping my morning tea.",
+    "translation": "아침 차를 마시며 영감을 주는 팟캐스트를 듣는 것을 좋아해요.",
+    "cloze": "inspiring",
+    "keyPoints": "'sip'은 음료를 마시는 잔잔하고 느긋한 동작을 나타낼 때 유용한 동사입니다.",
+    "vocabIds": [
+      "en-inspiring",
+      "en-sip"
+    ],
+    "date": "2026-12-10"
+  },
+  {
     "id": "s-en-wife-20261209-01-could-i-get-a-cappuccino",
     "legacyKey": "English:Could I get a cappuccino with dairy-free milk and one pump of vanilla syrup, for here please?",
     "pairId": "wife-20261209-01",

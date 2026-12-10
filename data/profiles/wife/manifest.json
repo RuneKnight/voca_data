@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:32:56.233Z",
+  "updatedAt": "2026-12-10T11:08:59.339Z",
   "counts": {
-    "vocab": 111,
-    "sentences": 57,
-    "pairs": 54
+    "vocab": 118,
+    "sentences": 60,
+    "pairs": 57
   },
   "languages": [
     "English",
@@ -32,6 +32,7 @@
     "comfort",
     "communication",
     "conversation",
+    "cooking",
     "craft",
     "customer",
     "daily",
@@ -49,6 +50,7 @@
     "furniture",
     "gardening",
     "general",
+    "gift",
     "grocery",
     "habit",
     "health",
@@ -61,6 +63,7 @@
     "leisure",
     "life",
     "lifestyle",
+    "location",
     "menu",
     "mindset",
     "mood",
@@ -79,6 +82,7 @@
     "productivity",
     "relax",
     "relaxation",
+    "relaxing",
     "request",
     "routine",
     "schedule",
@@ -93,17 +97,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-10",
+    "cutoffIso": "2026-09-11",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 51,
-        "sentenceCount": 27
+        "vocabCount": 58,
+        "sentenceCount": 30
       },
       {
         "month": "2026-11",

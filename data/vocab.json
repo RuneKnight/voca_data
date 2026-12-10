@@ -1,5 +1,405 @@
 [
   {
+    "id": "en-cache-miss-rate",
+    "legacyKey": "English:cache miss rate",
+    "lang": "English",
+    "level": "B1",
+    "word": "cache miss rate",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "캐시 미스율",
+    "example": "A high cache miss rate can decrease system performance.",
+    "tags": [
+      "performance",
+      "analytics"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-01"
+  },
+  {
+    "id": "de-cache-fehlrate",
+    "legacyKey": "German:die Cache-Fehlrate",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Cache-Fehlrate",
+    "pos": "noun",
+    "posDetail": "Feminin (die Cache-Fehlraten)",
+    "gender": "die",
+    "plural": "die Cache-Fehlraten",
+    "meaning": "캐시 미스율",
+    "example": "Eine hohe Cache-Fehlrate verlangsamt die Datenverarbeitung.",
+    "tags": [
+      "performance",
+      "analytics"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-01"
+  },
+  {
+    "id": "en-data-retrieval",
+    "legacyKey": "English:data retrieval",
+    "lang": "English",
+    "level": "B1",
+    "word": "data retrieval",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "데이터 검색",
+    "example": "Optimizing queries speeds up data retrieval.",
+    "tags": [
+      "database",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-01"
+  },
+  {
+    "id": "de-datenabruf",
+    "legacyKey": "German:der Datenabruf",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Datenabruf",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Datenabrufe)",
+    "gender": "der",
+    "plural": "die Datenabrufe",
+    "meaning": "데이터 인출",
+    "example": "Der Datenabruf dauerte länger als erwartet.",
+    "tags": [
+      "database",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-01"
+  },
+  {
+    "id": "en-memory-allocation",
+    "legacyKey": "English:memory allocation",
+    "lang": "English",
+    "level": "B1",
+    "word": "memory allocation",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "메모리 할당",
+    "example": "Proper memory allocation prevents system crashes.",
+    "tags": [
+      "system",
+      "memory"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-02"
+  },
+  {
+    "id": "de-speicherzuweisung",
+    "legacyKey": "German:die Speicherzuweisung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Speicherzuweisung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Speicherzuweisungen)",
+    "gender": "die",
+    "plural": "die Speicherzuweisungen",
+    "meaning": "메모리 할당",
+    "example": "Die Speicherzuweisung muss vor dem Neustart angepasst werden.",
+    "tags": [
+      "system",
+      "memory"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-02"
+  },
+  {
+    "id": "en-system-crash",
+    "legacyKey": "English:system crash",
+    "lang": "English",
+    "level": "A2",
+    "word": "system crash",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "시스템 다운",
+    "example": "The server suffered a system crash last night.",
+    "tags": [
+      "system",
+      "stability"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-02"
+  },
+  {
+    "id": "de-systemabsturz",
+    "legacyKey": "German:der Systemabsturz",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Systemabsturz",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Systemabstürze)",
+    "gender": "der",
+    "plural": "die Systemabstürze",
+    "meaning": "시스템 다운",
+    "example": "Der Systemabsturz wurde durch einen Speicherfehler verursacht.",
+    "tags": [
+      "system",
+      "stability"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-02"
+  },
+  {
+    "id": "en-prescription",
+    "legacyKey": "English:prescription",
+    "lang": "English",
+    "level": "A2",
+    "word": "prescription",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "처방전",
+    "example": "The doctor gave me a prescription for medicine.",
+    "tags": [
+      "health",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-03"
+  },
+  {
+    "id": "de-rezept",
+    "legacyKey": "German:das Rezept",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Rezept",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Rezepte)",
+    "gender": "das",
+    "plural": "die Rezepte",
+    "meaning": "처방전",
+    "example": "Ich habe das Rezept beim Arzt abgeholt.",
+    "tags": [
+      "health",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-03"
+  },
+  {
+    "id": "en-pharmacy",
+    "legacyKey": "English:pharmacy",
+    "lang": "English",
+    "level": "A2",
+    "word": "pharmacy",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "약국",
+    "example": "There is a pharmacy right around the corner.",
+    "tags": [
+      "places",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-03"
+  },
+  {
+    "id": "de-apotheke",
+    "legacyKey": "German:die Apotheke",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Apotheke",
+    "pos": "noun",
+    "posDetail": "Feminin (die Apotheken)",
+    "gender": "die",
+    "plural": "die Apotheken",
+    "meaning": "약국",
+    "example": "Die Apotheke hat bis zwanzig Uhr geöffnet.",
+    "tags": [
+      "places",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-03"
+  },
+  {
+    "id": "en-bus-schedule",
+    "legacyKey": "English:bus schedule",
+    "lang": "English",
+    "level": "A2",
+    "word": "bus schedule",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "버스 시간표",
+    "example": "You should check the bus schedule online.",
+    "tags": [
+      "transit",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-04"
+  },
+  {
+    "id": "de-busfahrplan",
+    "legacyKey": "German:der Busfahrplan",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Busfahrplan",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Busfahrpläne)",
+    "gender": "der",
+    "plural": "die Busfahrpläne",
+    "meaning": "버스 운행 시간표",
+    "example": "Der Busfahrplan hat sich diese Woche geändert.",
+    "tags": [
+      "transit",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-04"
+  },
+  {
+    "id": "en-arrival",
+    "legacyKey": "English:arrival",
+    "lang": "English",
+    "level": "A2",
+    "word": "arrival",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "도착",
+    "example": "We are waiting for the arrival of the train.",
+    "tags": [
+      "transit",
+      "time"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-04"
+  },
+  {
+    "id": "de-ankunft",
+    "legacyKey": "German:die Ankunft",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Ankunft",
+    "pos": "noun",
+    "posDetail": "Feminin (die Ankünfte)",
+    "gender": "die",
+    "plural": "die Ankünfte",
+    "meaning": "도착",
+    "example": "Die Ankunft des Busses verspätet sich um fünf Minuten.",
+    "tags": [
+      "transit",
+      "time"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-04"
+  },
+  {
+    "id": "en-glossary",
+    "legacyKey": "English:glossary",
+    "lang": "English",
+    "level": "B1",
+    "word": "glossary",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "용어집",
+    "example": "The glossary explains all difficult terminology.",
+    "tags": [
+      "reading",
+      "book"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-05"
+  },
+  {
+    "id": "de-glossar",
+    "legacyKey": "German:das Glossar",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Glossar",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Glossare)",
+    "gender": "das",
+    "plural": "die Glossare",
+    "meaning": "어휘집",
+    "example": "Am Ende des Buches befindet sich ein nützliches Glossar.",
+    "tags": [
+      "reading",
+      "book"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-05"
+  },
+  {
+    "id": "en-unfamiliar",
+    "legacyKey": "English:unfamiliar",
+    "lang": "English",
+    "level": "B1",
+    "word": "unfamiliar",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "생소한",
+    "example": "She looked up the unfamiliar word in a dictionary.",
+    "tags": [
+      "vocabulary",
+      "reading"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-05"
+  },
+  {
+    "id": "de-unbekannt",
+    "legacyKey": "German:unbekannt",
+    "lang": "German",
+    "level": "B1",
+    "word": "unbekannt",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "알려지지 않은, 생소한",
+    "example": "Das Wort war mir völlig unbekannt.",
+    "tags": [
+      "vocabulary",
+      "reading"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-10",
+    "pairId": "20261210-05"
+  },
+  {
     "id": "en-canary-2",
     "legacyKey": "English:rollout",
     "lang": "English",

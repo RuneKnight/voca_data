@@ -2,6 +2,141 @@
   "month": "2026-09",
   "vocab": [
     {
+      "id": "en-layout",
+      "legacyKey": "English:layout",
+      "lang": "English",
+      "level": "A2",
+      "word": "layout",
+      "posDetail": "Noun",
+      "pos": "noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "배치, 레이아웃",
+      "example": "finalize the layout",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-10",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "layout",
+      "Part of Speech / Gender": "Noun",
+      "Meaning": "배치, 레이아웃",
+      "Collocation / Example": "finalize the layout",
+      "Review Status": "New",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "en-finalize",
+      "legacyKey": "English:finalize",
+      "lang": "English",
+      "level": "A2",
+      "word": "finalize",
+      "posDetail": "Verb",
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "완결하다, 확정하다",
+      "example": "finalize the plan",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-10",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "finalize",
+      "Part of Speech / Gender": "Verb",
+      "Meaning": "완결하다, 확정하다",
+      "Collocation / Example": "finalize the plan",
+      "Review Status": "New",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "en-discussion",
+      "legacyKey": "English:discussion",
+      "lang": "English",
+      "level": "A2",
+      "word": "discussion",
+      "posDetail": "Noun",
+      "pos": "noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "논의, 토론",
+      "example": "during discussions",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-10",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "discussion",
+      "Part of Speech / Gender": "Noun",
+      "Meaning": "논의, 토론",
+      "Collocation / Example": "during discussions",
+      "Review Status": "New",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "de-die-dokumentation",
+      "legacyKey": "German:die Dokumentation",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "die Dokumentation",
+      "posDetail": "Feminin (-en)",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "-en",
+      "meaning": "문서화, 기록",
+      "example": "genaue Dokumentation",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-10",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "die Dokumentation",
+      "Part of Speech / Gender": "Feminin (-en)",
+      "Meaning": "문서화, 기록",
+      "Collocation / Example": "genaue Dokumentation",
+      "Review Status": "New",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "de-der-zeitrahmen",
+      "legacyKey": "German:der Zeitrahmen",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "der Zeitrahmen",
+      "posDetail": "Maskulin (-)",
+      "pos": "noun",
+      "gender": "der",
+      "plural": "-",
+      "meaning": "일정 범위, 기한의 틀",
+      "example": "enger Zeitrahmen",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-10",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "der Zeitrahmen",
+      "Part of Speech / Gender": "Maskulin (-)",
+      "Meaning": "일정 범위, 기한의 틀",
+      "Collocation / Example": "enger Zeitrahmen",
+      "Review Status": "New",
+      "Date": "2026-09-10"
+    },
+    {
       "id": "en-compile",
       "legacyKey": "English:compile",
       "lang": "English",
@@ -840,6 +975,155 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20260910-01-could-you-check-in-with",
+      "legacyKey": "English:Could you check in with the design team before we finalize the layout?",
+      "pairId": "20260910-01",
+      "lang": "English",
+      "level": "A2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "Could you check in with the design team before we finalize the layout?",
+      "translation": "레이아웃을 최종 확정하기 전에 디자인 팀에 한번 확인해 주실 수 있나요?",
+      "cloze": "check in with",
+      "keyPoints": "check in with (~에게 확인하다), finalize (확정하다)",
+      "vocabIds": [
+        "en-layout",
+        "en-finalize"
+      ],
+      "date": "2026-09-10",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "Could you check in with the design team before we finalize the layout?",
+      "Translation": "레이아웃을 최종 확정하기 전에 디자인 팀에 한번 확인해 주실 수 있나요?",
+      "Key Points": "check in with (~에게 확인하다), finalize (확정하다)",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "s-en-20260910-02-i-will-set-up-a-brief-ca",
+      "legacyKey": "English:I will set up a brief call so we can go through the feedback together.",
+      "pairId": "20260910-02",
+      "lang": "English",
+      "level": "A2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "I will set up a brief call so we can go through the feedback together.",
+      "translation": "피드백을 함께 훑어볼 수 있도록 짧은 통화 일정을 잡겠습니다.",
+      "cloze": "go through",
+      "keyPoints": "set up a call (통화 일정을 잡다), go through (검토하다)",
+      "vocabIds": [],
+      "date": "2026-09-10",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "I will set up a brief call so we can go through the feedback together.",
+      "Translation": "피드백을 함께 훑어볼 수 있도록 짧은 통화 일정을 잡겠습니다.",
+      "Key Points": "set up a call (통화 일정을 잡다), go through (검토하다)",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "s-en-20260910-03-i-prefer-taking-notes-du",
+      "legacyKey": "English:I prefer taking notes during discussions to keep track of key details.",
+      "pairId": "20260910-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "I prefer taking notes during discussions to keep track of key details.",
+      "translation": "저는 주요 세부사항을 놓치지 않기 위해 논의 중에 메모하는 것을 선호합니다.",
+      "cloze": "keep track of",
+      "keyPoints": "take notes (메모하다), keep track of (~을 놓치지 않다)",
+      "vocabIds": [
+        "en-discussion"
+      ],
+      "date": "2026-09-10",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "I prefer taking notes during discussions to keep track of key details.",
+      "Translation": "저는 주요 세부사항을 놓치지 않기 위해 논의 중에 메모하는 것을 선호합니다.",
+      "Key Points": "take notes (메모하다), keep track of (~을 놓치지 않다)",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "s-de-20260910-01-wir-sollten-die-einzelne",
+      "legacyKey": "German:Wir sollten die einzelnen Entwicklungsschritte genau dokumentieren, um eventuelle Fehler rasch nachvollziehen zu können.",
+      "pairId": "20260910-01",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "Wir sollten die einzelnen Entwicklungsschritte genau dokumentieren, um eventuelle Fehler rasch nachvollziehen zu können.",
+      "translation": "혹시 모를 오류를 신속하게 추적할 수 있도록, 우리는 개별 개발 단계를 정확히 문서화해야 합니다.",
+      "cloze": "nachvollziehen",
+      "keyPoints": "nachvollziehen (추적하다), dokumentieren (문서화하다)",
+      "vocabIds": [
+        "de-nachvollziehen"
+      ],
+      "date": "2026-09-10",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Wir sollten die einzelnen Entwicklungsschritte genau dokumentieren, um eventuelle Fehler rasch nachvollziehen zu können.",
+      "Translation": "혹시 모를 오류를 신속하게 추적할 수 있도록, 우리는 개별 개발 단계를 정확히 문서화해야 합니다.",
+      "Key Points": "nachvollziehen (추적하다), dokumentieren (문서화하다)",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "s-de-20260910-02-es-empfiehlt-sich-die-w",
+      "legacyKey": "German:Es empfiehlt sich, die wesentlichen Punkte des Vertrags nochmals gemeinsam durchzugehen, bevor wir die Vereinbarung unterzeichnen.",
+      "pairId": "20260910-02",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Es empfiehlt sich, die wesentlichen Punkte des Vertrags nochmals gemeinsam durchzugehen, bevor wir die Vereinbarung unterzeichnen.",
+      "translation": "계약서에 서명하기 전에, 계약의 핵심 조항들을 다시 한번 함께 검토하는 것이 권장됩니다.",
+      "cloze": "Es empfiehlt sich",
+      "keyPoints": "es empfiehlt sich (~이 권장되다), unterzeichnen (서명하다)",
+      "vocabIds": [
+        "de-die-vereinbarung"
+      ],
+      "date": "2026-09-10",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Es empfiehlt sich, die wesentlichen Punkte des Vertrags nochmals gemeinsam durchzugehen, bevor wir die Vereinbarung unterzeichnen.",
+      "Translation": "계약서에 서명하기 전에, 계약의 핵심 조항들을 다시 한번 함께 검토하는 것이 권장됩니다.",
+      "Key Points": "es empfiehlt sich (~이 권장되다), unterzeichnen (서명하다)",
+      "Date": "2026-09-10"
+    },
+    {
+      "id": "s-de-20260910-03-trotz-des-engen-zeitrahm",
+      "legacyKey": "German:Trotz des engen Zeitrahmens ist das gesamte Team äußerst engagiert vorgegangen, um die Lösung rechtzeitig bereitzustellen.",
+      "pairId": "20260910-03",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "Trotz des engen Zeitrahmens ist das gesamte Team äußerst engagiert vorgegangen, um die Lösung rechtzeitig bereitzustellen.",
+      "translation": "빠듯한 일정에도 불구하고, 전체 팀은 솔루션을 제때 제공하기 위해 대단히 헌신적으로 진행했습니다.",
+      "cloze": null,
+      "keyPoints": "engagiert vorgehen (헌신적으로 임하다), bereitstellen (제공하다)",
+      "vocabIds": [
+        "de-der-zeitrahmen"
+      ],
+      "date": "2026-09-10",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Trotz des engen Zeitrahmens ist das gesamte Team äußerst engagiert vorgegangen, um die Lösung rechtzeitig bereitzustellen.",
+      "Translation": "빠듯한 일정에도 불구하고, 전체 팀은 솔루션을 제때 제공하기 위해 대단히 헌신적으로 진행했습니다.",
+      "Key Points": "engagiert vorgehen (헌신적으로 임하다), bereitstellen (제공하다)",
+      "Date": "2026-09-10"
+    },
     {
       "id": "s-en-20260906-01-i-will-follow-up-with-th",
       "legacyKey": "English:I will follow up with the customer next Monday to finalize the plan.",

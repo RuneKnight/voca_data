@@ -1,14 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:30:58.094Z",
+  "updatedAt": "2026-12-10T11:08:37.019Z",
   "counts": {
-    "vocab": 688,
-    "sentences": 498,
-    "englishVocab": 302,
-    "germanVocab": 386
+    "vocab": 708,
+    "sentences": 508,
+    "englishVocab": 312,
+    "germanVocab": 396
   },
   "words": {
     "English": [
+      "cache miss rate",
+      "data retrieval",
+      "memory allocation",
+      "system crash",
+      "prescription",
+      "pharmacy",
+      "bus schedule",
+      "arrival",
+      "glossary",
+      "unfamiliar",
       "rollout",
       "code cleanup",
       "hesitate",
@@ -313,6 +323,16 @@
       "relaxing"
     ],
     "German": [
+      "die Cache-Fehlrate",
+      "der Datenabruf",
+      "die Speicherzuweisung",
+      "der Systemabsturz",
+      "das Rezept",
+      "die Apotheke",
+      "der Busfahrplan",
+      "die Ankunft",
+      "das Glossar",
+      "unbekannt",
       "die Inbetriebnahme",
       "die Code-Formatierung",
       "zögern",
@@ -703,6 +723,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "A high cache miss rate slows down the data retrieval process significantly."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "German",
+      "sentence": "Eine hohe Cache-Fehlrate verlangsamt den Datenabrufprozess erheblich."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "We should increase the memory allocation to prevent an unexpected system crash."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "German",
+      "sentence": "Wir sollten die Speicherzuweisung erhöhen, um einen unerwarteten Systemabsturz zu vermeiden."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "I need to pick up my prescription from the local pharmacy before it closes."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "German",
+      "sentence": "Ich muss mein Rezept in der örtlichen Apotheke abholen, bevor sie schließt."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "I checked the bus schedule on my phone so we would not miss the next arrival."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "German",
+      "sentence": "Ich habe den Busfahrplan auf meinem Handy überprüft, damit wir die nächste Ankunft nicht verpassen."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "I always check the glossary at the back of the novel when I encounter unfamiliar words."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "German",
+      "sentence": "Ich schlage immer im Glossar am Ende des Romans nach, wenn ich auf unbekannte Wörter stoße."
+    },
+    {
       "date": "2026-12-09",
       "lang": "English",
       "sentence": "The new feature rollout caused an unexpected spike in CPU usage."
@@ -801,56 +871,6 @@
       "date": "2026-12-08",
       "lang": "German",
       "sentence": "Klemmen Sie Ihre Trinkflasche sicher in die Halterung am Fahrradrahmen."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "English",
-      "sentence": "We decided to shard the database to improve performance across the data layer."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "German",
-      "sentence": "Wir haben beschlossen, die Datenbank zu partitionieren, um die Datenschicht zu entlasten."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "English",
-      "sentence": "Please deprecate the legacy authentication method by the end of this month."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "German",
-      "sentence": "Wir müssen diese technische Altlast schrittweise entfernen."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "English",
-      "sentence": "Let us build a consensus on the implementation details before starting."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "German",
-      "sentence": "Wir haben eine klare Vereinbarung über die Fristen getroffen."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "English",
-      "sentence": "Do not hesitate to delegate some of your workload to the team."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "German",
-      "sentence": "Klären wir die genaue Zuständigkeit für dieses Bugfixing."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "English",
-      "sentence": "I like to grab a cup of tea and focus on deep work in the morning."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "German",
-      "sentence": "Mit einer Tasse Kaffee starte ich ruhig in den Arbeitstag."
     }
   ]
 }

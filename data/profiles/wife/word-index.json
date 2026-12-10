@@ -1,14 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:32:56.233Z",
+  "updatedAt": "2026-12-10T11:08:59.339Z",
   "counts": {
-    "vocab": 111,
-    "sentences": 57,
-    "englishVocab": 111,
+    "vocab": 118,
+    "sentences": 60,
+    "englishVocab": 118,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "night market",
+      "handcrafted",
+      "nearby",
+      "soup",
+      "try out",
+      "inspiring",
+      "sip",
       "dairy-free",
       "syrup",
       "for here",
@@ -124,6 +131,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "Is there a local night market nearby where I can buy handcrafted gifts?"
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "I am trying out a new soup recipe tonight to keep us warm."
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "English",
+      "sentence": "I love listening to an inspiring podcast while sipping my morning tea."
+    },
     {
       "date": "2026-12-09",
       "lang": "English",
@@ -258,21 +280,6 @@
       "date": "2026-12-01",
       "lang": "English",
       "sentence": "I am curious to find a quiet coffee spot in this neighborhood."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "We need to go to gate twenty before we board our flight."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "Establishing a simple morning routine can energize your whole day."
-    },
-    {
-      "date": "2026-11-30",
-      "lang": "English",
-      "sentence": "I truly appreciate your warm support during this busy week."
     }
   ]
 }

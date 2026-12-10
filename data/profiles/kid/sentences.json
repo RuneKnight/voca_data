@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261210-01-coco-opens-the-picnic-ba",
+    "legacyKey": "English:Coco opens the picnic basket.",
+    "pairId": "kid-20261210-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "picnic",
+    "tags": [
+      "picnic"
+    ],
+    "sentence": "Coco opens the picnic basket.",
+    "translation": "코코가 소풍 바구니를 열어요.",
+    "cloze": "basket",
+    "keyPoints": "소풍 바구니를 열어보는 코코의 행동을 나타내는 쉬운 표현입니다.",
+    "vocabIds": [
+      "en-basket",
+      "en-vocab-open-01"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-en-kid-20261210-02-coco-eats-a-peach-slice",
+    "legacyKey": "English:Coco eats a peach slice.",
+    "pairId": "kid-20261210-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "food",
+    "tags": [
+      "food"
+    ],
+    "sentence": "Coco eats a peach slice.",
+    "translation": "코코가 복숭아 한 조각을 먹어요.",
+    "cloze": "peach",
+    "keyPoints": "맛있는 과일을 먹을 때 쓸 수 있는 기초 영단어입니다.",
+    "vocabIds": [
+      "en-vocab-peach-01",
+      "en-vocab-slice-01"
+    ],
+    "date": "2026-12-10"
+  },
+  {
+    "id": "s-en-kid-20261210-03-coco-shares-food-with-a",
+    "legacyKey": "English:Coco shares food with a duck.",
+    "pairId": "kid-20261210-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "sharing",
+    "tags": [
+      "sharing"
+    ],
+    "sentence": "Coco shares food with a duck.",
+    "translation": "코코가 오리와 음식을 나눠 먹어요.",
+    "cloze": "share",
+    "keyPoints": "친구와 무언가를 함께 나눌 때 사용하는 따뜻한 표현입니다.",
+    "vocabIds": [
+      "en-duck-01",
+      "en-share"
+    ],
+    "date": "2026-12-10"
+  },
+  {
     "id": "s-en-kid-20261209-01-coco-sees-a-cute-bird-si",
     "legacyKey": "English:Coco sees a cute bird sing a song.",
     "pairId": "kid-20261209-01",
