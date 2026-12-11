@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T11:09:04.941Z",
+  "updatedAt": "2026-12-11T11:57:02.599Z",
   "counts": {
-    "vocab": 115,
-    "sentences": 60,
-    "englishVocab": 115,
+    "vocab": 121,
+    "sentences": 63,
+    "englishVocab": 121,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "climb",
+      "ladder",
+      "pass",
+      "soft",
+      "ready",
+      "Saturday",
       "open",
       "peach",
       "slice",
@@ -128,6 +134,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "Coco loves to climb the tall ladder."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "Pass the soft ball to your friend."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "Coco is ready for Saturday."
+    },
     {
       "date": "2026-12-10",
       "lang": "English",
@@ -262,21 +283,6 @@
       "date": "2026-12-03",
       "lang": "English",
       "sentence": "Coco gives a half to his friend and they smile."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "The big bus will stop and Coco can wave."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "Sit at the small desk and draw a picture."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "Run fast and find a red ball."
     }
   ]
 }

@@ -2,6 +2,168 @@
   "month": "2026-09",
   "vocab": [
     {
+      "id": "en-pending",
+      "legacyKey": "English:pending",
+      "lang": "English",
+      "level": "A2",
+      "word": "pending",
+      "posDetail": "Adjective",
+      "pos": "adj",
+      "gender": null,
+      "plural": null,
+      "meaning": "보류 중인, 미결의",
+      "example": "pending tasks",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-11",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "pending",
+      "Part of Speech / Gender": "Adjective",
+      "Meaning": "보류 중인, 미결의",
+      "Collocation / Example": "pending tasks",
+      "Review Status": "New",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "en-invoice",
+      "legacyKey": "English:invoice",
+      "lang": "English",
+      "level": "A2",
+      "word": "invoice",
+      "posDetail": "Noun",
+      "pos": "noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "청구서, 인보이스",
+      "example": "updated invoice",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-11",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "invoice",
+      "Part of Speech / Gender": "Noun",
+      "Meaning": "청구서, 인보이스",
+      "Collocation / Example": "updated invoice",
+      "Review Status": "New",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "en-reference",
+      "legacyKey": "English:reference",
+      "lang": "English",
+      "level": "A2",
+      "word": "reference",
+      "posDetail": "Noun",
+      "pos": "noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "참고, 참조",
+      "example": "for your reference",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-11",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "reference",
+      "Part of Speech / Gender": "Noun",
+      "Meaning": "참고, 참조",
+      "Collocation / Example": "for your reference",
+      "Review Status": "New",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "de-die-geschaeftsleitung",
+      "legacyKey": "German:die Geschäftsleitung",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "die Geschäftsleitung",
+      "posDetail": "Feminin (-en)",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "-en",
+      "meaning": "경영진, 본부",
+      "example": "für die Geschäftsleitung",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-11",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "die Geschäftsleitung",
+      "Part of Speech / Gender": "Feminin (-en)",
+      "Meaning": "경영진, 본부",
+      "Collocation / Example": "für die Geschäftsleitung",
+      "Review Status": "New",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "de-der-pruefbericht",
+      "legacyKey": "German:der Prüfbericht",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "der Prüfbericht",
+      "posDetail": "Maskulin (-e)",
+      "pos": "noun",
+      "gender": "der",
+      "plural": "-e",
+      "meaning": "검토 보고서, 감사 보고서",
+      "example": "Prüfbericht vorliegen",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-11",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "der Prüfbericht",
+      "Part of Speech / Gender": "Maskulin (-e)",
+      "Meaning": "검토 보고서, 감사 보고서",
+      "Collocation / Example": "Prüfbericht vorliegen",
+      "Review Status": "New",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "de-das-ergebnis",
+      "legacyKey": "German:das Ergebnis",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "das Ergebnis",
+      "posDetail": "Neutrum (-se)",
+      "pos": "noun",
+      "gender": "das",
+      "plural": "-se",
+      "meaning": "결과, 성과",
+      "example": "Ergebnisse zusammenfassen",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-11",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "das Ergebnis",
+      "Part of Speech / Gender": "Neutrum (-se)",
+      "Meaning": "결과, 성과",
+      "Collocation / Example": "Ergebnisse zusammenfassen",
+      "Review Status": "New",
+      "Date": "2026-09-11"
+    },
+    {
       "id": "en-layout",
       "legacyKey": "English:layout",
       "lang": "English",
@@ -975,6 +1137,157 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20260911-01-we-should-wrap-up-the-pe",
+      "legacyKey": "English:We should wrap up the pending tasks before leaving for the weekend.",
+      "pairId": "20260911-01",
+      "lang": "English",
+      "level": "A2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "We should wrap up the pending tasks before leaving for the weekend.",
+      "translation": "주말을 맞이하기 전에 보류 중인 업무들을 마무리해야 합니다.",
+      "cloze": "wrap up",
+      "keyPoints": "wrap up (마무리 짓다), pending tasks (미결 업무)",
+      "vocabIds": [
+        "en-pending",
+        "en-wrap-up"
+      ],
+      "date": "2026-09-11",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "We should wrap up the pending tasks before leaving for the weekend.",
+      "Translation": "주말을 맞이하기 전에 보류 중인 업무들을 마무리해야 합니다.",
+      "Key Points": "wrap up (마무리 짓다), pending tasks (미결 업무)",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "s-en-20260911-02-i-have-attached-the-upda",
+      "legacyKey": "English:I have attached the updated invoice for your reference.",
+      "pairId": "20260911-02",
+      "lang": "English",
+      "level": "A2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "I have attached the updated invoice for your reference.",
+      "translation": "참고하시도록 수정된 인보이스를 첨부해 두었습니다.",
+      "cloze": "attach",
+      "keyPoints": "attach (첨부하다), for your reference (참고용으로)",
+      "vocabIds": [
+        "en-invoice",
+        "en-reference"
+      ],
+      "date": "2026-09-11",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "I have attached the updated invoice for your reference.",
+      "Translation": "참고하시도록 수정된 인보이스를 첨부해 두었습니다.",
+      "Key Points": "attach (첨부하다), for your reference (참고용으로)",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "s-en-20260911-03-do-you-have-some-time-th",
+      "legacyKey": "English:Do you have some time this afternoon to discuss the client's requirements?",
+      "pairId": "20260911-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Do you have some time this afternoon to discuss the client's requirements?",
+      "translation": "고객의 요구사항을 논의하기 위해 오늘 오후에 시간 좀 있으신가요?",
+      "cloze": "have some time",
+      "keyPoints": "have some time (시간이 있다), requirement (요구사항)",
+      "vocabIds": [
+        "en-discuss"
+      ],
+      "date": "2026-09-11",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "Do you have some time this afternoon to discuss the client's requirements?",
+      "Translation": "고객의 요구사항을 논의하기 위해 오늘 오후에 시간 좀 있으신가요?",
+      "Key Points": "have some time (시간이 있다), requirement (요구사항)",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "s-de-20260911-01-es-waere-sinnvoll-die-of",
+      "legacyKey": "German:Es wäre sinnvoll, die offenen Punkte noch heute abzuarbeiten, um beruhigt ins Wochenende starten zu können.",
+      "pairId": "20260911-01",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Es wäre sinnvoll, die offenen Punkte noch heute abzuarbeiten, um beruhigt ins Wochenende starten zu können.",
+      "translation": "Es wäre sinnvoll, die offenen Punkte noch heute abzuarbeiten, um beruhigt ins Wochenende starten zu können.",
+      "cloze": null,
+      "keyPoints": "sinnvoll sein (합리적이다), abarbeiten (차례로 처리하다)",
+      "vocabIds": [],
+      "date": "2026-09-11",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Es wäre sinnvoll, die offenen Punkte noch heute abzuarbeiten, um beruhigt ins Wochenende starten zu können.",
+      "Translation": "Es wäre sinnvoll, die offenen Punkte noch heute abzuarbeiten, um beruhigt ins Wochenende starten zu können.",
+      "Key Points": "sinnvoll sein (합리적이다), abarbeiten (차례로 처리하다)",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "s-de-20260911-02-ich-moechte-mich-herzlich",
+      "legacyKey": "German:Ich möchte mich herzlich für die reibungslose Zusammenarbeit in den vergangenen Wochen bedanken.",
+      "pairId": "20260911-02",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Ich möchte mich herzlich für die reibungslose Zusammenarbeit in den vergangenen Wochen bedanken.",
+      "translation": "지난 몇 주 동안의 원활한 협업에 대해 진심으로 감사의 말씀을 전하고 싶습니다.",
+      "cloze": "reibungslos",
+      "keyPoints": "sich bedanken für (~에 감사하다), reibungslos (순조로운)",
+      "vocabIds": [
+        "de-reibungslos"
+      ],
+      "date": "2026-09-11",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Ich möchte mich herzlich für die reibungslose Zusammenarbeit in den vergangenen Wochen bedanken.",
+      "Translation": "지난 몇 주 동안의 원활한 협업에 대해 진심으로 감사의 말씀을 전하고 싶습니다.",
+      "Key Points": "sich bedanken für (~에 감사하다), reibungslos (순조로운)",
+      "Date": "2026-09-11"
+    },
+    {
+      "id": "s-de-20260911-03-sobald-der-pruefbericht-v",
+      "legacyKey": "German:Sobald der Prüfbericht vorliegt, werde ich die wichtigsten Ergebnisse für die Geschäftsleitung zusammenfassen.",
+      "pairId": "20260911-03",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Sobald der Prüfbericht vorliegt, werde ich die wichtigsten Ergebnisse für die Geschäftsleitung zusammenfassen.",
+      "translation": "검토 보고서가 나오는 대로, 경영진을 위해 핵심 결과들을 요약 정리하겠습니다.",
+      "cloze": "Sobald",
+      "keyPoints": "sobald (~하자마자), vorliegen (제출되다), zusammenfassen (요약하다)",
+      "vocabIds": [
+        "de-die-geschaeftsleitung",
+        "de-der-pruefbericht"
+      ],
+      "date": "2026-09-11",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Sobald der Prüfbericht vorliegt, werde ich die wichtigsten Ergebnisse für die Geschäftsleitung zusammenfassen.",
+      "Translation": "검토 보고서가 나오는 대로, 경영진을 위해 핵심 결과들을 요약 정리하겠습니다.",
+      "Key Points": "sobald (~하자마자), vorliegen (제출되다), zusammenfassen (요약하다)",
+      "Date": "2026-09-11"
+    },
     {
       "id": "s-en-20260910-01-could-you-check-in-with",
       "legacyKey": "English:Could you check in with the design team before we finalize the layout?",

@@ -1,5 +1,344 @@
 [
   {
+    "id": "en-capacity",
+    "legacyKey": "English:capacity",
+    "lang": "English",
+    "level": "B1",
+    "word": "capacity",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "수용량, 작업 역량",
+    "example": "We need to calculate our team capacity before planning.",
+    "tags": [
+      "work",
+      "planning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-01"
+  },
+  {
+    "id": "en-sprint-goal",
+    "legacyKey": "English:sprint goal",
+    "lang": "English",
+    "level": "B1",
+    "word": "sprint goal",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "스프린트 목표",
+    "example": "The team agreed on a clear sprint goal.",
+    "tags": [
+      "agile",
+      "work"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-01"
+  },
+  {
+    "id": "de-kapazitaet",
+    "legacyKey": "German:die Kapazität",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Kapazität",
+    "pos": "noun",
+    "posDetail": "Feminin (die Kapazitäten)",
+    "gender": "die",
+    "plural": "die Kapazitäten",
+    "meaning": "용량, 수용 역량",
+    "example": "Unsere Kapazität ist diesen Monat begrenzt.",
+    "tags": [
+      "work",
+      "planning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-01"
+  },
+  {
+    "id": "de-sprintziel",
+    "legacyKey": "German:das Sprintziel",
+    "lang": "German",
+    "level": "B2",
+    "word": "das Sprintziel",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Sprintziele)",
+    "gender": "das",
+    "plural": "die Sprintziele",
+    "meaning": "스프린트 목표",
+    "example": "Das Sprintziel wurde pünktlich erreicht.",
+    "tags": [
+      "agile",
+      "work"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-01"
+  },
+  {
+    "id": "en-root-cause",
+    "legacyKey": "English:root cause",
+    "lang": "English",
+    "level": "B1",
+    "word": "root cause",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "근본 원인",
+    "example": "Finding the root cause prevents future failures.",
+    "tags": [
+      "retrospective",
+      "engineering"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-02"
+  },
+  {
+    "id": "de-ursache",
+    "legacyKey": "German:die Ursache",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Ursache",
+    "pos": "noun",
+    "posDetail": "Feminin (die Ursachen)",
+    "gender": "die",
+    "plural": "die Ursachen",
+    "meaning": "원인, 이유",
+    "example": "Die Ursache des Fehlers wurde schnell gefunden.",
+    "tags": [
+      "retrospective",
+      "engineering"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-02"
+  },
+  {
+    "id": "de-rueckschau",
+    "legacyKey": "German:die Rückschau",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Rückschau",
+    "pos": "noun",
+    "posDetail": "Feminin (die Rückschauen)",
+    "gender": "die",
+    "plural": "die Rückschauen",
+    "meaning": "회고, 돌이켜보기",
+    "example": "In der Rückschau haben wir viel gelernt.",
+    "tags": [
+      "work",
+      "agile"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-02"
+  },
+  {
+    "id": "en-curtain",
+    "legacyKey": "English:curtains",
+    "lang": "English",
+    "level": "A2",
+    "word": "curtains",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "커튼",
+    "example": "She washed the living room curtains.",
+    "tags": [
+      "home",
+      "weekend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-03"
+  },
+  {
+    "id": "de-vorhang",
+    "legacyKey": "German:der Vorhang",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Vorhang",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Vorhänge)",
+    "gender": "der",
+    "plural": "die Vorhänge",
+    "meaning": "커튼",
+    "example": "Der Vorhang muss gewaschen werden.",
+    "tags": [
+      "home",
+      "weekend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-03"
+  },
+  {
+    "id": "de-wohnzimmer",
+    "legacyKey": "German:das Wohnzimmer",
+    "lang": "German",
+    "level": "A2",
+    "word": "das Wohnzimmer",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Wohnzimmer)",
+    "gender": "das",
+    "plural": "die Wohnzimmer",
+    "meaning": "거실",
+    "example": "Das Wohnzimmer ist sehr hell und geräumig.",
+    "tags": [
+      "home",
+      "living"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-03"
+  },
+  {
+    "id": "en-bouquet",
+    "legacyKey": "English:bouquet",
+    "lang": "English",
+    "level": "B1",
+    "word": "bouquet",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "꽃다발",
+    "example": "He brought a fresh bouquet of roses.",
+    "tags": [
+      "life",
+      "weekend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-04"
+  },
+  {
+    "id": "en-brighten-up",
+    "legacyKey": "English:brighten up",
+    "lang": "English",
+    "level": "B1",
+    "word": "brighten up",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "화사하게 만들다",
+    "example": "Flowers brighten up any room instantly.",
+    "tags": [
+      "phrase",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-04"
+  },
+  {
+    "id": "de-blumenstrauss",
+    "legacyKey": "German:der Blumenstrauß",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Blumenstrauß",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Blumensträuße)",
+    "gender": "der",
+    "plural": "die Blumensträuße",
+    "meaning": "꽃다발",
+    "example": "Ein schöner Blumenstrauß steht auf dem Tisch.",
+    "tags": [
+      "life",
+      "weekend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-04"
+  },
+  {
+    "id": "de-verschoenern",
+    "legacyKey": "German:verschönern",
+    "lang": "German",
+    "level": "B2",
+    "word": "verschönern",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "아름답게 꾸미다",
+    "example": "Pflanzen verschönern den Wohnbereich.",
+    "tags": [
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-04"
+  },
+  {
+    "id": "en-bicycle-chain",
+    "legacyKey": "English:bicycle chain",
+    "lang": "English",
+    "level": "A2",
+    "word": "bicycle chain",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "자전거 체인",
+    "example": "The bicycle chain needs some lubricant.",
+    "tags": [
+      "cycling",
+      "outdoor"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-05"
+  },
+  {
+    "id": "de-fahrradkette",
+    "legacyKey": "German:die Fahrradkette",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Fahrradkette",
+    "pos": "noun",
+    "posDetail": "Feminin (die Fahrradketten)",
+    "gender": "die",
+    "plural": "die Fahrradketten",
+    "meaning": "자전거 체인",
+    "example": "Die Fahrradkette ist zu locker geworden.",
+    "tags": [
+      "cycling",
+      "outdoor"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-05"
+  },
+  {
+    "id": "de-einfetten",
+    "legacyKey": "German:einfetten",
+    "lang": "German",
+    "level": "B2",
+    "word": "einfetten",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "기름을 바르다",
+    "example": "Man sollte die Kette regelmäßig einfetten.",
+    "tags": [
+      "maintenance",
+      "cycling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "20261211-05"
+  },
+  {
     "id": "en-cache-miss-rate",
     "legacyKey": "English:cache miss rate",
     "lang": "English",

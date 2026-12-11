@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T11:09:04.942Z",
+  "updatedAt": "2026-12-11T11:57:02.599Z",
   "counts": {
-    "vocab": 115,
-    "sentences": 60,
-    "pairs": 57
+    "vocab": 121,
+    "sentences": 63,
+    "pairs": 60
   },
   "languages": [
     "English",
@@ -29,13 +29,17 @@
     "color",
     "colors",
     "craft",
+    "day",
     "desc",
+    "describing",
     "direction",
     "drink",
     "emotion",
     "emotions",
     "event",
+    "feel",
     "feeling",
+    "feelings",
     "food",
     "friend",
     "friendship",
@@ -93,17 +97,17 @@
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-12-10",
+  "latestDate": "2026-12-11",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-11",
+    "cutoffIso": "2026-09-12",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 55,
-        "sentenceCount": 30
+        "vocabCount": 61,
+        "sentenceCount": 33
       },
       {
         "month": "2026-11",

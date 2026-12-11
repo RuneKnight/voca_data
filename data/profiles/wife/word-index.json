@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T11:08:59.339Z",
+  "updatedAt": "2026-12-11T11:56:56.757Z",
   "counts": {
-    "vocab": 118,
-    "sentences": 60,
-    "englishVocab": 118,
+    "vocab": 123,
+    "sentences": 63,
+    "englishVocab": 123,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "balance",
+      "gather",
+      "memorable",
+      "creative",
+      "practice",
       "night market",
       "handcrafted",
       "nearby",
@@ -131,6 +136,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "I would like to settle my final bill and check out now."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "We decided to spend a quiet weekend at home."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "Learning a new craft helps me clear my mind after a busy week."
+    },
     {
       "date": "2026-12-10",
       "lang": "English",
@@ -265,21 +285,6 @@
       "date": "2026-12-03",
       "lang": "English",
       "sentence": "Building a morning habit helps me focus better throughout the day."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "I would like to check in and confirm my reservation for a double room."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "Stepping away from the daily hustle is my top priority today."
-    },
-    {
-      "date": "2026-12-01",
-      "lang": "English",
-      "sentence": "I am curious to find a quiet coffee spot in this neighborhood."
     }
   ]
 }

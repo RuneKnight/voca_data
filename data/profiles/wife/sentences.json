@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261211-01-i-would-like-to-settle-m",
+    "legacyKey": "English:I would like to settle my final bill and check out now.",
+    "pairId": "wife-20261211-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "sentence": "I would like to settle my final bill and check out now.",
+    "translation": "최종 계산을 마치고 지금 체크아웃하고 싶습니다.",
+    "cloze": "settle my final bill",
+    "keyPoints": "호텔 체크아웃 시 정산 및 퇴실을 정중하게 요청할 때 유용한 표현입니다.",
+    "vocabIds": [
+      "en-vocab-extend",
+      "en-vocab-02-4"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-en-wife-20261211-02-we-decided-to-spend-a-qu",
+    "legacyKey": "English:We decided to spend a quiet weekend at home.",
+    "pairId": "wife-20261211-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "We decided to spend a quiet weekend at home.",
+    "translation": "우리는 집에서 조용한 주말을 보내기로 결정했습니다.",
+    "cloze": "quiet weekend",
+    "keyPoints": "주말 계획을 이야기할 때 휴식에 초점을 맞춰 표현하는 방법입니다.",
+    "vocabIds": [
+      "en-vocab-03-4",
+      "en-vocab-04-4"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-en-wife-20261211-03-learning-a-new-craft-hel",
+    "legacyKey": "English:Learning a new craft helps me clear my mind after a busy week.",
+    "pairId": "wife-20261211-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "hobby",
+    "tags": [
+      "hobby"
+    ],
+    "sentence": "Learning a new craft helps me clear my mind after a busy week.",
+    "translation": "새로운 공예를 배우는 것은 바쁜 일주일 후에 마음을 비우는 데 도움이 됩니다.",
+    "cloze": "clear my mind",
+    "keyPoints": "취미 활동을 통해 스트레스를 해소하고 마음을 정리하는 느낌을 전달합니다.",
+    "vocabIds": [
+      "en-vocab-05-4",
+      "en-vocab-06-4"
+    ],
+    "date": "2026-12-11"
+  },
+  {
     "id": "s-en-wife-20261210-01-is-there-a-local-night-m",
     "legacyKey": "English:Is there a local night market nearby where I can buy handcrafted gifts?",
     "pairId": "wife-20261210-01",

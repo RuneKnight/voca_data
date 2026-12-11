@@ -1,14 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T11:08:37.019Z",
+  "updatedAt": "2026-12-11T11:56:50.976Z",
   "counts": {
-    "vocab": 708,
-    "sentences": 508,
-    "englishVocab": 312,
-    "germanVocab": 396
+    "vocab": 725,
+    "sentences": 518,
+    "englishVocab": 319,
+    "germanVocab": 406
   },
   "words": {
     "English": [
+      "capacity",
+      "sprint goal",
+      "root cause",
+      "curtains",
+      "bouquet",
+      "brighten up",
+      "bicycle chain",
       "cache miss rate",
       "data retrieval",
       "memory allocation",
@@ -323,6 +330,16 @@
       "relaxing"
     ],
     "German": [
+      "die Kapazität",
+      "das Sprintziel",
+      "die Ursache",
+      "die Rückschau",
+      "der Vorhang",
+      "das Wohnzimmer",
+      "der Blumenstrauß",
+      "verschönern",
+      "die Fahrradkette",
+      "einfetten",
       "die Cache-Fehlrate",
       "der Datenabruf",
       "die Speicherzuweisung",
@@ -723,6 +740,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "We reviewed our capacity to set a realistic sprint goal."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "German",
+      "sentence": "Wir haben unsere Kapazität überprüft, um ein realistisches Sprintziel festzulegen."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "We identified the root cause of the incident during our retrospective."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "German",
+      "sentence": "Wir haben die Ursache des Vorfalls während unserer Rückschau identifiziert."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "I plan to wash the curtains and organize the living room this Saturday."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "German",
+      "sentence": "Ich habe vor, am Samstag die Vorhänge zu waschen und das Wohnzimmer zu ordnen."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "I bought a fresh bouquet of flowers to brighten up the living room."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "German",
+      "sentence": "Ich habe einen frischen Blumenstrauß gekauft, um die Wohnung zu verschönern."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "English",
+      "sentence": "I greased the bicycle chain before heading out for a ride along the river."
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "German",
+      "sentence": "Ich habe die Fahrradkette gefettet, bevor ich zu einer Fahrt am Fluss entlang aufgebrochen bin."
+    },
+    {
       "date": "2026-12-10",
       "lang": "English",
       "sentence": "A high cache miss rate slows down the data retrieval process significantly."
@@ -821,56 +888,6 @@
       "date": "2026-12-09",
       "lang": "German",
       "sentence": "Ausreichend Wasser zu trinken und frisches Obst zu essen stärken im Winter das Immunsystem."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "We must configure request throttling to prevent the server from crashing."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "German",
-      "sentence": "Wir müssen die Drosselung der Anfragen konfigurieren, um einen Serverabsturz zu verhindern."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "The unexpected outage affected multiple microservices this morning."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "German",
-      "sentence": "Der unerwartete Stromausfall hat heute Morgen mehrere Mikroservices beeinträchtigt."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "She cleaned the dust off the top shelf of the bookshelf."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "German",
-      "sentence": "Sie hat den Staub von der obersten Platte des Bücherregals gewischt."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "Remember to pack an umbrella because it might rain later."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "German",
-      "sentence": "Denk daran, einen Regenschirm einzupacken, da es später regnen könnte."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "Clip your water bottle securely into the bicycle frame mount."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "German",
-      "sentence": "Klemmen Sie Ihre Trinkflasche sicher in die Halterung am Fahrradrahmen."
     }
   ]
 }

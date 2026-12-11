@@ -1,5 +1,105 @@
 [
   {
+    "id": "en-vocab-02-4",
+    "legacyKey": "English:balance",
+    "lang": "English",
+    "level": "A2",
+    "word": "balance",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "잔액",
+    "example": "I will pay the remaining balance with my credit card.",
+    "tags": [
+      "payment",
+      "travel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "wife-20261211-01"
+  },
+  {
+    "id": "en-vocab-03-4",
+    "legacyKey": "English:gather",
+    "lang": "English",
+    "level": "A2",
+    "word": "gather",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "모이다, 모으다",
+    "example": "Let us gather around the table for dinner.",
+    "tags": [
+      "family",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "wife-20261211-02"
+  },
+  {
+    "id": "en-vocab-04-4",
+    "legacyKey": "English:memorable",
+    "lang": "English",
+    "level": "B1",
+    "word": "memorable",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "기억에 남는, 인상 깊은",
+    "example": "This weekend trip was truly memorable.",
+    "tags": [
+      "lifestyle",
+      "weekend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "wife-20261211-02"
+  },
+  {
+    "id": "en-vocab-05-4",
+    "legacyKey": "English:creative",
+    "lang": "English",
+    "level": "B1",
+    "word": "creative",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "창의적인",
+    "example": "Painting is a very creative hobby.",
+    "tags": [
+      "hobby",
+      "art"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "wife-20261211-03"
+  },
+  {
+    "id": "en-vocab-06-4",
+    "legacyKey": "English:practice",
+    "lang": "English",
+    "level": "A2",
+    "word": "practice",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "연습하다",
+    "example": "I practice the piano every evening.",
+    "tags": [
+      "habit",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-11",
+    "pairId": "wife-20261211-03"
+  },
+  {
     "id": "en-night-market",
     "legacyKey": "English:night market",
     "lang": "English",

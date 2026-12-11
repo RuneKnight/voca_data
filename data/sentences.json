@@ -1,5 +1,203 @@
 [
   {
+    "id": "s-en-20261211-01-we-reviewed-our-capacity",
+    "legacyKey": "English:We reviewed our capacity to set a realistic sprint goal.",
+    "pairId": "20261211-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "sprint",
+    "tags": [
+      "sprint"
+    ],
+    "sentence": "We reviewed our capacity to set a realistic sprint goal.",
+    "translation": "우리는 현실적인 스프린트 목표를 설정하기 위해 작업 역량을 검토했습니다.",
+    "cloze": "capacity",
+    "keyPoints": "review capacity는 작업 수용량을 검토한다는 의미로 스프린트 계획 수립 시 자주 쓰입니다.",
+    "vocabIds": [
+      "en-capacity",
+      "en-sprint-goal"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-de-20261211-01-wir-haben-unsere-kapazit",
+    "legacyKey": "German:Wir haben unsere Kapazität überprüft, um ein realistisches Sprintziel festzulegen.",
+    "pairId": "20261211-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "sprint",
+    "tags": [
+      "sprint"
+    ],
+    "sentence": "Wir haben unsere Kapazität überprüft, um ein realistisches Sprintziel festzulegen.",
+    "translation": "우리는 현실적인 스프린트 목표를 정하기 위해 용량을 검토했습니다.",
+    "cloze": "Kapazität",
+    "keyPoints": "festlegen은 목표나 계획을 확정할 때 사용하는 분리동사입니다.",
+    "vocabIds": [
+      "de-kapazitaet",
+      "de-sprintziel"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-en-20261211-02-we-identified-the-root-c",
+    "legacyKey": "English:We identified the root cause of the incident during our retrospective.",
+    "pairId": "20261211-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "postmortem",
+    "tags": [
+      "postmortem"
+    ],
+    "sentence": "We identified the root cause of the incident during our retrospective.",
+    "translation": "우리는 회고 중에 장애의 근본 원인을 밝혀냈습니다.",
+    "cloze": "root cause",
+    "keyPoints": "root cause는 장애나 문제의 근본 원인을 의미하며 postmortem 보고서의 핵심 표현입니다.",
+    "vocabIds": [
+      "en-root-cause"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-de-20261211-02-wir-haben-die-ursache-de",
+    "legacyKey": "German:Wir haben die Ursache des Vorfalls während unserer Rückschau identifiziert.",
+    "pairId": "20261211-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "postmortem",
+    "tags": [
+      "postmortem"
+    ],
+    "sentence": "Wir haben die Ursache des Vorfalls während unserer Rückschau identifiziert.",
+    "translation": "우리는 회고를 진행하는 동안 사건의 원인을 확인했습니다.",
+    "cloze": "Ursache",
+    "keyPoints": "während + 2격(Genitiv) 구문으로 '회고 동안에'라는 시간을 표현합니다.",
+    "vocabIds": [
+      "de-ursache",
+      "de-rueckschau"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-en-20261211-03-i-plan-to-wash-the-curta",
+    "legacyKey": "English:I plan to wash the curtains and organize the living room this Saturday.",
+    "pairId": "20261211-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cleaning",
+    "tags": [
+      "cleaning"
+    ],
+    "sentence": "I plan to wash the curtains and organize the living room this Saturday.",
+    "translation": "이번 토요일에 커튼을 빨고 거실을 정돈할 계획입니다.",
+    "cloze": "curtains",
+    "keyPoints": "plan to + 동사원형은 주말 계획을 나타낼 때 유용한 구문입니다.",
+    "vocabIds": [
+      "en-curtain"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-de-20261211-03-ich-habe-vor-am-samstag",
+    "legacyKey": "German:Ich habe vor, am Samstag die Vorhänge zu waschen und das Wohnzimmer zu ordnen.",
+    "pairId": "20261211-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "cleaning",
+    "tags": [
+      "cleaning"
+    ],
+    "sentence": "Ich habe vor, am Samstag die Vorhänge zu waschen und das Wohnzimmer zu ordnen.",
+    "translation": "나는 토요일에 커튼을 세탁하고 거실을 정리할 계획입니다.",
+    "cloze": "Vorhänge",
+    "keyPoints": "vorhaben ... zu + 동사원형 구문은 의도나 계획을 나타냅니다.",
+    "vocabIds": [
+      "de-vorhang",
+      "de-wohnzimmer"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-en-20261211-04-i-bought-a-fresh-bouquet",
+    "legacyKey": "English:I bought a fresh bouquet of flowers to brighten up the living room.",
+    "pairId": "20261211-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "I bought a fresh bouquet of flowers to brighten up the living room.",
+    "translation": "거실을 화사하게 만들기 위해 생화 꽃다발을 샀습니다.",
+    "cloze": "bouquet",
+    "keyPoints": "brighten up은 공간이나 기분을 화사하고 밝게 만든다는 동사구입니다.",
+    "vocabIds": [
+      "en-bouquet",
+      "en-brighten-up"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-de-20261211-04-ich-habe-einen-frischen",
+    "legacyKey": "German:Ich habe einen frischen Blumenstrauß gekauft, um die Wohnung zu verschönern.",
+    "pairId": "20261211-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "Ich habe einen frischen Blumenstrauß gekauft, um die Wohnung zu verschönern.",
+    "translation": "집을 아름답게 가꾸기 위해 생화 꽃다발을 샀습니다.",
+    "cloze": "Blumenstrauß",
+    "keyPoints": "um ... zu + 동사원형은 목적(~하기 위해서)을 나타내는 문장 구조입니다.",
+    "vocabIds": [
+      "de-blumenstrauss",
+      "de-verschoenern"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-en-20261211-05-i-greased-the-bicycle-ch",
+    "legacyKey": "English:I greased the bicycle chain before heading out for a ride along the river.",
+    "pairId": "20261211-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "I greased the bicycle chain before heading out for a ride along the river.",
+    "translation": "강변을 따라 자전거를 타러 나가기 전에 자전거 체인에 기름을 쳤습니다.",
+    "cloze": "bicycle chain",
+    "keyPoints": "head out for a ride는 자전거 타러 출발하다라는 뉘앙스의 표현입니다.",
+    "vocabIds": [
+      "en-bicycle-chain",
+      "en-grease"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "id": "s-de-20261211-05-ich-habe-die-fahrradkett",
+    "legacyKey": "German:Ich habe die Fahrradkette gefettet, bevor ich zu einer Fahrt am Fluss entlang aufgebrochen bin.",
+    "pairId": "20261211-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Ich habe die Fahrradkette gefettet, bevor ich zu einer Fahrt am Fluss entlang aufgebrochen bin.",
+    "translation": "강을 따라 라이딩을 출발하기 전에 자전거 체인에 기름을 쳤습니다.",
+    "cloze": "Fahrradkette",
+    "keyPoints": "bevor 접속사는 종속절에서 동사를 문장 맨 끝으로 보냅니다.",
+    "vocabIds": [
+      "de-fahrradkette",
+      "de-einfetten"
+    ],
+    "date": "2026-12-11"
+  },
+  {
     "id": "s-en-20261210-01-a-high-cache-miss-rate-s",
     "legacyKey": "English:A high cache miss rate slows down the data retrieval process significantly.",
     "pairId": "20261210-01",
