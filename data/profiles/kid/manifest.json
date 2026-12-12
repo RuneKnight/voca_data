@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:57:02.599Z",
+  "updatedAt": "2026-12-12T12:12:33.239Z",
   "counts": {
-    "vocab": 121,
-    "sentences": 63,
-    "pairs": 60
+    "vocab": 127,
+    "sentences": 66,
+    "pairs": 63
   },
   "languages": [
     "English",
@@ -17,6 +17,7 @@
   ],
   "tags": [
     "action",
+    "actions",
     "animal",
     "animals",
     "art",
@@ -59,6 +60,7 @@
     "nature",
     "night",
     "number",
+    "numbers",
     "object",
     "park",
     "party",
@@ -82,6 +84,7 @@
     "sky",
     "snack",
     "social",
+    "sounds",
     "sport",
     "sports",
     "state",
@@ -91,23 +94,24 @@
     "time",
     "tool",
     "toy",
+    "toys",
     "transport",
     "verbs",
     "weather",
     "weekend",
     "zoo"
   ],
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-12",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-12",
+    "cutoffIso": "2026-09-13",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 61,
-        "sentenceCount": 33
+        "vocabCount": 67,
+        "sentenceCount": 36
       },
       {
         "month": "2026-11",

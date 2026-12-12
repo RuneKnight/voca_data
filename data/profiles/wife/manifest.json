@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:56:56.757Z",
+  "updatedAt": "2026-12-12T12:12:27.467Z",
   "counts": {
-    "vocab": 123,
-    "sentences": 63,
-    "pairs": 60
+    "vocab": 129,
+    "sentences": 66,
+    "pairs": 63
   },
   "languages": [
     "English",
@@ -90,6 +90,7 @@
     "senses",
     "service",
     "shopping",
+    "snack",
     "social",
     "transportation",
     "travel",
@@ -98,17 +99,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-12",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-12",
+    "cutoffIso": "2026-09-13",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 63,
-        "sentenceCount": 33
+        "vocabCount": 69,
+        "sentenceCount": 36
       },
       {
         "month": "2026-11",

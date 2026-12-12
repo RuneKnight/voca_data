@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:56:50.976Z",
+  "updatedAt": "2026-12-12T12:11:41.308Z",
   "counts": {
-    "vocab": 725,
-    "sentences": 518,
-    "englishVocab": 319,
-    "germanVocab": 406
+    "vocab": 734,
+    "sentences": 528,
+    "englishVocab": 323,
+    "germanVocab": 411
   },
   "words": {
     "English": [
+      "puncture",
+      "waterproof",
+      "appetizer",
+      "jump to conclusions",
       "capacity",
       "sprint goal",
       "root cause",
@@ -330,6 +334,11 @@
       "relaxing"
     ],
     "German": [
+      "der Reifenwechsel",
+      "die Regenjacke",
+      "die Auslage",
+      "die Vorspeise",
+      "die Voreiligkeit",
       "die Kapazität",
       "das Sprintziel",
       "die Ursache",
@@ -740,6 +749,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "I had a sudden puncture on the mountain trail."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "German",
+      "sentence": "Ich musste wegen einer Reifenpanne den Reifenwechsel mitten im Wald durchführen."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "Always pack a waterproof jacket when hiking in uncertain weather."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "German",
+      "sentence": "Ich ziehe meine atmungsaktive Regenjacke an, weil es gleich anfangen wird zu regnen."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "Could I please get a warm latte and a chocolate pastry?"
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "German",
+      "sentence": "Ich schaue mir die Auslage an, um ein frisches Gebäckstück auszuwählen."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "Shall we order a light appetizer to share while waiting?"
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "German",
+      "sentence": "Wir haben uns entschieden, diesmal eine warme Vorspeise zu bestellen."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "It is better not to jump to conclusions without enough data."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "German",
+      "sentence": "Man sollte jegliche Voreiligkeit vermeiden, wenn man komplexe Probleme analysiert."
+    },
+    {
       "date": "2026-12-11",
       "lang": "English",
       "sentence": "We reviewed our capacity to set a realistic sprint goal."
@@ -838,56 +897,6 @@
       "date": "2026-12-10",
       "lang": "German",
       "sentence": "Ich schlage immer im Glossar am Ende des Romans nach, wenn ich auf unbekannte Wörter stoße."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "The new feature rollout caused an unexpected spike in CPU usage."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "German",
-      "sentence": "Die Inbetriebnahme des neuen Systems verursachte einen unerwarteten Anstieg der CPU-Auslastung."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "Please review this pull request and focus on the code cleanup part."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "German",
-      "sentence": "Bitte überprüfen Sie diesen Pull Request und achten Sie auf die Code-Formatierung."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "I hesitate to agree with this proposal without seeing the benchmarks."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "German",
-      "sentence": "Ich zögere, diesem Vorschlag zuzustimmen, ohne die Leistungstests zu sehen."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "It is completely normal to feel frustrated when tests fail intermittently."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "German",
-      "sentence": "Es ist völlig normal, frustriert zu sein, wenn Tests gelegentlich fehlschlagen."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "Drinking enough water and eating fresh fruits protect your immunity during winter."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "German",
-      "sentence": "Ausreichend Wasser zu trinken und frisches Obst zu essen stärken im Winter das Immunsystem."
     }
   ]
 }

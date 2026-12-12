@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-pastry-01",
+    "legacyKey": "English:pastry",
+    "lang": "English",
+    "level": "A2",
+    "word": "pastry",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "페이스트리, 빵류",
+    "example": "This cafe is famous for its fresh pastry.",
+    "tags": [
+      "food",
+      "cafe"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "wife-20261212-01"
+  },
+  {
+    "id": "en-drizzle-01",
+    "legacyKey": "English:drizzle",
+    "lang": "English",
+    "level": "B1",
+    "word": "drizzle",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "조금 끼얹다, 흩뿌리다",
+    "example": "Could you drizzle some maple syrup on top?",
+    "tags": [
+      "food",
+      "cooking"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "wife-20261212-01"
+  },
+  {
+    "id": "en-flea-market-02",
+    "legacyKey": "English:flea market",
+    "lang": "English",
+    "level": "A2",
+    "word": "flea market",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "벼룩시장",
+    "example": "Let's visit the flea market this Saturday.",
+    "tags": [
+      "weekend",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "wife-20261212-02"
+  },
+  {
+    "id": "en-browse-02",
+    "legacyKey": "English:browse",
+    "lang": "English",
+    "level": "B1",
+    "word": "browse",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "둘러보다, 구경하다",
+    "example": "We can browse vintage items together.",
+    "tags": [
+      "shopping",
+      "leisure"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "wife-20261212-02"
+  },
+  {
+    "id": "en-board-game-03",
+    "legacyKey": "English:board game",
+    "lang": "English",
+    "level": "A2",
+    "word": "board game",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "보드게임",
+    "example": "Playing a board game brings the whole family together.",
+    "tags": [
+      "leisure",
+      "family"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "wife-20261212-03"
+  },
+  {
+    "id": "en-popcorn-03",
+    "legacyKey": "English:popcorn",
+    "lang": "English",
+    "level": "A2",
+    "word": "popcorn",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "팝콘",
+    "example": "I will make some fresh popcorn for our game night.",
+    "tags": [
+      "snack",
+      "family"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "wife-20261212-03"
+  },
+  {
     "id": "en-vocab-02-4",
     "legacyKey": "English:balance",
     "lang": "English",

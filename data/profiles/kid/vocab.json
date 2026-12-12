@@ -1,5 +1,119 @@
 [
   {
+    "id": "en-vocab-01-2",
+    "legacyKey": "English:tiger",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "tiger",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "호랑이",
+    "example": "The tiger is big.",
+    "tags": [
+      "animals"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "kid-20261212-01"
+  },
+  {
+    "id": "en-vocab-02-2",
+    "legacyKey": "English:roar",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "roar",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "으르렁거리다",
+    "example": "Listen to the tiger roar.",
+    "tags": [
+      "sounds"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "kid-20261212-01"
+  },
+  {
+    "id": "en-vocab-03-2",
+    "legacyKey": "English:yellow",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "yellow",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "노란색의",
+    "example": "I see a yellow duck.",
+    "tags": [
+      "colors"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "kid-20261212-02"
+  },
+  {
+    "id": "en-vocab-04-2",
+    "legacyKey": "English:five",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "five",
+    "pos": "other",
+    "posDetail": "Expression",
+    "gender": null,
+    "plural": null,
+    "meaning": "숫자 5",
+    "example": "I have five stars.",
+    "tags": [
+      "numbers"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "kid-20261212-02"
+  },
+  {
+    "id": "en-vocab-05-2",
+    "legacyKey": "English:kite",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "kite",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "연",
+    "example": "Fly a kite up high.",
+    "tags": [
+      "toys"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "kid-20261212-03"
+  },
+  {
+    "id": "en-vocab-06-2",
+    "legacyKey": "English:fly",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "fly",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "날리다, 날다",
+    "example": "We fly a kite.",
+    "tags": [
+      "actions"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "kid-20261212-03"
+  },
+  {
     "id": "en-vocab-climb",
     "legacyKey": "English:climb",
     "lang": "English",

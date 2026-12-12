@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261212-01-the-cute-tiger-can-roar",
+    "legacyKey": "English:The cute tiger can roar loud.",
+    "pairId": "kid-20261212-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "zoo",
+    "tags": [
+      "zoo"
+    ],
+    "sentence": "The cute tiger can roar loud.",
+    "translation": "귀여운 호랑이가 크게 으르렁거릴 수 있어요.",
+    "cloze": "roar",
+    "keyPoints": "tiger(호랑이)와 roar(으르렁거리다)를 배우며 동물원 상황을 익혀요!",
+    "vocabIds": [
+      "en-vocab-01-2",
+      "en-vocab-02-2"
+    ],
+    "date": "2026-12-12"
+  },
+  {
+    "id": "s-en-kid-20261212-02-i-have-five-yellow-stars",
+    "legacyKey": "English:I have five yellow stars.",
+    "pairId": "kid-20261212-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "colors",
+    "tags": [
+      "colors"
+    ],
+    "sentence": "I have five yellow stars.",
+    "translation": "나는 노란색 별이 다섯 개 있어요.",
+    "cloze": "yellow",
+    "keyPoints": "yellow(노란색)와 five(다섯)로 색깔과 숫자를 함께 표현해요!",
+    "vocabIds": [
+      "en-vocab-03-2",
+      "en-vocab-04-2"
+    ],
+    "date": "2026-12-12"
+  },
+  {
+    "id": "s-en-kid-20261212-03-we-can-fly-a-kite-in-the",
+    "legacyKey": "English:We can fly a kite in the park.",
+    "pairId": "kid-20261212-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "play",
+    "tags": [
+      "play"
+    ],
+    "sentence": "We can fly a kite in the park.",
+    "translation": "우리는 공원에서 연을 날릴 수 있어요.",
+    "cloze": "fly",
+    "keyPoints": "fly(날리다)와 kite(연)로 즐거운 놀이 시간을 표현해 봐요!",
+    "vocabIds": [
+      "en-vocab-05-2",
+      "en-vocab-06-2"
+    ],
+    "date": "2026-12-12"
+  },
+  {
     "id": "s-en-kid-20261211-01-coco-loves-to-climb-the",
     "legacyKey": "English:Coco loves to climb the tall ladder.",
     "pairId": "kid-20261211-01",

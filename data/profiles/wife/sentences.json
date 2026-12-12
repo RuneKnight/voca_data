@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261212-01-could-you-drizzle-some-h",
+    "legacyKey": "English:Could you drizzle some honey over this warm pastry?",
+    "pairId": "wife-20261212-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "brunch",
+    "tags": [
+      "brunch"
+    ],
+    "sentence": "Could you drizzle some honey over this warm pastry?",
+    "translation": "이 따뜻한 페이스트리 위에 꿀을 살짝 뿌려 주실 수 있나요?",
+    "cloze": "drizzle some honey over",
+    "keyPoints": "'Could you drizzle ~ over...'는 음식 위에 소스나 꿀을 살짝 둘러달라고 정중히 요청할 때 쓰는 유용한 표현입니다.",
+    "vocabIds": [
+      "en-pastry-01",
+      "en-drizzle-01"
+    ],
+    "date": "2026-12-12"
+  },
+  {
+    "id": "s-en-wife-20261212-02-why-don-t-we-browse-arou",
+    "legacyKey": "English:Why don't we browse around the flea market this afternoon?",
+    "pairId": "wife-20261212-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Why don't we browse around the flea market this afternoon?",
+    "translation": "오늘 오후에 벼룩시장이나 같이 둘러볼까?",
+    "cloze": "browse around",
+    "keyPoints": "'browse around'는 물건을 살 목적 없이도 가볍게 구경하며 거닐 때 자연스럽게 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-flea-market-02",
+      "en-browse-02"
+    ],
+    "date": "2026-12-12"
+  },
+  {
+    "id": "s-en-wife-20261212-03-let-s-make-some-fresh-po",
+    "legacyKey": "English:Let's make some fresh popcorn and play a fun board game tonight.",
+    "pairId": "wife-20261212-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Let's make some fresh popcorn and play a fun board game tonight.",
+    "translation": "오늘 밤에는 갓 튀긴 팝콘 만들어서 재미있는 보드게임 하자.",
+    "cloze": "fresh popcorn",
+    "keyPoints": "'fresh popcorn'처럼 바로 갓 만든 음식을 나타낼 때 'fresh'를 간편하게 덧붙여 말할 수 있습니다.",
+    "vocabIds": [
+      "en-board-game-03",
+      "en-popcorn-03"
+    ],
+    "date": "2026-12-12"
+  },
+  {
     "id": "s-en-wife-20261211-01-i-would-like-to-settle-m",
     "legacyKey": "English:I would like to settle my final bill and check out now.",
     "pairId": "wife-20261211-01",

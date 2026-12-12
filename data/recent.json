@@ -1,6 +1,186 @@
 {
-  "cutoffIso": "2026-09-12",
+  "cutoffIso": "2026-09-13",
   "vocab": [
+    {
+      "id": "en-vocab-1-2",
+      "legacyKey": "English:puncture",
+      "lang": "English",
+      "level": "B1",
+      "word": "puncture",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "타이어 펑크",
+      "example": "I need to fix a puncture before I can ride again.",
+      "tags": [
+        "cycling",
+        "outdoor"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-01"
+    },
+    {
+      "id": "de-vocab-1-2",
+      "legacyKey": "German:der Reifenwechsel",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Reifenwechsel",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Reifenwechsel)",
+      "gender": "der",
+      "plural": "die Reifenwechsel",
+      "meaning": "타이어 교체",
+      "example": "Der Reifenwechsel dauert auf dem Trail normalerweise nur zehn Minuten.",
+      "tags": [
+        "cycling",
+        "outdoor"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-01"
+    },
+    {
+      "id": "en-vocab-2-2",
+      "legacyKey": "English:waterproof",
+      "lang": "English",
+      "level": "A2",
+      "word": "waterproof",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "방수의",
+      "example": "Make sure you wear a waterproof jacket.",
+      "tags": [
+        "outdoor",
+        "gear"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-02"
+    },
+    {
+      "id": "de-vocab-2-2",
+      "legacyKey": "German:die Regenjacke",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Regenjacke",
+      "pos": "noun",
+      "posDetail": "Feminin (die Regenjacken)",
+      "gender": "die",
+      "plural": "die Regenjacken",
+      "meaning": "우비, 레인 자켓",
+      "example": "Die Regenjacke schützt mich vor dem plötzlichen Gewitter.",
+      "tags": [
+        "outdoor",
+        "gear"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-02"
+    },
+    {
+      "id": "de-vocab-3-2",
+      "legacyKey": "German:die Auslage",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Auslage",
+      "pos": "noun",
+      "posDetail": "Feminin (die Auslagen)",
+      "gender": "die",
+      "plural": "die Auslagen",
+      "meaning": "진열대, 쇼윈도",
+      "example": "Die Auslage voller Kuchen sieht sehr lecker aus.",
+      "tags": [
+        "cafe",
+        "bakery"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-03"
+    },
+    {
+      "id": "en-vocab-4-2",
+      "legacyKey": "English:appetizer",
+      "lang": "English",
+      "level": "B1",
+      "word": "appetizer",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "애피타이저, 전채 요리",
+      "example": "We shared a nice appetizer before the main dishes.",
+      "tags": [
+        "dining",
+        "restaurant"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-04"
+    },
+    {
+      "id": "de-vocab-4-2",
+      "legacyKey": "German:die Vorspeise",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Vorspeise",
+      "pos": "noun",
+      "posDetail": "Feminin (die Vorspeisen)",
+      "gender": "die",
+      "plural": "die Vorspeisen",
+      "meaning": "전채 요리, 애피타이저",
+      "example": "Als Vorspeise empfehle ich Ihnen die Tagessuppe.",
+      "tags": [
+        "dining",
+        "restaurant"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-04"
+    },
+    {
+      "id": "en-vocab-5-2",
+      "legacyKey": "English:jump to conclusions",
+      "lang": "English",
+      "level": "B1",
+      "word": "jump to conclusions",
+      "pos": "phrase",
+      "posDetail": "Phrase",
+      "gender": null,
+      "plural": null,
+      "meaning": "성급한 결론을 내리다",
+      "example": "Try not to jump to conclusions before checking all facts.",
+      "tags": [
+        "idiom",
+        "expression"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-05"
+    },
+    {
+      "id": "de-vocab-5-2",
+      "legacyKey": "German:die Voreiligkeit",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Voreiligkeit",
+      "pos": "noun",
+      "posDetail": "Feminin",
+      "gender": "die",
+      "plural": null,
+      "meaning": "성급함, 경솔함",
+      "example": "Seine Voreiligkeit führt oft zu Missverständnissen im Team.",
+      "tags": [
+        "idiom",
+        "work"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-12",
+      "pairId": "20261212-05"
+    },
     {
       "id": "en-capacity",
       "legacyKey": "English:capacity",
@@ -16916,6 +17096,196 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261212-01-i-had-a-sudden-puncture",
+      "legacyKey": "English:I had a sudden puncture on the mountain trail.",
+      "pairId": "20261212-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "I had a sudden puncture on the mountain trail.",
+      "translation": "산악 트레일에서 갑자기 타이어 펑크가 났다.",
+      "cloze": "puncture",
+      "keyPoints": "Expressing an unexpected mechanical problem during outdoor activities.",
+      "vocabIds": [
+        "en-vocab-1-2"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-de-20261212-01-ich-musste-wegen-einer-r",
+      "legacyKey": "German:Ich musste wegen einer Reifenpanne den Reifenwechsel mitten im Wald durchführen.",
+      "pairId": "20261212-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "Ich musste wegen einer Reifenpanne den Reifenwechsel mitten im Wald durchführen.",
+      "translation": "나는 타이어 펑크 때문에 숲 한가운데서 타이어 교체를 해야 했다.",
+      "cloze": "Reifenwechsel",
+      "keyPoints": "Advanced compound noun for outdoor repair procedures.",
+      "vocabIds": [
+        "de-vocab-1-2"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-en-20261212-02-always-pack-a-waterproof",
+      "legacyKey": "English:Always pack a waterproof jacket when hiking in uncertain weather.",
+      "pairId": "20261212-02",
+      "lang": "English",
+      "level": "A2",
+      "topic": "hiking",
+      "tags": [
+        "hiking"
+      ],
+      "sentence": "Always pack a waterproof jacket when hiking in uncertain weather.",
+      "translation": "날씨가 불확실할 때는 하이킹할 때 항상 방수 자켓을 챙기세요.",
+      "cloze": "waterproof",
+      "keyPoints": "Basic outdoor preparedness vocabulary.",
+      "vocabIds": [
+        "en-vocab-2-2"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-de-20261212-02-ich-ziehe-meine-atmungsa",
+      "legacyKey": "German:Ich ziehe meine atmungsaktive Regenjacke an, weil es gleich anfangen wird zu regnen.",
+      "pairId": "20261212-02",
+      "lang": "German",
+      "level": "B1",
+      "topic": "hiking",
+      "tags": [
+        "hiking"
+      ],
+      "sentence": "Ich ziehe meine atmungsaktive Regenjacke an, weil es gleich anfangen wird zu regnen.",
+      "translation": "곧 비가 내리기 시작할 것이기 때문에 통기성이 좋은 우비를 입는다.",
+      "cloze": "Regenjacke",
+      "keyPoints": "Describing weather-appropriate outdoor clothing.",
+      "vocabIds": [
+        "de-vocab-2-2"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-en-20261212-03-could-i-please-get-a-war",
+      "legacyKey": "English:Could I please get a warm latte and a chocolate pastry?",
+      "pairId": "20261212-03",
+      "lang": "English",
+      "level": "B1",
+      "topic": "cafe",
+      "tags": [
+        "cafe"
+      ],
+      "sentence": "Could I please get a warm latte and a chocolate pastry?",
+      "translation": "따뜻한 라떼와 초콜릿 페이스트리 하나 주시겠어요?",
+      "cloze": "pastry",
+      "keyPoints": "Ordering snacks and beverages at a coffee shop.",
+      "vocabIds": [
+        "en-pastry"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-de-20261212-03-ich-schaue-mir-die-ausla",
+      "legacyKey": "German:Ich schaue mir die Auslage an, um ein frisches Gebäckstück auszuwählen.",
+      "pairId": "20261212-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "cafe",
+      "tags": [
+        "cafe"
+      ],
+      "sentence": "Ich schaue mir die Auslage an, um ein frisches Gebäckstück auszuwählen.",
+      "translation": "신선한 베이커리 제품을 고르기 위해 진열대를 살펴본다.",
+      "cloze": "Auslage",
+      "keyPoints": "Describing the cafe environment and choosing items.",
+      "vocabIds": [
+        "de-vocab-3-2"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-en-20261212-04-shall-we-order-a-light-a",
+      "legacyKey": "English:Shall we order a light appetizer to share while waiting?",
+      "pairId": "20261212-04",
+      "lang": "English",
+      "level": "B1",
+      "topic": "dining",
+      "tags": [
+        "dining"
+      ],
+      "sentence": "Shall we order a light appetizer to share while waiting?",
+      "translation": "기다리는 동안 나눠 먹을 가벼운 전채 요리를 주문할까요?",
+      "cloze": "appetizer",
+      "keyPoints": "Discussing restaurant meal structure.",
+      "vocabIds": [
+        "en-vocab-4-2"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-de-20261212-04-wir-haben-uns-entschiede",
+      "legacyKey": "German:Wir haben uns entschieden, diesmal eine warme Vorspeise zu bestellen.",
+      "pairId": "20261212-04",
+      "lang": "German",
+      "level": "B2",
+      "topic": "dining",
+      "tags": [
+        "dining"
+      ],
+      "sentence": "Wir haben uns entschieden, diesmal eine warme Vorspeise zu bestellen.",
+      "translation": "우리는 이번에 따뜻한 전채 요리를 주문하기로 결정했다.",
+      "cloze": "Vorspeise",
+      "keyPoints": "Expressing choices regarding multi-course meals.",
+      "vocabIds": [
+        "de-vocab-4-2"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-en-20261212-05-it-is-better-not-to-jump",
+      "legacyKey": "English:It is better not to jump to conclusions without enough data.",
+      "pairId": "20261212-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "idiom",
+      "tags": [
+        "idiom"
+      ],
+      "sentence": "It is better not to jump to conclusions without enough data.",
+      "translation": "충분한 데이터 없이 성급한 결론을 내리지 않는 것이 좋다.",
+      "cloze": "jump to conclusions",
+      "keyPoints": "Common idiom for avoiding hasty judgments.",
+      "vocabIds": [
+        "en-vocab-5-2"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "id": "s-de-20261212-05-man-sollte-jegliche-vore",
+      "legacyKey": "German:Man sollte jegliche Voreiligkeit vermeiden, wenn man komplexe Probleme analysiert.",
+      "pairId": "20261212-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "idiom",
+      "tags": [
+        "idiom"
+      ],
+      "sentence": "Man sollte jegliche Voreiligkeit vermeiden, wenn man komplexe Probleme analysiert.",
+      "translation": "복잡한 문제를 분석할 때는 어떠한 성급함도 피해야 한다.",
+      "cloze": "Voreiligkeit",
+      "keyPoints": "Advanced vocabulary for patient and analytical thinking.",
+      "vocabIds": [
+        "de-vocab-5-2"
+      ],
+      "date": "2026-12-12"
+    },
     {
       "id": "s-en-20261211-01-we-reviewed-our-capacity",
       "legacyKey": "English:We reviewed our capacity to set a realistic sprint goal.",

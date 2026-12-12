@@ -1,5 +1,185 @@
 [
   {
+    "id": "en-vocab-1-2",
+    "legacyKey": "English:puncture",
+    "lang": "English",
+    "level": "B1",
+    "word": "puncture",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "타이어 펑크",
+    "example": "I need to fix a puncture before I can ride again.",
+    "tags": [
+      "cycling",
+      "outdoor"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-01"
+  },
+  {
+    "id": "de-vocab-1-2",
+    "legacyKey": "German:der Reifenwechsel",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Reifenwechsel",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Reifenwechsel)",
+    "gender": "der",
+    "plural": "die Reifenwechsel",
+    "meaning": "타이어 교체",
+    "example": "Der Reifenwechsel dauert auf dem Trail normalerweise nur zehn Minuten.",
+    "tags": [
+      "cycling",
+      "outdoor"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-01"
+  },
+  {
+    "id": "en-vocab-2-2",
+    "legacyKey": "English:waterproof",
+    "lang": "English",
+    "level": "A2",
+    "word": "waterproof",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "방수의",
+    "example": "Make sure you wear a waterproof jacket.",
+    "tags": [
+      "outdoor",
+      "gear"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-02"
+  },
+  {
+    "id": "de-vocab-2-2",
+    "legacyKey": "German:die Regenjacke",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Regenjacke",
+    "pos": "noun",
+    "posDetail": "Feminin (die Regenjacken)",
+    "gender": "die",
+    "plural": "die Regenjacken",
+    "meaning": "우비, 레인 자켓",
+    "example": "Die Regenjacke schützt mich vor dem plötzlichen Gewitter.",
+    "tags": [
+      "outdoor",
+      "gear"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-02"
+  },
+  {
+    "id": "de-vocab-3-2",
+    "legacyKey": "German:die Auslage",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Auslage",
+    "pos": "noun",
+    "posDetail": "Feminin (die Auslagen)",
+    "gender": "die",
+    "plural": "die Auslagen",
+    "meaning": "진열대, 쇼윈도",
+    "example": "Die Auslage voller Kuchen sieht sehr lecker aus.",
+    "tags": [
+      "cafe",
+      "bakery"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-03"
+  },
+  {
+    "id": "en-vocab-4-2",
+    "legacyKey": "English:appetizer",
+    "lang": "English",
+    "level": "B1",
+    "word": "appetizer",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "애피타이저, 전채 요리",
+    "example": "We shared a nice appetizer before the main dishes.",
+    "tags": [
+      "dining",
+      "restaurant"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-04"
+  },
+  {
+    "id": "de-vocab-4-2",
+    "legacyKey": "German:die Vorspeise",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Vorspeise",
+    "pos": "noun",
+    "posDetail": "Feminin (die Vorspeisen)",
+    "gender": "die",
+    "plural": "die Vorspeisen",
+    "meaning": "전채 요리, 애피타이저",
+    "example": "Als Vorspeise empfehle ich Ihnen die Tagessuppe.",
+    "tags": [
+      "dining",
+      "restaurant"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-04"
+  },
+  {
+    "id": "en-vocab-5-2",
+    "legacyKey": "English:jump to conclusions",
+    "lang": "English",
+    "level": "B1",
+    "word": "jump to conclusions",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "성급한 결론을 내리다",
+    "example": "Try not to jump to conclusions before checking all facts.",
+    "tags": [
+      "idiom",
+      "expression"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-05"
+  },
+  {
+    "id": "de-vocab-5-2",
+    "legacyKey": "German:die Voreiligkeit",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Voreiligkeit",
+    "pos": "noun",
+    "posDetail": "Feminin",
+    "gender": "die",
+    "plural": null,
+    "meaning": "성급함, 경솔함",
+    "example": "Seine Voreiligkeit führt oft zu Missverständnissen im Team.",
+    "tags": [
+      "idiom",
+      "work"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-12",
+    "pairId": "20261212-05"
+  },
+  {
     "id": "en-capacity",
     "legacyKey": "English:capacity",
     "lang": "English",

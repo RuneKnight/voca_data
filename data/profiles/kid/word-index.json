@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:57:02.599Z",
+  "updatedAt": "2026-12-12T12:12:33.238Z",
   "counts": {
-    "vocab": 121,
-    "sentences": 63,
-    "englishVocab": 121,
+    "vocab": 127,
+    "sentences": 66,
+    "englishVocab": 127,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "tiger",
+      "roar",
+      "yellow",
+      "five",
+      "kite",
+      "fly",
       "climb",
       "ladder",
       "pass",
@@ -134,6 +140,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "The cute tiger can roar loud."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "I have five yellow stars."
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "We can fly a kite in the park."
+    },
     {
       "date": "2026-12-11",
       "lang": "English",
@@ -268,21 +289,6 @@
       "date": "2026-12-04",
       "lang": "English",
       "sentence": "The weekend is coming soon."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "Coco opens the picnic basket for juice."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "Coco eats a purple grape and a green melon."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "Coco gives a half to his friend and they smile."
     }
   ]
 }

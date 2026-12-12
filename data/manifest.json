@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:56:50.976Z",
+  "updatedAt": "2026-12-12T12:11:41.309Z",
   "counts": {
-    "vocab": 725,
-    "sentences": 518,
-    "pairs": 248
+    "vocab": 734,
+    "sentences": 528,
+    "pairs": 253
   },
   "languages": [
     "English",
@@ -28,6 +28,7 @@
     "api",
     "architecture",
     "backend",
+    "bakery",
     "benchmarking",
     "beverage",
     "body",
@@ -63,6 +64,7 @@
     "engineering",
     "equipment",
     "errand",
+    "expression",
     "family",
     "fitness",
     "food",
@@ -147,10 +149,10 @@
     "workplace",
     "workspace"
   ],
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-12",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-12",
+    "cutoffIso": "2026-09-13",
     "recent": "recent.json",
     "archiveMonths": [
       {
@@ -162,8 +164,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 123,
-        "sentenceCount": 110
+        "vocabCount": 132,
+        "sentenceCount": 120
       },
       {
         "month": "2026-11",

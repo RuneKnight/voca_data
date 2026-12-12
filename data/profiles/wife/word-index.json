@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:56:56.757Z",
+  "updatedAt": "2026-12-12T12:12:27.467Z",
   "counts": {
-    "vocab": 123,
-    "sentences": 63,
-    "englishVocab": 123,
+    "vocab": 129,
+    "sentences": 66,
+    "englishVocab": 129,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "pastry",
+      "drizzle",
+      "flea market",
+      "browse",
+      "board game",
+      "popcorn",
       "balance",
       "gather",
       "memorable",
@@ -136,6 +142,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "Could you drizzle some honey over this warm pastry?"
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "Why don't we browse around the flea market this afternoon?"
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "English",
+      "sentence": "Let's make some fresh popcorn and play a fun board game tonight."
+    },
     {
       "date": "2026-12-11",
       "lang": "English",
@@ -270,21 +291,6 @@
       "date": "2026-12-04",
       "lang": "English",
       "sentence": "Trying out a pottery class turned out to be surprisingly therapeutic for my mind."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "Could you please apply the discount and give me the receipt?"
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "Walk straight until you see the big intersection near the landmark."
-    },
-    {
-      "date": "2026-12-03",
-      "lang": "English",
-      "sentence": "Building a morning habit helps me focus better throughout the day."
     }
   ]
 }
