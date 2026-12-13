@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261213-01-pretty-snow-falls-from-t",
+    "legacyKey": "English:Pretty snow falls from the cloudy sky.",
+    "pairId": "kid-20261213-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "weather",
+    "tags": [
+      "weather"
+    ],
+    "sentence": "Pretty snow falls from the cloudy sky.",
+    "translation": "흐린 하늘에서 예쁜 눈이 내려요.",
+    "cloze": "snow falls",
+    "keyPoints": "'snow falls'는 '눈이 내린다'라는 뜻이에요. 하늘에서 하얀 눈송이가 사뿐사뿐 내려오는 겨울 날씨를 말해요.",
+    "vocabIds": [
+      "en-20261213-snow",
+      "en-20261213-sky"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-en-kid-20261213-02-coco-takes-a-short-nap-o",
+    "legacyKey": "English:Coco takes a short nap on the clean rug.",
+    "pairId": "kid-20261213-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "rest",
+    "tags": [
+      "rest"
+    ],
+    "sentence": "Coco takes a short nap on the clean rug.",
+    "translation": "코코가 깨끗한 깔개 위에서 짧은 낮잠을 자요.",
+    "cloze": "takes a short nap",
+    "keyPoints": "'take a nap'은 '낮잠을 자다'라는 표현이에요. 집에서 피곤할 때 편안하게 꿀잠을 자는 상황에 쓸 수 있어요.",
+    "vocabIds": [
+      "en-20261213-nap",
+      "en-20261213-rug"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-en-kid-20261213-03-coco-says-please-with-a",
+    "legacyKey": "English:Coco says please with a polite voice.",
+    "pairId": "kid-20261213-03",
+    "lang": "English",
+    "level": "A1",
+    "topic": "manners",
+    "tags": [
+      "manners"
+    ],
+    "sentence": "Coco says please with a polite voice.",
+    "translation": "코코는 공손한 목소리로 '부탁해요'라고 말해요.",
+    "cloze": "says please",
+    "keyPoints": "'say please'는 정중하게 부탁하는 예의 바른 행동을 나타내요. 친구나 어른에게 무언가를 부탁할 때 꼭 please를 붙여 보아요.",
+    "vocabIds": [
+      "en-20261213-please",
+      "en-20261213-polite"
+    ],
+    "date": "2026-12-13"
+  },
+  {
     "id": "s-en-kid-20261212-01-the-cute-tiger-can-roar",
     "legacyKey": "English:The cute tiger can roar loud.",
     "pairId": "kid-20261212-01",

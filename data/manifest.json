@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:11:41.309Z",
+  "updatedAt": "2026-12-13T09:56:15.979Z",
   "counts": {
-    "vocab": 734,
-    "sentences": 528,
-    "pairs": 253
+    "vocab": 748,
+    "sentences": 538,
+    "pairs": 258
   },
   "languages": [
     "English",
@@ -66,6 +66,7 @@
     "errand",
     "expression",
     "family",
+    "feeling",
     "fitness",
     "food",
     "furniture",
@@ -80,11 +81,13 @@
     "idiom",
     "incident",
     "infrastructure",
+    "kitchen",
     "life",
     "lifestyle",
     "living",
     "maintenance",
     "management",
+    "medical",
     "meeting",
     "memory",
     "metrics",
@@ -96,6 +99,7 @@
     "office",
     "operations",
     "opinion",
+    "organization",
     "outdoor",
     "outing",
     "pastry",
@@ -116,6 +120,7 @@
     "reflection",
     "relax",
     "relaxation",
+    "remedy",
     "restaurant",
     "retroactive",
     "retrospective",
@@ -123,6 +128,7 @@
     "routine",
     "safety",
     "scaling",
+    "schedule",
     "security",
     "service",
     "shopping",
@@ -149,10 +155,10 @@
     "workplace",
     "workspace"
   ],
-  "latestDate": "2026-12-12",
+  "latestDate": "2026-12-13",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-13",
+    "cutoffIso": "2026-09-14",
     "recent": "recent.json",
     "archiveMonths": [
       {
@@ -164,8 +170,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 132,
-        "sentenceCount": 120
+        "vocabCount": 146,
+        "sentenceCount": 130
       },
       {
         "month": "2026-11",

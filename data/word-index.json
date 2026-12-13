@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:11:41.308Z",
+  "updatedAt": "2026-12-13T09:56:15.979Z",
   "counts": {
-    "vocab": 734,
-    "sentences": 528,
-    "englishVocab": 323,
-    "germanVocab": 411
+    "vocab": 748,
+    "sentences": 538,
+    "englishVocab": 327,
+    "germanVocab": 421
   },
   "words": {
     "English": [
+      "sore throat",
+      "scented candle",
+      "board game",
+      "dishwasher",
       "puncture",
       "waterproof",
       "appetizer",
@@ -334,6 +338,16 @@
       "relaxing"
     ],
     "German": [
+      "die Halsschmerzen",
+      "die Linderung",
+      "die Duftkerze",
+      "die Gemütlichkeit",
+      "das Brettspiel",
+      "der Familienkreis",
+      "die Spülmaschine",
+      "der Küchentisch",
+      "der Wandkalender",
+      "der Arzttermin",
       "der Reifenwechsel",
       "die Regenjacke",
       "die Auslage",
@@ -749,6 +763,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "Drinking warm lemon water provides immediate relief when you have a sore throat."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "German",
+      "sentence": "Das Trinken von warmem Zitronenwasser bringt sofortige Linderung, wenn man Halsschmerzen hat."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "I like to light a scented candle in the living room to create a cozy feeling."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "German",
+      "sentence": "Ich zünde gerne eine Duftkerze an, um für mehr Gemütlichkeit zu sorgen."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "Playing an exciting board game with my family made the cold evening fly by."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "German",
+      "sentence": "Ein spannendes Brettspiel im Familienkreis ließ den kalten Abend wie im Flug vergehen."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "We quickly unloaded the dishwasher together before wiping the kitchen table."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "German",
+      "sentence": "Gemeinsam räumten wir die Spülmaschine aus, bevor wir den Küchentisch abwischten."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "I wrote down next week's doctor appointment on the wall calendar so I would not forget it."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "German",
+      "sentence": "Ich notierte den anstehenden Arzttermin auf dem Wandkalender, um ihn keinesfalls zu vergessen."
+    },
+    {
       "date": "2026-12-12",
       "lang": "English",
       "sentence": "I had a sudden puncture on the mountain trail."
@@ -847,56 +911,6 @@
       "date": "2026-12-11",
       "lang": "German",
       "sentence": "Ich habe die Fahrradkette gefettet, bevor ich zu einer Fahrt am Fluss entlang aufgebrochen bin."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "A high cache miss rate slows down the data retrieval process significantly."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "German",
-      "sentence": "Eine hohe Cache-Fehlrate verlangsamt den Datenabrufprozess erheblich."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "We should increase the memory allocation to prevent an unexpected system crash."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "German",
-      "sentence": "Wir sollten die Speicherzuweisung erhöhen, um einen unerwarteten Systemabsturz zu vermeiden."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "I need to pick up my prescription from the local pharmacy before it closes."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "German",
-      "sentence": "Ich muss mein Rezept in der örtlichen Apotheke abholen, bevor sie schließt."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "I checked the bus schedule on my phone so we would not miss the next arrival."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "German",
-      "sentence": "Ich habe den Busfahrplan auf meinem Handy überprüft, damit wir die nächste Ankunft nicht verpassen."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "I always check the glossary at the back of the novel when I encounter unfamiliar words."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "German",
-      "sentence": "Ich schlage immer im Glossar am Ende des Romans nach, wenn ich auf unbekannte Wörter stoße."
     }
   ]
 }

@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:12:33.238Z",
+  "updatedAt": "2026-12-13T09:58:14.385Z",
   "counts": {
-    "vocab": 127,
-    "sentences": 66,
-    "englishVocab": 127,
+    "vocab": 133,
+    "sentences": 69,
+    "englishVocab": 133,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "snow",
+      "sky",
+      "nap",
+      "rug",
+      "please",
+      "polite",
       "tiger",
       "roar",
       "yellow",
@@ -140,6 +146,21 @@
     "German": []
   },
   "recentSentences": [
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "Pretty snow falls from the cloudy sky."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "Coco takes a short nap on the clean rug."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "Coco says please with a polite voice."
+    },
     {
       "date": "2026-12-12",
       "lang": "English",
@@ -274,21 +295,6 @@
       "date": "2026-12-04",
       "lang": "English",
       "sentence": "The weekend will be so fun."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Coco goes up on the seesaw."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Coco can kick the small ball."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "The weekend is coming soon."
     }
   ]
 }

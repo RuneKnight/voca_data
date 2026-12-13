@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:12:27.467Z",
+  "updatedAt": "2026-12-13T09:57:15.905Z",
   "counts": {
-    "vocab": 129,
-    "sentences": 66,
-    "englishVocab": 129,
+    "vocab": 138,
+    "sentences": 69,
+    "englishVocab": 138,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "bubble bath",
+      "loosen",
+      "stiff",
+      "blend",
+      "frozen",
+      "snack",
+      "sleep on it",
+      "rush",
+      "decide",
       "pastry",
       "drizzle",
       "flea market",
@@ -143,6 +152,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "I think I will take a warm bubble bath to loosen my stiff shoulders."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "I blended some frozen berries and yogurt for a quick morning snack."
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "English",
+      "sentence": "There is no rush to decide right now, so why don't we sleep on it?"
+    },
+    {
       "date": "2026-12-12",
       "lang": "English",
       "sentence": "Could you drizzle some honey over this warm pastry?"
@@ -276,21 +300,6 @@
       "date": "2026-12-04",
       "lang": "English",
       "sentence": "I plan to relax on the couch and catch up on some reading tonight."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Could you please review my final bill and let me know when the airport shuttle leaves?"
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "I plan to spend my quiet Sunday doing laundry and clearing out my inbox."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Trying out a pottery class turned out to be surprisingly therapeutic for my mind."
     }
   ]
 }

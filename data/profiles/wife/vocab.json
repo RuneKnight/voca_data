@@ -1,5 +1,185 @@
 [
   {
+    "id": "en-bubble-bath",
+    "legacyKey": "English:bubble bath",
+    "lang": "English",
+    "level": "A2",
+    "word": "bubble bath",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "거품 목욕",
+    "example": "A bubble bath is perfect after a long workday.",
+    "tags": [
+      "daily",
+      "relaxation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-01"
+  },
+  {
+    "id": "en-loosen",
+    "legacyKey": "English:loosen",
+    "lang": "English",
+    "level": "B1",
+    "word": "loosen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "풀다, 완화하다",
+    "example": "Gentle stretching helps loosen tight muscles.",
+    "tags": [
+      "health",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-01"
+  },
+  {
+    "id": "en-stiff",
+    "legacyKey": "English:stiff",
+    "lang": "English",
+    "level": "A2",
+    "word": "stiff",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "뻐근한, 뻣뻣한",
+    "example": "My neck feels stiff from sitting at the desk all day.",
+    "tags": [
+      "health",
+      "body"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-01"
+  },
+  {
+    "id": "en-blend",
+    "legacyKey": "English:blend",
+    "lang": "English",
+    "level": "A2",
+    "word": "blend",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "갈다, 섞다",
+    "example": "Blend the bananas and milk until smooth.",
+    "tags": [
+      "kitchen",
+      "cooking"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-02"
+  },
+  {
+    "id": "en-frozen",
+    "legacyKey": "English:frozen",
+    "lang": "English",
+    "level": "A2",
+    "word": "frozen",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "냉동의, 얼린",
+    "example": "Keep the frozen fruit in the freezer until ready to use.",
+    "tags": [
+      "food",
+      "cooking"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-02"
+  },
+  {
+    "id": "en-snack",
+    "legacyKey": "English:snack",
+    "lang": "English",
+    "level": "A2",
+    "word": "snack",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "간식, 가벼운 식사",
+    "example": "She grabbed a healthy snack between meetings.",
+    "tags": [
+      "food",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-02"
+  },
+  {
+    "id": "en-sleep-on-it",
+    "legacyKey": "English:sleep on it",
+    "lang": "English",
+    "level": "B1",
+    "word": "sleep on it",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "하룻밤 자며 신중히 생각해 보다",
+    "example": "Do not answer immediately; just sleep on it tonight.",
+    "tags": [
+      "idiom",
+      "conversation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-03"
+  },
+  {
+    "id": "en-rush",
+    "legacyKey": "English:rush",
+    "lang": "English",
+    "level": "A2",
+    "word": "rush",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "서두름, 급함",
+    "example": "There is no rush, so take all the time you need.",
+    "tags": [
+      "daily",
+      "expression"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-03"
+  },
+  {
+    "id": "en-decide",
+    "legacyKey": "English:decide",
+    "lang": "English",
+    "level": "A2",
+    "word": "decide",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "결정하다",
+    "example": "Take your time before you decide on the final plan.",
+    "tags": [
+      "mind",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "wife-20261213-03"
+  },
+  {
     "id": "en-pastry-01",
     "legacyKey": "English:pastry",
     "lang": "English",

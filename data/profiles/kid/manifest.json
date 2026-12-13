@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:12:33.239Z",
+  "updatedAt": "2026-12-13T09:58:14.385Z",
   "counts": {
-    "vocab": 127,
-    "sentences": 66,
-    "pairs": 63
+    "vocab": 133,
+    "sentences": 69,
+    "pairs": 66
   },
   "languages": [
     "English",
@@ -55,6 +55,7 @@
     "kindness",
     "lunch",
     "manner",
+    "manners",
     "morning",
     "music",
     "nature",
@@ -64,6 +65,7 @@
     "object",
     "park",
     "party",
+    "personality",
     "picnic",
     "plant",
     "plants",
@@ -99,19 +101,20 @@
     "verbs",
     "weather",
     "weekend",
+    "winter",
     "zoo"
   ],
-  "latestDate": "2026-12-12",
+  "latestDate": "2026-12-13",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-13",
+    "cutoffIso": "2026-09-14",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 67,
-        "sentenceCount": 36
+        "vocabCount": 73,
+        "sentenceCount": 39
       },
       {
         "month": "2026-11",

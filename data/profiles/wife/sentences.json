@@ -1,5 +1,68 @@
 [
   {
+    "id": "s-en-wife-20261213-01-i-think-i-will-take-a-wa",
+    "legacyKey": "English:I think I will take a warm bubble bath to loosen my stiff shoulders.",
+    "pairId": "wife-20261213-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "bath",
+    "tags": [
+      "bath"
+    ],
+    "sentence": "I think I will take a warm bubble bath to loosen my stiff shoulders.",
+    "translation": "뻐근한 어깨를 풀기 위해 따뜻한 거품 목욕을 해야겠어요.",
+    "cloze": "bubble bath",
+    "keyPoints": "'take a bath'는 '목욕하다'라는 기본 표현이며, 여기에 'bubble'을 붙여 거품 목욕을 나타냅니다. 'loosen stiff shoulders'는 뭉친 어깨 근육을 부드럽게 풀어줄 때 자주 쓰는 자연스러운 조합입니다.",
+    "vocabIds": [
+      "en-bubble-bath",
+      "en-loosen",
+      "en-stiff"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-en-wife-20261213-02-i-blended-some-frozen-be",
+    "legacyKey": "English:I blended some frozen berries and yogurt for a quick morning snack.",
+    "pairId": "wife-20261213-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "snack",
+    "tags": [
+      "snack"
+    ],
+    "sentence": "I blended some frozen berries and yogurt for a quick morning snack.",
+    "translation": "간단한 아침 간식으로 냉동 베리와 요거트를 믹서에 갈았어요.",
+    "cloze": "blended",
+    "keyPoints": "'blend'는 믹서기를 이용해 재료를 갈아 섞을 때 흔히 쓰는 동사입니다. 'quick snack'은 바쁜 일상에서 부담 없이 간단히 챙겨 먹는 간식을 나타낼 때 자주 사용됩니다.",
+    "vocabIds": [
+      "en-blend",
+      "en-frozen",
+      "en-snack"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-en-wife-20261213-03-there-is-no-rush-to-deci",
+    "legacyKey": "English:There is no rush to decide right now, so why don't we sleep on it?",
+    "pairId": "wife-20261213-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "advice",
+    "tags": [
+      "advice"
+    ],
+    "sentence": "There is no rush to decide right now, so why don't we sleep on it?",
+    "translation": "지금 당장 결정할 필요는 없으니, 하룻밤 자면서 신중히 생각해 보는 게 어때요?",
+    "cloze": "sleep on it",
+    "keyPoints": "'sleep on it'은 서둘러 결론을 내리지 않고 '하룻밤 푹 자고 다음 날 차분하게 다시 생각해 보다'라는 뜻을 전하는 부드럽고 따뜻한 관용 표현입니다.",
+    "vocabIds": [
+      "en-sleep-on-it",
+      "en-rush",
+      "en-decide"
+    ],
+    "date": "2026-12-13"
+  },
+  {
     "id": "s-en-wife-20261212-01-could-you-drizzle-some-h",
     "legacyKey": "English:Could you drizzle some honey over this warm pastry?",
     "pairId": "wife-20261212-01",

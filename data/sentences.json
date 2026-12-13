@@ -1,5 +1,200 @@
 [
   {
+    "id": "s-en-20261213-01-drinking-warm-lemon-wate",
+    "legacyKey": "English:Drinking warm lemon water provides immediate relief when you have a sore throat.",
+    "pairId": "20261213-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Drinking warm lemon water provides immediate relief when you have a sore throat.",
+    "translation": "목이 따끔거릴 때 따뜻한 레몬 물을 마시면 즉각적인 완화 효과가 있습니다.",
+    "cloze": "sore throat",
+    "keyPoints": "have a sore throat는 '목에 통증이 있다'는 관용 표현이며, provide relief는 '안도/완화를 제공하다'라는 뜻입니다.",
+    "vocabIds": [
+      "en-20261213-01-01"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-de-20261213-01-das-trinken-von-warmem-z",
+    "legacyKey": "German:Das Trinken von warmem Zitronenwasser bringt sofortige Linderung, wenn man Halsschmerzen hat.",
+    "pairId": "20261213-01",
+    "lang": "German",
+    "level": "B1",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Das Trinken von warmem Zitronenwasser bringt sofortige Linderung, wenn man Halsschmerzen hat.",
+    "translation": "목에 통증이 있을 때 따뜻한 레몬 물을 마시면 즉각적인 완화 효과를 가져옵니다.",
+    "cloze": "Linderung",
+    "keyPoints": "Linderung bringen은 '완화를 가져다주다'라는 표현이며, Halsschmerzen haben은 복수형 명사를 목적어로 취합니다.",
+    "vocabIds": [
+      "de-20261213-01-02",
+      "de-20261213-01-03"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-en-20261213-02-i-like-to-light-a-scente",
+    "legacyKey": "English:I like to light a scented candle in the living room to create a cozy feeling.",
+    "pairId": "20261213-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "I like to light a scented candle in the living room to create a cozy feeling.",
+    "translation": "저는 아늑한 느낌을 내기 위해 거실에 향초를 켜 두는 것을 좋아합니다.",
+    "cloze": "scented candle",
+    "keyPoints": "light a candle은 '초를 켜다'라는 뜻이며, create a cozy feeling은 아늑한 분위기를 연출한다는 표현입니다.",
+    "vocabIds": [
+      "en-20261213-02-01"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-de-20261213-02-ich-zuende-gerne-eine-duf",
+    "legacyKey": "German:Ich zünde gerne eine Duftkerze an, um für mehr Gemütlichkeit zu sorgen.",
+    "pairId": "20261213-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "Ich zünde gerne eine Duftkerze an, um für mehr Gemütlichkeit zu sorgen.",
+    "translation": "저는 아늑한 분위기를 더하기 위해 향초 켜는 것을 즐깁니다.",
+    "cloze": "Duftkerze",
+    "keyPoints": "anzünden(불을 켜다/붙이다)은 분리동사이며, für Gemütlichkeit sorgen은 '아늑함을 조성하다'를 뜻합니다.",
+    "vocabIds": [
+      "de-20261213-02-02",
+      "de-20261213-02-03"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-en-20261213-03-playing-an-exciting-boar",
+    "legacyKey": "English:Playing an exciting board game with my family made the cold evening fly by.",
+    "pairId": "20261213-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Playing an exciting board game with my family made the cold evening fly by.",
+    "translation": "가족과 함께 신나는 보드게임을 하니 추운 저녁 시간이 훌쩍 지나갔습니다.",
+    "cloze": "board game",
+    "keyPoints": "make time fly by는 '시간이 쏜살같이 지나가게 만들다'라는 유용한 표현입니다.",
+    "vocabIds": [
+      "en-20261213-03-01"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-de-20261213-03-ein-spannendes-brettspie",
+    "legacyKey": "German:Ein spannendes Brettspiel im Familienkreis ließ den kalten Abend wie im Flug vergehen.",
+    "pairId": "20261213-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Ein spannendes Brettspiel im Familienkreis ließ den kalten Abend wie im Flug vergehen.",
+    "translation": "가족들과 함께한 흥미진진한 보드게임 덕분에 추운 저녁이 순식간에 지나갔습니다.",
+    "cloze": "Brettspiel",
+    "keyPoints": "wie im Flug vergehen은 '눈 깜짝할 새 지나가다'라는 관용구이며, im Familienkreis는 '가족들과 함께'를 의미합니다.",
+    "vocabIds": [
+      "de-20261213-03-02",
+      "de-20261213-03-03"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-en-20261213-04-we-quickly-unloaded-the",
+    "legacyKey": "English:We quickly unloaded the dishwasher together before wiping the kitchen table.",
+    "pairId": "20261213-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "routine",
+    "tags": [
+      "routine"
+    ],
+    "sentence": "We quickly unloaded the dishwasher together before wiping the kitchen table.",
+    "translation": "우리는 식탁을 닦기 전에 서둘러 함께 식기세척기 그릇을 꺼냈습니다.",
+    "cloze": "dishwasher",
+    "keyPoints": "unload the dishwasher는 '식기세척기의 식기를 비우다'라는 가사 관련 단골 표현입니다.",
+    "vocabIds": [
+      "en-20261213-04-01"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-de-20261213-04-gemeinsam-raeumten-wir-di",
+    "legacyKey": "German:Gemeinsam räumten wir die Spülmaschine aus, bevor wir den Küchentisch abwischten.",
+    "pairId": "20261213-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "routine",
+    "tags": [
+      "routine"
+    ],
+    "sentence": "Gemeinsam räumten wir die Spülmaschine aus, bevor wir den Küchentisch abwischten.",
+    "translation": "우리는 식탁을 닦기 전에 함께 식기세척기에서 그릇을 꺼냈습니다.",
+    "cloze": "Spülmaschine",
+    "keyPoints": "ausräumen은 기기나 찬장 속 물건을 비우는 분리동사이며, abwischen은 표면을 닦아내는 동작입니다.",
+    "vocabIds": [
+      "de-20261213-04-02",
+      "de-20261213-04-03"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-en-20261213-05-i-wrote-down-next-week-s",
+    "legacyKey": "English:I wrote down next week's doctor appointment on the wall calendar so I would not forget it.",
+    "pairId": "20261213-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "I wrote down next week's doctor appointment on the wall calendar so I would not forget it.",
+    "translation": "잊어버리지 않도록 다음 주 병원 진료 일정을 벽걸이 달력에 적어 두었습니다.",
+    "cloze": "appointment",
+    "keyPoints": "write down은 '적어두다', doctor appointment는 '병원 진료 예약'을 가리킵니다.",
+    "vocabIds": [
+      "en-appointment"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "id": "s-de-20261213-05-ich-notierte-den-anstehe",
+    "legacyKey": "German:Ich notierte den anstehenden Arzttermin auf dem Wandkalender, um ihn keinesfalls zu vergessen.",
+    "pairId": "20261213-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Ich notierte den anstehenden Arzttermin auf dem Wandkalender, um ihn keinesfalls zu vergessen.",
+    "translation": "절대로 잊지 않도록 다가오는 병원 진료 예약을 벽걸이 달력에 적었습니다.",
+    "cloze": "Wandkalender",
+    "keyPoints": "keinesfalls는 '결코/절대로 ~않다'를 뜻하며, um... zu 부정사 구문으로 목적을 나타냅니다.",
+    "vocabIds": [
+      "de-20261213-05-02",
+      "de-20261213-05-03"
+    ],
+    "date": "2026-12-13"
+  },
+  {
     "id": "s-en-20261212-01-i-had-a-sudden-puncture",
     "legacyKey": "English:I had a sudden puncture on the mountain trail.",
     "pairId": "20261212-01",

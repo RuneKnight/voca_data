@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-20261213-snow",
+    "legacyKey": "English:snow",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "snow",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "눈",
+    "example": "Snow falls from the sky.",
+    "tags": [
+      "weather",
+      "winter"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "kid-20261213-01"
+  },
+  {
+    "id": "en-20261213-sky",
+    "legacyKey": "English:sky",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "sky",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "하늘",
+    "example": "The sky is cloudy today.",
+    "tags": [
+      "nature",
+      "weather"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "kid-20261213-01"
+  },
+  {
+    "id": "en-20261213-nap",
+    "legacyKey": "English:nap",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "nap",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "낮잠",
+    "example": "I take a short nap after lunch.",
+    "tags": [
+      "home",
+      "rest"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "kid-20261213-02"
+  },
+  {
+    "id": "en-20261213-rug",
+    "legacyKey": "English:rug",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "rug",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "깔개, 러그",
+    "example": "The dog sits on the soft rug.",
+    "tags": [
+      "home",
+      "furniture"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "kid-20261213-02"
+  },
+  {
+    "id": "en-20261213-please",
+    "legacyKey": "English:please",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "please",
+    "pos": "other",
+    "posDetail": "Expression",
+    "gender": null,
+    "plural": null,
+    "meaning": "부탁할 때 쓰는 말 (부디, 제발)",
+    "example": "Water, please.",
+    "tags": [
+      "manners",
+      "polite"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "kid-20261213-03"
+  },
+  {
+    "id": "en-20261213-polite",
+    "legacyKey": "English:polite",
+    "lang": "English",
+    "level": "A1",
+    "word": "polite",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "공손한, 예의 바른",
+    "example": "Coco is very polite.",
+    "tags": [
+      "manners",
+      "personality"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-13",
+    "pairId": "kid-20261213-03"
+  },
+  {
     "id": "en-vocab-01-2",
     "legacyKey": "English:tiger",
     "lang": "English",
