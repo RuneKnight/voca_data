@@ -1,5 +1,345 @@
 [
   {
+    "id": "en-message-broker",
+    "legacyKey": "English:message broker",
+    "lang": "English",
+    "level": "B1",
+    "word": "message broker",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "메시지 브로커(서비스 간 메시지 중계 시스템)",
+    "example": "We configured a message broker to queue background tasks.",
+    "tags": [
+      "tech",
+      "architecture"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-01"
+  },
+  {
+    "id": "de-der-nachrichtenbroker",
+    "legacyKey": "German:der Nachrichtenbroker",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Nachrichtenbroker",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Nachrichtenbroker)",
+    "gender": "der",
+    "plural": "die Nachrichtenbroker",
+    "meaning": "메시지 브로커",
+    "example": "Der Nachrichtenbroker verteilt alle eingehenden Ereignisse zuverlässig.",
+    "tags": [
+      "tech",
+      "architecture"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-01"
+  },
+  {
+    "id": "de-der-durchsatz",
+    "legacyKey": "German:der Durchsatz",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Durchsatz",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Durchsätze)",
+    "gender": "der",
+    "plural": "die Durchsätze",
+    "meaning": "처리량",
+    "example": "Wir müssen den Durchsatz während der Spitzenzeiten messen.",
+    "tags": [
+      "tech",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-01"
+  },
+  {
+    "id": "en-circuit-breaker",
+    "legacyKey": "English:circuit breaker",
+    "lang": "English",
+    "level": "B1",
+    "word": "circuit breaker",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "서킷 브레이커(장애 전파 방지 패턴)",
+    "example": "The circuit breaker tripped after several timeouts.",
+    "tags": [
+      "tech",
+      "resilience"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-02"
+  },
+  {
+    "id": "de-der-lasttrennschalter",
+    "legacyKey": "German:der Schutzschalter",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Schutzschalter",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Schutzschalter)",
+    "gender": "der",
+    "plural": "die Schutzschalter",
+    "meaning": "서킷 브레이커(차단 패턴)",
+    "example": "Ein softwarebasierter Schutzschalter verhindert den Totalausfall.",
+    "tags": [
+      "tech",
+      "resilience"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-02"
+  },
+  {
+    "id": "de-das-kaskadieren",
+    "legacyKey": "German:die Kettenreaktion",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Kettenreaktion",
+    "pos": "noun",
+    "posDetail": "Feminin (die Kettenreaktionen)",
+    "gender": "die",
+    "plural": "die Kettenreaktionen",
+    "meaning": "연쇄 반응",
+    "example": "Wir müssen eine unkontrollierte Kettenreaktion im Cluster vermeiden.",
+    "tags": [
+      "tech",
+      "system"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-02"
+  },
+  {
+    "id": "en-acceptance-criteria",
+    "legacyKey": "English:acceptance criteria",
+    "lang": "English",
+    "level": "B1",
+    "word": "acceptance criteria",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "수용 기준(인수 조건)",
+    "example": "Each user story needs unambiguous acceptance criteria.",
+    "tags": [
+      "collaboration",
+      "agile"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-03"
+  },
+  {
+    "id": "en-clarification",
+    "legacyKey": "English:clarification",
+    "lang": "English",
+    "level": "A2",
+    "word": "clarification",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "명확한 설명, 명료화",
+    "example": "We asked the product manager for immediate clarification.",
+    "tags": [
+      "collaboration",
+      "communication"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-03"
+  },
+  {
+    "id": "de-das-akzeptanzkriterium",
+    "legacyKey": "German:das Akzeptanzkriterium",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Akzeptanzkriterium",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Akzeptanzkriterien)",
+    "gender": "das",
+    "plural": "die Akzeptanzkriterien",
+    "meaning": "수용 기준",
+    "example": "Das letzte Akzeptanzkriterium betrifft die Barrierefreiheit.",
+    "tags": [
+      "collaboration",
+      "agile"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-03"
+  },
+  {
+    "id": "de-die-praezisierung",
+    "legacyKey": "German:die Präzisierung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Präzisierung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Präzisierungen)",
+    "gender": "die",
+    "plural": "die Präzisierungen",
+    "meaning": "구체화, 정밀한 명시",
+    "example": "Diese Anforderung bedarf einer weiteren Präzisierung.",
+    "tags": [
+      "collaboration",
+      "communication"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-03"
+  },
+  {
+    "id": "en-handover",
+    "legacyKey": "English:handover",
+    "lang": "English",
+    "level": "B1",
+    "word": "handover",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "인수인계",
+    "example": "Let's organize a quick handover session before your vacation.",
+    "tags": [
+      "collaboration",
+      "work"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-04"
+  },
+  {
+    "id": "en-onboarding",
+    "legacyKey": "English:onboarding",
+    "lang": "English",
+    "level": "B1",
+    "word": "onboarding",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "신규 합류자 적응/온보딩",
+    "example": "The documentation speeds up junior engineer onboarding.",
+    "tags": [
+      "collaboration",
+      "management"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-04"
+  },
+  {
+    "id": "de-die-einarbeitung",
+    "legacyKey": "German:die Einarbeitung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Einarbeitung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Einarbeitungen)",
+    "gender": "die",
+    "plural": "die Einarbeitungen",
+    "meaning": "업무 교육, 온보딩",
+    "example": "Für eine gründliche Einarbeitung steht ein Mentor bereit.",
+    "tags": [
+      "collaboration",
+      "management"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-04"
+  },
+  {
+    "id": "en-thermos",
+    "legacyKey": "English:thermos",
+    "lang": "English",
+    "level": "A2",
+    "word": "thermos",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "보온병",
+    "example": "I poured black coffee into my insulated thermos.",
+    "tags": [
+      "daily",
+      "morning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-05"
+  },
+  {
+    "id": "en-invigorating",
+    "legacyKey": "English:invigorating",
+    "lang": "English",
+    "level": "B1",
+    "word": "invigorating",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "기운을 북돋우는, 상쾌한",
+    "example": "A brisk morning air felt invigorating.",
+    "tags": [
+      "daily",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-05"
+  },
+  {
+    "id": "de-die-thermoskanne",
+    "legacyKey": "German:die Thermoskanne",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Thermoskanne",
+    "pos": "noun",
+    "posDetail": "Feminin (die Thermoskannen)",
+    "gender": "die",
+    "plural": "die Thermoskannen",
+    "meaning": "보온병",
+    "example": "Die Thermoskanne hält den Tee den ganzen Vormittag warm.",
+    "tags": [
+      "daily",
+      "morning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-05"
+  },
+  {
+    "id": "de-belebend",
+    "legacyKey": "German:belebend",
+    "lang": "German",
+    "level": "B2",
+    "word": "belebend",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "생기를 주는, 활력을 불어넣는",
+    "example": "Das kühle Morgenlicht wirkt außerordentlich belebend.",
+    "tags": [
+      "daily",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "20261214-05"
+  },
+  {
     "id": "en-20261213-01-01",
     "legacyKey": "English:sore throat",
     "lang": "English",

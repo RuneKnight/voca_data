@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261214-01-coco-opens-the-door-and",
+    "legacyKey": "English:Coco opens the door and wags his tail.",
+    "pairId": "kid-20261214-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Coco opens the door and wags his tail.",
+    "translation": "코코가 문을 열고 꼬리를 흔들어요.",
+    "cloze": "door",
+    "keyPoints": "아침에 코코가 집에서 문을 열고 기쁘게 꼬리를 흔드는 행동을 표현해요.",
+    "vocabIds": [
+      "en-vocab-01-3",
+      "en-vocab-02-3"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-en-kid-20261214-02-coco-says-hello-to-meet",
+    "legacyKey": "English:Coco says hello to meet a new friend.",
+    "pairId": "kid-20261214-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "school",
+    "tags": [
+      "school"
+    ],
+    "sentence": "Coco says hello to meet a new friend.",
+    "translation": "코코가 새로운 친구를 만나기 위해 안녕이라고 말해요.",
+    "cloze": "meet",
+    "keyPoints": "학교나 친구들과 어울릴 때 새로운 친구를 만나는 반가운 상황이에요.",
+    "vocabIds": [
+      "en-vocab-03-3",
+      "en-vocab-04-3"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-en-kid-20261214-03-coco-drinks-water-from-h",
+    "legacyKey": "English:Coco drinks water from his bowl.",
+    "pairId": "kid-20261214-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "snack",
+    "tags": [
+      "snack"
+    ],
+    "sentence": "Coco drinks water from his bowl.",
+    "translation": "코코가 그릇에서 물을 마셔요.",
+    "cloze": "water",
+    "keyPoints": "신나게 놀고 난 뒤 목이 마를 때 시원한 물을 마시는 간식 시간의 모습이에요.",
+    "vocabIds": [
+      "en-vocab-05-3",
+      "en-vocab-06-3"
+    ],
+    "date": "2026-12-14"
+  },
+  {
     "id": "s-en-kid-20261213-01-pretty-snow-falls-from-t",
     "legacyKey": "English:Pretty snow falls from the cloudy sky.",
     "pairId": "kid-20261213-01",

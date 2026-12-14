@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:57:15.905Z",
+  "updatedAt": "2026-12-14T10:37:49.826Z",
   "counts": {
-    "vocab": 138,
-    "sentences": 69,
-    "englishVocab": 138,
+    "vocab": 147,
+    "sentences": 72,
+    "englishVocab": 147,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "boarding pass",
+      "final call",
+      "proceed",
+      "leftovers",
+      "reheat",
+      "whip up",
+      "screen-free",
+      "journaling",
+      "soothing",
       "bubble bath",
       "loosen",
       "stiff",
@@ -152,6 +161,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "They just made the final call, so please have your boarding pass ready and proceed to the gate."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "If you don't feel like cooking, we can just reheat the leftovers or whip up a quick omelet."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "Having some screen-free time with a bit of journaling brings a soothing end to a busy day."
+    },
+    {
       "date": "2026-12-13",
       "lang": "English",
       "sentence": "I think I will take a warm bubble bath to loosen my stiff shoulders."
@@ -285,21 +309,6 @@
       "date": "2026-12-05",
       "lang": "English",
       "sentence": "Let us grab some fresh avocado toast together on the sunny patio this Sunday morning."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "I would like to use the express checkout and have the receipt forwarded to my email."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "I am going to tidy up the living room and organize my desk today."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "I plan to relax on the couch and catch up on some reading tonight."
     }
   ]
 }

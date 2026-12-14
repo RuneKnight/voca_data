@@ -1,6 +1,346 @@
 {
-  "cutoffIso": "2026-09-14",
+  "cutoffIso": "2026-09-15",
   "vocab": [
+    {
+      "id": "en-message-broker",
+      "legacyKey": "English:message broker",
+      "lang": "English",
+      "level": "B1",
+      "word": "message broker",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "메시지 브로커(서비스 간 메시지 중계 시스템)",
+      "example": "We configured a message broker to queue background tasks.",
+      "tags": [
+        "tech",
+        "architecture"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-01"
+    },
+    {
+      "id": "de-der-nachrichtenbroker",
+      "legacyKey": "German:der Nachrichtenbroker",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Nachrichtenbroker",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Nachrichtenbroker)",
+      "gender": "der",
+      "plural": "die Nachrichtenbroker",
+      "meaning": "메시지 브로커",
+      "example": "Der Nachrichtenbroker verteilt alle eingehenden Ereignisse zuverlässig.",
+      "tags": [
+        "tech",
+        "architecture"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-01"
+    },
+    {
+      "id": "de-der-durchsatz",
+      "legacyKey": "German:der Durchsatz",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Durchsatz",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Durchsätze)",
+      "gender": "der",
+      "plural": "die Durchsätze",
+      "meaning": "처리량",
+      "example": "Wir müssen den Durchsatz während der Spitzenzeiten messen.",
+      "tags": [
+        "tech",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-01"
+    },
+    {
+      "id": "en-circuit-breaker",
+      "legacyKey": "English:circuit breaker",
+      "lang": "English",
+      "level": "B1",
+      "word": "circuit breaker",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "서킷 브레이커(장애 전파 방지 패턴)",
+      "example": "The circuit breaker tripped after several timeouts.",
+      "tags": [
+        "tech",
+        "resilience"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-02"
+    },
+    {
+      "id": "de-der-lasttrennschalter",
+      "legacyKey": "German:der Schutzschalter",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Schutzschalter",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Schutzschalter)",
+      "gender": "der",
+      "plural": "die Schutzschalter",
+      "meaning": "서킷 브레이커(차단 패턴)",
+      "example": "Ein softwarebasierter Schutzschalter verhindert den Totalausfall.",
+      "tags": [
+        "tech",
+        "resilience"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-02"
+    },
+    {
+      "id": "de-das-kaskadieren",
+      "legacyKey": "German:die Kettenreaktion",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Kettenreaktion",
+      "pos": "noun",
+      "posDetail": "Feminin (die Kettenreaktionen)",
+      "gender": "die",
+      "plural": "die Kettenreaktionen",
+      "meaning": "연쇄 반응",
+      "example": "Wir müssen eine unkontrollierte Kettenreaktion im Cluster vermeiden.",
+      "tags": [
+        "tech",
+        "system"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-02"
+    },
+    {
+      "id": "en-acceptance-criteria",
+      "legacyKey": "English:acceptance criteria",
+      "lang": "English",
+      "level": "B1",
+      "word": "acceptance criteria",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "수용 기준(인수 조건)",
+      "example": "Each user story needs unambiguous acceptance criteria.",
+      "tags": [
+        "collaboration",
+        "agile"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-03"
+    },
+    {
+      "id": "en-clarification",
+      "legacyKey": "English:clarification",
+      "lang": "English",
+      "level": "A2",
+      "word": "clarification",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "명확한 설명, 명료화",
+      "example": "We asked the product manager for immediate clarification.",
+      "tags": [
+        "collaboration",
+        "communication"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-03"
+    },
+    {
+      "id": "de-das-akzeptanzkriterium",
+      "legacyKey": "German:das Akzeptanzkriterium",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Akzeptanzkriterium",
+      "pos": "noun",
+      "posDetail": "Neutrum (die Akzeptanzkriterien)",
+      "gender": "das",
+      "plural": "die Akzeptanzkriterien",
+      "meaning": "수용 기준",
+      "example": "Das letzte Akzeptanzkriterium betrifft die Barrierefreiheit.",
+      "tags": [
+        "collaboration",
+        "agile"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-03"
+    },
+    {
+      "id": "de-die-praezisierung",
+      "legacyKey": "German:die Präzisierung",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Präzisierung",
+      "pos": "noun",
+      "posDetail": "Feminin (die Präzisierungen)",
+      "gender": "die",
+      "plural": "die Präzisierungen",
+      "meaning": "구체화, 정밀한 명시",
+      "example": "Diese Anforderung bedarf einer weiteren Präzisierung.",
+      "tags": [
+        "collaboration",
+        "communication"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-03"
+    },
+    {
+      "id": "en-handover",
+      "legacyKey": "English:handover",
+      "lang": "English",
+      "level": "B1",
+      "word": "handover",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "인수인계",
+      "example": "Let's organize a quick handover session before your vacation.",
+      "tags": [
+        "collaboration",
+        "work"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-04"
+    },
+    {
+      "id": "en-onboarding",
+      "legacyKey": "English:onboarding",
+      "lang": "English",
+      "level": "B1",
+      "word": "onboarding",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "신규 합류자 적응/온보딩",
+      "example": "The documentation speeds up junior engineer onboarding.",
+      "tags": [
+        "collaboration",
+        "management"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-04"
+    },
+    {
+      "id": "de-die-einarbeitung",
+      "legacyKey": "German:die Einarbeitung",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Einarbeitung",
+      "pos": "noun",
+      "posDetail": "Feminin (die Einarbeitungen)",
+      "gender": "die",
+      "plural": "die Einarbeitungen",
+      "meaning": "업무 교육, 온보딩",
+      "example": "Für eine gründliche Einarbeitung steht ein Mentor bereit.",
+      "tags": [
+        "collaboration",
+        "management"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-04"
+    },
+    {
+      "id": "en-thermos",
+      "legacyKey": "English:thermos",
+      "lang": "English",
+      "level": "A2",
+      "word": "thermos",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "보온병",
+      "example": "I poured black coffee into my insulated thermos.",
+      "tags": [
+        "daily",
+        "morning"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-05"
+    },
+    {
+      "id": "en-invigorating",
+      "legacyKey": "English:invigorating",
+      "lang": "English",
+      "level": "B1",
+      "word": "invigorating",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "기운을 북돋우는, 상쾌한",
+      "example": "A brisk morning air felt invigorating.",
+      "tags": [
+        "daily",
+        "routine"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-05"
+    },
+    {
+      "id": "de-die-thermoskanne",
+      "legacyKey": "German:die Thermoskanne",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Thermoskanne",
+      "pos": "noun",
+      "posDetail": "Feminin (die Thermoskannen)",
+      "gender": "die",
+      "plural": "die Thermoskannen",
+      "meaning": "보온병",
+      "example": "Die Thermoskanne hält den Tee den ganzen Vormittag warm.",
+      "tags": [
+        "daily",
+        "morning"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-05"
+    },
+    {
+      "id": "de-belebend",
+      "legacyKey": "German:belebend",
+      "lang": "German",
+      "level": "B2",
+      "word": "belebend",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "생기를 주는, 활력을 불어넣는",
+      "example": "Das kühle Morgenlicht wirkt außerordentlich belebend.",
+      "tags": [
+        "daily",
+        "routine"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-14",
+      "pairId": "20261214-05"
+    },
     {
       "id": "en-20261213-01-01",
       "legacyKey": "English:sore throat",
@@ -16781,141 +17121,6 @@
       "Date": "2026-09-15"
     },
     {
-      "id": "en-agenda",
-      "legacyKey": "English:agenda",
-      "lang": "English",
-      "level": "A2",
-      "word": "agenda",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "안건, 의제",
-      "example": "updated agenda",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-14",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "agenda",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "안건, 의제",
-      "Collocation / Example": "updated agenda",
-      "Review Status": "New",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "en-sprint",
-      "legacyKey": "English:sprint",
-      "lang": "English",
-      "level": "A2",
-      "word": "sprint",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "단기 개발 주기",
-      "example": "new sprint",
-      "tags": [
-        "dev"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-14",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "sprint",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "단기 개발 주기",
-      "Collocation / Example": "new sprint",
-      "Review Status": "New",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "de-die-dringlichkeit",
-      "legacyKey": "German:die Dringlichkeit",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Dringlichkeit",
-      "posDetail": "Feminin (Sg.)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "Sg.",
-      "meaning": "시급성, 긴급도",
-      "example": "nach Dringlichkeit ordnen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-14",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Dringlichkeit",
-      "Part of Speech / Gender": "Feminin (Sg.)",
-      "Meaning": "시급성, 긴급도",
-      "Collocation / Example": "nach Dringlichkeit ordnen",
-      "Review Status": "New",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "de-unerlaesslich",
-      "legacyKey": "German:unerlässlich",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "unerlässlich",
-      "posDetail": "Adjektiv",
-      "pos": "adj",
-      "gender": null,
-      "plural": null,
-      "meaning": "필수적인",
-      "example": "unerlässlich sein",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-14",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "unerlässlich",
-      "Part of Speech / Gender": "Adjektiv",
-      "Meaning": "필수적인",
-      "Collocation / Example": "unerlässlich sein",
-      "Review Status": "New",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "de-vorverlegen",
-      "legacyKey": "German:vorverlegen",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "vorverlegen",
-      "posDetail": "Verb (trennbar)",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "(일정을) 앞당기다",
-      "example": "Termin vorverlegen",
-      "tags": [
-        "work"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-14",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "vorverlegen",
-      "Part of Speech / Gender": "Verb (trennbar)",
-      "Meaning": "(일정을) 앞당기다",
-      "Collocation / Example": "Termin vorverlegen",
-      "Review Status": "New",
-      "Date": "2026-09-14"
-    },
-    {
       "id": "en-integrity",
       "legacyKey": "English:integrity",
       "lang": "English",
@@ -17376,6 +17581,206 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261214-01-by-introducing-a-dedicat",
+      "legacyKey": "English:By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput.",
+      "pairId": "20261214-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "architecture",
+      "tags": [
+        "architecture"
+      ],
+      "sentence": "By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput.",
+      "translation": "전용 메시지 브로커를 도입함으로써 우리는 처리 파이프라인을 분리하고 높은 처리량을 유지할 수 있습니다.",
+      "cloze": "message broker",
+      "keyPoints": "전치사구 'By introducing ~'로 수단을 표현하고 decouple(결합도 낮추기)과 throughput(처리량)을 실무 아키텍처 맥락에서 활용합니다.",
+      "vocabIds": [
+        "en-message-broker",
+        "en-throughput"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-de-20261214-01-durch-die-einfuehrung-ein",
+      "legacyKey": "German:Durch die Einführung eines dedizierten Nachrichtenbrokers können wir die Verarbeitungspipeline entkoppeln und einen hohen Durchsatz sicherstellen.",
+      "pairId": "20261214-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "architecture",
+      "tags": [
+        "architecture"
+      ],
+      "sentence": "Durch die Einführung eines dedizierten Nachrichtenbrokers können wir die Verarbeitungspipeline entkoppeln und einen hohen Durchsatz sicherstellen.",
+      "translation": "전용 메시지 브로커를 도입함으로써 우리는 처리 파이프라인을 분리하고 높은 처리량을 보장할 수 있습니다.",
+      "cloze": "Nachrichtenbrokers",
+      "keyPoints": "전치사 'durch'에 2격(Genitiv) 명사구 'die Einführung eines dedizierten Nachrichtenbrokers'가 이어지며, 'entkoppeln' 동사로 결합도 분리를 표현합니다.",
+      "vocabIds": [
+        "de-der-nachrichtenbroker",
+        "de-der-durchsatz"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-en-20261214-02-we-applied-a-circuit-bre",
+      "legacyKey": "English:We applied a circuit breaker pattern so that downstream timeouts do not cascade across other microservices.",
+      "pairId": "20261214-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "resilience",
+      "tags": [
+        "resilience"
+      ],
+      "sentence": "We applied a circuit breaker pattern so that downstream timeouts do not cascade across other microservices.",
+      "translation": "다운스트림 타임아웃이 다른 마이크로서비스들로 연쇄 전파되지 않도록 서킷 브레이커 패턴을 적용했습니다.",
+      "cloze": "circuit breaker",
+      "keyPoints": "목적 접속사 'so that + 주어 + do not ~' 구문으로 시스템 장애 전파 방지 의도를 명확하게 전달합니다.",
+      "vocabIds": [
+        "en-circuit-breaker",
+        "en-cascade"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-de-20261214-02-wir-haben-das-schutzscha",
+      "legacyKey": "German:Wir haben das Schutzschalter-Muster implementiert, damit nachgelagerte Zeitüberschreitungen keine gefährliche Kettenreaktion auslösen.",
+      "pairId": "20261214-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "resilience",
+      "tags": [
+        "resilience"
+      ],
+      "sentence": "Wir haben das Schutzschalter-Muster implementiert, damit nachgelagerte Zeitüberschreitungen keine gefährliche Kettenreaktion auslösen.",
+      "translation": "하위 시스템의 타임아웃이 위험한 연쇄 반응을 일으키지 않도록 보호 차단기(서킷 브레이커) 패턴을 구현했습니다.",
+      "cloze": "Schutzschalter-Muster",
+      "keyPoints": "접속사 'damit'가 이끄는 부문장에서 동사 'auslösen'이 후치되며, 'nachgelagert'(다운스트림의) 형용사가 기술적 뉘앙스를 강화합니다.",
+      "vocabIds": [
+        "de-der-lasttrennschalter",
+        "de-das-kaskadieren"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-en-20261214-03-during-the-refinement-me",
+      "legacyKey": "English:During the refinement meeting, the team requested further clarification on the acceptance criteria before estimation.",
+      "pairId": "20261214-03",
+      "lang": "English",
+      "level": "B1",
+      "topic": "refinement",
+      "tags": [
+        "refinement"
+      ],
+      "sentence": "During the refinement meeting, the team requested further clarification on the acceptance criteria before estimation.",
+      "translation": "백로그 정제 회의 중에 팀은 추정 작업에 들어가기 전 수용 기준에 대한 추가 설명을 요청했습니다.",
+      "cloze": "acceptance criteria",
+      "keyPoints": "'During + 명사' 전치사구와 'request clarification on ~' 표현을 사용해 요구사항 정제 단계를 서술합니다.",
+      "vocabIds": [
+        "en-acceptance-criteria",
+        "en-clarification"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-de-20261214-03-waehrend-der-verfeinerung",
+      "legacyKey": "German:Während der Verfeinerungsrunde bat das Team vor der Aufwandsschätzung um eine zusätzliche Präzisierung der Akzeptanzkriterien.",
+      "pairId": "20261214-03",
+      "lang": "German",
+      "level": "B2",
+      "topic": "refinement",
+      "tags": [
+        "refinement"
+      ],
+      "sentence": "Während der Verfeinerungsrunde bat das Team vor der Aufwandsschätzung um eine zusätzliche Präzisierung der Akzeptanzkriterien.",
+      "translation": "백로그 정제 세션 동안 팀은 공수 산정에 앞서 수용 기준에 대한 추가적인 명확화를 요청했습니다.",
+      "cloze": "Akzeptanzkriterien",
+      "keyPoints": "'bitten um + 4격(Akkusativ)' 구문과 'während + 2격(Genitiv)' 조합으로 정중하고 격식 있는 회의 상황을 묘사합니다.",
+      "vocabIds": [
+        "de-das-akzeptanzkriterium",
+        "de-die-praezisierung"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-en-20261214-04-i-will-prepare-a-brief-h",
+      "legacyKey": "English:I will prepare a brief handover today so that the onboarding of our newcomer goes smoothly.",
+      "pairId": "20261214-04",
+      "lang": "English",
+      "level": "A2",
+      "topic": "standup",
+      "tags": [
+        "standup"
+      ],
+      "sentence": "I will prepare a brief handover today so that the onboarding of our newcomer goes smoothly.",
+      "translation": "새로 오신 분의 온보딩이 원활하게 진행될 수 있도록 오늘 짧은 인수인계 자료를 준비하겠습니다.",
+      "cloze": "handover",
+      "keyPoints": "'prepare a handover'와 'go smoothly(순조롭게 진행되다)'를 사용해 일상 스탠드업 발표를 자연스럽게 표현합니다.",
+      "vocabIds": [
+        "en-handover",
+        "en-onboarding"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-de-20261214-04-ich-bereite-heute-eine-k",
+      "legacyKey": "German:Ich bereite heute eine kurze Übergabe vor, damit die Einarbeitung unseres neuen Kollegen reibungslos verläuft.",
+      "pairId": "20261214-04",
+      "lang": "German",
+      "level": "B1",
+      "topic": "standup",
+      "tags": [
+        "standup"
+      ],
+      "sentence": "Ich bereite heute eine kurze Übergabe vor, damit die Einarbeitung unseres neuen Kollegen reibungslos verläuft.",
+      "translation": "새 동료의 업무 적응이 원활하게 진행되도록 오늘 간단한 인수인계를 준비하겠습니다.",
+      "cloze": "Übergabe",
+      "keyPoints": "분리동사 'vorbereiten'의 분리 활용과 'damit' 절 내 자동사 'verlaufen(경과하다, 진행되다)'의 어순을 익힙니다.",
+      "vocabIds": [
+        "de-die-uebergabe",
+        "de-die-einarbeitung"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-en-20261214-05-filling-my-thermos-with",
+      "legacyKey": "English:Filling my thermos with warm black tea creates an invigorating start before opening the laptop.",
+      "pairId": "20261214-05",
+      "lang": "English",
+      "level": "A2",
+      "topic": "morning",
+      "tags": [
+        "morning"
+      ],
+      "sentence": "Filling my thermos with warm black tea creates an invigorating start before opening the laptop.",
+      "translation": "보온병에 따뜻한 홍차를 채우는 것은 노트북을 열기 전 활기찬 시작을 만들어 줍니다.",
+      "cloze": "thermos",
+      "keyPoints": "동명사 주어 'Filling ~'와 형용사 'invigorating'을 통해 하루 업무를 차분하고 긍정적으로 시작하는 루틴을 나타냅니다.",
+      "vocabIds": [
+        "en-thermos",
+        "en-invigorating"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "id": "s-de-20261214-05-wenn-ich-meine-thermoska",
+      "legacyKey": "German:Wenn ich meine Thermoskanne mit warmem Schwarztee fülle, verschafft mir das einen belebenden Start in den Arbeitstag.",
+      "pairId": "20261214-05",
+      "lang": "German",
+      "level": "B1",
+      "topic": "morning",
+      "tags": [
+        "morning"
+      ],
+      "sentence": "Wenn ich meine Thermoskanne mit warmem Schwarztee fülle, verschafft mir das einen belebenden Start in den Arbeitstag.",
+      "translation": "보온병에 따뜻한 홍차를 채우면 근무일을 활력 있게 시작할 수 있습니다.",
+      "cloze": "Thermoskanne",
+      "keyPoints": "'Wenn' 조건/시간 부문장과 'jemandem etwas verschaffen(누구에게 ~을 마련해 주다)' 표현으로 감각적 모닝 루틴을 서술합니다.",
+      "vocabIds": [
+        "de-die-thermoskanne",
+        "de-belebend"
+      ],
+      "date": "2026-12-14"
+    },
     {
       "id": "s-en-20261213-01-drinking-warm-lemon-wate",
       "legacyKey": "English:Drinking warm lemon water provides immediate relief when you have a sore throat.",
@@ -28631,156 +29036,6 @@
       "Translation": "우리가 함께 표결/조율할 수 있도록, 제안된 수정 사항들을 간단히 발표해 주실 수 있나요?",
       "Key Points": "abstimmen über (~에 대해 조율하다), die Anpassung (수정/조정)",
       "Date": "2026-09-15"
-    },
-    {
-      "id": "s-en-20260914-01-we-need-to-review-the-pr",
-      "legacyKey": "English:We need to review the project goals before we begin the new sprint.",
-      "pairId": "20260914-01",
-      "lang": "English",
-      "level": "A2",
-      "topic": "dev",
-      "tags": [
-        "dev",
-        "work"
-      ],
-      "sentence": "We need to review the project goals before we begin the new sprint.",
-      "translation": "새로운 스프린트를 시작하기 전에 프로젝트 목표를 검토해야 합니다.",
-      "cloze": "review",
-      "keyPoints": "review (검토하다), project goals (프로젝트 목표)",
-      "vocabIds": [
-        "en-sprint"
-      ],
-      "date": "2026-09-14",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "We need to review the project goals before we begin the new sprint.",
-      "Translation": "새로운 스프린트를 시작하기 전에 프로젝트 목표를 검토해야 합니다.",
-      "Key Points": "review (검토하다), project goals (프로젝트 목표)",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "s-en-20260914-02-could-you-share-the-upda",
-      "legacyKey": "English:Could you share the updated agenda for this morning's team sync?",
-      "pairId": "20260914-02",
-      "lang": "English",
-      "level": "A2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Could you share the updated agenda for this morning's team sync?",
-      "translation": "오늘 아침 팀 미팅을 위한 수정된 회의 안건을 공유해 주실 수 있나요?",
-      "cloze": "updated agenda",
-      "keyPoints": "updated agenda (수정된 안건), team sync (팀 회의)",
-      "vocabIds": [
-        "en-agenda"
-      ],
-      "date": "2026-09-14",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "Could you share the updated agenda for this morning's team sync?",
-      "Translation": "오늘 아침 팀 미팅을 위한 수정된 회의 안건을 공유해 주실 수 있나요?",
-      "Key Points": "updated agenda (수정된 안건), team sync (팀 회의)",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "s-en-20260914-03-i-will-prioritize-respon",
-      "legacyKey": "English:I will prioritize responding to user feedback in the upcoming release.",
-      "pairId": "20260914-03",
-      "lang": "English",
-      "level": "A2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "I will prioritize responding to user feedback in the upcoming release.",
-      "translation": "다가오는 배포 버전에서는 사용자 피드백에 대응하는 것을 우선순위로 두겠습니다.",
-      "cloze": "prioritize",
-      "keyPoints": "prioritize (우선시하다), upcoming release (다가오는 배포)",
-      "vocabIds": [
-        "en-prioritize"
-      ],
-      "date": "2026-09-14",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "I will prioritize responding to user feedback in the upcoming release.",
-      "Translation": "다가오는 배포 버전에서는 사용자 피드백에 대응하는 것을 우선순위로 두겠습니다.",
-      "Key Points": "prioritize (우선시하다), upcoming release (다가오는 배포)",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "s-de-20260914-01-zu-beginn-der-neuen-arbe",
-      "legacyKey": "German:Zu Beginn der neuen Arbeitswoche sollten wir die offenen Aufgaben nach ihrer Dringlichkeit ordnen.",
-      "pairId": "20260914-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Zu Beginn der neuen Arbeitswoche sollten wir die offenen Aufgaben nach ihrer Dringlichkeit ordnen.",
-      "translation": "새로운 업무 주를 시작하며, 우리는 미결 과제들을 시급성에 따라 정리해야 합니다.",
-      "cloze": null,
-      "keyPoints": "zu Beginn + Genitiv (~의 시작에), ordnen nach (정리하다)",
-      "vocabIds": [
-        "de-die-dringlichkeit"
-      ],
-      "date": "2026-09-14",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Zu Beginn der neuen Arbeitswoche sollten wir die offenen Aufgaben nach ihrer Dringlichkeit ordnen.",
-      "Translation": "새로운 업무 주를 시작하며, 우리는 미결 과제들을 시급성에 따라 정리해야 합니다.",
-      "Key Points": "zu Beginn + Genitiv (~의 시작에), ordnen nach (정리하다)",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "s-de-20260914-02-es-ist-unerlaesslich-das",
-      "legacyKey": "German:Es ist unerlässlich, dass alle Teammitglieder rechtzeitig über die Änderungen im Zeitplan informiert werden.",
-      "pairId": "20260914-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Es ist unerlässlich, dass alle Teammitglieder rechtzeitig über die Änderungen im Zeitplan informiert werden.",
-      "translation": "모든 팀원이 일정 변경 사항에 대해 제때 정보를 전달받는 것은 필수적입니다.",
-      "cloze": "unerlässlich",
-      "keyPoints": "unerlässlich (필수적인), rechtzeitig (제때에)",
-      "vocabIds": [
-        "de-unerlaesslich"
-      ],
-      "date": "2026-09-14",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Es ist unerlässlich, dass alle Teammitglieder rechtzeitig über die Änderungen im Zeitplan informiert werden.",
-      "Translation": "모든 팀원이 일정 변경 사항에 대해 제때 정보를 전달받는 것은 필수적입니다.",
-      "Key Points": "unerlässlich (필수적인), rechtzeitig (제때에)",
-      "Date": "2026-09-14"
-    },
-    {
-      "id": "s-de-20260914-03-wir-haben-beschlossen-d",
-      "legacyKey": "German:Wir haben beschlossen, den Release-Termin um eine Woche vorzuverlegen, um den Marktbedürfnissen gerecht zu werden.",
-      "pairId": "20260914-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev",
-        "work"
-      ],
-      "sentence": "Wir haben beschlossen, den Release-Termin um eine Woche vorzuverlegen, um den Marktbedürfnissen gerecht zu werden.",
-      "translation": "시장 요구를 충족하기 위해, 우리는 출시 일정을 일주일 앞당기기로 결정했습니다.",
-      "cloze": null,
-      "keyPoints": "beschließen (결정하다), vorverlegen um (~만큼 앞당기다)",
-      "vocabIds": [],
-      "date": "2026-09-14",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Wir haben beschlossen, den Release-Termin um eine Woche vorzuverlegen, um den Marktbedürfnissen gerecht zu werden.",
-      "Translation": "시장 요구를 충족하기 위해, 우리는 출시 일정을 일주일 앞당기기로 결정했습니다.",
-      "Key Points": "beschließen (결정하다), vorverlegen um (~만큼 앞당기다)",
-      "Date": "2026-09-14"
     },
     {
       "id": "s-en-20261030-01-we-initiated-a-deploymen",

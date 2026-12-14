@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:58:14.385Z",
+  "updatedAt": "2026-12-14T10:37:55.723Z",
   "counts": {
-    "vocab": 133,
-    "sentences": 69,
-    "pairs": 66
+    "vocab": 139,
+    "sentences": 72,
+    "pairs": 69
   },
   "languages": [
     "English",
@@ -43,6 +43,7 @@
     "feelings",
     "food",
     "friend",
+    "friends",
     "friendship",
     "fruit",
     "fruits",
@@ -53,6 +54,7 @@
     "home",
     "item",
     "kindness",
+    "kitchen",
     "lunch",
     "manner",
     "manners",
@@ -74,6 +76,7 @@
     "playtime",
     "polite",
     "politeness",
+    "puppy",
     "rest",
     "road",
     "room",
@@ -104,17 +107,17 @@
     "winter",
     "zoo"
   ],
-  "latestDate": "2026-12-13",
+  "latestDate": "2026-12-14",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-14",
+    "cutoffIso": "2026-09-15",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 73,
-        "sentenceCount": 39
+        "vocabCount": 79,
+        "sentenceCount": 42
       },
       {
         "month": "2026-11",

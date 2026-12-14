@@ -2,6 +2,141 @@
   "month": "2026-09",
   "vocab": [
     {
+      "id": "en-agenda",
+      "legacyKey": "English:agenda",
+      "lang": "English",
+      "level": "A2",
+      "word": "agenda",
+      "posDetail": "Noun",
+      "pos": "noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "안건, 의제",
+      "example": "updated agenda",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-14",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "agenda",
+      "Part of Speech / Gender": "Noun",
+      "Meaning": "안건, 의제",
+      "Collocation / Example": "updated agenda",
+      "Review Status": "New",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "en-sprint",
+      "legacyKey": "English:sprint",
+      "lang": "English",
+      "level": "A2",
+      "word": "sprint",
+      "posDetail": "Noun",
+      "pos": "noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "단기 개발 주기",
+      "example": "new sprint",
+      "tags": [
+        "dev"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-14",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "sprint",
+      "Part of Speech / Gender": "Noun",
+      "Meaning": "단기 개발 주기",
+      "Collocation / Example": "new sprint",
+      "Review Status": "New",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "de-die-dringlichkeit",
+      "legacyKey": "German:die Dringlichkeit",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "die Dringlichkeit",
+      "posDetail": "Feminin (Sg.)",
+      "pos": "noun",
+      "gender": "die",
+      "plural": "Sg.",
+      "meaning": "시급성, 긴급도",
+      "example": "nach Dringlichkeit ordnen",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-14",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "die Dringlichkeit",
+      "Part of Speech / Gender": "Feminin (Sg.)",
+      "Meaning": "시급성, 긴급도",
+      "Collocation / Example": "nach Dringlichkeit ordnen",
+      "Review Status": "New",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "de-unerlaesslich",
+      "legacyKey": "German:unerlässlich",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "unerlässlich",
+      "posDetail": "Adjektiv",
+      "pos": "adj",
+      "gender": null,
+      "plural": null,
+      "meaning": "필수적인",
+      "example": "unerlässlich sein",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-14",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "unerlässlich",
+      "Part of Speech / Gender": "Adjektiv",
+      "Meaning": "필수적인",
+      "Collocation / Example": "unerlässlich sein",
+      "Review Status": "New",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "de-vorverlegen",
+      "legacyKey": "German:vorverlegen",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "vorverlegen",
+      "posDetail": "Verb (trennbar)",
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(일정을) 앞당기다",
+      "example": "Termin vorverlegen",
+      "tags": [
+        "work"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-14",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "vorverlegen",
+      "Part of Speech / Gender": "Verb (trennbar)",
+      "Meaning": "(일정을) 앞당기다",
+      "Collocation / Example": "Termin vorverlegen",
+      "Review Status": "New",
+      "Date": "2026-09-14"
+    },
+    {
       "id": "en-pending",
       "legacyKey": "English:pending",
       "lang": "English",
@@ -1137,6 +1272,156 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20260914-01-we-need-to-review-the-pr",
+      "legacyKey": "English:We need to review the project goals before we begin the new sprint.",
+      "pairId": "20260914-01",
+      "lang": "English",
+      "level": "A2",
+      "topic": "dev",
+      "tags": [
+        "dev",
+        "work"
+      ],
+      "sentence": "We need to review the project goals before we begin the new sprint.",
+      "translation": "새로운 스프린트를 시작하기 전에 프로젝트 목표를 검토해야 합니다.",
+      "cloze": "review",
+      "keyPoints": "review (검토하다), project goals (프로젝트 목표)",
+      "vocabIds": [
+        "en-sprint"
+      ],
+      "date": "2026-09-14",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "We need to review the project goals before we begin the new sprint.",
+      "Translation": "새로운 스프린트를 시작하기 전에 프로젝트 목표를 검토해야 합니다.",
+      "Key Points": "review (검토하다), project goals (프로젝트 목표)",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "s-en-20260914-02-could-you-share-the-upda",
+      "legacyKey": "English:Could you share the updated agenda for this morning's team sync?",
+      "pairId": "20260914-02",
+      "lang": "English",
+      "level": "A2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "Could you share the updated agenda for this morning's team sync?",
+      "translation": "오늘 아침 팀 미팅을 위한 수정된 회의 안건을 공유해 주실 수 있나요?",
+      "cloze": "updated agenda",
+      "keyPoints": "updated agenda (수정된 안건), team sync (팀 회의)",
+      "vocabIds": [
+        "en-agenda"
+      ],
+      "date": "2026-09-14",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "Could you share the updated agenda for this morning's team sync?",
+      "Translation": "오늘 아침 팀 미팅을 위한 수정된 회의 안건을 공유해 주실 수 있나요?",
+      "Key Points": "updated agenda (수정된 안건), team sync (팀 회의)",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "s-en-20260914-03-i-will-prioritize-respon",
+      "legacyKey": "English:I will prioritize responding to user feedback in the upcoming release.",
+      "pairId": "20260914-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "dev",
+      "tags": [
+        "dev"
+      ],
+      "sentence": "I will prioritize responding to user feedback in the upcoming release.",
+      "translation": "다가오는 배포 버전에서는 사용자 피드백에 대응하는 것을 우선순위로 두겠습니다.",
+      "cloze": "prioritize",
+      "keyPoints": "prioritize (우선시하다), upcoming release (다가오는 배포)",
+      "vocabIds": [
+        "en-prioritize"
+      ],
+      "date": "2026-09-14",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "I will prioritize responding to user feedback in the upcoming release.",
+      "Translation": "다가오는 배포 버전에서는 사용자 피드백에 대응하는 것을 우선순위로 두겠습니다.",
+      "Key Points": "prioritize (우선시하다), upcoming release (다가오는 배포)",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "s-de-20260914-01-zu-beginn-der-neuen-arbe",
+      "legacyKey": "German:Zu Beginn der neuen Arbeitswoche sollten wir die offenen Aufgaben nach ihrer Dringlichkeit ordnen.",
+      "pairId": "20260914-01",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "dev",
+      "tags": [
+        "dev"
+      ],
+      "sentence": "Zu Beginn der neuen Arbeitswoche sollten wir die offenen Aufgaben nach ihrer Dringlichkeit ordnen.",
+      "translation": "새로운 업무 주를 시작하며, 우리는 미결 과제들을 시급성에 따라 정리해야 합니다.",
+      "cloze": null,
+      "keyPoints": "zu Beginn + Genitiv (~의 시작에), ordnen nach (정리하다)",
+      "vocabIds": [
+        "de-die-dringlichkeit"
+      ],
+      "date": "2026-09-14",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Zu Beginn der neuen Arbeitswoche sollten wir die offenen Aufgaben nach ihrer Dringlichkeit ordnen.",
+      "Translation": "새로운 업무 주를 시작하며, 우리는 미결 과제들을 시급성에 따라 정리해야 합니다.",
+      "Key Points": "zu Beginn + Genitiv (~의 시작에), ordnen nach (정리하다)",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "s-de-20260914-02-es-ist-unerlaesslich-das",
+      "legacyKey": "German:Es ist unerlässlich, dass alle Teammitglieder rechtzeitig über die Änderungen im Zeitplan informiert werden.",
+      "pairId": "20260914-02",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "Es ist unerlässlich, dass alle Teammitglieder rechtzeitig über die Änderungen im Zeitplan informiert werden.",
+      "translation": "모든 팀원이 일정 변경 사항에 대해 제때 정보를 전달받는 것은 필수적입니다.",
+      "cloze": "unerlässlich",
+      "keyPoints": "unerlässlich (필수적인), rechtzeitig (제때에)",
+      "vocabIds": [
+        "de-unerlaesslich"
+      ],
+      "date": "2026-09-14",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Es ist unerlässlich, dass alle Teammitglieder rechtzeitig über die Änderungen im Zeitplan informiert werden.",
+      "Translation": "모든 팀원이 일정 변경 사항에 대해 제때 정보를 전달받는 것은 필수적입니다.",
+      "Key Points": "unerlässlich (필수적인), rechtzeitig (제때에)",
+      "Date": "2026-09-14"
+    },
+    {
+      "id": "s-de-20260914-03-wir-haben-beschlossen-d",
+      "legacyKey": "German:Wir haben beschlossen, den Release-Termin um eine Woche vorzuverlegen, um den Marktbedürfnissen gerecht zu werden.",
+      "pairId": "20260914-03",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "dev",
+      "tags": [
+        "dev",
+        "work"
+      ],
+      "sentence": "Wir haben beschlossen, den Release-Termin um eine Woche vorzuverlegen, um den Marktbedürfnissen gerecht zu werden.",
+      "translation": "시장 요구를 충족하기 위해, 우리는 출시 일정을 일주일 앞당기기로 결정했습니다.",
+      "cloze": null,
+      "keyPoints": "beschließen (결정하다), vorverlegen um (~만큼 앞당기다)",
+      "vocabIds": [],
+      "date": "2026-09-14",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Wir haben beschlossen, den Release-Termin um eine Woche vorzuverlegen, um den Marktbedürfnissen gerecht zu werden.",
+      "Translation": "시장 요구를 충족하기 위해, 우리는 출시 일정을 일주일 앞당기기로 결정했습니다.",
+      "Key Points": "beschließen (결정하다), vorverlegen um (~만큼 앞당기다)",
+      "Date": "2026-09-14"
+    },
     {
       "id": "s-en-20260911-01-we-should-wrap-up-the-pe",
       "legacyKey": "English:We should wrap up the pending tasks before leaving for the weekend.",

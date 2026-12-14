@@ -1,5 +1,185 @@
 [
   {
+    "id": "en-boarding-pass-01",
+    "legacyKey": "English:boarding pass",
+    "lang": "English",
+    "level": "A2",
+    "word": "boarding pass",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "탑승권",
+    "example": "Please have your boarding pass ready at the gate.",
+    "tags": [
+      "travel",
+      "airport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-01"
+  },
+  {
+    "id": "en-final-call-01",
+    "legacyKey": "English:final call",
+    "lang": "English",
+    "level": "B1",
+    "word": "final call",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "마지막 탑승 안내(최종 호출)",
+    "example": "This is the final call for flight 204 to London.",
+    "tags": [
+      "travel",
+      "flight"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-01"
+  },
+  {
+    "id": "en-proceed-01",
+    "legacyKey": "English:proceed",
+    "lang": "English",
+    "level": "B1",
+    "word": "proceed",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "나아가다, 이동하다",
+    "example": "Passengers should proceed directly to Gate 12.",
+    "tags": [
+      "action",
+      "travel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-01"
+  },
+  {
+    "id": "en-leftovers-01",
+    "legacyKey": "English:leftovers",
+    "lang": "English",
+    "level": "A2",
+    "word": "leftovers",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "남은 음식",
+    "example": "We can put the leftovers in the fridge for tomorrow.",
+    "tags": [
+      "daily",
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-02"
+  },
+  {
+    "id": "en-reheat-01",
+    "legacyKey": "English:reheat",
+    "lang": "English",
+    "level": "A2",
+    "word": "reheat",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "다시 데우다",
+    "example": "I will reheat the pasta in the microwave.",
+    "tags": [
+      "kitchen",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-02"
+  },
+  {
+    "id": "en-whip-up-01",
+    "legacyKey": "English:whip up",
+    "lang": "English",
+    "level": "B1",
+    "word": "whip up",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "(음식을) 후딱 만들어 내다",
+    "example": "She can whip up a quick dinner in twenty minutes.",
+    "tags": [
+      "cooking",
+      "idiom"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-02"
+  },
+  {
+    "id": "en-screen-free-01",
+    "legacyKey": "English:screen-free",
+    "lang": "English",
+    "level": "B1",
+    "word": "screen-free",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "전자기기 화면을 보지 않는",
+    "example": "We try to have a screen-free hour before going to sleep.",
+    "tags": [
+      "lifestyle",
+      "wellness"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-03"
+  },
+  {
+    "id": "en-journaling-01",
+    "legacyKey": "English:journaling",
+    "lang": "English",
+    "level": "A2",
+    "word": "journaling",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "일기 쓰기, 기록하기",
+    "example": "Journaling helps me clear my mind at night.",
+    "tags": [
+      "mindfulness",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-03"
+  },
+  {
+    "id": "en-soothing-01",
+    "legacyKey": "English:soothing",
+    "lang": "English",
+    "level": "B1",
+    "word": "soothing",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "마음을 진정시키는, 달래는",
+    "example": "Her voice was calm and soothing.",
+    "tags": [
+      "emotion",
+      "calm"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-14",
+    "pairId": "wife-20261214-03"
+  },
+  {
     "id": "en-bubble-bath",
     "legacyKey": "English:bubble bath",
     "lang": "English",

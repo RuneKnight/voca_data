@@ -1,14 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:56:15.979Z",
+  "updatedAt": "2026-12-14T10:33:27.822Z",
   "counts": {
-    "vocab": 748,
-    "sentences": 538,
-    "englishVocab": 327,
-    "germanVocab": 421
+    "vocab": 765,
+    "sentences": 548,
+    "englishVocab": 335,
+    "germanVocab": 430
   },
   "words": {
     "English": [
+      "message broker",
+      "circuit breaker",
+      "acceptance criteria",
+      "clarification",
+      "handover",
+      "onboarding",
+      "thermos",
+      "invigorating",
       "sore throat",
       "scented candle",
       "board game",
@@ -338,6 +346,15 @@
       "relaxing"
     ],
     "German": [
+      "der Nachrichtenbroker",
+      "der Durchsatz",
+      "der Schutzschalter",
+      "die Kettenreaktion",
+      "das Akzeptanzkriterium",
+      "die Präzisierung",
+      "die Einarbeitung",
+      "die Thermoskanne",
+      "belebend",
       "die Halsschmerzen",
       "die Linderung",
       "die Duftkerze",
@@ -763,6 +780,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "German",
+      "sentence": "Durch die Einführung eines dedizierten Nachrichtenbrokers können wir die Verarbeitungspipeline entkoppeln und einen hohen Durchsatz sicherstellen."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "We applied a circuit breaker pattern so that downstream timeouts do not cascade across other microservices."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "German",
+      "sentence": "Wir haben das Schutzschalter-Muster implementiert, damit nachgelagerte Zeitüberschreitungen keine gefährliche Kettenreaktion auslösen."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "During the refinement meeting, the team requested further clarification on the acceptance criteria before estimation."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "German",
+      "sentence": "Während der Verfeinerungsrunde bat das Team vor der Aufwandsschätzung um eine zusätzliche Präzisierung der Akzeptanzkriterien."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "I will prepare a brief handover today so that the onboarding of our newcomer goes smoothly."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "German",
+      "sentence": "Ich bereite heute eine kurze Übergabe vor, damit die Einarbeitung unseres neuen Kollegen reibungslos verläuft."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "Filling my thermos with warm black tea creates an invigorating start before opening the laptop."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "German",
+      "sentence": "Wenn ich meine Thermoskanne mit warmem Schwarztee fülle, verschafft mir das einen belebenden Start in den Arbeitstag."
+    },
+    {
       "date": "2026-12-13",
       "lang": "English",
       "sentence": "Drinking warm lemon water provides immediate relief when you have a sore throat."
@@ -861,56 +928,6 @@
       "date": "2026-12-12",
       "lang": "German",
       "sentence": "Man sollte jegliche Voreiligkeit vermeiden, wenn man komplexe Probleme analysiert."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "We reviewed our capacity to set a realistic sprint goal."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "German",
-      "sentence": "Wir haben unsere Kapazität überprüft, um ein realistisches Sprintziel festzulegen."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "We identified the root cause of the incident during our retrospective."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "German",
-      "sentence": "Wir haben die Ursache des Vorfalls während unserer Rückschau identifiziert."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "I plan to wash the curtains and organize the living room this Saturday."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "German",
-      "sentence": "Ich habe vor, am Samstag die Vorhänge zu waschen und das Wohnzimmer zu ordnen."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "I bought a fresh bouquet of flowers to brighten up the living room."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "German",
-      "sentence": "Ich habe einen frischen Blumenstrauß gekauft, um die Wohnung zu verschönern."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "I greased the bicycle chain before heading out for a ride along the river."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "German",
-      "sentence": "Ich habe die Fahrradkette gefettet, bevor ich zu einer Fahrt am Fluss entlang aufgebrochen bin."
     }
   ]
 }

@@ -1,5 +1,205 @@
 [
   {
+    "id": "s-en-20261214-01-by-introducing-a-dedicat",
+    "legacyKey": "English:By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput.",
+    "pairId": "20261214-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput.",
+    "translation": "전용 메시지 브로커를 도입함으로써 우리는 처리 파이프라인을 분리하고 높은 처리량을 유지할 수 있습니다.",
+    "cloze": "message broker",
+    "keyPoints": "전치사구 'By introducing ~'로 수단을 표현하고 decouple(결합도 낮추기)과 throughput(처리량)을 실무 아키텍처 맥락에서 활용합니다.",
+    "vocabIds": [
+      "en-message-broker",
+      "en-throughput"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-de-20261214-01-durch-die-einfuehrung-ein",
+    "legacyKey": "German:Durch die Einführung eines dedizierten Nachrichtenbrokers können wir die Verarbeitungspipeline entkoppeln und einen hohen Durchsatz sicherstellen.",
+    "pairId": "20261214-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "Durch die Einführung eines dedizierten Nachrichtenbrokers können wir die Verarbeitungspipeline entkoppeln und einen hohen Durchsatz sicherstellen.",
+    "translation": "전용 메시지 브로커를 도입함으로써 우리는 처리 파이프라인을 분리하고 높은 처리량을 보장할 수 있습니다.",
+    "cloze": "Nachrichtenbrokers",
+    "keyPoints": "전치사 'durch'에 2격(Genitiv) 명사구 'die Einführung eines dedizierten Nachrichtenbrokers'가 이어지며, 'entkoppeln' 동사로 결합도 분리를 표현합니다.",
+    "vocabIds": [
+      "de-der-nachrichtenbroker",
+      "de-der-durchsatz"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-en-20261214-02-we-applied-a-circuit-bre",
+    "legacyKey": "English:We applied a circuit breaker pattern so that downstream timeouts do not cascade across other microservices.",
+    "pairId": "20261214-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "resilience",
+    "tags": [
+      "resilience"
+    ],
+    "sentence": "We applied a circuit breaker pattern so that downstream timeouts do not cascade across other microservices.",
+    "translation": "다운스트림 타임아웃이 다른 마이크로서비스들로 연쇄 전파되지 않도록 서킷 브레이커 패턴을 적용했습니다.",
+    "cloze": "circuit breaker",
+    "keyPoints": "목적 접속사 'so that + 주어 + do not ~' 구문으로 시스템 장애 전파 방지 의도를 명확하게 전달합니다.",
+    "vocabIds": [
+      "en-circuit-breaker",
+      "en-cascade"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-de-20261214-02-wir-haben-das-schutzscha",
+    "legacyKey": "German:Wir haben das Schutzschalter-Muster implementiert, damit nachgelagerte Zeitüberschreitungen keine gefährliche Kettenreaktion auslösen.",
+    "pairId": "20261214-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "resilience",
+    "tags": [
+      "resilience"
+    ],
+    "sentence": "Wir haben das Schutzschalter-Muster implementiert, damit nachgelagerte Zeitüberschreitungen keine gefährliche Kettenreaktion auslösen.",
+    "translation": "하위 시스템의 타임아웃이 위험한 연쇄 반응을 일으키지 않도록 보호 차단기(서킷 브레이커) 패턴을 구현했습니다.",
+    "cloze": "Schutzschalter-Muster",
+    "keyPoints": "접속사 'damit'가 이끄는 부문장에서 동사 'auslösen'이 후치되며, 'nachgelagert'(다운스트림의) 형용사가 기술적 뉘앙스를 강화합니다.",
+    "vocabIds": [
+      "de-der-lasttrennschalter",
+      "de-das-kaskadieren"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-en-20261214-03-during-the-refinement-me",
+    "legacyKey": "English:During the refinement meeting, the team requested further clarification on the acceptance criteria before estimation.",
+    "pairId": "20261214-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "refinement",
+    "tags": [
+      "refinement"
+    ],
+    "sentence": "During the refinement meeting, the team requested further clarification on the acceptance criteria before estimation.",
+    "translation": "백로그 정제 회의 중에 팀은 추정 작업에 들어가기 전 수용 기준에 대한 추가 설명을 요청했습니다.",
+    "cloze": "acceptance criteria",
+    "keyPoints": "'During + 명사' 전치사구와 'request clarification on ~' 표현을 사용해 요구사항 정제 단계를 서술합니다.",
+    "vocabIds": [
+      "en-acceptance-criteria",
+      "en-clarification"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-de-20261214-03-waehrend-der-verfeinerung",
+    "legacyKey": "German:Während der Verfeinerungsrunde bat das Team vor der Aufwandsschätzung um eine zusätzliche Präzisierung der Akzeptanzkriterien.",
+    "pairId": "20261214-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "refinement",
+    "tags": [
+      "refinement"
+    ],
+    "sentence": "Während der Verfeinerungsrunde bat das Team vor der Aufwandsschätzung um eine zusätzliche Präzisierung der Akzeptanzkriterien.",
+    "translation": "백로그 정제 세션 동안 팀은 공수 산정에 앞서 수용 기준에 대한 추가적인 명확화를 요청했습니다.",
+    "cloze": "Akzeptanzkriterien",
+    "keyPoints": "'bitten um + 4격(Akkusativ)' 구문과 'während + 2격(Genitiv)' 조합으로 정중하고 격식 있는 회의 상황을 묘사합니다.",
+    "vocabIds": [
+      "de-das-akzeptanzkriterium",
+      "de-die-praezisierung"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-en-20261214-04-i-will-prepare-a-brief-h",
+    "legacyKey": "English:I will prepare a brief handover today so that the onboarding of our newcomer goes smoothly.",
+    "pairId": "20261214-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "standup",
+    "tags": [
+      "standup"
+    ],
+    "sentence": "I will prepare a brief handover today so that the onboarding of our newcomer goes smoothly.",
+    "translation": "새로 오신 분의 온보딩이 원활하게 진행될 수 있도록 오늘 짧은 인수인계 자료를 준비하겠습니다.",
+    "cloze": "handover",
+    "keyPoints": "'prepare a handover'와 'go smoothly(순조롭게 진행되다)'를 사용해 일상 스탠드업 발표를 자연스럽게 표현합니다.",
+    "vocabIds": [
+      "en-handover",
+      "en-onboarding"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-de-20261214-04-ich-bereite-heute-eine-k",
+    "legacyKey": "German:Ich bereite heute eine kurze Übergabe vor, damit die Einarbeitung unseres neuen Kollegen reibungslos verläuft.",
+    "pairId": "20261214-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "standup",
+    "tags": [
+      "standup"
+    ],
+    "sentence": "Ich bereite heute eine kurze Übergabe vor, damit die Einarbeitung unseres neuen Kollegen reibungslos verläuft.",
+    "translation": "새 동료의 업무 적응이 원활하게 진행되도록 오늘 간단한 인수인계를 준비하겠습니다.",
+    "cloze": "Übergabe",
+    "keyPoints": "분리동사 'vorbereiten'의 분리 활용과 'damit' 절 내 자동사 'verlaufen(경과하다, 진행되다)'의 어순을 익힙니다.",
+    "vocabIds": [
+      "de-die-uebergabe",
+      "de-die-einarbeitung"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-en-20261214-05-filling-my-thermos-with",
+    "legacyKey": "English:Filling my thermos with warm black tea creates an invigorating start before opening the laptop.",
+    "pairId": "20261214-05",
+    "lang": "English",
+    "level": "A2",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Filling my thermos with warm black tea creates an invigorating start before opening the laptop.",
+    "translation": "보온병에 따뜻한 홍차를 채우는 것은 노트북을 열기 전 활기찬 시작을 만들어 줍니다.",
+    "cloze": "thermos",
+    "keyPoints": "동명사 주어 'Filling ~'와 형용사 'invigorating'을 통해 하루 업무를 차분하고 긍정적으로 시작하는 루틴을 나타냅니다.",
+    "vocabIds": [
+      "en-thermos",
+      "en-invigorating"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-de-20261214-05-wenn-ich-meine-thermoska",
+    "legacyKey": "German:Wenn ich meine Thermoskanne mit warmem Schwarztee fülle, verschafft mir das einen belebenden Start in den Arbeitstag.",
+    "pairId": "20261214-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Wenn ich meine Thermoskanne mit warmem Schwarztee fülle, verschafft mir das einen belebenden Start in den Arbeitstag.",
+    "translation": "보온병에 따뜻한 홍차를 채우면 근무일을 활력 있게 시작할 수 있습니다.",
+    "cloze": "Thermoskanne",
+    "keyPoints": "'Wenn' 조건/시간 부문장과 'jemandem etwas verschaffen(누구에게 ~을 마련해 주다)' 표현으로 감각적 모닝 루틴을 서술합니다.",
+    "vocabIds": [
+      "de-die-thermoskanne",
+      "de-belebend"
+    ],
+    "date": "2026-12-14"
+  },
+  {
     "id": "s-en-20261213-01-drinking-warm-lemon-wate",
     "legacyKey": "English:Drinking warm lemon water provides immediate relief when you have a sore throat.",
     "pairId": "20261213-01",

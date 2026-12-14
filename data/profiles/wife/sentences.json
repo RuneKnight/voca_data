@@ -1,5 +1,68 @@
 [
   {
+    "id": "s-en-wife-20261214-01-they-just-made-the-final",
+    "legacyKey": "English:They just made the final call, so please have your boarding pass ready and proceed to the gate.",
+    "pairId": "wife-20261214-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "airport",
+    "tags": [
+      "airport"
+    ],
+    "sentence": "They just made the final call, so please have your boarding pass ready and proceed to the gate.",
+    "translation": "방금 마지막 탑승 안내 방송이 나왔으니 탑승권을 미리 준비하시고 탑승구로 이동해 주세요.",
+    "cloze": "final call",
+    "keyPoints": "항공편 탑승 직전 'final call' 방송을 듣고 신속하게 이동할 때 사용하는 표현입니다.",
+    "vocabIds": [
+      "en-boarding-pass-01",
+      "en-final-call-01",
+      "en-proceed-01"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-en-wife-20261214-02-if-you-don-t-feel-like-c",
+    "legacyKey": "English:If you don't feel like cooking, we can just reheat the leftovers or whip up a quick omelet.",
+    "pairId": "wife-20261214-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cooking",
+    "tags": [
+      "cooking"
+    ],
+    "sentence": "If you don't feel like cooking, we can just reheat the leftovers or whip up a quick omelet.",
+    "translation": "요리하기 귀찮으면 남은 음식을 데워 먹거나 간단히 오믈렛을 후딱 만들어도 돼.",
+    "cloze": "whip up",
+    "keyPoints": "부담 없이 빠르게 음식을 뚝딱 차려낼 때 구어체에서 자주 쓰이는 'whip up' 표현입니다.",
+    "vocabIds": [
+      "en-leftovers-01",
+      "en-reheat-01",
+      "en-whip-up-01"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "id": "s-en-wife-20261214-03-having-some-screen-free",
+    "legacyKey": "English:Having some screen-free time with a bit of journaling brings a soothing end to a busy day.",
+    "pairId": "wife-20261214-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "Having some screen-free time with a bit of journaling brings a soothing end to a busy day.",
+    "translation": "화면을 멀리하고 짧게 일기를 쓰는 시간은 바쁜 하루를 차분하게 마무리해 줘요.",
+    "cloze": "screen-free",
+    "keyPoints": "잠들기 전 스마트폰을 내려놓는 건강한 저녁 루틴을 묘사하는 자연스러운 표현입니다.",
+    "vocabIds": [
+      "en-screen-free-01",
+      "en-journaling-01",
+      "en-soothing-01"
+    ],
+    "date": "2026-12-14"
+  },
+  {
     "id": "s-en-wife-20261213-01-i-think-i-will-take-a-wa",
     "legacyKey": "English:I think I will take a warm bubble bath to loosen my stiff shoulders.",
     "pairId": "wife-20261213-01",

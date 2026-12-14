@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:58:14.385Z",
+  "updatedAt": "2026-12-14T10:37:55.723Z",
   "counts": {
-    "vocab": 133,
-    "sentences": 69,
-    "englishVocab": 133,
+    "vocab": 139,
+    "sentences": 72,
+    "englishVocab": 139,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "door",
+      "tail",
+      "name",
+      "meet",
+      "bowl",
+      "water",
       "snow",
       "sky",
       "nap",
@@ -147,6 +153,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "Coco opens the door and wags his tail."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "Coco says hello to meet a new friend."
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "English",
+      "sentence": "Coco drinks water from his bowl."
+    },
+    {
       "date": "2026-12-13",
       "lang": "English",
       "sentence": "Pretty snow falls from the cloudy sky."
@@ -280,21 +301,6 @@
       "date": "2026-12-05",
       "lang": "English",
       "sentence": "Coco likes to sing and dance."
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Coco plays tag and runs fast!"
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "Throw the disc for Coco!"
-    },
-    {
-      "date": "2026-12-04",
-      "lang": "English",
-      "sentence": "The weekend will be so fun."
     }
   ]
 }

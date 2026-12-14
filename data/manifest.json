@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:56:15.979Z",
+  "updatedAt": "2026-12-14T10:33:27.823Z",
   "counts": {
-    "vocab": 748,
-    "sentences": 538,
-    "pairs": 258
+    "vocab": 765,
+    "sentences": 548,
+    "pairs": 263
   },
   "languages": [
     "English",
@@ -117,10 +117,12 @@
     "productivity",
     "reading",
     "refactoring",
+    "refinement",
     "reflection",
     "relax",
     "relaxation",
     "remedy",
+    "resilience",
     "restaurant",
     "retroactive",
     "retrospective",
@@ -137,10 +139,12 @@
     "sports",
     "sprint",
     "stability",
+    "standup",
     "storage",
     "support",
     "system",
     "teamwork",
+    "tech",
     "time",
     "transit",
     "transport",
@@ -155,23 +159,23 @@
     "workplace",
     "workspace"
   ],
-  "latestDate": "2026-12-13",
+  "latestDate": "2026-12-14",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-14",
+    "cutoffIso": "2026-09-15",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 42,
-        "sentenceCount": 28
+        "vocabCount": 47,
+        "sentenceCount": 34
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 146,
-        "sentenceCount": 130
+        "vocabCount": 163,
+        "sentenceCount": 140
       },
       {
         "month": "2026-11",
