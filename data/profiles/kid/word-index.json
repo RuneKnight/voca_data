@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:37:55.723Z",
+  "updatedAt": "2026-12-17T03:05:51.273Z",
   "counts": {
-    "vocab": 139,
-    "sentences": 72,
-    "englishVocab": 139,
+    "vocab": 145,
+    "sentences": 75,
+    "englishVocab": 145,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "mat",
+      "sit",
+      "pear",
+      "crisp",
+      "plate",
+      "bring",
       "door",
       "tail",
       "name",
@@ -153,6 +159,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "Coco sits on the big red mat."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "The sweet green pear is very crisp."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "Coco brings a clean plate for his friends."
+    },
+    {
       "date": "2026-12-14",
       "lang": "English",
       "sentence": "Coco opens the door and wags his tail."
@@ -286,21 +307,6 @@
       "date": "2026-12-06",
       "lang": "English",
       "sentence": "Coco says sorry to a friend."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "Coco and dad look at the big lion."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "Coco has a small blue car."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "Coco likes to sing and dance."
     }
   ]
 }

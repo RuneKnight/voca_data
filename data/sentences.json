@@ -1,5 +1,204 @@
 [
   {
+    "id": "s-en-20261217-01-we-noticed-a-sudden-spik",
+    "legacyKey": "English:We noticed a sudden spike in latency, so we configured a connection pool to handle client requests.",
+    "pairId": "20261217-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "latency",
+    "tags": [
+      "latency"
+    ],
+    "sentence": "We noticed a sudden spike in latency, so we configured a connection pool to handle client requests.",
+    "translation": "지연 시간의 급증을 감지하여 클라이언트 요청을 효율적으로 처리할 수 있도록 커넥션 풀을 구성했습니다.",
+    "cloze": "connection pool",
+    "keyPoints": "'spike in ~'는 수치나 데이터의 급격한 상승을 묘사할 때 자주 쓰입니다.",
+    "vocabIds": [
+      "en-spike",
+      "en-connection-pool"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-de-20261217-01-wir-bemerkten-einen-ploet",
+    "legacyKey": "German:Wir bemerkten einen plötzlichen Anstieg der Latenz, weshalb wir einen Verbindungspool konfigurierten, um Client-Anfragen zu bewältigen.",
+    "pairId": "20261217-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "latency",
+    "tags": [
+      "latency"
+    ],
+    "sentence": "Wir bemerkten einen plötzlichen Anstieg der Latenz, weshalb wir einen Verbindungspool konfigurierten, um Client-Anfragen zu bewältigen.",
+    "translation": "우리는 급작스러운 지연 시간 증가를 감지했고, 클라이언트 요청을 처리하기 위해 커넥션 풀을 구성했습니다.",
+    "cloze": "Verbindungspool",
+    "keyPoints": "'weshalb'는 후치 접속사로서 부문장을 이끌며 동사가 절 끝으로 이동합니다.",
+    "vocabIds": [
+      "de-der-verbindungspool",
+      "de-bewaeltigen"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-en-20261217-02-partitioning-the-large-l",
+    "legacyKey": "English:Partitioning the large log table significantly reduced query execution time.",
+    "pairId": "20261217-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "partitioning",
+    "tags": [
+      "partitioning"
+    ],
+    "sentence": "Partitioning the large log table significantly reduced query execution time.",
+    "translation": "거대한 로그 테이블을 파티셔닝함으로써 쿼리 실행 시간을 대폭 단축했습니다.",
+    "cloze": "execution time",
+    "keyPoints": "동명사 주어 'Partitioning the large log table' 뒤에 단수 동사 'reduced'가 연결됩니다.",
+    "vocabIds": [
+      "en-execution-time"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-de-20261217-02-die-partitionierung-der",
+    "legacyKey": "German:Die Partitionierung der großen Protokolltabelle reduzierte die Ausführungszeit von Abfragen erheblich.",
+    "pairId": "20261217-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "partitioning",
+    "tags": [
+      "partitioning"
+    ],
+    "sentence": "Die Partitionierung der großen Protokolltabelle reduzierte die Ausführungszeit von Abfragen erheblich.",
+    "translation": "대형 로그 테이블을 파티셔닝한 덕분에 쿼리 실행 시간이 크게 줄어들었습니다.",
+    "cloze": "Ausführungszeit",
+    "keyPoints": "'Die Partitionierung der großen Protokolltabelle'에서 여성 2격(Genitiv) 정관사 'der'와 형용사 어미 '-en'이 쓰였습니다.",
+    "vocabIds": [
+      "de-die-partitionierung",
+      "de-die-ausfuehrungszeit"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-en-20261217-03-my-monthly-ticket-expire",
+    "legacyKey": "English:My monthly ticket expired yesterday, so I bought a weekly pass at the ticket vending machine.",
+    "pairId": "20261217-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "subway",
+    "tags": [
+      "subway"
+    ],
+    "sentence": "My monthly ticket expired yesterday, so I bought a weekly pass at the ticket vending machine.",
+    "translation": "어제 정기권이 만료되어서 자동 발매기에서 1주일권을 구입했습니다.",
+    "cloze": "ticket vending machine",
+    "keyPoints": "'so'는 원인-결과를 연결하는 등위 접속사로 일상 회화에서 널리 쓰입니다.",
+    "vocabIds": [
+      "en-ticket-vending-machine",
+      "en-expire"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-de-20261217-03-meine-monatskarte-ist-ge",
+    "legacyKey": "German:Meine Monatskarte ist gestern abgelaufen, daher kaufte ich mir am Fahrkartenautomaten eine Wochenkarte.",
+    "pairId": "20261217-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "subway",
+    "tags": [
+      "subway"
+    ],
+    "sentence": "Meine Monatskarte ist gestern abgelaufen, daher kaufte ich mir am Fahrkartenautomaten eine Wochenkarte.",
+    "translation": "내 월정기권이 어제 만료되어 승차권 자동 발매기에서 주간권을 구매했습니다.",
+    "cloze": "Fahrkartenautomaten",
+    "keyPoints": "'daher'는 부사이므로 도치가 일어나 바로 뒤에 동사 'kaufte'가 위치합니다.",
+    "vocabIds": [
+      "de-der-fahrkartenautomat",
+      "de-ablaufen"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-en-20261217-04-i-dropped-off-my-wool-co",
+    "legacyKey": "English:I dropped off my wool coat at the dry cleaner this morning to remove stubborn stains.",
+    "pairId": "20261217-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "drycleaning",
+    "tags": [
+      "drycleaning"
+    ],
+    "sentence": "I dropped off my wool coat at the dry cleaner this morning to remove stubborn stains.",
+    "translation": "잘 지워지지 않는 얼룩을 제거하기 위해 오늘 아침 모직 코트를 세탁소에 맡겼습니다.",
+    "cloze": "dry cleaner",
+    "keyPoints": "'drop off'는 물건이나 사람을 목적지에 내려놓거나 맡길 때 쓰이는 구동사입니다.",
+    "vocabIds": [
+      "en-dry-cleaner",
+      "en-stubborn"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-de-20261217-04-ich-habe-heute-morgen-me",
+    "legacyKey": "German:Ich habe heute Morgen meinen Wollmantel in die chemische Reinigung gebracht, um hartnäckige Flecken entfernen zu lassen.",
+    "pairId": "20261217-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "drycleaning",
+    "tags": [
+      "drycleaning"
+    ],
+    "sentence": "Ich habe heute Morgen meinen Wollmantel in die chemische Reinigung gebracht, um hartnäckige Flecken entfernen zu lassen.",
+    "translation": "지우기 힘든 얼룩을 제거하려고 오늘 아침 모직 코트를 세탁소에 맡겼습니다.",
+    "cloze": "chemische Reinigung",
+    "keyPoints": "'um ... entfernen zu lassen' 구문은 사역의 의미(전문가에게 맡겨 지우게 함)를 나타냅니다.",
+    "vocabIds": [
+      "de-die-chemische-reinigung",
+      "de-hartnaeckig"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-en-20261217-05-while-browsing-the-secon",
+    "legacyKey": "English:While browsing the second-hand bookstore, I discovered a rare edition with handwritten notes in the margins.",
+    "pairId": "20261217-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "bookstore",
+    "tags": [
+      "bookstore"
+    ],
+    "sentence": "While browsing the second-hand bookstore, I discovered a rare edition with handwritten notes in the margins.",
+    "translation": "헌책방을 둘러보던 중 여백에 손글씨 메모가 적힌 희귀본을 발견했습니다.",
+    "cloze": "second-hand bookstore",
+    "keyPoints": "'While browsing ~' 분사구문으로 주절의 사건과 동시에 일어난 배경 행동을 나타냅니다.",
+    "vocabIds": [
+      "en-second-hand",
+      "en-margin"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-de-20261217-05-beim-stoebern-im-antiquar",
+    "legacyKey": "German:Beim Stöbern im Antiquariat entdeckte ich eine seltene Ausgabe mit handschriftlichen Notizen am Seitenrand.",
+    "pairId": "20261217-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "bookstore",
+    "tags": [
+      "bookstore"
+    ],
+    "sentence": "Beim Stöbern im Antiquariat entdeckte ich eine seltene Ausgabe mit handschriftlichen Notizen am Seitenrand.",
+    "translation": "헌책방에서 책들을 둘러보던 중 페이지 여백에 손글씨 메모가 남겨진 희귀한 판본을 발견했습니다.",
+    "cloze": "Antiquariat",
+    "keyPoints": "'Beim Stöbern'은 전치사 'bei'와 명사화된 동사(das Stöbern)가 결합하여 '~하던 중에'를 의미합니다.",
+    "vocabIds": [
+      "de-das-antiquariat",
+      "de-der-seitenrand"
+    ],
+    "date": "2026-12-17"
+  },
+  {
     "id": "s-en-20261214-01-by-introducing-a-dedicat",
     "legacyKey": "English:By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput.",
     "pairId": "20261214-01",

@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:37:49.826Z",
+  "updatedAt": "2026-12-17T03:05:11.599Z",
   "counts": {
-    "vocab": 147,
-    "sentences": 72,
-    "englishVocab": 147,
+    "vocab": 152,
+    "sentences": 75,
+    "englishVocab": 152,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "exchange",
+      "refund",
+      "convenient",
+      "direction",
+      "prioritize",
       "boarding pass",
       "final call",
       "proceed",
@@ -161,6 +166,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "Would it be possible to exchange this item or get a refund with my receipt?"
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "Excuse me, could you point me in the direction of the nearest subway station?"
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "Learning to prioritize my daily tasks really helps me balance my time better."
+    },
+    {
       "date": "2026-12-14",
       "lang": "English",
       "sentence": "They just made the final call, so please have your boarding pass ready and proceed to the gate."
@@ -294,21 +314,6 @@
       "date": "2026-12-06",
       "lang": "English",
       "sentence": "Take your time and do it at your own pace without any pressure."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "Could we please split the bill for the two iced americanos we just ordered?"
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "We are planning to set up a nice bonfire in the yard and do some stargazing tonight."
-    },
-    {
-      "date": "2026-12-05",
-      "lang": "English",
-      "sentence": "Let us grab some fresh avocado toast together on the sunny patio this Sunday morning."
     }
   ]
 }

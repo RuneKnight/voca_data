@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:37:55.723Z",
+  "updatedAt": "2026-12-17T03:05:51.273Z",
   "counts": {
-    "vocab": 139,
-    "sentences": 72,
-    "pairs": 69
+    "vocab": 145,
+    "sentences": 75,
+    "pairs": 72
   },
   "languages": [
     "English",
@@ -22,6 +22,7 @@
     "animals",
     "art",
     "bag",
+    "basic",
     "bedroom",
     "body",
     "bus",
@@ -30,6 +31,7 @@
     "color",
     "colors",
     "craft",
+    "daily",
     "day",
     "desc",
     "describing",
@@ -107,17 +109,17 @@
     "winter",
     "zoo"
   ],
-  "latestDate": "2026-12-14",
+  "latestDate": "2026-12-17",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-15",
+    "cutoffIso": "2026-09-18",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 79,
-        "sentenceCount": 42
+        "vocabCount": 85,
+        "sentenceCount": 45
       },
       {
         "month": "2026-11",

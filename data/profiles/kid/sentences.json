@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261217-01-coco-sits-on-the-big-red",
+    "legacyKey": "English:Coco sits on the big red mat.",
+    "pairId": "kid-20261217-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "picnic",
+    "tags": [
+      "picnic"
+    ],
+    "sentence": "Coco sits on the big red mat.",
+    "translation": "코코가 커다란 빨간 돗자리 위에 앉아요.",
+    "cloze": "sits",
+    "keyPoints": "Coco 뒤에는 행동을 나타내는 단어에 s를 붙여 sits가 돼요. 'on the mat'은 '돗자리 위에'라는 뜻이에요.",
+    "vocabIds": [
+      "en-picnic-mat",
+      "en-picnic-sit"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-en-kid-20261217-02-the-sweet-green-pear-is",
+    "legacyKey": "English:The sweet green pear is very crisp.",
+    "pairId": "kid-20261217-02",
+    "lang": "English",
+    "level": "A1",
+    "topic": "food",
+    "tags": [
+      "food"
+    ],
+    "sentence": "The sweet green pear is very crisp.",
+    "translation": "달콤한 초록색 배가 아주 아삭아삭해요.",
+    "cloze": "pear",
+    "keyPoints": "과일 이름 pear는 '배'예요. crisp는 씹었을 때 아삭아삭 신선한 느낌을 말해요.",
+    "vocabIds": [
+      "en-food-pear",
+      "en-food-crisp"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-en-kid-20261217-03-coco-brings-a-clean-plat",
+    "legacyKey": "English:Coco brings a clean plate for his friends.",
+    "pairId": "kid-20261217-03",
+    "lang": "English",
+    "level": "A1",
+    "topic": "sharing",
+    "tags": [
+      "sharing"
+    ],
+    "sentence": "Coco brings a clean plate for his friends.",
+    "translation": "코코가 친구들을 위해 깨끗한 접시를 가져와요.",
+    "cloze": "brings",
+    "keyPoints": "'brings'는 물건을 '가져오다'라는 뜻이에요. 'for his friends'는 '친구들을 위해서'라는 표현이에요.",
+    "vocabIds": [
+      "en-sharing-plate",
+      "en-sharing-bring"
+    ],
+    "date": "2026-12-17"
+  },
+  {
     "id": "s-en-kid-20261214-01-coco-opens-the-door-and",
     "legacyKey": "English:Coco opens the door and wags his tail.",
     "pairId": "kid-20261214-01",

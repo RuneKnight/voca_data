@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261217-01-would-it-be-possible-to",
+    "legacyKey": "English:Would it be possible to exchange this item or get a refund with my receipt?",
+    "pairId": "wife-20261217-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "shopping",
+    "tags": [
+      "shopping"
+    ],
+    "sentence": "Would it be possible to exchange this item or get a refund with my receipt?",
+    "translation": "영수증을 가지고 이 물건을 교환하거나 환불받는 게 가능할까요?",
+    "cloze": "exchange this item",
+    "keyPoints": "Would it be possible to ~ 패턴을 사용해 정중하게 교환이나 환불을 요청하는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-exchange-01",
+      "en-vocab-receipt-02"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-en-wife-20261217-02-excuse-me-could-you-poi",
+    "legacyKey": "English:Excuse me, could you point me in the direction of the nearest subway station?",
+    "pairId": "wife-20261217-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "directions",
+    "tags": [
+      "directions"
+    ],
+    "sentence": "Excuse me, could you point me in the direction of the nearest subway station?",
+    "translation": "실례지만, 가장 가까운 지하철역이 어느 방향인지 알려주시겠어요?",
+    "cloze": "point me in the direction",
+    "keyPoints": "point someone in the direction of ~는 '~가 있는 방향을 알려주다'라는 유용한 길 찾기 표현입니다.",
+    "vocabIds": [
+      "en-vocab-direction-01",
+      "en-vocab-direction-02"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "id": "s-en-wife-20261217-03-learning-to-prioritize-m",
+    "legacyKey": "English:Learning to prioritize my daily tasks really helps me balance my time better.",
+    "pairId": "wife-20261217-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "lifestyle",
+    "tags": [
+      "lifestyle"
+    ],
+    "sentence": "Learning to prioritize my daily tasks really helps me balance my time better.",
+    "translation": "일과 속에서 할 일의 우선순위를 정하는 법을 배우는 것이 시간 관리에 큰 도움이 됩니다.",
+    "cloze": "prioritize my daily tasks",
+    "keyPoints": "prioritize라는 동사를 사용하여 일상에서 중요도를 설정하는 습관을 표현한 문장입니다.",
+    "vocabIds": [
+      "en-vocab-life-01",
+      "en-vocab-02-4"
+    ],
+    "date": "2026-12-17"
+  },
+  {
     "id": "s-en-wife-20261214-01-they-just-made-the-final",
     "legacyKey": "English:They just made the final call, so please have your boarding pass ready and proceed to the gate.",
     "pairId": "wife-20261214-01",

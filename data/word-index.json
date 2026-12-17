@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:33:27.822Z",
+  "updatedAt": "2026-12-17T03:05:05.618Z",
   "counts": {
-    "vocab": 765,
-    "sentences": 548,
-    "englishVocab": 335,
-    "germanVocab": 430
+    "vocab": 783,
+    "sentences": 558,
+    "englishVocab": 344,
+    "germanVocab": 439
   },
   "words": {
     "English": [
+      "spike",
+      "connection pool",
+      "execution time",
+      "ticket vending machine",
+      "expire",
+      "dry cleaner",
+      "stubborn",
+      "second-hand",
+      "margin",
       "message broker",
       "circuit breaker",
       "acceptance criteria",
@@ -346,6 +355,15 @@
       "relaxing"
     ],
     "German": [
+      "der Verbindungspool",
+      "bewältigen",
+      "die Ausführungszeit",
+      "der Fahrkartenautomat",
+      "ablaufen",
+      "die chemische Reinigung",
+      "hartnäckig",
+      "das Antiquariat",
+      "der Seitenrand",
       "der Nachrichtenbroker",
       "der Durchsatz",
       "der Schutzschalter",
@@ -780,6 +798,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "We noticed a sudden spike in latency, so we configured a connection pool to handle client requests."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "German",
+      "sentence": "Wir bemerkten einen plötzlichen Anstieg der Latenz, weshalb wir einen Verbindungspool konfigurierten, um Client-Anfragen zu bewältigen."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "Partitioning the large log table significantly reduced query execution time."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "German",
+      "sentence": "Die Partitionierung der großen Protokolltabelle reduzierte die Ausführungszeit von Abfragen erheblich."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "My monthly ticket expired yesterday, so I bought a weekly pass at the ticket vending machine."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "German",
+      "sentence": "Meine Monatskarte ist gestern abgelaufen, daher kaufte ich mir am Fahrkartenautomaten eine Wochenkarte."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "I dropped off my wool coat at the dry cleaner this morning to remove stubborn stains."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "German",
+      "sentence": "Ich habe heute Morgen meinen Wollmantel in die chemische Reinigung gebracht, um hartnäckige Flecken entfernen zu lassen."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "English",
+      "sentence": "While browsing the second-hand bookstore, I discovered a rare edition with handwritten notes in the margins."
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "German",
+      "sentence": "Beim Stöbern im Antiquariat entdeckte ich eine seltene Ausgabe mit handschriftlichen Notizen am Seitenrand."
+    },
+    {
       "date": "2026-12-14",
       "lang": "English",
       "sentence": "By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput."
@@ -878,56 +946,6 @@
       "date": "2026-12-13",
       "lang": "German",
       "sentence": "Ich notierte den anstehenden Arzttermin auf dem Wandkalender, um ihn keinesfalls zu vergessen."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "I had a sudden puncture on the mountain trail."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "German",
-      "sentence": "Ich musste wegen einer Reifenpanne den Reifenwechsel mitten im Wald durchführen."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "Always pack a waterproof jacket when hiking in uncertain weather."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "German",
-      "sentence": "Ich ziehe meine atmungsaktive Regenjacke an, weil es gleich anfangen wird zu regnen."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "Could I please get a warm latte and a chocolate pastry?"
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "German",
-      "sentence": "Ich schaue mir die Auslage an, um ein frisches Gebäckstück auszuwählen."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "Shall we order a light appetizer to share while waiting?"
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "German",
-      "sentence": "Wir haben uns entschieden, diesmal eine warme Vorspeise zu bestellen."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "It is better not to jump to conclusions without enough data."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "German",
-      "sentence": "Man sollte jegliche Voreiligkeit vermeiden, wenn man komplexe Probleme analysiert."
     }
   ]
 }

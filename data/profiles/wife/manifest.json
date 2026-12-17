@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:37:49.826Z",
+  "updatedAt": "2026-12-17T03:05:11.599Z",
   "counts": {
-    "vocab": 147,
-    "sentences": 72,
-    "pairs": 69
+    "vocab": 152,
+    "sentences": 75,
+    "pairs": 72
   },
   "languages": [
     "English",
@@ -58,6 +58,7 @@
     "grocery",
     "habit",
     "health",
+    "help",
     "hobby",
     "home",
     "homemaking",
@@ -72,6 +73,7 @@
     "mind",
     "mindfulness",
     "mindset",
+    "money",
     "mood",
     "morning",
     "nature",
@@ -104,17 +106,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-14",
+  "latestDate": "2026-12-17",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-15",
+    "cutoffIso": "2026-09-18",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 87,
-        "sentenceCount": 42
+        "vocabCount": 92,
+        "sentenceCount": 45
       },
       {
         "month": "2026-11",

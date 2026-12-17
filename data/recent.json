@@ -1,6 +1,366 @@
 {
-  "cutoffIso": "2026-09-15",
+  "cutoffIso": "2026-09-18",
   "vocab": [
+    {
+      "id": "en-spike",
+      "legacyKey": "English:spike",
+      "lang": "English",
+      "level": "B1",
+      "word": "spike",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "급증, 돌발적 상승",
+      "example": "We noticed a sudden spike in latency.",
+      "tags": [
+        "backend",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-01"
+    },
+    {
+      "id": "en-connection-pool",
+      "legacyKey": "English:connection pool",
+      "lang": "English",
+      "level": "B1",
+      "word": "connection pool",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "커넥션 풀 (재사용 가능한 DB 연결 모음)",
+      "example": "We configured a connection pool to handle client requests.",
+      "tags": [
+        "database",
+        "backend"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-01"
+    },
+    {
+      "id": "de-der-verbindungspool",
+      "legacyKey": "German:der Verbindungspool",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Verbindungspool",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Verbindungspools)",
+      "gender": "der",
+      "plural": "die Verbindungspools",
+      "meaning": "커넥션 풀",
+      "example": "Wir konfigurierten einen Verbindungspool für den Datenbankzugriff.",
+      "tags": [
+        "database",
+        "backend"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-01"
+    },
+    {
+      "id": "de-bewaeltigen",
+      "legacyKey": "German:bewältigen",
+      "lang": "German",
+      "level": "B1",
+      "word": "bewältigen",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "처리하다, 극복하다",
+      "example": "Das System kann hohe Lasten zuverlässig bewältigen.",
+      "tags": [
+        "action",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-01"
+    },
+    {
+      "id": "en-execution-time",
+      "legacyKey": "English:execution time",
+      "lang": "English",
+      "level": "B1",
+      "word": "execution time",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "실행 시간",
+      "example": "The query execution time dropped by half.",
+      "tags": [
+        "database",
+        "metrics"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-02"
+    },
+    {
+      "id": "de-die-ausfuehrungszeit",
+      "legacyKey": "German:die Ausführungszeit",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Ausführungszeit",
+      "pos": "noun",
+      "posDetail": "Feminin (die Ausführungszeiten)",
+      "gender": "die",
+      "plural": "die Ausführungszeiten",
+      "meaning": "실행 시간",
+      "example": "Die Ausführungszeit von Abfragen wurde drastisch gesenkt.",
+      "tags": [
+        "performance",
+        "metrics"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-02"
+    },
+    {
+      "id": "en-ticket-vending-machine",
+      "legacyKey": "English:ticket vending machine",
+      "lang": "English",
+      "level": "A2",
+      "word": "ticket vending machine",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "승차권 자동 발매기",
+      "example": "I bought a ticket at the ticket vending machine.",
+      "tags": [
+        "daily",
+        "transport"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-03"
+    },
+    {
+      "id": "en-expire",
+      "legacyKey": "English:expire",
+      "lang": "English",
+      "level": "B1",
+      "word": "expire",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "만료되다",
+      "example": "My transit card will expire next week.",
+      "tags": [
+        "daily",
+        "status"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-03"
+    },
+    {
+      "id": "de-der-fahrkartenautomat",
+      "legacyKey": "German:der Fahrkartenautomat",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Fahrkartenautomat",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Fahrkartenautomaten)",
+      "gender": "der",
+      "plural": "die Fahrkartenautomaten",
+      "meaning": "승차권 자동 발매기",
+      "example": "Der Fahrkartenautomat akzeptiert nur Kartenzahlung.",
+      "tags": [
+        "daily",
+        "transport"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-03"
+    },
+    {
+      "id": "de-ablaufen",
+      "legacyKey": "German:ablaufen",
+      "lang": "German",
+      "level": "B1",
+      "word": "ablaufen",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "만료되다, 유효기간이 지나다",
+      "example": "Mein Fahrschein ist vor zwei Tagen abgelaufen.",
+      "tags": [
+        "daily",
+        "verb"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-03"
+    },
+    {
+      "id": "en-dry-cleaner",
+      "legacyKey": "English:dry cleaner",
+      "lang": "English",
+      "level": "A2",
+      "word": "dry cleaner",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "세탁소, 드라이클리닝점",
+      "example": "I picked up my suit from the dry cleaner.",
+      "tags": [
+        "daily",
+        "errand"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-04"
+    },
+    {
+      "id": "en-stubborn",
+      "legacyKey": "English:stubborn",
+      "lang": "English",
+      "level": "B1",
+      "word": "stubborn",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "완고한, 잘 지워지지 않는",
+      "example": "This soap removes stubborn coffee stains.",
+      "tags": [
+        "daily",
+        "description"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-04"
+    },
+    {
+      "id": "de-die-chemische-reinigung",
+      "legacyKey": "German:die chemische Reinigung",
+      "lang": "German",
+      "level": "B1",
+      "word": "die chemische Reinigung",
+      "pos": "noun",
+      "posDetail": "Feminin (die chemischen Reinigungen)",
+      "gender": "die",
+      "plural": "die chemischen Reinigungen",
+      "meaning": "세탁소, 드라이클리닝",
+      "example": "Ich bringe meinen Wintermantel in die chemische Reinigung.",
+      "tags": [
+        "daily",
+        "errand"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-04"
+    },
+    {
+      "id": "de-hartnaeckig",
+      "legacyKey": "German:hartnäckig",
+      "lang": "German",
+      "level": "B2",
+      "word": "hartnäckig",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "지우기 힘든, 고질적인",
+      "example": "Hartnäckige Flecken lassen sich schwer mit Wasser auswaschen.",
+      "tags": [
+        "daily",
+        "description"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-04"
+    },
+    {
+      "id": "en-second-hand",
+      "legacyKey": "English:second-hand",
+      "lang": "English",
+      "level": "A2",
+      "word": "second-hand",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "중고의",
+      "example": "She bought a second-hand jacket yesterday.",
+      "tags": [
+        "hobby",
+        "shopping"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-05"
+    },
+    {
+      "id": "en-margin",
+      "legacyKey": "English:margin",
+      "lang": "English",
+      "level": "B1",
+      "word": "margin",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "페이지 여백",
+      "example": "He wrote small notes in the margins of the book.",
+      "tags": [
+        "reading",
+        "hobby"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-05"
+    },
+    {
+      "id": "de-das-antiquariat",
+      "legacyKey": "German:das Antiquariat",
+      "lang": "German",
+      "level": "B2",
+      "word": "das Antiquariat",
+      "pos": "noun",
+      "posDetail": "Neutrum (die Antiquariate)",
+      "gender": "das",
+      "plural": "die Antiquariate",
+      "meaning": "고서점, 헌책방",
+      "example": "In der Altstadt gibt es ein wunderbares Antiquariat.",
+      "tags": [
+        "hobby",
+        "reading"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-05"
+    },
+    {
+      "id": "de-der-seitenrand",
+      "legacyKey": "German:der Seitenrand",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Seitenrand",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Seitenränder)",
+      "gender": "der",
+      "plural": "die Seitenränder",
+      "meaning": "여백, 페이지 가장자리",
+      "example": "Am Seitenrand standen viele interessante Kommentare.",
+      "tags": [
+        "reading",
+        "hobby"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-17",
+      "pairId": "20261217-05"
+    },
     {
       "id": "en-message-broker",
       "legacyKey": "English:message broker",
@@ -16716,411 +17076,6 @@
       "Date": "2026-09-18"
     },
     {
-      "id": "en-deployment",
-      "legacyKey": "English:deployment",
-      "lang": "English",
-      "level": "A2",
-      "word": "deployment",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "배포, 전개",
-      "example": "hold off on deployment",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-17",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "deployment",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "배포, 전개",
-      "Collocation / Example": "hold off on deployment",
-      "Review Status": "New",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "en-critical",
-      "legacyKey": "English:critical",
-      "lang": "English",
-      "level": "A2",
-      "word": "critical",
-      "posDetail": "Adjective",
-      "pos": "adj",
-      "gender": null,
-      "plural": null,
-      "meaning": "치명적인, 중대한",
-      "example": "critical bugs",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-17",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "critical",
-      "Part of Speech / Gender": "Adjective",
-      "Meaning": "치명적인, 중대한",
-      "Collocation / Example": "critical bugs",
-      "Review Status": "New",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "en-hold-off",
-      "legacyKey": "English:hold off",
-      "lang": "English",
-      "level": "A2",
-      "word": "hold off",
-      "posDetail": "Phrasal Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "보류하다, 미루다",
-      "example": "hold off on",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-17",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "hold off",
-      "Part of Speech / Gender": "Phrasal Verb",
-      "Meaning": "보류하다, 미루다",
-      "Collocation / Example": "hold off on",
-      "Review Status": "New",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "de-einwandfrei",
-      "legacyKey": "German:einwandfrei",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "einwandfrei",
-      "posDetail": "Adjektiv",
-      "pos": "adj",
-      "gender": null,
-      "plural": null,
-      "meaning": "문제없는, 완벽한",
-      "example": "einwandfrei funktionieren",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-17",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "einwandfrei",
-      "Part of Speech / Gender": "Adjektiv",
-      "Meaning": "문제없는, 완벽한",
-      "Collocation / Example": "einwandfrei funktionieren",
-      "Review Status": "New",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "en-feature",
-      "legacyKey": "English:feature",
-      "lang": "English",
-      "level": "A2",
-      "word": "feature",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "기능, 특징",
-      "example": "export feature",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-16",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "feature",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "기능, 특징",
-      "Collocation / Example": "export feature",
-      "Review Status": "New",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "en-timeline",
-      "legacyKey": "English:timeline",
-      "lang": "English",
-      "level": "A2",
-      "word": "timeline",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "추진 일정, 타임라인",
-      "example": "planned timeline",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-16",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "timeline",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "추진 일정, 타임라인",
-      "Collocation / Example": "planned timeline",
-      "Review Status": "New",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "de-die-sicherheitsanforderung",
-      "legacyKey": "German:die Sicherheitsanforderung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Sicherheitsanforderung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "보안 요구사항",
-      "example": "Sicherheitsanforderungen einreichen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-16",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Sicherheitsanforderung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "보안 요구사항",
-      "Collocation / Example": "Sicherheitsanforderungen einreichen",
-      "Review Status": "New",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "de-die-verzoegerung",
-      "legacyKey": "German:die Verzögerung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Verzögerung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "지연, 연체",
-      "example": "Verzögerungen vermeiden",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-16",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Verzögerung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "지연, 연체",
-      "Collocation / Example": "Verzögerungen vermeiden",
-      "Review Status": "New",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "de-umsetzen",
-      "legacyKey": "German:umsetzen",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "umsetzen",
-      "posDetail": "Verb (trennbar)",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "실행하다, 구현하다",
-      "example": "Punkte umsetzen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-16",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "umsetzen",
-      "Part of Speech / Gender": "Verb (trennbar)",
-      "Meaning": "실행하다, 구현하다",
-      "Collocation / Example": "Punkte umsetzen",
-      "Review Status": "New",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "en-milestone",
-      "legacyKey": "English:milestone",
-      "lang": "English",
-      "level": "A2",
-      "word": "milestone",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "이정표, 중요 단계",
-      "example": "reach a milestone",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-15",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "milestone",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "이정표, 중요 단계",
-      "Collocation / Example": "reach a milestone",
-      "Review Status": "New",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "en-vendor",
-      "legacyKey": "English:vendor",
-      "lang": "English",
-      "level": "A2",
-      "word": "vendor",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "협력사, 공급업체",
-      "example": "select a vendor",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-15",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "vendor",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "협력사, 공급업체",
-      "Collocation / Example": "select a vendor",
-      "Review Status": "New",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "en-delivery",
-      "legacyKey": "English:delivery",
-      "lang": "English",
-      "level": "A2",
-      "word": "delivery",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "납품, 인도",
-      "example": "delivery date",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-15",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2",
-      "Word/Phrase": "delivery",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "납품, 인도",
-      "Collocation / Example": "delivery date",
-      "Review Status": "New",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "de-der-meilenstein",
-      "legacyKey": "German:der Meilenstein",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "der Meilenstein",
-      "posDetail": "Maskulin (-e)",
-      "pos": "noun",
-      "gender": "der",
-      "plural": "-e",
-      "meaning": "마일스톤, 중요 단계",
-      "example": "Meilensteine definieren",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-15",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "der Meilenstein",
-      "Part of Speech / Gender": "Maskulin (-e)",
-      "Meaning": "마일스톤, 중요 단계",
-      "Collocation / Example": "Meilensteine definieren",
-      "Review Status": "New",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "de-die-bereitstellung",
-      "legacyKey": "German:die Bereitstellung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Bereitstellung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "제공, 조달",
-      "example": "Bereitstellung von Daten",
-      "tags": [
-        "dev"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-15",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Bereitstellung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "제공, 조달",
-      "Collocation / Example": "Bereitstellung von Daten",
-      "Review Status": "New",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "de-die-anpassung",
-      "legacyKey": "German:die Anpassung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Anpassung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "조정, 수정",
-      "example": "Anpassungen vornehmen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-15",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Anpassung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "조정, 수정",
-      "Collocation / Example": "Anpassungen vornehmen",
-      "Review Status": "New",
-      "Date": "2026-09-15"
-    },
-    {
       "id": "en-integrity",
       "legacyKey": "English:integrity",
       "lang": "English",
@@ -17581,6 +17536,205 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261217-01-we-noticed-a-sudden-spik",
+      "legacyKey": "English:We noticed a sudden spike in latency, so we configured a connection pool to handle client requests.",
+      "pairId": "20261217-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "latency",
+      "tags": [
+        "latency"
+      ],
+      "sentence": "We noticed a sudden spike in latency, so we configured a connection pool to handle client requests.",
+      "translation": "지연 시간의 급증을 감지하여 클라이언트 요청을 효율적으로 처리할 수 있도록 커넥션 풀을 구성했습니다.",
+      "cloze": "connection pool",
+      "keyPoints": "'spike in ~'는 수치나 데이터의 급격한 상승을 묘사할 때 자주 쓰입니다.",
+      "vocabIds": [
+        "en-spike",
+        "en-connection-pool"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-de-20261217-01-wir-bemerkten-einen-ploet",
+      "legacyKey": "German:Wir bemerkten einen plötzlichen Anstieg der Latenz, weshalb wir einen Verbindungspool konfigurierten, um Client-Anfragen zu bewältigen.",
+      "pairId": "20261217-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "latency",
+      "tags": [
+        "latency"
+      ],
+      "sentence": "Wir bemerkten einen plötzlichen Anstieg der Latenz, weshalb wir einen Verbindungspool konfigurierten, um Client-Anfragen zu bewältigen.",
+      "translation": "우리는 급작스러운 지연 시간 증가를 감지했고, 클라이언트 요청을 처리하기 위해 커넥션 풀을 구성했습니다.",
+      "cloze": "Verbindungspool",
+      "keyPoints": "'weshalb'는 후치 접속사로서 부문장을 이끌며 동사가 절 끝으로 이동합니다.",
+      "vocabIds": [
+        "de-der-verbindungspool",
+        "de-bewaeltigen"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-en-20261217-02-partitioning-the-large-l",
+      "legacyKey": "English:Partitioning the large log table significantly reduced query execution time.",
+      "pairId": "20261217-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "partitioning",
+      "tags": [
+        "partitioning"
+      ],
+      "sentence": "Partitioning the large log table significantly reduced query execution time.",
+      "translation": "거대한 로그 테이블을 파티셔닝함으로써 쿼리 실행 시간을 대폭 단축했습니다.",
+      "cloze": "execution time",
+      "keyPoints": "동명사 주어 'Partitioning the large log table' 뒤에 단수 동사 'reduced'가 연결됩니다.",
+      "vocabIds": [
+        "en-execution-time"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-de-20261217-02-die-partitionierung-der",
+      "legacyKey": "German:Die Partitionierung der großen Protokolltabelle reduzierte die Ausführungszeit von Abfragen erheblich.",
+      "pairId": "20261217-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "partitioning",
+      "tags": [
+        "partitioning"
+      ],
+      "sentence": "Die Partitionierung der großen Protokolltabelle reduzierte die Ausführungszeit von Abfragen erheblich.",
+      "translation": "대형 로그 테이블을 파티셔닝한 덕분에 쿼리 실행 시간이 크게 줄어들었습니다.",
+      "cloze": "Ausführungszeit",
+      "keyPoints": "'Die Partitionierung der großen Protokolltabelle'에서 여성 2격(Genitiv) 정관사 'der'와 형용사 어미 '-en'이 쓰였습니다.",
+      "vocabIds": [
+        "de-die-partitionierung",
+        "de-die-ausfuehrungszeit"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-en-20261217-03-my-monthly-ticket-expire",
+      "legacyKey": "English:My monthly ticket expired yesterday, so I bought a weekly pass at the ticket vending machine.",
+      "pairId": "20261217-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "subway",
+      "tags": [
+        "subway"
+      ],
+      "sentence": "My monthly ticket expired yesterday, so I bought a weekly pass at the ticket vending machine.",
+      "translation": "어제 정기권이 만료되어서 자동 발매기에서 1주일권을 구입했습니다.",
+      "cloze": "ticket vending machine",
+      "keyPoints": "'so'는 원인-결과를 연결하는 등위 접속사로 일상 회화에서 널리 쓰입니다.",
+      "vocabIds": [
+        "en-ticket-vending-machine",
+        "en-expire"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-de-20261217-03-meine-monatskarte-ist-ge",
+      "legacyKey": "German:Meine Monatskarte ist gestern abgelaufen, daher kaufte ich mir am Fahrkartenautomaten eine Wochenkarte.",
+      "pairId": "20261217-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "subway",
+      "tags": [
+        "subway"
+      ],
+      "sentence": "Meine Monatskarte ist gestern abgelaufen, daher kaufte ich mir am Fahrkartenautomaten eine Wochenkarte.",
+      "translation": "내 월정기권이 어제 만료되어 승차권 자동 발매기에서 주간권을 구매했습니다.",
+      "cloze": "Fahrkartenautomaten",
+      "keyPoints": "'daher'는 부사이므로 도치가 일어나 바로 뒤에 동사 'kaufte'가 위치합니다.",
+      "vocabIds": [
+        "de-der-fahrkartenautomat",
+        "de-ablaufen"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-en-20261217-04-i-dropped-off-my-wool-co",
+      "legacyKey": "English:I dropped off my wool coat at the dry cleaner this morning to remove stubborn stains.",
+      "pairId": "20261217-04",
+      "lang": "English",
+      "level": "B1",
+      "topic": "drycleaning",
+      "tags": [
+        "drycleaning"
+      ],
+      "sentence": "I dropped off my wool coat at the dry cleaner this morning to remove stubborn stains.",
+      "translation": "잘 지워지지 않는 얼룩을 제거하기 위해 오늘 아침 모직 코트를 세탁소에 맡겼습니다.",
+      "cloze": "dry cleaner",
+      "keyPoints": "'drop off'는 물건이나 사람을 목적지에 내려놓거나 맡길 때 쓰이는 구동사입니다.",
+      "vocabIds": [
+        "en-dry-cleaner",
+        "en-stubborn"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-de-20261217-04-ich-habe-heute-morgen-me",
+      "legacyKey": "German:Ich habe heute Morgen meinen Wollmantel in die chemische Reinigung gebracht, um hartnäckige Flecken entfernen zu lassen.",
+      "pairId": "20261217-04",
+      "lang": "German",
+      "level": "B2",
+      "topic": "drycleaning",
+      "tags": [
+        "drycleaning"
+      ],
+      "sentence": "Ich habe heute Morgen meinen Wollmantel in die chemische Reinigung gebracht, um hartnäckige Flecken entfernen zu lassen.",
+      "translation": "지우기 힘든 얼룩을 제거하려고 오늘 아침 모직 코트를 세탁소에 맡겼습니다.",
+      "cloze": "chemische Reinigung",
+      "keyPoints": "'um ... entfernen zu lassen' 구문은 사역의 의미(전문가에게 맡겨 지우게 함)를 나타냅니다.",
+      "vocabIds": [
+        "de-die-chemische-reinigung",
+        "de-hartnaeckig"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-en-20261217-05-while-browsing-the-secon",
+      "legacyKey": "English:While browsing the second-hand bookstore, I discovered a rare edition with handwritten notes in the margins.",
+      "pairId": "20261217-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "bookstore",
+      "tags": [
+        "bookstore"
+      ],
+      "sentence": "While browsing the second-hand bookstore, I discovered a rare edition with handwritten notes in the margins.",
+      "translation": "헌책방을 둘러보던 중 여백에 손글씨 메모가 적힌 희귀본을 발견했습니다.",
+      "cloze": "second-hand bookstore",
+      "keyPoints": "'While browsing ~' 분사구문으로 주절의 사건과 동시에 일어난 배경 행동을 나타냅니다.",
+      "vocabIds": [
+        "en-second-hand",
+        "en-margin"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "id": "s-de-20261217-05-beim-stoebern-im-antiquar",
+      "legacyKey": "German:Beim Stöbern im Antiquariat entdeckte ich eine seltene Ausgabe mit handschriftlichen Notizen am Seitenrand.",
+      "pairId": "20261217-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "bookstore",
+      "tags": [
+        "bookstore"
+      ],
+      "sentence": "Beim Stöbern im Antiquariat entdeckte ich eine seltene Ausgabe mit handschriftlichen Notizen am Seitenrand.",
+      "translation": "헌책방에서 책들을 둘러보던 중 페이지 여백에 손글씨 메모가 남겨진 희귀한 판본을 발견했습니다.",
+      "cloze": "Antiquariat",
+      "keyPoints": "'Beim Stöbern'은 전치사 'bei'와 명사화된 동사(das Stöbern)가 결합하여 '~하던 중에'를 의미합니다.",
+      "vocabIds": [
+        "de-das-antiquariat",
+        "de-der-seitenrand"
+      ],
+      "date": "2026-12-17"
+    },
     {
       "id": "s-en-20261214-01-by-introducing-a-dedicat",
       "legacyKey": "English:By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput.",
@@ -28580,462 +28734,6 @@
       "Translation": "주말 동안 예상치 못한 서버 문제가 발생할 경우, 당직 근무자에게 전화로 연락할 수 있습니다.",
       "Key Points": "Sollten... auftreten (발생할 경우), erreichbar sein (연락이 닿다)",
       "Date": "2026-09-18"
-    },
-    {
-      "id": "s-en-20260917-01-could-you-look-over-the",
-      "legacyKey": "English:Could you look over the test report and let me know what you think?",
-      "pairId": "20260917-01",
-      "lang": "English",
-      "level": "A2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Could you look over the test report and let me know what you think?",
-      "translation": "테스트 보고서를 한번 훑어보시고 어떻게 생각하시는지 알려주실 수 있나요?",
-      "cloze": "look over",
-      "keyPoints": "look over (훑어보다), let me know (알려주다)",
-      "vocabIds": [],
-      "date": "2026-09-17",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "Could you look over the test report and let me know what you think?",
-      "Translation": "테스트 보고서를 한번 훑어보시고 어떻게 생각하시는지 알려주실 수 있나요?",
-      "Key Points": "look over (훑어보다), let me know (알려주다)",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "s-en-20260917-02-we-should-hold-off-on-th",
-      "legacyKey": "English:We should hold off on the deployment until all critical bugs are fixed.",
-      "pairId": "20260917-02",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "We should hold off on the deployment until all critical bugs are fixed.",
-      "translation": "모든 치명적인 버그가 수정될 때까지 배포를 보류해야 합니다.",
-      "cloze": "hold off on",
-      "keyPoints": "hold off on (보류하다), critical (치명적인)",
-      "vocabIds": [
-        "en-deployment",
-        "en-critical",
-        "en-hold-off"
-      ],
-      "date": "2026-09-17",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "We should hold off on the deployment until all critical bugs are fixed.",
-      "Translation": "모든 치명적인 버그가 수정될 때까지 배포를 보류해야 합니다.",
-      "Key Points": "hold off on (보류하다), critical (치명적인)",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "s-en-20260917-03-i-will-write-down-the-ac",
-      "legacyKey": "English:I will write down the action items so everyone stays on the same page.",
-      "pairId": "20260917-03",
-      "lang": "English",
-      "level": "A2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "I will write down the action items so everyone stays on the same page.",
-      "translation": "모두가 동일한 이해를 유지할 수 있도록 실행 항목들을 기록해 두겠습니다.",
-      "cloze": "write down",
-      "keyPoints": "write down (적어두다), on the same page (이해를 같이하는)",
-      "vocabIds": [],
-      "date": "2026-09-17",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "I will write down the action items so everyone stays on the same page.",
-      "Translation": "모두가 동일한 이해를 유지할 수 있도록 실행 항목들을 기록해 두겠습니다.",
-      "Key Points": "write down (적어두다), on the same page (이해를 같이하는)",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "s-de-20260917-01-wir-muessen-sicherstellen",
-      "legacyKey": "German:Wir müssen sicherstellen, dass alle Schnittstellen einwandfrei funktionieren, bevor wir das Update aufspielen.",
-      "pairId": "20260917-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Wir müssen sicherstellen, dass alle Schnittstellen einwandfrei funktionieren, bevor wir das Update aufspielen.",
-      "translation": "업데이트를 적용하기 전에, 모든 인터페이스가 문제없이 작동하는지 확인해야 합니다.",
-      "cloze": "sicherstellen",
-      "keyPoints": "sicherstellen (보장하다), die Schnittstelle (인터페이스)",
-      "vocabIds": [
-        "de-einwandfrei",
-        "de-die-schnittstelle"
-      ],
-      "date": "2026-09-17",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Wir müssen sicherstellen, dass alle Schnittstellen einwandfrei funktionieren, bevor wir das Update aufspielen.",
-      "Translation": "업데이트를 적용하기 전에, 모든 인터페이스가 문제없이 작동하는지 확인해야 합니다.",
-      "Key Points": "sicherstellen (보장하다), die Schnittstelle (인터페이스)",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "s-de-20260917-02-es-empfiehlt-sich-die-p",
-      "legacyKey": "German:Es empfiehlt sich, die Performance-Engpässe systematisch zu analysieren, um langfristige Stabilität zu gewährleisten.",
-      "pairId": "20260917-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Es empfiehlt sich, die Performance-Engpässe systematisch zu analysieren, um langfristige Stabilität zu gewährleisten.",
-      "translation": "장기적인 안정성을 보장하기 위해, 성능 병목 현상을 체계적으로 분석하는 것이 권장됩니다.",
-      "cloze": "gewährleisten",
-      "keyPoints": "der Engpass (병목), gewährleisten (보장하다)",
-      "vocabIds": [
-        "de-gewaehrleisten"
-      ],
-      "date": "2026-09-17",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Es empfiehlt sich, die Performance-Engpässe systematisch zu analysieren, um langfristige Stabilität zu gewährleisten.",
-      "Translation": "장기적인 안정성을 보장하기 위해, 성능 병목 현상을 체계적으로 분석하는 것이 권장됩니다.",
-      "Key Points": "der Engpass (병목), gewährleisten (보장하다)",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "s-de-20260917-03-trotz-des-unerwarteten-m",
-      "legacyKey": "German:Trotz des unerwarteten Mehraufwands konnte das Team die Sicherheitslücke innerhalb kürzester Zeit schließen.",
-      "pairId": "20260917-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Trotz des unerwarteten Mehraufwands konnte das Team die Sicherheitslücke innerhalb kürzester Zeit schließen.",
-      "translation": "예상치 못한 추가 공수에도 불구하고, 팀은 최단 시간 내에 보안 취약점을 해결할 수 있었습니다.",
-      "cloze": null,
-      "keyPoints": "der Mehraufwand (추가 공수), Sicherheitslücke schließen (보안 취약점을 해결하다)",
-      "vocabIds": [
-        "de-der-mehraufwand"
-      ],
-      "date": "2026-09-17",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Trotz des unerwarteten Mehraufwands konnte das Team die Sicherheitslücke innerhalb kürzester Zeit schließen.",
-      "Translation": "예상치 못한 추가 공수에도 불구하고, 팀은 최단 시간 내에 보안 취약점을 해결할 수 있었습니다.",
-      "Key Points": "der Mehraufwand (추가 공수), Sicherheitslücke schließen (보안 취약점을 해결하다)",
-      "Date": "2026-09-17"
-    },
-    {
-      "id": "s-en-20260916-01-the-client-asked-us-to-a",
-      "legacyKey": "English:The client asked us to add an export feature to the current dashboard.",
-      "pairId": "20260916-01",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "The client asked us to add an export feature to the current dashboard.",
-      "translation": "고객 측에서 현재 대시보드에 내보내기 기능을 추가해 달라고 요청했습니다.",
-      "cloze": "export feature",
-      "keyPoints": "ask someone to (요청하다), export feature (내보내기 기능)",
-      "vocabIds": [
-        "en-feature"
-      ],
-      "date": "2026-09-16",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "The client asked us to add an export feature to the current dashboard.",
-      "Translation": "고객 측에서 현재 대시보드에 내보내기 기능을 추가해 달라고 요청했습니다.",
-      "Key Points": "ask someone to (요청하다), export feature (내보내기 기능)",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "s-en-20260916-02-if-we-include-this-chang",
-      "legacyKey": "English:If we include this change now, it might affect our planned testing timeline.",
-      "pairId": "20260916-02",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "If we include this change now, it might affect our planned testing timeline.",
-      "translation": "If we include this change now, it might affect our planned testing timeline.",
-      "cloze": "might affect",
-      "keyPoints": "might affect (영향을 줄지 모른다), timeline (일정 계획)",
-      "vocabIds": [
-        "en-timeline"
-      ],
-      "date": "2026-09-16",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "If we include this change now, it might affect our planned testing timeline.",
-      "Translation": "If we include this change now, it might affect our planned testing timeline.",
-      "Key Points": "might affect (영향을 줄지 모른다), timeline (일정 계획)",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "s-en-20260916-03-let-s-schedule-a-quick-c",
-      "legacyKey": "English:Let's schedule a quick call to discuss whether to postpone it to the next release.",
-      "pairId": "20260916-03",
-      "lang": "English",
-      "level": "A2",
-      "topic": "dev",
-      "tags": [
-        "dev",
-        "work"
-      ],
-      "sentence": "Let's schedule a quick call to discuss whether to postpone it to the next release.",
-      "translation": "이 기능을 다음 배포로 연기할지 논의하기 위해 짧은 통화 일정을 잡읍시다.",
-      "cloze": "postpone",
-      "keyPoints": "schedule a call (통화 일정을 잡다), postpone (연기하다)",
-      "vocabIds": [
-        "en-postpone",
-        "en-discuss",
-        "en-schedule"
-      ],
-      "date": "2026-09-16",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "Let's schedule a quick call to discuss whether to postpone it to the next release.",
-      "Translation": "이 기능을 다음 배포로 연기할지 논의하기 위해 짧은 통화 일정을 잡읍시다.",
-      "Key Points": "schedule a call (통화 일정을 잡다), postpone (연기하다)",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "s-de-20260916-01-der-kunde-hat-zusaetzlich",
-      "legacyKey": "German:Der Kunde hat zusätzliche Sicherheitsanforderungen eingereicht, die eine Anpassung der bestehenden Architektur erfordern.",
-      "pairId": "20260916-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Der Kunde hat zusätzliche Sicherheitsanforderungen eingereicht, die eine Anpassung der bestehenden Architektur erfordern.",
-      "translation": "고객 측에서 기존 아키텍처의 수정을 요하는 추가 보안 요구사항을 제출했습니다.",
-      "cloze": "Sicherheitsanforderungen",
-      "keyPoints": "einreichen (제출하다), Sicherheitsanforderungen (보안 요구사항)",
-      "vocabIds": [
-        "de-die-sicherheitsanforderung",
-        "de-die-anpassung"
-      ],
-      "date": "2026-09-16",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Der Kunde hat zusätzliche Sicherheitsanforderungen eingereicht, die eine Anpassung der bestehenden Architektur erfordern.",
-      "Translation": "고객 측에서 기존 아키텍처의 수정을 요하는 추가 보안 요구사항을 제출했습니다.",
-      "Key Points": "einreichen (제출하다), Sicherheitsanforderungen (보안 요구사항)",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "s-de-20260916-02-um-verzoegerungen-im-gesa",
-      "legacyKey": "German:Um Verzögerungen im Gesamtprojekt zu vermeiden, sollten wir prüfen, ob diese Punkte in einer späteren Phase umgesetzt werden können.",
-      "pairId": "20260916-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Um Verzögerungen im Gesamtprojekt zu vermeiden, sollten wir prüfen, ob diese Punkte in einer späteren Phase umgesetzt werden können.",
-      "translation": "전체 프로젝트의 지연을 방지하기 위해, 이 항목들이 추후 단계에서 구현될 수 있는지 검토해야 합니다.",
-      "cloze": null,
-      "keyPoints": "die Verzögerung (지연), umsetzen (구현하다)",
-      "vocabIds": [
-        "de-die-verzoegerung"
-      ],
-      "date": "2026-09-16",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Um Verzögerungen im Gesamtprojekt zu vermeiden, sollten wir prüfen, ob diese Punkte in einer späteren Phase umgesetzt werden können.",
-      "Translation": "전체 프로젝트의 지연을 방지하기 위해, 이 항목들이 추후 단계에서 구현될 수 있는지 검토해야 합니다.",
-      "Key Points": "die Verzögerung (지연), umsetzen (구현하다)",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "s-de-20260916-03-ich-schlage-vor-dass-wi",
-      "legacyKey": "German:Ich schlage vor, dass wir dazu eine kurze Abstimmung mit dem Projektleiter durchführen.",
-      "pairId": "20260916-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Ich schlage vor, dass wir dazu eine kurze Abstimmung mit dem Projektleiter durchführen.",
-      "translation": "이와 관련하여 프로젝트 책임자와 짧은 조율 미팅을 진행할 것을 제안합니다.",
-      "cloze": null,
-      "keyPoints": "vorschlagen (제안하다), eine Abstimmung durchführen (조율을 진행하다)",
-      "vocabIds": [
-        "de-durchfuehren"
-      ],
-      "date": "2026-09-16",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Ich schlage vor, dass wir dazu eine kurze Abstimmung mit dem Projektleiter durchführen.",
-      "Translation": "이와 관련하여 프로젝트 책임자와 짧은 조율 미팅을 진행할 것을 제안합니다.",
-      "Key Points": "vorschlagen (제안하다), eine Abstimmung durchführen (조율을 진행하다)",
-      "Date": "2026-09-16"
-    },
-    {
-      "id": "s-en-20260915-01-we-should-set-clear-mile",
-      "legacyKey": "English:We should set clear milestones to track our progress effectively.",
-      "pairId": "20260915-01",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "We should set clear milestones to track our progress effectively.",
-      "translation": "진행 상황을 효과적으로 추적하기 위해 명확한 마일스톤(중간 목표)을 설정해야 합니다.",
-      "cloze": null,
-      "keyPoints": "set milestones (마일스톤을 설정하다), track progress (진행 상황을 추적하다)",
-      "vocabIds": [
-        "en-milestone",
-        "en-progress"
-      ],
-      "date": "2026-09-15",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "We should set clear milestones to track our progress effectively.",
-      "Translation": "진행 상황을 효과적으로 추적하기 위해 명확한 마일스톤(중간 목표)을 설정해야 합니다.",
-      "Key Points": "set milestones (마일스톤을 설정하다), track progress (진행 상황을 추적하다)",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "s-en-20260915-02-i-will-follow-up-with-th",
-      "legacyKey": "English:I will follow up with the vendor to confirm the delivery date.",
-      "pairId": "20260915-02",
-      "lang": "English",
-      "level": "A2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "I will follow up with the vendor to confirm the delivery date.",
-      "translation": "납품 날짜를 확인하기 위해 공급업체에 후속 연락을 취하겠습니다.",
-      "cloze": "follow up with",
-      "keyPoints": "follow up with (~에게 후속 연락하다), vendor (공급업체)",
-      "vocabIds": [
-        "en-vendor",
-        "en-delivery"
-      ],
-      "date": "2026-09-15",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "I will follow up with the vendor to confirm the delivery date.",
-      "Translation": "납품 날짜를 확인하기 위해 공급업체에 후속 연락을 취하겠습니다.",
-      "Key Points": "follow up with (~에게 후속 연락하다), vendor (공급업체)",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "s-en-20260915-03-could-you-share-your-scr",
-      "legacyKey": "English:Could you share your screen and walk us through the test cases?",
-      "pairId": "20260915-03",
-      "lang": "English",
-      "level": "A2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Could you share your screen and walk us through the test cases?",
-      "translation": "화면을 공유해 주시고 테스트 케이스를 하나씩 설명해 주실 수 있나요?",
-      "cloze": null,
-      "keyPoints": "share one's screen (화면을 공유하다), walk someone through (~에게 설명하다)",
-      "vocabIds": [],
-      "date": "2026-09-15",
-      "Language": "English",
-      "Level": "A2",
-      "Sentence": "Could you share your screen and walk us through the test cases?",
-      "Translation": "화면을 공유해 주시고 테스트 케이스를 하나씩 설명해 주실 수 있나요?",
-      "Key Points": "share one's screen (화면을 공유하다), walk someone through (~에게 설명하다)",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "s-de-20260915-01-wir-muessen-klare-meilens",
-      "legacyKey": "German:Wir müssen klare Meilensteine definieren, um den Fortschritt der Implementierung lückenlos nachzuverfolgen.",
-      "pairId": "20260915-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Wir müssen klare Meilensteine definieren, um den Fortschritt der Implementierung lückenlos nachzuverfolgen.",
-      "translation": "구현 진행 상황을 빈틈없이 추적하기 위해, 우리는 명확한 마일스톤을 정의해야 합니다.",
-      "cloze": "Meilensteine definieren",
-      "keyPoints": "Meilensteine definieren (마일스톤을 정의하다), lückenlos nachverfolgen (빈틈없이 추적하다)",
-      "vocabIds": [
-        "de-der-meilenstein",
-        "de-lueckenlos"
-      ],
-      "date": "2026-09-15",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Wir müssen klare Meilensteine definieren, um den Fortschritt der Implementierung lückenlos nachzuverfolgen.",
-      "Translation": "구현 진행 상황을 빈틈없이 추적하기 위해, 우리는 명확한 마일스톤을 정의해야 합니다.",
-      "Key Points": "Meilensteine definieren (마일스톤을 정의하다), lückenlos nachverfolgen (빈틈없이 추적하다)",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "s-de-20260915-02-es-waere-ratsam-vorab-ei",
-      "legacyKey": "German:Es wäre ratsam, vorab eine Vereinbarung über die Bereitstellung der Testdaten zu treffen.",
-      "pairId": "20260915-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Es wäre ratsam, vorab eine Vereinbarung über die Bereitstellung der Testdaten zu treffen.",
-      "translation": "테스트 데이터 제공과 관련해 사전에 합의를 도출하는 것이 바람직합니다.",
-      "cloze": "die Bereitstellung",
-      "keyPoints": "eine Vereinbarung treffen (합의에 도달하다), die Bereitstellung (제공/조달)",
-      "vocabIds": [
-        "de-die-bereitstellung",
-        "de-die-vereinbarung"
-      ],
-      "date": "2026-09-15",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Es wäre ratsam, vorab eine Vereinbarung über die Bereitstellung der Testdaten zu treffen.",
-      "Translation": "테스트 데이터 제공과 관련해 사전에 합의를 도출하는 것이 바람직합니다.",
-      "Key Points": "eine Vereinbarung treffen (합의에 도달하다), die Bereitstellung (제공/조달)",
-      "Date": "2026-09-15"
-    },
-    {
-      "id": "s-de-20260915-03-koennten-sie-die-vorgesch",
-      "legacyKey": "German:Könnten Sie die vorgeschlagenen Anpassungen kurz präsentieren, damit wir gemeinsam darüber abstimmen können?",
-      "pairId": "20260915-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Könnten Sie die vorgeschlagenen Anpassungen kurz präsentieren, damit wir gemeinsam darüber abstimmen können?",
-      "translation": "우리가 함께 표결/조율할 수 있도록, 제안된 수정 사항들을 간단히 발표해 주실 수 있나요?",
-      "cloze": null,
-      "keyPoints": "abstimmen über (~에 대해 조율하다), die Anpassung (수정/조정)",
-      "vocabIds": [
-        "de-die-anpassung",
-        "de-abstimmen"
-      ],
-      "date": "2026-09-15",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Könnten Sie die vorgeschlagenen Anpassungen kurz präsentieren, damit wir gemeinsam darüber abstimmen können?",
-      "Translation": "우리가 함께 표결/조율할 수 있도록, 제안된 수정 사항들을 간단히 발표해 주실 수 있나요?",
-      "Key Points": "abstimmen über (~에 대해 조율하다), die Anpassung (수정/조정)",
-      "Date": "2026-09-15"
     },
     {
       "id": "s-en-20261030-01-we-initiated-a-deploymen",

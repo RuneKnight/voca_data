@@ -1,5 +1,105 @@
 [
   {
+    "id": "en-vocab-exchange-01",
+    "legacyKey": "English:exchange",
+    "lang": "English",
+    "level": "A2",
+    "word": "exchange",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "다른 물건으로 교환하다",
+    "example": "Can I exchange this shirt for a smaller size?",
+    "tags": [
+      "shopping",
+      "service"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "wife-20261217-01"
+  },
+  {
+    "id": "en-vocab-receipt-02",
+    "legacyKey": "English:refund",
+    "lang": "English",
+    "level": "A2",
+    "word": "refund",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "환불",
+    "example": "Do you offer a refund if it doesn't fit?",
+    "tags": [
+      "shopping",
+      "money"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "wife-20261217-01"
+  },
+  {
+    "id": "en-vocab-direction-01",
+    "legacyKey": "English:convenient",
+    "lang": "English",
+    "level": "A2",
+    "word": "convenient",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "편리한",
+    "example": "Is there a convenient subway station nearby?",
+    "tags": [
+      "travel",
+      "city"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "wife-20261217-02"
+  },
+  {
+    "id": "en-vocab-direction-02",
+    "legacyKey": "English:direction",
+    "lang": "English",
+    "level": "B1",
+    "word": "direction",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "방향, 길",
+    "example": "Could you point me in the right direction?",
+    "tags": [
+      "travel",
+      "help"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "wife-20261217-02"
+  },
+  {
+    "id": "en-vocab-life-01",
+    "legacyKey": "English:prioritize",
+    "lang": "English",
+    "level": "B1",
+    "word": "prioritize",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "우선순위를 매기다",
+    "example": "I need to prioritize my tasks for today.",
+    "tags": [
+      "habit",
+      "work"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "wife-20261217-03"
+  },
+  {
     "id": "en-boarding-pass-01",
     "legacyKey": "English:boarding pass",
     "lang": "English",

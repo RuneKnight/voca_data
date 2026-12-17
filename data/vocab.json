@@ -1,5 +1,365 @@
 [
   {
+    "id": "en-spike",
+    "legacyKey": "English:spike",
+    "lang": "English",
+    "level": "B1",
+    "word": "spike",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "급증, 돌발적 상승",
+    "example": "We noticed a sudden spike in latency.",
+    "tags": [
+      "backend",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-01"
+  },
+  {
+    "id": "en-connection-pool",
+    "legacyKey": "English:connection pool",
+    "lang": "English",
+    "level": "B1",
+    "word": "connection pool",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "커넥션 풀 (재사용 가능한 DB 연결 모음)",
+    "example": "We configured a connection pool to handle client requests.",
+    "tags": [
+      "database",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-01"
+  },
+  {
+    "id": "de-der-verbindungspool",
+    "legacyKey": "German:der Verbindungspool",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Verbindungspool",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Verbindungspools)",
+    "gender": "der",
+    "plural": "die Verbindungspools",
+    "meaning": "커넥션 풀",
+    "example": "Wir konfigurierten einen Verbindungspool für den Datenbankzugriff.",
+    "tags": [
+      "database",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-01"
+  },
+  {
+    "id": "de-bewaeltigen",
+    "legacyKey": "German:bewältigen",
+    "lang": "German",
+    "level": "B1",
+    "word": "bewältigen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "처리하다, 극복하다",
+    "example": "Das System kann hohe Lasten zuverlässig bewältigen.",
+    "tags": [
+      "action",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-01"
+  },
+  {
+    "id": "en-execution-time",
+    "legacyKey": "English:execution time",
+    "lang": "English",
+    "level": "B1",
+    "word": "execution time",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "실행 시간",
+    "example": "The query execution time dropped by half.",
+    "tags": [
+      "database",
+      "metrics"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-02"
+  },
+  {
+    "id": "de-die-ausfuehrungszeit",
+    "legacyKey": "German:die Ausführungszeit",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Ausführungszeit",
+    "pos": "noun",
+    "posDetail": "Feminin (die Ausführungszeiten)",
+    "gender": "die",
+    "plural": "die Ausführungszeiten",
+    "meaning": "실행 시간",
+    "example": "Die Ausführungszeit von Abfragen wurde drastisch gesenkt.",
+    "tags": [
+      "performance",
+      "metrics"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-02"
+  },
+  {
+    "id": "en-ticket-vending-machine",
+    "legacyKey": "English:ticket vending machine",
+    "lang": "English",
+    "level": "A2",
+    "word": "ticket vending machine",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "승차권 자동 발매기",
+    "example": "I bought a ticket at the ticket vending machine.",
+    "tags": [
+      "daily",
+      "transport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-03"
+  },
+  {
+    "id": "en-expire",
+    "legacyKey": "English:expire",
+    "lang": "English",
+    "level": "B1",
+    "word": "expire",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "만료되다",
+    "example": "My transit card will expire next week.",
+    "tags": [
+      "daily",
+      "status"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-03"
+  },
+  {
+    "id": "de-der-fahrkartenautomat",
+    "legacyKey": "German:der Fahrkartenautomat",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Fahrkartenautomat",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Fahrkartenautomaten)",
+    "gender": "der",
+    "plural": "die Fahrkartenautomaten",
+    "meaning": "승차권 자동 발매기",
+    "example": "Der Fahrkartenautomat akzeptiert nur Kartenzahlung.",
+    "tags": [
+      "daily",
+      "transport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-03"
+  },
+  {
+    "id": "de-ablaufen",
+    "legacyKey": "German:ablaufen",
+    "lang": "German",
+    "level": "B1",
+    "word": "ablaufen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "만료되다, 유효기간이 지나다",
+    "example": "Mein Fahrschein ist vor zwei Tagen abgelaufen.",
+    "tags": [
+      "daily",
+      "verb"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-03"
+  },
+  {
+    "id": "en-dry-cleaner",
+    "legacyKey": "English:dry cleaner",
+    "lang": "English",
+    "level": "A2",
+    "word": "dry cleaner",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "세탁소, 드라이클리닝점",
+    "example": "I picked up my suit from the dry cleaner.",
+    "tags": [
+      "daily",
+      "errand"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-04"
+  },
+  {
+    "id": "en-stubborn",
+    "legacyKey": "English:stubborn",
+    "lang": "English",
+    "level": "B1",
+    "word": "stubborn",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "완고한, 잘 지워지지 않는",
+    "example": "This soap removes stubborn coffee stains.",
+    "tags": [
+      "daily",
+      "description"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-04"
+  },
+  {
+    "id": "de-die-chemische-reinigung",
+    "legacyKey": "German:die chemische Reinigung",
+    "lang": "German",
+    "level": "B1",
+    "word": "die chemische Reinigung",
+    "pos": "noun",
+    "posDetail": "Feminin (die chemischen Reinigungen)",
+    "gender": "die",
+    "plural": "die chemischen Reinigungen",
+    "meaning": "세탁소, 드라이클리닝",
+    "example": "Ich bringe meinen Wintermantel in die chemische Reinigung.",
+    "tags": [
+      "daily",
+      "errand"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-04"
+  },
+  {
+    "id": "de-hartnaeckig",
+    "legacyKey": "German:hartnäckig",
+    "lang": "German",
+    "level": "B2",
+    "word": "hartnäckig",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "지우기 힘든, 고질적인",
+    "example": "Hartnäckige Flecken lassen sich schwer mit Wasser auswaschen.",
+    "tags": [
+      "daily",
+      "description"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-04"
+  },
+  {
+    "id": "en-second-hand",
+    "legacyKey": "English:second-hand",
+    "lang": "English",
+    "level": "A2",
+    "word": "second-hand",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "중고의",
+    "example": "She bought a second-hand jacket yesterday.",
+    "tags": [
+      "hobby",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-05"
+  },
+  {
+    "id": "en-margin",
+    "legacyKey": "English:margin",
+    "lang": "English",
+    "level": "B1",
+    "word": "margin",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "페이지 여백",
+    "example": "He wrote small notes in the margins of the book.",
+    "tags": [
+      "reading",
+      "hobby"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-05"
+  },
+  {
+    "id": "de-das-antiquariat",
+    "legacyKey": "German:das Antiquariat",
+    "lang": "German",
+    "level": "B2",
+    "word": "das Antiquariat",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Antiquariate)",
+    "gender": "das",
+    "plural": "die Antiquariate",
+    "meaning": "고서점, 헌책방",
+    "example": "In der Altstadt gibt es ein wunderbares Antiquariat.",
+    "tags": [
+      "hobby",
+      "reading"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-05"
+  },
+  {
+    "id": "de-der-seitenrand",
+    "legacyKey": "German:der Seitenrand",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Seitenrand",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Seitenränder)",
+    "gender": "der",
+    "plural": "die Seitenränder",
+    "meaning": "여백, 페이지 가장자리",
+    "example": "Am Seitenrand standen viele interessante Kommentare.",
+    "tags": [
+      "reading",
+      "hobby"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-17",
+    "pairId": "20261217-05"
+  },
+  {
     "id": "en-message-broker",
     "legacyKey": "English:message broker",
     "lang": "English",
