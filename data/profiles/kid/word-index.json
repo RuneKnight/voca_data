@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:05:51.273Z",
+  "updatedAt": "2026-12-18T01:58:42.179Z",
   "counts": {
-    "vocab": 145,
-    "sentences": 75,
-    "englishVocab": 145,
+    "vocab": 150,
+    "sentences": 78,
+    "englishVocab": 150,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "tunnel",
+      "race",
+      "cheer",
+      "sunday",
+      "dream",
       "mat",
       "sit",
       "pear",
@@ -159,6 +164,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "Coco loves to run and hide in the playground tunnel."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "Children cheer as Coco wins the fun race."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "Coco dreams of a wonderful Sunday with family."
+    },
+    {
       "date": "2026-12-17",
       "lang": "English",
       "sentence": "Coco sits on the big red mat."
@@ -292,21 +312,6 @@
       "date": "2026-12-07",
       "lang": "English",
       "sentence": "Taste this nice cheese snack."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "The wind is cold today."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "Coco has a warm blanket."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "Coco says sorry to a friend."
     }
   ]
 }

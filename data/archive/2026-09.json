@@ -2,6 +2,114 @@
   "month": "2026-09",
   "vocab": [
     {
+      "id": "en-inquiry",
+      "legacyKey": "English:inquiry",
+      "lang": "English",
+      "level": "A2",
+      "word": "inquiry",
+      "posDetail": "Noun",
+      "pos": "noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "문의, 질문",
+      "example": "urgent inquiries",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-18",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "inquiry",
+      "Part of Speech / Gender": "Noun",
+      "Meaning": "문의, 질문",
+      "Collocation / Example": "urgent inquiries",
+      "Review Status": "New",
+      "Date": "2026-09-18"
+    },
+    {
+      "id": "en-summary",
+      "legacyKey": "English:summary",
+      "lang": "English",
+      "level": "A2",
+      "word": "summary",
+      "posDetail": "Noun",
+      "pos": "noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "요약, 개요",
+      "example": "summary of discussion",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-18",
+      "pairId": null,
+      "Language": "English",
+      "Level": "A2",
+      "Word/Phrase": "summary",
+      "Part of Speech / Gender": "Noun",
+      "Meaning": "요약, 개요",
+      "Collocation / Example": "summary of discussion",
+      "Review Status": "New",
+      "Date": "2026-09-18"
+    },
+    {
+      "id": "de-der-vorgang",
+      "legacyKey": "German:der Vorgang",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "der Vorgang",
+      "posDetail": "Maskulin (⸚e)",
+      "pos": "noun",
+      "gender": "der",
+      "plural": "⸚e",
+      "meaning": "사안, 경과, 프로세스",
+      "example": "Vorgänge abschließen",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-18",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "der Vorgang",
+      "Part of Speech / Gender": "Maskulin (⸚e)",
+      "Meaning": "사안, 경과, 프로세스",
+      "Collocation / Example": "Vorgänge abschließen",
+      "Review Status": "New",
+      "Date": "2026-09-18"
+    },
+    {
+      "id": "de-erreichbar",
+      "legacyKey": "German:erreichbar",
+      "lang": "German",
+      "level": "B1-B2",
+      "word": "erreichbar",
+      "posDetail": "Adjektiv",
+      "pos": "adj",
+      "gender": null,
+      "plural": null,
+      "meaning": "연락이 닿는, 도달 가능한",
+      "example": "telefonisch erreichbar sein",
+      "tags": [
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-09-18",
+      "pairId": null,
+      "Language": "German",
+      "Level": "B1-B2",
+      "Word/Phrase": "erreichbar",
+      "Part of Speech / Gender": "Adjektiv",
+      "Meaning": "연락이 닿는, 도달 가능한",
+      "Collocation / Example": "telefonisch erreichbar sein",
+      "Review Status": "New",
+      "Date": "2026-09-18"
+    },
+    {
       "id": "en-deployment",
       "legacyKey": "English:deployment",
       "lang": "English",
@@ -1677,6 +1785,157 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20260918-01-let-s-wrap-up-the-meetin",
+      "legacyKey": "English:Let's wrap up the meeting early so everyone can organize their notes.",
+      "pairId": "20260918-01",
+      "lang": "English",
+      "level": "A2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "Let's wrap up the meeting early so everyone can organize their notes.",
+      "translation": "모두가 메모를 정리할 수 있도록 회의를 일찍 마무리합시다.",
+      "cloze": "wrap up",
+      "keyPoints": "wrap up (마무리 짓다), organize notes (메모를 정리하다)",
+      "vocabIds": [
+        "en-wrap-up"
+      ],
+      "date": "2026-09-18",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "Let's wrap up the meeting early so everyone can organize their notes.",
+      "Translation": "모두가 메모를 정리할 수 있도록 회의를 일찍 마무리합시다.",
+      "Key Points": "wrap up (마무리 짓다), organize notes (메모를 정리하다)",
+      "Date": "2026-09-18"
+    },
+    {
+      "id": "s-en-20260918-02-i-will-send-a-summary-of",
+      "legacyKey": "English:I will send a summary of our discussion before logging off today.",
+      "pairId": "20260918-02",
+      "lang": "English",
+      "level": "A2",
+      "topic": "dev",
+      "tags": [
+        "dev"
+      ],
+      "sentence": "I will send a summary of our discussion before logging off today.",
+      "translation": "오늘 업무를 종료하기 전에 논의 내용 요약본을 보내드리겠습니다.",
+      "cloze": null,
+      "keyPoints": "summary of discussion (논의 요약), log off (업무를 마치다)",
+      "vocabIds": [
+        "en-summary",
+        "en-discussion"
+      ],
+      "date": "2026-09-18",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "I will send a summary of our discussion before logging off today.",
+      "Translation": "오늘 업무를 종료하기 전에 논의 내용 요약본을 보내드리겠습니다.",
+      "Key Points": "summary of discussion (논의 요약), log off (업무를 마치다)",
+      "Date": "2026-09-18"
+    },
+    {
+      "id": "s-en-20260918-03-please-make-sure-all-urg",
+      "legacyKey": "English:Please make sure all urgent inquiries are answered before the weekend.",
+      "pairId": "20260918-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Please make sure all urgent inquiries are answered before the weekend.",
+      "translation": "주말 전에 모든 긴급 문의사항에 답변이 완료되었는지 확인해 주세요.",
+      "cloze": "make sure",
+      "keyPoints": "make sure (반드시 확인하다), urgent inquiry (긴급 문의)",
+      "vocabIds": [
+        "en-urgent"
+      ],
+      "date": "2026-09-18",
+      "Language": "English",
+      "Level": "A2",
+      "Sentence": "Please make sure all urgent inquiries are answered before the weekend.",
+      "Translation": "주말 전에 모든 긴급 문의사항에 답변이 완료되었는지 확인해 주세요.",
+      "Key Points": "make sure (반드시 확인하다), urgent inquiry (긴급 문의)",
+      "Date": "2026-09-18"
+    },
+    {
+      "id": "s-de-20260918-01-wir-sollten-die-offenen",
+      "legacyKey": "German:Wir sollten die offenen Vorgänge systematisch abschließen, um einen reibungslosen Start in die nächste Woche zu sichern.",
+      "pairId": "20260918-01",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "work",
+      "tags": [
+        "work"
+      ],
+      "sentence": "Wir sollten die offenen Vorgänge systematisch abschließen, um einen reibungslosen Start in die nächste Woche zu sichern.",
+      "translation": "다음 주를 순조롭게 시작할 수 있도록, 우리는 미결 사안들을 체계적으로 마무리해야 합니다.",
+      "cloze": "abschließen",
+      "keyPoints": "der Vorgang (사안/프로세스), abschließen (완료하다)",
+      "vocabIds": [
+        "de-abschliessen",
+        "de-reibungslos"
+      ],
+      "date": "2026-09-18",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Wir sollten die offenen Vorgänge systematisch abschließen, um einen reibungslosen Start in die nächste Woche zu sichern.",
+      "Translation": "다음 주를 순조롭게 시작할 수 있도록, 우리는 미결 사안들을 체계적으로 마무리해야 합니다.",
+      "Key Points": "der Vorgang (사안/프로세스), abschließen (완료하다)",
+      "Date": "2026-09-18"
+    },
+    {
+      "id": "s-de-20260918-02-ich-bedanke-mich-herzlic",
+      "legacyKey": "German:Ich bedanke mich herzlich bei allen Beteiligten für den engagierten Einsatz bei diesem Release.",
+      "pairId": "20260918-02",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "dev",
+      "tags": [
+        "dev"
+      ],
+      "sentence": "Ich bedanke mich herzlich bei allen Beteiligten für den engagierten Einsatz bei diesem Release.",
+      "translation": "이번 배포 과정에서 적극적으로 헌신해 주신 모든 관계자분께 진심으로 감사드립니다.",
+      "cloze": null,
+      "keyPoints": "sich bedanken bei ... für (감사하다), der Einsatz (헌신/투입)",
+      "vocabIds": [],
+      "date": "2026-09-18",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Ich bedanke mich herzlich bei allen Beteiligten für den engagierten Einsatz bei diesem Release.",
+      "Translation": "이번 배포 과정에서 적극적으로 헌신해 주신 모든 관계자분께 진심으로 감사드립니다.",
+      "Key Points": "sich bedanken bei ... für (감사하다), der Einsatz (헌신/투입)",
+      "Date": "2026-09-18"
+    },
+    {
+      "id": "s-de-20260918-03-sollten-am-wochenende-un",
+      "legacyKey": "German:Sollten am Wochenende unvorhergesehene Serverprobleme auftreten, ist der Bereitschaftsdienst telefonisch erreichbar.",
+      "pairId": "20260918-03",
+      "lang": "German",
+      "level": "B1-B2",
+      "topic": "daily",
+      "tags": [
+        "daily"
+      ],
+      "sentence": "Sollten am Wochenende unvorhergesehene Serverprobleme auftreten, ist der Bereitschaftsdienst telefonisch erreichbar.",
+      "translation": "주말 동안 예상치 못한 서버 문제가 발생할 경우, 당직 근무자에게 전화로 연락할 수 있습니다.",
+      "cloze": null,
+      "keyPoints": "Sollten... auftreten (발생할 경우), erreichbar sein (연락이 닿다)",
+      "vocabIds": [
+        "de-erreichbar",
+        "de-der-bereitschaftsdienst"
+      ],
+      "date": "2026-09-18",
+      "Language": "German",
+      "Level": "B1-B2",
+      "Sentence": "Sollten am Wochenende unvorhergesehene Serverprobleme auftreten, ist der Bereitschaftsdienst telefonisch erreichbar.",
+      "Translation": "주말 동안 예상치 못한 서버 문제가 발생할 경우, 당직 근무자에게 전화로 연락할 수 있습니다.",
+      "Key Points": "Sollten... auftreten (발생할 경우), erreichbar sein (연락이 닿다)",
+      "Date": "2026-09-18"
+    },
     {
       "id": "s-en-20260917-01-could-you-look-over-the",
       "legacyKey": "English:Could you look over the test report and let me know what you think?",

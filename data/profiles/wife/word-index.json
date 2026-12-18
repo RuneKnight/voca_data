@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:05:11.599Z",
+  "updatedAt": "2026-12-18T01:58:36.176Z",
   "counts": {
-    "vocab": 152,
-    "sentences": 75,
-    "englishVocab": 152,
+    "vocab": 161,
+    "sentences": 78,
+    "englishVocab": 161,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "settle",
+      "deposit",
+      "terminal",
+      "sketch",
+      "sunlit",
+      "serene",
+      "simmer",
+      "stove",
+      "herb",
       "exchange",
       "refund",
       "convenient",
@@ -166,6 +175,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "I want to settle the room charges and get my deposit back before heading to the terminal."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "I spent the entire afternoon sketching by the sunlit window, feeling completely serene."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "I let the tomato sauce simmer slowly on the stove while adding freshly chopped herbs."
+    },
+    {
       "date": "2026-12-17",
       "lang": "English",
       "sentence": "Would it be possible to exchange this item or get a refund with my receipt?"
@@ -299,21 +323,6 @@
       "date": "2026-12-07",
       "lang": "English",
       "sentence": "I need to run a quick errand at the hardware store before it starts raining."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "I like to sip warm herbal tea while doing a gentle stretch in the living room."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "Let's dim the lights and listen to some soft music to finish the day peacefully."
-    },
-    {
-      "date": "2026-12-06",
-      "lang": "English",
-      "sentence": "Take your time and do it at your own pace without any pressure."
     }
   ]
 }

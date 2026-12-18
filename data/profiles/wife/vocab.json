@@ -1,5 +1,185 @@
 [
   {
+    "id": "en-settle",
+    "legacyKey": "English:settle",
+    "lang": "English",
+    "level": "B1",
+    "word": "settle",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(계산서나 요금을) 정산하다, 치르다",
+    "example": "We need to settle our bill before leaving the counter.",
+    "tags": [
+      "travel",
+      "checkout"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-01"
+  },
+  {
+    "id": "en-deposit",
+    "legacyKey": "English:deposit",
+    "lang": "English",
+    "level": "B1",
+    "word": "deposit",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "보증금, 예치금",
+    "example": "Your security deposit will be refunded within three days.",
+    "tags": [
+      "hotel",
+      "finance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-01"
+  },
+  {
+    "id": "en-terminal",
+    "legacyKey": "English:terminal",
+    "lang": "English",
+    "level": "A2",
+    "word": "terminal",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "공항 터미널, 여객 터미널",
+    "example": "Which terminal does our flight depart from?",
+    "tags": [
+      "travel",
+      "airport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-01"
+  },
+  {
+    "id": "en-sketch",
+    "legacyKey": "English:sketch",
+    "lang": "English",
+    "level": "A2",
+    "word": "sketch",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "스케치하다, 밑그림을 그리다",
+    "example": "She likes to sketch flowers in her notebook.",
+    "tags": [
+      "art",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-02"
+  },
+  {
+    "id": "en-sunlit",
+    "legacyKey": "English:sunlit",
+    "lang": "English",
+    "level": "B1",
+    "word": "sunlit",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "햇빛이 비치는, 햇살이 드는",
+    "example": "The cat fell asleep in the warm sunlit corner.",
+    "tags": [
+      "nature",
+      "atmosphere"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-02"
+  },
+  {
+    "id": "en-serene",
+    "legacyKey": "English:serene",
+    "lang": "English",
+    "level": "B1",
+    "word": "serene",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "고요한, 평온한",
+    "example": "The morning view over the lake was remarkably serene.",
+    "tags": [
+      "emotion",
+      "relaxation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-02"
+  },
+  {
+    "id": "en-simmer",
+    "legacyKey": "English:simmer",
+    "lang": "English",
+    "level": "B1",
+    "word": "simmer",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(약한 불로) 뭉근하게 끓이다",
+    "example": "Let the stew simmer on low heat for twenty minutes.",
+    "tags": [
+      "cooking",
+      "kitchen"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-03"
+  },
+  {
+    "id": "en-stove",
+    "legacyKey": "English:stove",
+    "lang": "English",
+    "level": "A2",
+    "word": "stove",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "가스레인지, 조리용 레인지",
+    "example": "Never leave a pot unattended on the stove.",
+    "tags": [
+      "kitchen",
+      "appliance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-03"
+  },
+  {
+    "id": "en-herb",
+    "legacyKey": "English:herb",
+    "lang": "English",
+    "level": "A2",
+    "word": "herb",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "허브, 향신 채소",
+    "example": "Fresh herbs can completely transform a simple dish.",
+    "tags": [
+      "cooking",
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "wife-20261218-03"
+  },
+  {
     "id": "en-vocab-exchange-01",
     "legacyKey": "English:exchange",
     "lang": "English",

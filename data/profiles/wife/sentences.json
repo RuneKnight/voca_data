@@ -1,5 +1,68 @@
 [
   {
+    "id": "s-en-wife-20261218-01-i-want-to-settle-the-roo",
+    "legacyKey": "English:I want to settle the room charges and get my deposit back before heading to the terminal.",
+    "pairId": "wife-20261218-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "sentence": "I want to settle the room charges and get my deposit back before heading to the terminal.",
+    "translation": "공항 터미널로 향하기 전에 객실 요금을 정산하고 보증금을 돌려받고 싶어요.",
+    "cloze": "settle the room charges",
+    "keyPoints": "'settle charges'는 호텔 체크아웃 시 미니바나 부가 서비스 등 추가 요금을 정산할 때 유용하게 쓰이는 표현입니다.",
+    "vocabIds": [
+      "en-settle",
+      "en-deposit",
+      "en-terminal"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-en-wife-20261218-02-i-spent-the-entire-after",
+    "legacyKey": "English:I spent the entire afternoon sketching by the sunlit window, feeling completely serene.",
+    "pairId": "wife-20261218-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "hobby",
+    "tags": [
+      "hobby"
+    ],
+    "sentence": "I spent the entire afternoon sketching by the sunlit window, feeling completely serene.",
+    "translation": "햇빛이 비치는 창가에서 오후 내내 스케치를 하며 온전히 평온함을 느꼈어요.",
+    "cloze": "sketching by the sunlit window",
+    "keyPoints": "'by the ~'는 '~ 곁에서/옆에서'라는 장소를 나타내며, 분사구문 'feeling completely serene'으로 상태를 덧붙여 풍부한 표현이 됩니다.",
+    "vocabIds": [
+      "en-sketch",
+      "en-sunlit",
+      "en-serene"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-en-wife-20261218-03-i-let-the-tomato-sauce-s",
+    "legacyKey": "English:I let the tomato sauce simmer slowly on the stove while adding freshly chopped herbs.",
+    "pairId": "wife-20261218-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cooking",
+    "tags": [
+      "cooking"
+    ],
+    "sentence": "I let the tomato sauce simmer slowly on the stove while adding freshly chopped herbs.",
+    "translation": "갓 다진 허브를 넣으면서 토마토소스를 가스레인지 위에서 뭉근하게 천천히 끓였어요.",
+    "cloze": "simmer slowly on the stove",
+    "keyPoints": "'let + 목적어 + 동사원형' 구문으로 '~을 ...하게 두다'라는 뜻이며, 'simmer slowly'는 은근한 불로 천천히 끓이는 조리법을 나타냅니다.",
+    "vocabIds": [
+      "en-simmer",
+      "en-stove",
+      "en-herb"
+    ],
+    "date": "2026-12-18"
+  },
+  {
     "id": "s-en-wife-20261217-01-would-it-be-possible-to",
     "legacyKey": "English:Would it be possible to exchange this item or get a refund with my receipt?",
     "pairId": "wife-20261217-01",

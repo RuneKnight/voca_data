@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261218-01-coco-loves-to-run-and-hi",
+    "legacyKey": "English:Coco loves to run and hide in the playground tunnel.",
+    "pairId": "kid-20261218-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "playground",
+    "tags": [
+      "playground"
+    ],
+    "sentence": "Coco loves to run and hide in the playground tunnel.",
+    "translation": "코코는 놀이터 터널 속에서 달리고 숨는 것을 정말 좋아해요.",
+    "cloze": "tunnel",
+    "keyPoints": "놀이터 터널(tunnel) 안에서 숨고(hide) 노는 코코의 모습을 표현해요.",
+    "vocabIds": [
+      "en-vocab-coco-tunnel-01",
+      "en-vocab-hide-01"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-en-kid-20261218-02-children-cheer-as-coco-w",
+    "legacyKey": "English:Children cheer as Coco wins the fun race.",
+    "pairId": "kid-20261218-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "sports",
+    "tags": [
+      "sports"
+    ],
+    "sentence": "Children cheer as Coco wins the fun race.",
+    "translation": "코코가 재미있는 달리기 시합에서 이기자 아이들이 환호해요.",
+    "cloze": "cheer",
+    "keyPoints": "친구들이 코코를 응원하며 환호하는(cheer) 신나는 운동 시간이에요.",
+    "vocabIds": [
+      "en-vocab-coco-sports-01",
+      "en-vocab-coco-sports-02"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-en-kid-20261218-03-coco-dreams-of-a-wonderf",
+    "legacyKey": "English:Coco dreams of a wonderful Sunday with family.",
+    "pairId": "kid-20261218-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Coco dreams of a wonderful Sunday with family.",
+    "translation": "코코는 가족과 함께할 멋진 일요일을 꿈꿔요.",
+    "cloze": "dream",
+    "keyPoints": "다가오는 주말과 일요일(Sunday)을 기다리며 행복한 꿈을 꾸는(dream) 코코예요.",
+    "vocabIds": [
+      "en-vocab-coco-weekend-01",
+      "en-vocab-coco-weekend-02"
+    ],
+    "date": "2026-12-18"
+  },
+  {
     "id": "s-en-kid-20261217-01-coco-sits-on-the-big-red",
     "legacyKey": "English:Coco sits on the big red mat.",
     "pairId": "kid-20261217-01",

@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:05:05.618Z",
+  "updatedAt": "2026-12-18T01:58:05.269Z",
   "counts": {
-    "vocab": 783,
-    "sentences": 558,
-    "englishVocab": 344,
-    "germanVocab": 439
+    "vocab": 787,
+    "sentences": 568,
+    "englishVocab": 346,
+    "germanVocab": 441
   },
   "words": {
     "English": [
+      "tangible",
+      "detour",
       "spike",
       "connection pool",
       "execution time",
@@ -355,6 +357,8 @@
       "relaxing"
     ],
     "German": [
+      "auftanken",
+      "die Umleitung",
       "der Verbindungspool",
       "bewältigen",
       "die Ausführungszeit",
@@ -798,6 +802,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "We need tangible outcomes from today's retrospective to improve our workflow."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "German",
+      "sentence": "Wir brauchen greifbare Ergebnisse aus der heutigen Retrospektive, um unseren Arbeitsfluss zu verbessern."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "Reaching this milestone allows us to begin the upcoming project phase next week."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "German",
+      "sentence": "Das Erreichen dieses Meilensteins ermöglicht es uns, nächste Woche die kommende Projektphase zu beginnen."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "I checked the pantry to see which ingredients we need for the weekend cooking."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "German",
+      "sentence": "Ich habe den Vorratsschrank überprüft, um zu sehen, welche Zutaten wir zum Kochen am Wochenende brauchen."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "I plan to disconnect completely and recharge my batteries in a quiet park."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "German",
+      "sentence": "Ich plane, komplett abzuschalten und in einem ruhigen Park neue Energie zu auftanken."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "English",
+      "sentence": "We had to take a long detour during our bike ride because the main path was blocked."
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "German",
+      "sentence": "Wir mussten während unserer Fahrradtour eine Umleitung nehmen, da der Hauptweg gesperrt war."
+    },
+    {
       "date": "2026-12-17",
       "lang": "English",
       "sentence": "We noticed a sudden spike in latency, so we configured a connection pool to handle client requests."
@@ -896,56 +950,6 @@
       "date": "2026-12-14",
       "lang": "German",
       "sentence": "Wenn ich meine Thermoskanne mit warmem Schwarztee fülle, verschafft mir das einen belebenden Start in den Arbeitstag."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "Drinking warm lemon water provides immediate relief when you have a sore throat."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "German",
-      "sentence": "Das Trinken von warmem Zitronenwasser bringt sofortige Linderung, wenn man Halsschmerzen hat."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "I like to light a scented candle in the living room to create a cozy feeling."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "German",
-      "sentence": "Ich zünde gerne eine Duftkerze an, um für mehr Gemütlichkeit zu sorgen."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "Playing an exciting board game with my family made the cold evening fly by."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "German",
-      "sentence": "Ein spannendes Brettspiel im Familienkreis ließ den kalten Abend wie im Flug vergehen."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "We quickly unloaded the dishwasher together before wiping the kitchen table."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "German",
-      "sentence": "Gemeinsam räumten wir die Spülmaschine aus, bevor wir den Küchentisch abwischten."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "I wrote down next week's doctor appointment on the wall calendar so I would not forget it."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "German",
-      "sentence": "Ich notierte den anstehenden Arzttermin auf dem Wandkalender, um ihn keinesfalls zu vergessen."
     }
   ]
 }

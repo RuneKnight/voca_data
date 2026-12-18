@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:05:05.619Z",
+  "updatedAt": "2026-12-18T01:58:05.269Z",
   "counts": {
-    "vocab": 783,
-    "sentences": 558,
-    "pairs": 268
+    "vocab": 787,
+    "sentences": 568,
+    "pairs": 273
   },
   "languages": [
     "English",
@@ -128,6 +128,7 @@
     "remedy",
     "resilience",
     "restaurant",
+    "retro",
     "retroactive",
     "retrospective",
     "review",
@@ -166,23 +167,23 @@
     "workplace",
     "workspace"
   ],
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-18",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-18",
+    "cutoffIso": "2026-09-19",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 62,
-        "sentenceCount": 52
+        "vocabCount": 66,
+        "sentenceCount": 58
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 181,
-        "sentenceCount": 150
+        "vocabCount": 185,
+        "sentenceCount": 160
       },
       {
         "month": "2026-11",

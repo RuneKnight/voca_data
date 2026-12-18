@@ -1,5 +1,85 @@
 [
   {
+    "id": "en-vocab-01-2",
+    "legacyKey": "English:tangible",
+    "lang": "English",
+    "level": "B1",
+    "word": "tangible",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "clear enough to be easily seen, noticed, or proved",
+    "example": "We need tangible results from yesterday's retrospective meeting.",
+    "tags": [
+      "work",
+      "meeting"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "20261218-01"
+  },
+  {
+    "id": "de-vocab-04-3",
+    "legacyKey": "German:auftanken",
+    "lang": "German",
+    "level": "B1",
+    "word": "auftanken",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "to recharge, refuel",
+    "example": "Ich möchte an diesem Wochenende in der Natur neue Energie auftanken.",
+    "tags": [
+      "relaxation",
+      "weekend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "20261218-04"
+  },
+  {
+    "id": "en-vocab-05-3",
+    "legacyKey": "English:detour",
+    "lang": "English",
+    "level": "B1",
+    "word": "detour",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "a long or more unpleasant route than usual because something is blocked",
+    "example": "We had to take a detour because of unexpected road construction.",
+    "tags": [
+      "travel",
+      "cycling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "20261218-05"
+  },
+  {
+    "id": "de-vocab-05-3",
+    "legacyKey": "German:die Umleitung",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Umleitung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Umleitungen)",
+    "gender": "die",
+    "plural": "die Umleitungen",
+    "meaning": "the detour, diversion",
+    "example": "Wegen unerwarteter Straßenbauarbeiten mussten wir eine Umleitung nehmen.",
+    "tags": [
+      "travel",
+      "cycling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-18",
+    "pairId": "20261218-05"
+  },
+  {
     "id": "en-spike",
     "legacyKey": "English:spike",
     "lang": "English",

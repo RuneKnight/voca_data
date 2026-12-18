@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:05:51.273Z",
+  "updatedAt": "2026-12-18T01:58:42.179Z",
   "counts": {
-    "vocab": 145,
-    "sentences": 75,
-    "pairs": 72
+    "vocab": 150,
+    "sentences": 78,
+    "pairs": 75
   },
   "languages": [
     "English",
@@ -31,6 +31,7 @@
     "color",
     "colors",
     "craft",
+    "cute",
     "daily",
     "day",
     "desc",
@@ -53,6 +54,7 @@
     "furniture",
     "game",
     "greeting",
+    "happy",
     "home",
     "item",
     "kindness",
@@ -89,6 +91,7 @@
     "sharing",
     "size",
     "sky",
+    "sleep",
     "snack",
     "social",
     "sounds",
@@ -109,17 +112,17 @@
     "winter",
     "zoo"
   ],
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-18",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-18",
+    "cutoffIso": "2026-09-19",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 85,
-        "sentenceCount": 45
+        "vocabCount": 90,
+        "sentenceCount": 48
       },
       {
         "month": "2026-11",

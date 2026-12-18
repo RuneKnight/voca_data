@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261218-01-we-need-tangible-outcome",
+    "legacyKey": "English:We need tangible outcomes from today's retrospective to improve our workflow.",
+    "pairId": "20261218-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "retro",
+    "tags": [
+      "retro"
+    ],
+    "sentence": "We need tangible outcomes from today's retrospective to improve our workflow.",
+    "translation": "우리의 업무 흐름을 개선하기 위해 오늘의 회고에서 가시적인 결과물이 필요합니다.",
+    "cloze": "tangible outcomes",
+    "keyPoints": "Use 'tangible outcomes' when discussing concrete deliverables from meetings.",
+    "vocabIds": [
+      "en-vocab-01-2"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-de-20261218-01-wir-brauchen-greifbare-e",
+    "legacyKey": "German:Wir brauchen greifbare Ergebnisse aus der heutigen Retrospektive, um unseren Arbeitsfluss zu verbessern.",
+    "pairId": "20261218-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "retro",
+    "tags": [
+      "retro"
+    ],
+    "sentence": "Wir brauchen greifbare Ergebnisse aus der heutigen Retrospektive, um unseren Arbeitsfluss zu verbessern.",
+    "translation": "작업 흐름을 개선하기 위해 오늘의 회고에서 가시적인 결과가 필요합니다.",
+    "cloze": "greifbare Ergebnisse",
+    "keyPoints": "Use 'greifbare Ergebnisse' to describe concrete achievements.",
+    "vocabIds": [
+      "de-das-ergebnis"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-en-20261218-02-reaching-this-milestone",
+    "legacyKey": "English:Reaching this milestone allows us to begin the upcoming project phase next week.",
+    "pairId": "20261218-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Reaching this milestone allows us to begin the upcoming project phase next week.",
+    "translation": "이 마일스톤에 도달하면 다음 주에 다가올 프로젝트 단계를 시작할 수 있습니다.",
+    "cloze": "this milestone",
+    "keyPoints": "Useful for tracking schedule checkpoints.",
+    "vocabIds": [
+      "en-milestone"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-de-20261218-02-das-erreichen-dieses-mei",
+    "legacyKey": "German:Das Erreichen dieses Meilensteins ermöglicht es uns, nächste Woche die kommende Projektphase zu beginnen.",
+    "pairId": "20261218-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Das Erreichen dieses Meilensteins ermöglicht es uns, nächste Woche die kommende Projektphase zu beginnen.",
+    "translation": "이 마일스톤을 달성함으로써 다음 주에 다가올 프로젝트 단계를 시작할 수 있게 됩니다.",
+    "cloze": "dieses Meilensteins",
+    "keyPoints": "Commonly used in project management contexts.",
+    "vocabIds": [
+      "de-der-meilenstein"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-en-20261218-03-i-checked-the-pantry-to",
+    "legacyKey": "English:I checked the pantry to see which ingredients we need for the weekend cooking.",
+    "pairId": "20261218-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "I checked the pantry to see which ingredients we need for the weekend cooking.",
+    "translation": "주말 요리에 어떤 재료가 필요한지 확인하려고 식료품 저장소를 점검했습니다.",
+    "cloze": "checked the pantry",
+    "keyPoints": "Describing pre-shopping routines at home.",
+    "vocabIds": [
+      "en-vocab-03"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-de-20261218-03-ich-habe-den-vorratsschr",
+    "legacyKey": "German:Ich habe den Vorratsschrank überprüft, um zu sehen, welche Zutaten wir zum Kochen am Wochenende brauchen.",
+    "pairId": "20261218-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Ich habe den Vorratsschrank überprüft, um zu sehen, welche Zutaten wir zum Kochen am Wochenende brauchen.",
+    "translation": "주말 요리를 위해 어떤 재료가 필요한지 확인하려고 식료품장을 점검했습니다.",
+    "cloze": "Vorratsschrank überprüft",
+    "keyPoints": "Useful phrase when preparing for grocery shopping.",
+    "vocabIds": [
+      "de-vocab-03"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-en-20261218-04-i-plan-to-disconnect-com",
+    "legacyKey": "English:I plan to disconnect completely and recharge my batteries in a quiet park.",
+    "pairId": "20261218-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "I plan to disconnect completely and recharge my batteries in a quiet park.",
+    "translation": "완전히 연결을 끊고 조용한 공원에서 재충전할 계획입니다.",
+    "cloze": "recharge my batteries",
+    "keyPoints": "Idiomatic phrase for resting and recovering energy.",
+    "vocabIds": [
+      "en-recharge"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-de-20261218-04-ich-plane-komplett-abzu",
+    "legacyKey": "German:Ich plane, komplett abzuschalten und in einem ruhigen Park neue Energie zu auftanken.",
+    "pairId": "20261218-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Ich plane, komplett abzuschalten und in einem ruhigen Park neue Energie zu auftanken.",
+    "translation": "완전히 전원을 끄고 조용한 공원에서 에너지를 재충전할 계획입니다.",
+    "cloze": "neue Energie zu auftanken",
+    "keyPoints": "Using 'auftanken' figuratively for mental rest.",
+    "vocabIds": [
+      "de-vocab-04-3"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-en-20261218-05-we-had-to-take-a-long-de",
+    "legacyKey": "English:We had to take a long detour during our bike ride because the main path was blocked.",
+    "pairId": "20261218-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "travel",
+    "tags": [
+      "travel"
+    ],
+    "sentence": "We had to take a long detour during our bike ride because the main path was blocked.",
+    "translation": "메인 길이 막혀서 자전거를 타는 동안 긴 우회로를 이용해야 했습니다.",
+    "cloze": "take a long detour",
+    "keyPoints": "Useful expression when navigating unexpected obstacles while cycling or traveling.",
+    "vocabIds": [
+      "en-vocab-05-3"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "id": "s-de-20261218-05-wir-mussten-waehrend-unse",
+    "legacyKey": "German:Wir mussten während unserer Fahrradtour eine Umleitung nehmen, da der Hauptweg gesperrt war.",
+    "pairId": "20261218-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "travel",
+    "tags": [
+      "travel"
+    ],
+    "sentence": "Wir mussten während unserer Fahrradtour eine Umleitung nehmen, da der Hauptweg gesperrt war.",
+    "translation": "메인 길이 통제되어 자전거 여행 중에 우회로를 이용해야 했습니다.",
+    "cloze": "eine Umleitung nehmen",
+    "keyPoints": "Common travel and traffic vocabulary.",
+    "vocabIds": [
+      "de-vocab-05-3"
+    ],
+    "date": "2026-12-18"
+  },
+  {
     "id": "s-en-20261217-01-we-noticed-a-sudden-spik",
     "legacyKey": "English:We noticed a sudden spike in latency, so we configured a connection pool to handle client requests.",
     "pairId": "20261217-01",

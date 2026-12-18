@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:05:11.599Z",
+  "updatedAt": "2026-12-18T01:58:36.176Z",
   "counts": {
-    "vocab": 152,
-    "sentences": 75,
-    "pairs": 72
+    "vocab": 161,
+    "sentences": 78,
+    "pairs": 75
   },
   "languages": [
     "English",
@@ -21,7 +21,9 @@
     "advice",
     "agreement",
     "airport",
+    "appliance",
     "art",
+    "atmosphere",
     "bath",
     "body",
     "brunch",
@@ -49,6 +51,7 @@
     "expression",
     "family",
     "feeling",
+    "finance",
     "flight",
     "food",
     "furniture",
@@ -106,17 +109,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-18",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-18",
+    "cutoffIso": "2026-09-19",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 92,
-        "sentenceCount": 45
+        "vocabCount": 101,
+        "sentenceCount": 48
       },
       {
         "month": "2026-11",
