@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261219-01-coco-sees-a-big-bear-eat",
+    "legacyKey": "English:Coco sees a big bear eat candy.",
+    "pairId": "kid-20261219-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "zoo",
+    "tags": [
+      "zoo"
+    ],
+    "sentence": "Coco sees a big bear eat candy.",
+    "translation": "코코는 커다란 곰이 사탕을 먹는 것을 봐요.",
+    "cloze": "bear",
+    "keyPoints": "동물원 나들이에서 곰(bear)을 보고 사탕(candy)에 대해 이야기하는 쉬운 문장입니다.",
+    "vocabIds": [
+      "en-vocab-bear",
+      "en-vocab-candy"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-en-kid-20261219-02-coco-counts-four-purple",
+    "legacyKey": "English:Coco counts four purple shoes.",
+    "pairId": "kid-20261219-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "colors",
+    "tags": [
+      "colors"
+    ],
+    "sentence": "Coco counts four purple shoes.",
+    "translation": "코코는 보라색 신발 네 켤레를 세어요.",
+    "cloze": "purple",
+    "keyPoints": "숫자 four와 색깔 purple을 함께 익히며 사물을 세어보는 문장입니다.",
+    "vocabIds": [
+      "en-vocab-purple",
+      "en-vocab-four"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-en-kid-20261219-03-coco-shakes-a-toy-drum",
+    "legacyKey": "English:Coco shakes a toy drum.",
+    "pairId": "kid-20261219-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "play",
+    "tags": [
+      "play"
+    ],
+    "sentence": "Coco shakes a toy drum.",
+    "translation": "코코는 장난감 북을 흔들어요.",
+    "cloze": "shake",
+    "keyPoints": "신나게 장난감 북을 치며 흔드는(shake) 즐거운 놀이 상황 표현입니다.",
+    "vocabIds": [
+      "en-vocab-drum",
+      "en-vocab-shake"
+    ],
+    "date": "2026-12-19"
+  },
+  {
     "id": "s-en-kid-20261218-01-coco-loves-to-run-and-hi",
     "legacyKey": "English:Coco loves to run and hide in the playground tunnel.",
     "pairId": "kid-20261218-01",

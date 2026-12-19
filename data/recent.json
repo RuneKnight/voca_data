@@ -1,6 +1,198 @@
 {
-  "cutoffIso": "2026-09-19",
+  "cutoffIso": "2026-09-20",
   "vocab": [
+    {
+      "id": "en-v1",
+      "legacyKey": "English:pannier",
+      "lang": "English",
+      "level": "B1",
+      "word": "pannier",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "자전거 짐받이 가방",
+      "example": "I attached the waterproof pannier to the rack.",
+      "tags": [
+        "outdoor",
+        "cycling"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-01"
+    },
+    {
+      "id": "de-v1",
+      "legacyKey": "German:die Packtasche",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Packtasche",
+      "pos": "noun",
+      "posDetail": "Feminin (die Packtaschen)",
+      "gender": "die",
+      "plural": "die Packtaschen",
+      "meaning": "자전거 짐가방",
+      "example": "Die Packtasche bietet genug Platz für das Werkzeug.",
+      "tags": [
+        "outdoor",
+        "cycling"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-01"
+    },
+    {
+      "id": "en-v2",
+      "legacyKey": "English:carabiner",
+      "lang": "English",
+      "level": "B1",
+      "word": "carabiner",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "카라비너(고리)",
+      "example": "Secure the water bottle with a carabiner.",
+      "tags": [
+        "outdoor"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-02"
+    },
+    {
+      "id": "de-v2",
+      "legacyKey": "German:der Karabinerhaken",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Karabinerhaken",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Karabinerhaken)",
+      "gender": "der",
+      "plural": "die Karabinerhaken",
+      "meaning": "카라비너",
+      "example": "Der Karabinerhaken hält den Rucksack sicher.",
+      "tags": [
+        "outdoor"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-02"
+    },
+    {
+      "id": "en-v3",
+      "legacyKey": "English:loyalty card",
+      "lang": "English",
+      "level": "A2",
+      "word": "loyalty card",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "적립 카드",
+      "example": "Do you have our loyalty card for a free coffee?",
+      "tags": [
+        "cafe"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-03"
+    },
+    {
+      "id": "de-v3",
+      "legacyKey": "German:die Stempelkarte",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Stempelkarte",
+      "pos": "noun",
+      "posDetail": "Feminin (die Stempelkarten)",
+      "gender": "die",
+      "plural": "die Stempelkarten",
+      "meaning": "쿠폰 카드 / 스탬프 카드",
+      "example": "Vergessen Sie nicht Ihre Stempelkarte.",
+      "tags": [
+        "cafe"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-03"
+    },
+    {
+      "id": "en-v4",
+      "legacyKey": "English:tap water",
+      "lang": "English",
+      "level": "B1",
+      "word": "tap water",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "수돗물",
+      "example": "Can we get a jug of tap water, please?",
+      "tags": [
+        "dining"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-04"
+    },
+    {
+      "id": "de-v4",
+      "legacyKey": "German:das Leitungswasser",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Leitungswasser",
+      "pos": "noun",
+      "posDetail": "Neutrum",
+      "gender": "das",
+      "plural": null,
+      "meaning": "수돗물",
+      "example": "In Deutschland kann man bedenkenlos Leitungswasser trinken.",
+      "tags": [
+        "dining"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-04"
+    },
+    {
+      "id": "en-v5",
+      "legacyKey": "English:hit the nail on the head",
+      "lang": "English",
+      "level": "B1",
+      "word": "hit the nail on the head",
+      "pos": "phrase",
+      "posDetail": "Phrase",
+      "gender": null,
+      "plural": null,
+      "meaning": "정곡을 찌르다",
+      "example": "You hit the nail on the head with that architectural analysis.",
+      "tags": [
+        "idiom"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-05"
+    },
+    {
+      "id": "de-v5",
+      "legacyKey": "German:den Nagel auf den Kopf treffen",
+      "lang": "German",
+      "level": "B2",
+      "word": "den Nagel auf den Kopf treffen",
+      "pos": "phrase",
+      "posDetail": "Phrase",
+      "gender": null,
+      "plural": null,
+      "meaning": "정곡을 찌르다",
+      "example": "Mit dieser Bemerkung hast du den Nagel auf den Kopf getroffen.",
+      "tags": [
+        "idiom"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-19",
+      "pairId": "20261219-05"
+    },
     {
       "id": "en-vocab-01-2",
       "legacyKey": "English:tangible",
@@ -17508,6 +17700,196 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261219-01-i-loaded-the-heavy-gear",
+      "legacyKey": "English:I loaded the heavy gear into the pannier before starting the long bicycle tour.",
+      "pairId": "20261219-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "I loaded the heavy gear into the pannier before starting the long bicycle tour.",
+      "translation": "긴 자전거 여행을 시작하기 전에 무거운 장비를 짐가방에 실었다.",
+      "cloze": "pannier",
+      "keyPoints": "Using 'load into' with bicycle touring equipment.",
+      "vocabIds": [
+        "en-v1"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-de-20261219-01-ich-habe-die-schwere-aus",
+      "legacyKey": "German:Ich habe die schwere Ausrüstung in die Packtasche geladen, bevor die lange Fahrradtour begann.",
+      "pairId": "20261219-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "Ich habe die schwere Ausrüstung in die Packtasche geladen, bevor die lange Fahrradtour begann.",
+      "translation": "긴 자전거 여행이 시작되기 전에 나는 무거운 장비를 짐가방에 실었다.",
+      "cloze": "Packtasche",
+      "keyPoints": "Perfekt tense with 'haben' and separable prefix 'geladen'.",
+      "vocabIds": [
+        "de-v1"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-en-20261219-02-clip-your-boots-to-the-b",
+      "legacyKey": "English:Clip your boots to the backpack using a sturdy carabiner.",
+      "pairId": "20261219-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "outdoor",
+      "tags": [
+        "outdoor"
+      ],
+      "sentence": "Clip your boots to the backpack using a sturdy carabiner.",
+      "translation": "튼튼한 카라비너를 사용해 등산화를 배낭에 고정하세요.",
+      "cloze": "carabiner",
+      "keyPoints": "Imperative sentence structure with 'clip ... to'.",
+      "vocabIds": [
+        "en-v2"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-de-20261219-02-befestige-deine-stiefel",
+      "legacyKey": "German:Befestige deine Stiefel mit einem stabilen Karabinerhaken am Rucksack.",
+      "pairId": "20261219-02",
+      "lang": "German",
+      "level": "B1",
+      "topic": "outdoor",
+      "tags": [
+        "outdoor"
+      ],
+      "sentence": "Befestige deine Stiefel mit einem stabilen Karabinerhaken am Rucksack.",
+      "translation": "튼튼한 카라비너를 사용하여 부츠를 배낭에 고정해라.",
+      "cloze": "Karabinerhaken",
+      "keyPoints": "Imperative form for informal address ('befestige').",
+      "vocabIds": [
+        "de-v2"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-en-20261219-03-don-t-forget-to-stamp-yo",
+      "legacyKey": "English:Don't forget to stamp your loyalty card to get the tenth coffee for free.",
+      "pairId": "20261219-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "cafe",
+      "tags": [
+        "cafe"
+      ],
+      "sentence": "Don't forget to stamp your loyalty card to get the tenth coffee for free.",
+      "translation": "열 번째 커피를 무료로 받기 위해 적립 카드에 도장을 찍는 것을 잊지 마세요.",
+      "cloze": "loyalty card",
+      "keyPoints": "Expressing purpose with 'to get'.",
+      "vocabIds": [
+        "en-v3"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-de-20261219-03-vergessen-sie-nicht-ihr",
+      "legacyKey": "German:Vergessen Sie nicht, Ihre Stempelkarte abstempeln zu lassen, um den zehnten Kaffee umsonst zu bekommen.",
+      "pairId": "20261219-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "cafe",
+      "tags": [
+        "cafe"
+      ],
+      "sentence": "Vergessen Sie nicht, Ihre Stempelkarte abstempeln zu lassen, um den zehnten Kaffee umsonst zu bekommen.",
+      "translation": "열 번째 커피를 공짜로 받기 위해 적립 카드에 도장을 받는 것을 잊지 마세요.",
+      "cloze": "Stempelkarte",
+      "keyPoints": "'zu + infinitive' clause with 'lassen' construction.",
+      "vocabIds": [
+        "de-v3"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-en-20261219-04-is-it-common-to-ask-for",
+      "legacyKey": "English:Is it common to ask for a pitcher of tap water at this restaurant?",
+      "pairId": "20261219-04",
+      "lang": "English",
+      "level": "B1",
+      "topic": "dining",
+      "tags": [
+        "dining"
+      ],
+      "sentence": "Is it common to ask for a pitcher of tap water at this restaurant?",
+      "translation": "이 식당에서는 수돗물 주전자를 요청하는 것이 흔한가요?",
+      "cloze": "tap water",
+      "keyPoints": "Polite inquiry using 'Is it common to'.",
+      "vocabIds": [
+        "en-v4"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-de-20261219-04-ist-es-ueblich-in-diesem",
+      "legacyKey": "German:Ist es üblich, in diesem Restaurant nach einer Karaffe Leitungswasser zu fragen?",
+      "pairId": "20261219-04",
+      "lang": "German",
+      "level": "B2",
+      "topic": "dining",
+      "tags": [
+        "dining"
+      ],
+      "sentence": "Ist es üblich, in diesem Restaurant nach einer Karaffe Leitungswasser zu fragen?",
+      "translation": "이 식당에서 수돗물 한 카라페를 달라고 요청하는 것이 일반적인가요?",
+      "cloze": "Leitungswasser",
+      "keyPoints": "Nominal clause structure with infinitive 'zu fragen'.",
+      "vocabIds": [
+        "de-v4"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-en-20261219-05-your-feedback-hit-the-na",
+      "legacyKey": "English:Your feedback hit the nail on the head regarding our project delays.",
+      "pairId": "20261219-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "idiom",
+      "tags": [
+        "idiom"
+      ],
+      "sentence": "Your feedback hit the nail on the head regarding our project delays.",
+      "translation": "너의 피드백은 우리 프로젝트 지연에 대한 정곡을 정확히 찔렀어.",
+      "cloze": "hit the nail on the head",
+      "keyPoints": "Common idiom for accurate assessment.",
+      "vocabIds": [
+        "en-v5"
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "id": "s-de-20261219-05-mit-deiner-kritik-hast-d",
+      "legacyKey": "German:Mit deiner Kritik hast du genau den Nagel auf den Kopf getroffen.",
+      "pairId": "20261219-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "idiom",
+      "tags": [
+        "idiom"
+      ],
+      "sentence": "Mit deiner Kritik hast du genau den Nagel auf den Kopf getroffen.",
+      "translation": "너의 비판으로 너는 정확히 정곡을 찔렀다.",
+      "cloze": null,
+      "keyPoints": "Idiomatic expression used in Perfekt tense.",
+      "vocabIds": [
+        "de-v5"
+      ],
+      "date": "2026-12-19"
+    },
     {
       "id": "s-en-20261218-01-we-need-tangible-outcome",
       "legacyKey": "English:We need tangible outcomes from today's retrospective to improve our workflow.",

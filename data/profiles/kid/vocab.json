@@ -1,5 +1,122 @@
 [
   {
+    "id": "en-vocab-bear",
+    "legacyKey": "English:bear",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "bear",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "곰",
+    "example": "The big bear is eating honey.",
+    "tags": [
+      "animal",
+      "zoo"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "kid-20261219-01"
+  },
+  {
+    "id": "en-vocab-candy",
+    "legacyKey": "English:candy",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "candy",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "사탕",
+    "example": "I like sweet candy.",
+    "tags": [
+      "food",
+      "sweet"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "kid-20261219-01"
+  },
+  {
+    "id": "en-vocab-purple",
+    "legacyKey": "English:purple",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "purple",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "보라색의",
+    "example": "I have a purple hat.",
+    "tags": [
+      "color"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "kid-20261219-02"
+  },
+  {
+    "id": "en-vocab-four",
+    "legacyKey": "English:four",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "four",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "네 개의",
+    "example": "There are four ducks.",
+    "tags": [
+      "number"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "kid-20261219-02"
+  },
+  {
+    "id": "en-vocab-drum",
+    "legacyKey": "English:drum",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "drum",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "북",
+    "example": "Play the drum loudly.",
+    "tags": [
+      "toy",
+      "music"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "kid-20261219-03"
+  },
+  {
+    "id": "en-vocab-shake",
+    "legacyKey": "English:shake",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "shake",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "흔들다",
+    "example": "Shake your hands.",
+    "tags": [
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "kid-20261219-03"
+  },
+  {
     "id": "en-vocab-coco-tunnel-01",
     "legacyKey": "English:tunnel",
     "lang": "English",

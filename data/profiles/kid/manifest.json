@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:58:42.179Z",
+  "updatedAt": "2026-12-19T01:55:27.621Z",
   "counts": {
-    "vocab": 150,
-    "sentences": 78,
-    "pairs": 75
+    "vocab": 156,
+    "sentences": 81,
+    "pairs": 78
   },
   "languages": [
     "English",
@@ -100,6 +100,7 @@
     "state",
     "study",
     "supplies",
+    "sweet",
     "taste",
     "time",
     "tool",
@@ -112,17 +113,17 @@
     "winter",
     "zoo"
   ],
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-19",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-19",
+    "cutoffIso": "2026-09-20",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 90,
-        "sentenceCount": 48
+        "vocabCount": 96,
+        "sentenceCount": 51
       },
       {
         "month": "2026-11",

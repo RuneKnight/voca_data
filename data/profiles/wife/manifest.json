@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:58:36.176Z",
+  "updatedAt": "2026-12-19T01:55:22.228Z",
   "counts": {
-    "vocab": 161,
-    "sentences": 78,
-    "pairs": 75
+    "vocab": 167,
+    "sentences": 81,
+    "pairs": 78
   },
   "languages": [
     "English",
@@ -42,6 +42,7 @@
     "craft",
     "customer",
     "daily",
+    "dining",
     "directions",
     "drink",
     "emotion",
@@ -86,11 +87,13 @@
     "ordering",
     "outdoor",
     "payment",
+    "personality",
     "place",
     "plans",
     "polite",
     "price",
     "productivity",
+    "relation",
     "relax",
     "relaxation",
     "relaxing",
@@ -102,6 +105,8 @@
     "shopping",
     "snack",
     "social",
+    "taste",
+    "thought",
     "transportation",
     "travel",
     "weather",
@@ -109,17 +114,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-19",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-19",
+    "cutoffIso": "2026-09-20",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 101,
-        "sentenceCount": 48
+        "vocabCount": 107,
+        "sentenceCount": 51
       },
       {
         "month": "2026-11",

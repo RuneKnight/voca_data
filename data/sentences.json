@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261219-01-i-loaded-the-heavy-gear",
+    "legacyKey": "English:I loaded the heavy gear into the pannier before starting the long bicycle tour.",
+    "pairId": "20261219-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "I loaded the heavy gear into the pannier before starting the long bicycle tour.",
+    "translation": "긴 자전거 여행을 시작하기 전에 무거운 장비를 짐가방에 실었다.",
+    "cloze": "pannier",
+    "keyPoints": "Using 'load into' with bicycle touring equipment.",
+    "vocabIds": [
+      "en-v1"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-de-20261219-01-ich-habe-die-schwere-aus",
+    "legacyKey": "German:Ich habe die schwere Ausrüstung in die Packtasche geladen, bevor die lange Fahrradtour begann.",
+    "pairId": "20261219-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Ich habe die schwere Ausrüstung in die Packtasche geladen, bevor die lange Fahrradtour begann.",
+    "translation": "긴 자전거 여행이 시작되기 전에 나는 무거운 장비를 짐가방에 실었다.",
+    "cloze": "Packtasche",
+    "keyPoints": "Perfekt tense with 'haben' and separable prefix 'geladen'.",
+    "vocabIds": [
+      "de-v1"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-en-20261219-02-clip-your-boots-to-the-b",
+    "legacyKey": "English:Clip your boots to the backpack using a sturdy carabiner.",
+    "pairId": "20261219-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "outdoor",
+    "tags": [
+      "outdoor"
+    ],
+    "sentence": "Clip your boots to the backpack using a sturdy carabiner.",
+    "translation": "튼튼한 카라비너를 사용해 등산화를 배낭에 고정하세요.",
+    "cloze": "carabiner",
+    "keyPoints": "Imperative sentence structure with 'clip ... to'.",
+    "vocabIds": [
+      "en-v2"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-de-20261219-02-befestige-deine-stiefel",
+    "legacyKey": "German:Befestige deine Stiefel mit einem stabilen Karabinerhaken am Rucksack.",
+    "pairId": "20261219-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "outdoor",
+    "tags": [
+      "outdoor"
+    ],
+    "sentence": "Befestige deine Stiefel mit einem stabilen Karabinerhaken am Rucksack.",
+    "translation": "튼튼한 카라비너를 사용하여 부츠를 배낭에 고정해라.",
+    "cloze": "Karabinerhaken",
+    "keyPoints": "Imperative form for informal address ('befestige').",
+    "vocabIds": [
+      "de-v2"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-en-20261219-03-don-t-forget-to-stamp-yo",
+    "legacyKey": "English:Don't forget to stamp your loyalty card to get the tenth coffee for free.",
+    "pairId": "20261219-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "Don't forget to stamp your loyalty card to get the tenth coffee for free.",
+    "translation": "열 번째 커피를 무료로 받기 위해 적립 카드에 도장을 찍는 것을 잊지 마세요.",
+    "cloze": "loyalty card",
+    "keyPoints": "Expressing purpose with 'to get'.",
+    "vocabIds": [
+      "en-v3"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-de-20261219-03-vergessen-sie-nicht-ihr",
+    "legacyKey": "German:Vergessen Sie nicht, Ihre Stempelkarte abstempeln zu lassen, um den zehnten Kaffee umsonst zu bekommen.",
+    "pairId": "20261219-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "Vergessen Sie nicht, Ihre Stempelkarte abstempeln zu lassen, um den zehnten Kaffee umsonst zu bekommen.",
+    "translation": "열 번째 커피를 공짜로 받기 위해 적립 카드에 도장을 받는 것을 잊지 마세요.",
+    "cloze": "Stempelkarte",
+    "keyPoints": "'zu + infinitive' clause with 'lassen' construction.",
+    "vocabIds": [
+      "de-v3"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-en-20261219-04-is-it-common-to-ask-for",
+    "legacyKey": "English:Is it common to ask for a pitcher of tap water at this restaurant?",
+    "pairId": "20261219-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "dining",
+    "tags": [
+      "dining"
+    ],
+    "sentence": "Is it common to ask for a pitcher of tap water at this restaurant?",
+    "translation": "이 식당에서는 수돗물 주전자를 요청하는 것이 흔한가요?",
+    "cloze": "tap water",
+    "keyPoints": "Polite inquiry using 'Is it common to'.",
+    "vocabIds": [
+      "en-v4"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-de-20261219-04-ist-es-ueblich-in-diesem",
+    "legacyKey": "German:Ist es üblich, in diesem Restaurant nach einer Karaffe Leitungswasser zu fragen?",
+    "pairId": "20261219-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "dining",
+    "tags": [
+      "dining"
+    ],
+    "sentence": "Ist es üblich, in diesem Restaurant nach einer Karaffe Leitungswasser zu fragen?",
+    "translation": "이 식당에서 수돗물 한 카라페를 달라고 요청하는 것이 일반적인가요?",
+    "cloze": "Leitungswasser",
+    "keyPoints": "Nominal clause structure with infinitive 'zu fragen'.",
+    "vocabIds": [
+      "de-v4"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-en-20261219-05-your-feedback-hit-the-na",
+    "legacyKey": "English:Your feedback hit the nail on the head regarding our project delays.",
+    "pairId": "20261219-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "Your feedback hit the nail on the head regarding our project delays.",
+    "translation": "너의 피드백은 우리 프로젝트 지연에 대한 정곡을 정확히 찔렀어.",
+    "cloze": "hit the nail on the head",
+    "keyPoints": "Common idiom for accurate assessment.",
+    "vocabIds": [
+      "en-v5"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "id": "s-de-20261219-05-mit-deiner-kritik-hast-d",
+    "legacyKey": "German:Mit deiner Kritik hast du genau den Nagel auf den Kopf getroffen.",
+    "pairId": "20261219-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "Mit deiner Kritik hast du genau den Nagel auf den Kopf getroffen.",
+    "translation": "너의 비판으로 너는 정확히 정곡을 찔렀다.",
+    "cloze": null,
+    "keyPoints": "Idiomatic expression used in Perfekt tense.",
+    "vocabIds": [
+      "de-v5"
+    ],
+    "date": "2026-12-19"
+  },
+  {
     "id": "s-en-20261218-01-we-need-tangible-outcome",
     "legacyKey": "English:We need tangible outcomes from today's retrospective to improve our workflow.",
     "pairId": "20261218-01",

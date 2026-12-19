@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:58:05.269Z",
+  "updatedAt": "2026-12-19T01:55:16.429Z",
   "counts": {
-    "vocab": 787,
-    "sentences": 568,
-    "pairs": 273
+    "vocab": 797,
+    "sentences": 578,
+    "pairs": 278
   },
   "languages": [
     "English",
@@ -167,10 +167,10 @@
     "workplace",
     "workspace"
   ],
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-19",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-19",
+    "cutoffIso": "2026-09-20",
     "recent": "recent.json",
     "archiveMonths": [
       {
@@ -182,8 +182,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 185,
-        "sentenceCount": 160
+        "vocabCount": 195,
+        "sentenceCount": 170
       },
       {
         "month": "2026-11",

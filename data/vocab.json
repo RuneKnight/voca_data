@@ -1,5 +1,197 @@
 [
   {
+    "id": "en-v1",
+    "legacyKey": "English:pannier",
+    "lang": "English",
+    "level": "B1",
+    "word": "pannier",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "자전거 짐받이 가방",
+    "example": "I attached the waterproof pannier to the rack.",
+    "tags": [
+      "outdoor",
+      "cycling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-01"
+  },
+  {
+    "id": "de-v1",
+    "legacyKey": "German:die Packtasche",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Packtasche",
+    "pos": "noun",
+    "posDetail": "Feminin (die Packtaschen)",
+    "gender": "die",
+    "plural": "die Packtaschen",
+    "meaning": "자전거 짐가방",
+    "example": "Die Packtasche bietet genug Platz für das Werkzeug.",
+    "tags": [
+      "outdoor",
+      "cycling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-01"
+  },
+  {
+    "id": "en-v2",
+    "legacyKey": "English:carabiner",
+    "lang": "English",
+    "level": "B1",
+    "word": "carabiner",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "카라비너(고리)",
+    "example": "Secure the water bottle with a carabiner.",
+    "tags": [
+      "outdoor"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-02"
+  },
+  {
+    "id": "de-v2",
+    "legacyKey": "German:der Karabinerhaken",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Karabinerhaken",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Karabinerhaken)",
+    "gender": "der",
+    "plural": "die Karabinerhaken",
+    "meaning": "카라비너",
+    "example": "Der Karabinerhaken hält den Rucksack sicher.",
+    "tags": [
+      "outdoor"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-02"
+  },
+  {
+    "id": "en-v3",
+    "legacyKey": "English:loyalty card",
+    "lang": "English",
+    "level": "A2",
+    "word": "loyalty card",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "적립 카드",
+    "example": "Do you have our loyalty card for a free coffee?",
+    "tags": [
+      "cafe"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-03"
+  },
+  {
+    "id": "de-v3",
+    "legacyKey": "German:die Stempelkarte",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Stempelkarte",
+    "pos": "noun",
+    "posDetail": "Feminin (die Stempelkarten)",
+    "gender": "die",
+    "plural": "die Stempelkarten",
+    "meaning": "쿠폰 카드 / 스탬프 카드",
+    "example": "Vergessen Sie nicht Ihre Stempelkarte.",
+    "tags": [
+      "cafe"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-03"
+  },
+  {
+    "id": "en-v4",
+    "legacyKey": "English:tap water",
+    "lang": "English",
+    "level": "B1",
+    "word": "tap water",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "수돗물",
+    "example": "Can we get a jug of tap water, please?",
+    "tags": [
+      "dining"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-04"
+  },
+  {
+    "id": "de-v4",
+    "legacyKey": "German:das Leitungswasser",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Leitungswasser",
+    "pos": "noun",
+    "posDetail": "Neutrum",
+    "gender": "das",
+    "plural": null,
+    "meaning": "수돗물",
+    "example": "In Deutschland kann man bedenkenlos Leitungswasser trinken.",
+    "tags": [
+      "dining"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-04"
+  },
+  {
+    "id": "en-v5",
+    "legacyKey": "English:hit the nail on the head",
+    "lang": "English",
+    "level": "B1",
+    "word": "hit the nail on the head",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "정곡을 찌르다",
+    "example": "You hit the nail on the head with that architectural analysis.",
+    "tags": [
+      "idiom"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-05"
+  },
+  {
+    "id": "de-v5",
+    "legacyKey": "German:den Nagel auf den Kopf treffen",
+    "lang": "German",
+    "level": "B2",
+    "word": "den Nagel auf den Kopf treffen",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "정곡을 찌르다",
+    "example": "Mit dieser Bemerkung hast du den Nagel auf den Kopf getroffen.",
+    "tags": [
+      "idiom"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "20261219-05"
+  },
+  {
     "id": "en-vocab-01-2",
     "legacyKey": "English:tangible",
     "lang": "English",

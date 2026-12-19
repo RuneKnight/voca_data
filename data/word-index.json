@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:58:05.269Z",
+  "updatedAt": "2026-12-19T01:55:16.428Z",
   "counts": {
-    "vocab": 787,
-    "sentences": 568,
-    "englishVocab": 346,
-    "germanVocab": 441
+    "vocab": 797,
+    "sentences": 578,
+    "englishVocab": 351,
+    "germanVocab": 446
   },
   "words": {
     "English": [
+      "pannier",
+      "carabiner",
+      "loyalty card",
+      "tap water",
+      "hit the nail on the head",
       "tangible",
       "detour",
       "spike",
@@ -357,6 +362,11 @@
       "relaxing"
     ],
     "German": [
+      "die Packtasche",
+      "der Karabinerhaken",
+      "die Stempelkarte",
+      "das Leitungswasser",
+      "den Nagel auf den Kopf treffen",
       "auftanken",
       "die Umleitung",
       "der Verbindungspool",
@@ -802,6 +812,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-19",
+      "lang": "English",
+      "sentence": "I loaded the heavy gear into the pannier before starting the long bicycle tour."
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "German",
+      "sentence": "Ich habe die schwere Ausrüstung in die Packtasche geladen, bevor die lange Fahrradtour begann."
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "English",
+      "sentence": "Clip your boots to the backpack using a sturdy carabiner."
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "German",
+      "sentence": "Befestige deine Stiefel mit einem stabilen Karabinerhaken am Rucksack."
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "English",
+      "sentence": "Don't forget to stamp your loyalty card to get the tenth coffee for free."
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "German",
+      "sentence": "Vergessen Sie nicht, Ihre Stempelkarte abstempeln zu lassen, um den zehnten Kaffee umsonst zu bekommen."
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "English",
+      "sentence": "Is it common to ask for a pitcher of tap water at this restaurant?"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "German",
+      "sentence": "Ist es üblich, in diesem Restaurant nach einer Karaffe Leitungswasser zu fragen?"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "English",
+      "sentence": "Your feedback hit the nail on the head regarding our project delays."
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "German",
+      "sentence": "Mit deiner Kritik hast du genau den Nagel auf den Kopf getroffen."
+    },
+    {
       "date": "2026-12-18",
       "lang": "English",
       "sentence": "We need tangible outcomes from today's retrospective to improve our workflow."
@@ -900,56 +960,6 @@
       "date": "2026-12-17",
       "lang": "German",
       "sentence": "Beim Stöbern im Antiquariat entdeckte ich eine seltene Ausgabe mit handschriftlichen Notizen am Seitenrand."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "By introducing a dedicated message broker, we can decouple the processing pipeline and maintain high throughput."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "German",
-      "sentence": "Durch die Einführung eines dedizierten Nachrichtenbrokers können wir die Verarbeitungspipeline entkoppeln und einen hohen Durchsatz sicherstellen."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "We applied a circuit breaker pattern so that downstream timeouts do not cascade across other microservices."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "German",
-      "sentence": "Wir haben das Schutzschalter-Muster implementiert, damit nachgelagerte Zeitüberschreitungen keine gefährliche Kettenreaktion auslösen."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "During the refinement meeting, the team requested further clarification on the acceptance criteria before estimation."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "German",
-      "sentence": "Während der Verfeinerungsrunde bat das Team vor der Aufwandsschätzung um eine zusätzliche Präzisierung der Akzeptanzkriterien."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "I will prepare a brief handover today so that the onboarding of our newcomer goes smoothly."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "German",
-      "sentence": "Ich bereite heute eine kurze Übergabe vor, damit die Einarbeitung unseres neuen Kollegen reibungslos verläuft."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "Filling my thermos with warm black tea creates an invigorating start before opening the laptop."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "German",
-      "sentence": "Wenn ich meine Thermoskanne mit warmem Schwarztee fülle, verschafft mir das einen belebenden Start in den Arbeitstag."
     }
   ]
 }

@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:58:36.176Z",
+  "updatedAt": "2026-12-19T01:55:22.228Z",
   "counts": {
-    "vocab": 161,
-    "sentences": 78,
-    "englishVocab": 161,
+    "vocab": 167,
+    "sentences": 81,
+    "englishVocab": 167,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "signature dish",
+      "flavorful",
+      "spontaneous",
+      "getaway",
+      "perspective",
+      "meaningful",
       "settle",
       "deposit",
       "terminal",
@@ -175,6 +181,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-19",
+      "lang": "English",
+      "sentence": "Could you please tell me what your signature dish is today?"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "English",
+      "sentence": "How about planning a spontaneous getaway for this weekend?"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "English",
+      "sentence": "I really appreciate hearing your unique perspective on this matter."
+    },
+    {
       "date": "2026-12-18",
       "lang": "English",
       "sentence": "I want to settle the room charges and get my deposit back before heading to the terminal."
@@ -308,21 +329,6 @@
       "date": "2026-12-08",
       "lang": "English",
       "sentence": "Taking an evening stroll after dinner feels so refreshing and peaceful."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "English",
-      "sentence": "Excuse me, could you please help me lift my suitcase into the overhead bin?"
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "English",
-      "sentence": "I usually drink a big glass of water first thing in the morning to hydrate."
-    },
-    {
-      "date": "2026-12-07",
-      "lang": "English",
-      "sentence": "I need to run a quick errand at the hardware store before it starts raining."
     }
   ]
 }

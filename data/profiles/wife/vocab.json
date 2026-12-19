@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-signature-dish",
+    "legacyKey": "English:signature dish",
+    "lang": "English",
+    "level": "B1",
+    "word": "signature dish",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "식당의 대표 메뉴",
+    "example": "What is the chef's signature dish here?",
+    "tags": [
+      "brunch",
+      "dining"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "wife-20261219-01"
+  },
+  {
+    "id": "en-vocab-flavorful",
+    "legacyKey": "English:flavorful",
+    "lang": "English",
+    "level": "B1",
+    "word": "flavorful",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "풍미가 좋은, 맛있는",
+    "example": "This soup is surprisingly flavorful.",
+    "tags": [
+      "food",
+      "taste"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "wife-20261219-01"
+  },
+  {
+    "id": "en-vocab-spontaneous",
+    "legacyKey": "English:spontaneous",
+    "lang": "English",
+    "level": "B1",
+    "word": "spontaneous",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "즉흥적인",
+    "example": "I love going on spontaneous road trips.",
+    "tags": [
+      "personality",
+      "plans"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "wife-20261219-02"
+  },
+  {
+    "id": "en-vocab-getaway",
+    "legacyKey": "English:getaway",
+    "lang": "English",
+    "level": "B1",
+    "word": "getaway",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "휴가, 여행",
+    "example": "We need a quick weekend getaway.",
+    "tags": [
+      "travel",
+      "relaxation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "wife-20261219-02"
+  },
+  {
+    "id": "en-vocab-perspective",
+    "legacyKey": "English:perspective",
+    "lang": "English",
+    "level": "B1",
+    "word": "perspective",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "관점, 시각",
+    "example": "It is important to look at it from another perspective.",
+    "tags": [
+      "mindset",
+      "thought"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "wife-20261219-03"
+  },
+  {
+    "id": "en-vocab-meaningful",
+    "legacyKey": "English:meaningful",
+    "lang": "English",
+    "level": "A2",
+    "word": "meaningful",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "의미 있는",
+    "example": "We had a really meaningful conversation.",
+    "tags": [
+      "communication",
+      "relation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-19",
+    "pairId": "wife-20261219-03"
+  },
+  {
     "id": "en-settle",
     "legacyKey": "English:settle",
     "lang": "English",
