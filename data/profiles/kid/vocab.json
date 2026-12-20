@@ -1,5 +1,124 @@
 [
   {
+    "id": "en-vocab-cloud",
+    "legacyKey": "English:cloud",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "cloud",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "구름",
+    "example": "Look at the white cloud.",
+    "tags": [
+      "nature",
+      "weather"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "kid-20261220-01"
+  },
+  {
+    "id": "en-vocab-high",
+    "legacyKey": "English:high",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "high",
+    "pos": "adv",
+    "posDetail": "Adverb",
+    "gender": null,
+    "plural": null,
+    "meaning": "높이, 높게",
+    "example": "Birds fly high in the sky.",
+    "tags": [
+      "nature"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "kid-20261220-01"
+  },
+  {
+    "id": "en-vocab-toy",
+    "legacyKey": "English:toy",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "toy",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "장난감",
+    "example": "This is my favorite toy.",
+    "tags": [
+      "home",
+      "play"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "kid-20261220-02"
+  },
+  {
+    "id": "en-vocab-put",
+    "legacyKey": "English:put",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "put",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "놓다, 넣다",
+    "example": "Put your toys away.",
+    "tags": [
+      "home",
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "kid-20261220-02"
+  },
+  {
+    "id": "en-vocab-welcome",
+    "legacyKey": "English:welcome",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "welcome",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "천만에요, 환영합니다",
+    "example": "You are welcome!",
+    "tags": [
+      "polite",
+      "social"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "kid-20261220-03"
+  },
+  {
+    "id": "en-vocab-nice",
+    "legacyKey": "English:nice",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "nice",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "좋은, 친절한",
+    "example": "You are so nice.",
+    "tags": [
+      "feeling",
+      "social"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "kid-20261220-03"
+  },
+  {
     "id": "en-vocab-bear",
     "legacyKey": "English:bear",
     "lang": "English",

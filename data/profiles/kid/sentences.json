@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261220-01-coco-sees-a-big-cloud-hi",
+    "legacyKey": "English:Coco sees a big cloud high up.",
+    "pairId": "kid-20261220-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "nature",
+    "tags": [
+      "nature"
+    ],
+    "sentence": "Coco sees a big cloud high up.",
+    "translation": "코코가 저 높이 있는 커다란 구름을 봐요.",
+    "cloze": "cloud",
+    "keyPoints": "하늘의 구름(cloud)이 높이(high) 떠 있는 모습을 배워요!",
+    "vocabIds": [
+      "en-vocab-cloud",
+      "en-vocab-high"
+    ],
+    "date": "2026-12-20"
+  },
+  {
+    "id": "s-en-kid-20261220-02-coco-puts-the-toy-in-the",
+    "legacyKey": "English:Coco puts the toy in the box.",
+    "pairId": "kid-20261220-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "home",
+    "tags": [
+      "home"
+    ],
+    "sentence": "Coco puts the toy in the box.",
+    "translation": "코코가 장난감을 상자 안에 쏙 넣어요.",
+    "cloze": "toy",
+    "keyPoints": "장난감(toy)을 정리하며 put(놓다) 동작을 익혀요!",
+    "vocabIds": [
+      "en-vocab-toy",
+      "en-vocab-put"
+    ],
+    "date": "2026-12-20"
+  },
+  {
+    "id": "s-en-kid-20261220-03-coco-says-you-are-welcom",
+    "legacyKey": "English:Coco says you are welcome with a nice smile.",
+    "pairId": "kid-20261220-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "politeness",
+    "tags": [
+      "politeness"
+    ],
+    "sentence": "Coco says you are welcome with a nice smile.",
+    "translation": "코코가 예쁜 미소를 지으며 천만에요라고 말해요.",
+    "cloze": "welcome",
+    "keyPoints": "감사 인사에 답하는 nice(친절한) 표현인 welcome을 배워요!",
+    "vocabIds": [
+      "en-vocab-welcome",
+      "en-vocab-nice"
+    ],
+    "date": "2026-12-20"
+  },
+  {
     "id": "s-en-kid-20261219-01-coco-sees-a-big-bear-eat",
     "legacyKey": "English:Coco sees a big bear eat candy.",
     "pairId": "kid-20261219-01",

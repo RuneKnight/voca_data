@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-wipe-down",
+    "legacyKey": "English:wipe down",
+    "lang": "English",
+    "level": "B1",
+    "word": "wipe down",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "표면을 닦아내다",
+    "example": "I need to wipe down the kitchen counters before going to bed.",
+    "tags": [
+      "cleaning",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "wife-20261220-01"
+  },
+  {
+    "id": "en-dust",
+    "legacyKey": "English:dust",
+    "lang": "English",
+    "level": "A2",
+    "word": "dust",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "먼지를 털다",
+    "example": "Could you help me dust the living room shelves?",
+    "tags": [
+      "cleaning",
+      "housework"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "wife-20261220-01"
+  },
+  {
+    "id": "en-herbal-tea",
+    "legacyKey": "English:herbal tea",
+    "lang": "English",
+    "level": "A2",
+    "word": "herbal tea",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "허브티, 카페인이 없는 차",
+    "example": "Drinking a cup of warm herbal tea helps me sleep better.",
+    "tags": [
+      "drink",
+      "relaxation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "wife-20261220-02"
+  },
+  {
+    "id": "en-favourite",
+    "legacyKey": "English:favourite",
+    "lang": "English",
+    "level": "A2",
+    "word": "favourite",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "가장 좋아하는",
+    "example": "She sat on the sofa with her favourite book.",
+    "tags": [
+      "hobby",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "wife-20261220-02"
+  },
+  {
+    "id": "en-piece-of-cake",
+    "legacyKey": "English:piece of cake",
+    "lang": "English",
+    "level": "B1",
+    "word": "piece of cake",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "식은 죽 먹기, 아주 쉬운 일",
+    "example": "Don't worry about the presentation; it will be a piece of cake.",
+    "tags": [
+      "idiom",
+      "expression"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "wife-20261220-03"
+  },
+  {
+    "id": "en-confident",
+    "legacyKey": "English:confident",
+    "lang": "English",
+    "level": "B1",
+    "word": "confident",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "자신 있는",
+    "example": "She is confident about the new project.",
+    "tags": [
+      "emotion",
+      "attitude"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-20",
+    "pairId": "wife-20261220-03"
+  },
+  {
     "id": "en-vocab-signature-dish",
     "legacyKey": "English:signature dish",
     "lang": "English",

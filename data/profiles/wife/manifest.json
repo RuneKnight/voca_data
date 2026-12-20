@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:55:22.228Z",
+  "updatedAt": "2026-12-20T01:43:13.558Z",
   "counts": {
-    "vocab": 167,
-    "sentences": 81,
-    "pairs": 78
+    "vocab": 173,
+    "sentences": 84,
+    "pairs": 81
   },
   "languages": [
     "English",
@@ -24,6 +24,7 @@
     "appliance",
     "art",
     "atmosphere",
+    "attitude",
     "bath",
     "body",
     "brunch",
@@ -67,6 +68,7 @@
     "home",
     "homemaking",
     "hotel",
+    "housework",
     "idiom",
     "kitchen",
     "leisure",
@@ -114,17 +116,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-19",
+  "latestDate": "2026-12-20",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-20",
+    "cutoffIso": "2026-09-21",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 107,
-        "sentenceCount": 51
+        "vocabCount": 113,
+        "sentenceCount": 54
       },
       {
         "month": "2026-11",

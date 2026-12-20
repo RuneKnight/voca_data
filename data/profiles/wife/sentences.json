@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261220-01-let-s-quickly-wipe-down",
+    "legacyKey": "English:Let's quickly wipe down the tables and dust the shelves so the house feels fresh.",
+    "pairId": "wife-20261220-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cleaning",
+    "tags": [
+      "cleaning"
+    ],
+    "sentence": "Let's quickly wipe down the tables and dust the shelves so the house feels fresh.",
+    "translation": "집안이 상쾌하게 느껴지도록 테이블을 빨리 닦아내고 선반 먼지를 털자.",
+    "cloze": "wipe down",
+    "keyPoints": "wipe down은 가구나 카운터 같은 평평한 곳을 닦아 청소할 때 매우 유용한 표현입니다.",
+    "vocabIds": [
+      "en-wipe-down",
+      "en-dust"
+    ],
+    "date": "2026-12-20"
+  },
+  {
+    "id": "s-en-wife-20261220-02-i-will-brew-some-warm-he",
+    "legacyKey": "English:I will brew some warm herbal tea and read my favourite book on the sofa.",
+    "pairId": "wife-20261220-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "I will brew some warm herbal tea and read my favourite book on the sofa.",
+    "translation": "따뜻한 허브티를 좀 우려내고 소파에서 가장 좋아하는 책을 읽을 거예요.",
+    "cloze": "herbal tea",
+    "keyPoints": "brew는 차나 커피를 끓이거나 우려낼 때 쓰는 자연스러운 동사입니다.",
+    "vocabIds": [
+      "en-herbal-tea",
+      "en-favourite"
+    ],
+    "date": "2026-12-20"
+  },
+  {
+    "id": "s-en-wife-20261220-03-once-you-get-used-to-the",
+    "legacyKey": "English:Once you get used to the daily routine, organizing everything becomes a piece of cake.",
+    "pairId": "wife-20261220-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "Once you get used to the daily routine, organizing everything becomes a piece of cake.",
+    "translation": "일일 루틴에 익숙해지면 모든 것을 정리하는 것은 식은 죽 먹기가 됩니다.",
+    "cloze": "piece of cake",
+    "keyPoints": "a piece of cake는 어떤 일이 아주 쉽고 부담 없음을 나타내는 대표적인 원어민 관용 표현입니다.",
+    "vocabIds": [
+      "en-piece-of-cake",
+      "en-confident"
+    ],
+    "date": "2026-12-20"
+  },
+  {
     "id": "s-en-wife-20261219-01-could-you-please-tell-me",
     "legacyKey": "English:Could you please tell me what your signature dish is today?",
     "pairId": "wife-20261219-01",

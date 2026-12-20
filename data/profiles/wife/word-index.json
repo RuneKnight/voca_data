@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:55:22.228Z",
+  "updatedAt": "2026-12-20T01:43:13.558Z",
   "counts": {
-    "vocab": 167,
-    "sentences": 81,
-    "englishVocab": 167,
+    "vocab": 173,
+    "sentences": 84,
+    "englishVocab": 173,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "wipe down",
+      "dust",
+      "herbal tea",
+      "favourite",
+      "piece of cake",
+      "confident",
       "signature dish",
       "flavorful",
       "spontaneous",
@@ -181,6 +187,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "Let's quickly wipe down the tables and dust the shelves so the house feels fresh."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "I will brew some warm herbal tea and read my favourite book on the sofa."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "Once you get used to the daily routine, organizing everything becomes a piece of cake."
+    },
+    {
       "date": "2026-12-19",
       "lang": "English",
       "sentence": "Could you please tell me what your signature dish is today?"
@@ -314,21 +335,6 @@
       "date": "2026-12-09",
       "lang": "English",
       "sentence": "Lighting a scented candle before reading really helps set the mood for a calm night."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "Hello, we would like to extend our stay for another night if a room is vacant."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "I need to finish a quick errand before we catch up for dinner."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "Taking an evening stroll after dinner feels so refreshing and peaceful."
     }
   ]
 }

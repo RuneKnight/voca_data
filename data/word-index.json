@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:55:16.428Z",
+  "updatedAt": "2026-12-20T01:43:07.442Z",
   "counts": {
-    "vocab": 797,
-    "sentences": 578,
-    "englishVocab": 351,
-    "germanVocab": 446
+    "vocab": 816,
+    "sentences": 588,
+    "englishVocab": 360,
+    "germanVocab": 456
   },
   "words": {
     "English": [
+      "heating pad",
+      "soothe",
+      "diffuser",
+      "calming",
+      "leftovers",
+      "reheat",
+      "cluttered",
+      "drawer",
+      "buffer time",
       "pannier",
       "carabiner",
       "loyalty card",
@@ -362,6 +371,16 @@
       "relaxing"
     ],
     "German": [
+      "die Wärmflasche",
+      "lindern",
+      "der Raumduft",
+      "beruhigend",
+      "das Essensrest",
+      "aufwärmen",
+      "die Schublade",
+      "durchforsten",
+      "der Zeitpuffer",
+      "einräumen",
       "die Packtasche",
       "der Karabinerhaken",
       "die Stempelkarte",
@@ -812,6 +831,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "I used a heating pad after coding to soothe my shoulders."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "German",
+      "sentence": "Ich habe mir eine Wärmflasche auf die Schultern gelegt, um die Verspannung zu lindern."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "The lavender scent from the diffuser creates a calming atmosphere in my room."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "German",
+      "sentence": "Der dezente Raumduft mit Lavendel hat eine ausgesprochen beruhigende Wirkung auf mich."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "My family decided to reheat the weekend leftovers instead of ordering food."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "German",
+      "sentence": "Wir haben beschlossen, heute Abend einfach die Essensreste vom Wochenende aufzuwärmen."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "I spent thirty minutes clearing out a cluttered drawer full of loose cables."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "German",
+      "sentence": "Ich habe die vollgestopfte Schublade durchforstet und alle unbrauchbaren Ladekabel entsorgt."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "For next week, I plan to schedule extra buffer time between major tasks."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "German",
+      "sentence": "Für die kommende Woche nehme ich mir vor, bewusst mehr Zeitpuffer zwischen den Aufgaben einzuräumen."
+    },
+    {
       "date": "2026-12-19",
       "lang": "English",
       "sentence": "I loaded the heavy gear into the pannier before starting the long bicycle tour."
@@ -910,56 +979,6 @@
       "date": "2026-12-18",
       "lang": "German",
       "sentence": "Wir mussten während unserer Fahrradtour eine Umleitung nehmen, da der Hauptweg gesperrt war."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "We noticed a sudden spike in latency, so we configured a connection pool to handle client requests."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "German",
-      "sentence": "Wir bemerkten einen plötzlichen Anstieg der Latenz, weshalb wir einen Verbindungspool konfigurierten, um Client-Anfragen zu bewältigen."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "Partitioning the large log table significantly reduced query execution time."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "German",
-      "sentence": "Die Partitionierung der großen Protokolltabelle reduzierte die Ausführungszeit von Abfragen erheblich."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "My monthly ticket expired yesterday, so I bought a weekly pass at the ticket vending machine."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "German",
-      "sentence": "Meine Monatskarte ist gestern abgelaufen, daher kaufte ich mir am Fahrkartenautomaten eine Wochenkarte."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "I dropped off my wool coat at the dry cleaner this morning to remove stubborn stains."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "German",
-      "sentence": "Ich habe heute Morgen meinen Wollmantel in die chemische Reinigung gebracht, um hartnäckige Flecken entfernen zu lassen."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "While browsing the second-hand bookstore, I discovered a rare edition with handwritten notes in the margins."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "German",
-      "sentence": "Beim Stöbern im Antiquariat entdeckte ich eine seltene Ausgabe mit handschriftlichen Notizen am Seitenrand."
     }
   ]
 }

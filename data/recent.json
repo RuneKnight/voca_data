@@ -1,6 +1,386 @@
 {
-  "cutoffIso": "2026-09-20",
+  "cutoffIso": "2026-09-21",
   "vocab": [
+    {
+      "id": "en-20261220-01-1",
+      "legacyKey": "English:heating pad",
+      "lang": "English",
+      "level": "A2",
+      "word": "heating pad",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "전기 찜질기, 온열 패드",
+      "example": "Place the heating pad on your lower back to relieve pain.",
+      "tags": [
+        "health",
+        "remedy"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-01"
+    },
+    {
+      "id": "en-20261220-01-2",
+      "legacyKey": "English:soothe",
+      "lang": "English",
+      "level": "B1",
+      "word": "soothe",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(통증·긴장을) 완화하다, 달래다",
+      "example": "A hot bath will soothe your aching muscles.",
+      "tags": [
+        "wellness",
+        "action"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-01"
+    },
+    {
+      "id": "de-20261220-01-1",
+      "legacyKey": "German:die Wärmflasche",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Wärmflasche",
+      "pos": "noun",
+      "posDetail": "Feminin (die Wärmflaschen)",
+      "gender": "die",
+      "plural": "die Wärmflaschen",
+      "meaning": "보온 물주머니",
+      "example": "Die Wärmflasche spendet an kalten Abenden wohlige Wärme.",
+      "tags": [
+        "gesundheit",
+        "alltag"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-01"
+    },
+    {
+      "id": "de-20261220-01-2",
+      "legacyKey": "German:lindern",
+      "lang": "German",
+      "level": "B2",
+      "word": "lindern",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(통증이나 증상을) 완화하다, 누그러뜨리다",
+      "example": "Regelmäßige Bewegung kann Rückenschmerzen spürbar lindern.",
+      "tags": [
+        "gesundheit",
+        "verb"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-01"
+    },
+    {
+      "id": "en-20261220-02-1",
+      "legacyKey": "English:diffuser",
+      "lang": "English",
+      "level": "B1",
+      "word": "diffuser",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "디퓨저, 방향기",
+      "example": "She added lavender oil to the diffuser before sleeping.",
+      "tags": [
+        "relaxation",
+        "home"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-02"
+    },
+    {
+      "id": "en-20261220-02-2",
+      "legacyKey": "English:calming",
+      "lang": "English",
+      "level": "B1",
+      "word": "calming",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "차분하게 만드는, 진정시키는",
+      "example": "Soft instrumental music has a very calming effect.",
+      "tags": [
+        "mood",
+        "wellness"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-02"
+    },
+    {
+      "id": "de-20261220-02-1",
+      "legacyKey": "German:der Raumduft",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Raumduft",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Raumdüfte)",
+      "gender": "der",
+      "plural": "die Raumdüfte",
+      "meaning": "실내 방향제, 공간 향기",
+      "example": "Ein dezenter Raumduft sorgt für eine entspannte Arbeitsatmosphäre.",
+      "tags": [
+        "haushalt",
+        "entspannung"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-02"
+    },
+    {
+      "id": "de-20261220-02-2",
+      "legacyKey": "German:beruhigend",
+      "lang": "German",
+      "level": "B1",
+      "word": "beruhigend",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "마음을 가라앉히는, 진정시키는",
+      "example": "Die Naturgeräusche wirken ungemein beruhigend auf das Nervensystem.",
+      "tags": [
+        "adjektiv",
+        "gesundheit"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-02"
+    },
+    {
+      "id": "en-20261220-03-1",
+      "legacyKey": "English:leftovers",
+      "lang": "English",
+      "level": "A2",
+      "word": "leftovers",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "남은 음식",
+      "example": "We can heat up the leftovers for a quick Sunday dinner.",
+      "tags": [
+        "food",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-03"
+    },
+    {
+      "id": "en-20261220-03-2",
+      "legacyKey": "English:reheat",
+      "lang": "English",
+      "level": "B1",
+      "word": "reheat",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(음식을) 다시 데우다",
+      "example": "Reheat the casserole slowly in the oven.",
+      "tags": [
+        "cooking",
+        "kitchen"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-03"
+    },
+    {
+      "id": "de-20261220-03-1",
+      "legacyKey": "German:das Essensrest",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Essensrest",
+      "pos": "noun",
+      "posDetail": "Neutrum (die Essensreste)",
+      "gender": "das",
+      "plural": "die Essensreste",
+      "meaning": "남은 음식, 음식 잔여물",
+      "example": "Wir sollten die Essensreste nicht wegwerfen, sondern kühl aufbewahren.",
+      "tags": [
+        "essen",
+        "haushalt"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-03"
+    },
+    {
+      "id": "de-20261220-03-2",
+      "legacyKey": "German:aufwärmen",
+      "lang": "German",
+      "level": "B1",
+      "word": "aufwärmen",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(음식을) 데우다",
+      "example": "Ich werde die Suppe von gestern kurz in der Mikrowelle aufwärmen.",
+      "tags": [
+        "kochen",
+        "alltag"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-03"
+    },
+    {
+      "id": "en-20261220-04-1",
+      "legacyKey": "English:cluttered",
+      "lang": "English",
+      "level": "B1",
+      "word": "cluttered",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "어수선한, 잡동사니로 가득 찬",
+      "example": "A cluttered workspace can make it harder to concentrate.",
+      "tags": [
+        "living",
+        "descriptor"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-04"
+    },
+    {
+      "id": "en-20261220-04-2",
+      "legacyKey": "English:drawer",
+      "lang": "English",
+      "level": "A2",
+      "word": "drawer",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "서랍",
+      "example": "He put all the charging cables inside the top drawer.",
+      "tags": [
+        "furniture",
+        "home"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-04"
+    },
+    {
+      "id": "de-20261220-04-1",
+      "legacyKey": "German:die Schublade",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Schublade",
+      "pos": "noun",
+      "posDetail": "Feminin (die Schubladen)",
+      "gender": "die",
+      "plural": "die Schubladen",
+      "meaning": "서랍",
+      "example": "In der obersten Schublade liegen die wichtigsten Dokumente.",
+      "tags": [
+        "moebel",
+        "haushalt"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-04"
+    },
+    {
+      "id": "de-20261220-04-2",
+      "legacyKey": "German:durchforsten",
+      "lang": "German",
+      "level": "B2",
+      "word": "durchforsten",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "샅샅이 뒤지다, 면밀히 정리·선별하다",
+      "example": "Am Wochenende möchte ich alte Unterlagen gründlich durchforsten.",
+      "tags": [
+        "ordnung",
+        "verb"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-04"
+    },
+    {
+      "id": "en-20261220-05-1",
+      "legacyKey": "English:buffer time",
+      "lang": "English",
+      "level": "B1",
+      "word": "buffer time",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "완충 시간, 여유 시간",
+      "example": "Always schedule buffer time between consecutive meetings.",
+      "tags": [
+        "time-management",
+        "planning"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-05"
+    },
+    {
+      "id": "de-20261220-05-1",
+      "legacyKey": "German:der Zeitpuffer",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Zeitpuffer",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Zeitpuffer)",
+      "gender": "der",
+      "plural": "die Zeitpuffer",
+      "meaning": "시간적 여유, 완충 시간",
+      "example": "Ein realistischer Projektplan benötigt ausreichend Zeitpuffer.",
+      "tags": [
+        "planung",
+        "zeitmanagement"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-05"
+    },
+    {
+      "id": "de-20261220-05-2",
+      "legacyKey": "German:einräumen",
+      "lang": "German",
+      "level": "B2",
+      "word": "einräumen",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(시간·여지를) 두다, 할애하다, 인정하다",
+      "example": "Man sollte sich für unerwartete Zwischenfälle genügend Spielraum einräumen.",
+      "tags": [
+        "planung",
+        "verb"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-20",
+      "pairId": "20261220-05"
+    },
     {
       "id": "en-v1",
       "legacyKey": "English:pannier",
@@ -17700,6 +18080,206 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261220-01-i-used-a-heating-pad-aft",
+      "legacyKey": "English:I used a heating pad after coding to soothe my shoulders.",
+      "pairId": "20261220-01",
+      "lang": "English",
+      "level": "A2",
+      "topic": "health",
+      "tags": [
+        "health"
+      ],
+      "sentence": "I used a heating pad after coding to soothe my shoulders.",
+      "translation": "코딩을 마친 후 어깨 통증을 가라앉히기 위해 온열 패드를 사용했습니다.",
+      "cloze": "soothe",
+      "keyPoints": "'soothe'는 신체 통증이나 긴장, 혹은 마음의 불안을 달래고 완화할 때 자주 쓰이는 유용한 B1 동사입니다.",
+      "vocabIds": [
+        "en-20261220-01-1",
+        "en-20261220-01-2"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-de-20261220-01-ich-habe-mir-eine-waermfl",
+      "legacyKey": "German:Ich habe mir eine Wärmflasche auf die Schultern gelegt, um die Verspannung zu lindern.",
+      "pairId": "20261220-01",
+      "lang": "German",
+      "level": "B1",
+      "topic": "health",
+      "tags": [
+        "health"
+      ],
+      "sentence": "Ich habe mir eine Wärmflasche auf die Schultern gelegt, um die Verspannung zu lindern.",
+      "translation": "결린 어깨를 풀고 긴장을 완화하려고 온수 찜질 주머니를 올려두었습니다.",
+      "cloze": "lindern",
+      "keyPoints": "'um ... zu lindern' 구문은 증상이나 통증을 줄이고자 하는 목적을 나타내며, 명사 'die Verspannung(근육 뭉침)'과 궁합이 좋습니다.",
+      "vocabIds": [
+        "de-20261220-01-1",
+        "de-20261220-01-2"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-en-20261220-02-the-lavender-scent-from",
+      "legacyKey": "English:The lavender scent from the diffuser creates a calming atmosphere in my room.",
+      "pairId": "20261220-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "relaxation",
+      "tags": [
+        "relaxation"
+      ],
+      "sentence": "The lavender scent from the diffuser creates a calming atmosphere in my room.",
+      "translation": "디퓨저에서 나오는 라벤더 향이 방 안에 차분하고 안정된 분위기를 만들어 줍니다.",
+      "cloze": "calming atmosphere",
+      "keyPoints": "'create a calming atmosphere'는 편안한 휴식 공간 분위기를 묘사할 때 자주 쓰이는 자연스러운 연어 표현입니다.",
+      "vocabIds": [
+        "en-20261220-02-1",
+        "en-20261220-02-2"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-de-20261220-02-der-dezente-raumduft-mit",
+      "legacyKey": "German:Der dezente Raumduft mit Lavendel hat eine ausgesprochen beruhigende Wirkung auf mich.",
+      "pairId": "20261220-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "relaxation",
+      "tags": [
+        "relaxation"
+      ],
+      "sentence": "Der dezente Raumduft mit Lavendel hat eine ausgesprochen beruhigende Wirkung auf mich.",
+      "translation": "은은한 라벤더 실내 향은 제게 무척이나 마음을 가라앉혀 주는 진정 효과를 냅니다.",
+      "cloze": "beruhigende Wirkung",
+      "keyPoints": "'eine beruhigende Wirkung auf jemanden haben'은 특정 환경이나 향 등이 심신에 미치는 안정 효과를 나타내는 전형적인 B2 표현입니다.",
+      "vocabIds": [
+        "de-20261220-02-1",
+        "de-20261220-02-2"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-en-20261220-03-my-family-decided-to-reh",
+      "legacyKey": "English:My family decided to reheat the weekend leftovers instead of ordering food.",
+      "pairId": "20261220-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "family",
+      "tags": [
+        "family"
+      ],
+      "sentence": "My family decided to reheat the weekend leftovers instead of ordering food.",
+      "translation": "우리 가족은 배달 음식을 시키는 대신 주말에 남은 음식을 데워 먹기로 결정했습니다.",
+      "cloze": "reheat",
+      "keyPoints": "'instead of + -ing'는 '~하는 대신에'라는 의미로 일상적 의사결정을 표현할 때 빈번히 사용됩니다.",
+      "vocabIds": [
+        "en-20261220-03-1",
+        "en-20261220-03-2"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-de-20261220-03-wir-haben-beschlossen-h",
+      "legacyKey": "German:Wir haben beschlossen, heute Abend einfach die Essensreste vom Wochenende aufzuwärmen.",
+      "pairId": "20261220-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "family",
+      "tags": [
+        "family"
+      ],
+      "sentence": "Wir haben beschlossen, heute Abend einfach die Essensreste vom Wochenende aufzuwärmen.",
+      "translation": "우리는 오늘 저녁에 배달 대신 그냥 주말에 남은 음식을 데워 먹기로 했습니다.",
+      "cloze": "aufzuwärmen",
+      "keyPoints": "분리동사 'aufwärmen'이 zu 부정사구와 결합할 때 접두사와 어간 사이에 '-zu-'가 삽입되어 'aufzuwärmen' 형태가 됩니다.",
+      "vocabIds": [
+        "de-20261220-03-1",
+        "de-20261220-03-2"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-en-20261220-04-i-spent-thirty-minutes-c",
+      "legacyKey": "English:I spent thirty minutes clearing out a cluttered drawer full of loose cables.",
+      "pairId": "20261220-04",
+      "lang": "English",
+      "level": "B1",
+      "topic": "lifestyle",
+      "tags": [
+        "lifestyle"
+      ],
+      "sentence": "I spent thirty minutes clearing out a cluttered drawer full of loose cables.",
+      "translation": "굴러다니는 케이블들로 어수선해진 서랍 하나를 치우는 데 30분을 썼습니다.",
+      "cloze": "cluttered drawer",
+      "keyPoints": "'spend time doing something' 패턴으로 시간을 어떤 활동에 투입했는지 묘사할 수 있습니다.",
+      "vocabIds": [
+        "en-20261220-04-1",
+        "en-20261220-04-2"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-de-20261220-04-ich-habe-die-vollgestopf",
+      "legacyKey": "German:Ich habe die vollgestopfte Schublade durchforstet und alle unbrauchbaren Ladekabel entsorgt.",
+      "pairId": "20261220-04",
+      "lang": "German",
+      "level": "B2",
+      "topic": "lifestyle",
+      "tags": [
+        "lifestyle"
+      ],
+      "sentence": "Ich habe die vollgestopfte Schublade durchforstet und alle unbrauchbaren Ladekabel entsorgt.",
+      "translation": "물건이 꽉 찬 서랍을 샅샅이 정리하여 쓸모없는 충전 케이블들을 전부 버렸습니다.",
+      "cloze": "durchforstet",
+      "keyPoints": "'vollgestopft(가득 채워진)'와 비분리 타동사 'durchforsten(샅샅이 살피다/정리하다)'을 활용해 정돈 작업을 생생하게 표현합니다.",
+      "vocabIds": [
+        "de-20261220-04-1",
+        "de-20261220-04-2"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-en-20261220-05-for-next-week-i-plan-to",
+      "legacyKey": "English:For next week, I plan to schedule extra buffer time between major tasks.",
+      "pairId": "20261220-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "planning",
+      "tags": [
+        "planning"
+      ],
+      "sentence": "For next week, I plan to schedule extra buffer time between major tasks.",
+      "translation": "다음 주에는 주요 작업들 사이에 여유 완충 시간을 추가로 배정해 둘 계획입니다.",
+      "cloze": "buffer time",
+      "keyPoints": "'schedule extra buffer time'은 업무 일정 과부하를 막기 위해 의도적으로 비워두는 시간을 말할 때 매우 유용한 표현입니다.",
+      "vocabIds": [
+        "en-20261220-05-1",
+        "en-schedule"
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "id": "s-de-20261220-05-fuer-die-kommende-woche-n",
+      "legacyKey": "German:Für die kommende Woche nehme ich mir vor, bewusst mehr Zeitpuffer zwischen den Aufgaben einzuräumen.",
+      "pairId": "20261220-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "planning",
+      "tags": [
+        "planning"
+      ],
+      "sentence": "Für die kommende Woche nehme ich mir vor, bewusst mehr Zeitpuffer zwischen den Aufgaben einzuräumen.",
+      "translation": "다음 주를 대비하여 업무들 사이에 의식적으로 시간적 여유를 더 배정해 두기로 결심했습니다.",
+      "cloze": "Zeitpuffer",
+      "keyPoints": "'sich (Dativ) vornehmen, ... zu tun'은 미래 계획이나 결심을 세련되게 나타내며, 'jemandem/etwas Zeit einräumen'은 시간을 할애한다는 의미입니다.",
+      "vocabIds": [
+        "de-20261220-05-1",
+        "de-20261220-05-2"
+      ],
+      "date": "2026-12-20"
+    },
     {
       "id": "s-en-20261219-01-i-loaded-the-heavy-gear",
       "legacyKey": "English:I loaded the heavy gear into the pannier before starting the long bicycle tour.",

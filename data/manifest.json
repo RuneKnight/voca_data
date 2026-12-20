@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:55:16.429Z",
+  "updatedAt": "2026-12-20T01:43:07.443Z",
   "counts": {
-    "vocab": 797,
-    "sentences": 578,
-    "pairs": 278
+    "vocab": 816,
+    "sentences": 588,
+    "pairs": 283
   },
   "languages": [
     "English",
@@ -20,9 +20,11 @@
   "tags": [
     "action",
     "adjective",
+    "adjektiv",
     "admin",
     "adverb",
     "agile",
+    "alltag",
     "analysis",
     "analytics",
     "api",
@@ -51,6 +53,7 @@
     "decision",
     "deployment",
     "description",
+    "descriptor",
     "design",
     "desk",
     "dev",
@@ -64,8 +67,10 @@
     "drycleaning",
     "emotion",
     "engineering",
+    "entspannung",
     "equipment",
     "errand",
+    "essen",
     "expression",
     "family",
     "feeling",
@@ -73,8 +78,10 @@
     "food",
     "furniture",
     "gear",
+    "gesundheit",
     "grocery",
     "habit",
+    "haushalt",
     "health",
     "hiking",
     "hobby",
@@ -84,6 +91,7 @@
     "incident",
     "infrastructure",
     "kitchen",
+    "kochen",
     "latency",
     "life",
     "lifestyle",
@@ -95,13 +103,16 @@
     "memory",
     "metrics",
     "mindset",
+    "moebel",
     "monitoring",
+    "mood",
     "morning",
     "nature",
     "noun",
     "office",
     "operations",
     "opinion",
+    "ordnung",
     "organization",
     "outdoor",
     "outing",
@@ -114,6 +125,7 @@
     "phrase",
     "places",
     "planning",
+    "planung",
     "postmortem",
     "prep",
     "preparation",
@@ -153,6 +165,7 @@
     "teamwork",
     "tech",
     "time",
+    "time-management",
     "transit",
     "transport",
     "travel",
@@ -165,12 +178,13 @@
     "work",
     "workflow",
     "workplace",
-    "workspace"
+    "workspace",
+    "zeitmanagement"
   ],
-  "latestDate": "2026-12-19",
+  "latestDate": "2026-12-20",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-20",
+    "cutoffIso": "2026-09-21",
     "recent": "recent.json",
     "archiveMonths": [
       {
@@ -182,8 +196,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 195,
-        "sentenceCount": 170
+        "vocabCount": 214,
+        "sentenceCount": 180
       },
       {
         "month": "2026-11",

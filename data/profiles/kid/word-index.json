@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:55:27.621Z",
+  "updatedAt": "2026-12-20T01:43:18.942Z",
   "counts": {
-    "vocab": 156,
-    "sentences": 81,
-    "englishVocab": 156,
+    "vocab": 162,
+    "sentences": 84,
+    "englishVocab": 162,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "cloud",
+      "high",
+      "toy",
+      "put",
+      "welcome",
+      "nice",
       "bear",
       "candy",
       "purple",
@@ -170,6 +176,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "Coco sees a big cloud high up."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "Coco puts the toy in the box."
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "English",
+      "sentence": "Coco says you are welcome with a nice smile."
+    },
+    {
       "date": "2026-12-19",
       "lang": "English",
       "sentence": "Coco sees a big bear eat candy."
@@ -303,21 +324,6 @@
       "date": "2026-12-09",
       "lang": "English",
       "sentence": "Coco feels glad with new friends."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "Coco walks to school and helps to cross the safe road."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "Coco takes scissors and listens to the teacher nicely."
-    },
-    {
-      "date": "2026-12-08",
-      "lang": "English",
-      "sentence": "Coco makes a bubble and tries to pop it with a paw."
     }
   ]
 }
