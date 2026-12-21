@@ -1,5 +1,66 @@
 [
   {
+    "id": "s-en-wife-20261221-01-make-sure-your-seat-is-u",
+    "legacyKey": "English:Make sure your seat is upright and fasten your seatbelt before we take off.",
+    "pairId": "wife-20261221-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "airport",
+    "tags": [
+      "airport"
+    ],
+    "sentence": "Make sure your seat is upright and fasten your seatbelt before we take off.",
+    "translation": "이륙하기 전에 좌석 등받이를 세우고 안전벨트를 확실히 매 주세요.",
+    "cloze": "seat is upright",
+    "keyPoints": "항공기 탑승 후 이착륙 시 자주 쓰이는 안내 및 권유 표현으로, fasten(매다)과 upright(세운 상태)의 결합을 익힙니다.",
+    "vocabIds": [
+      "en-layover",
+      "en-fasten",
+      "en-upright"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-en-wife-20261221-02-whisk-the-batter-until-s",
+    "legacyKey": "English:Whisk the batter until smooth and add a pinch of cinnamon for flavor.",
+    "pairId": "wife-20261221-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cooking",
+    "tags": [
+      "cooking"
+    ],
+    "sentence": "Whisk the batter until smooth and add a pinch of cinnamon for flavor.",
+    "translation": "반죽이 부드러워질 때까지 거품기로 젓고 풍미를 위해 시나몬 한 꼬집을 넣어보세요.",
+    "cloze": "a pinch of cinnamon",
+    "keyPoints": "요리할 때 조미료의 미세한 분량을 뜻하는 a pinch of 명사 표현과 동작을 나타내는 whisk를 학습합니다.",
+    "vocabIds": [
+      "en-whisk",
+      "en-pinch"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-en-wife-20261221-03-i-like-to-unplug-for-an",
+    "legacyKey": "English:I like to unplug for an hour in the evening and do some mindful breathing exercises.",
+    "pairId": "wife-20261221-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "I like to unplug for an hour in the evening and do some mindful breathing exercises.",
+    "translation": "저는 저녁에 한 시간 동안 전자기기를 내려놓고 마음 챙김 호흡 운동을 하는 것을 좋아해요.",
+    "cloze": "unplug for an hour",
+    "keyPoints": "디지털 디톡스나 힐링 시간을 뜻하는 unplug와 심신 안정을 위한 mindful breathing 표현을 자연스럽게 구사할 수 있습니다.",
+    "vocabIds": [
+      "en-unplug",
+      "en-mindful"
+    ],
+    "date": "2026-12-21"
+  },
+  {
     "id": "s-en-wife-20261220-01-let-s-quickly-wipe-down",
     "legacyKey": "English:Let's quickly wipe down the tables and dust the shelves so the house feels fresh.",
     "pairId": "wife-20261220-01",

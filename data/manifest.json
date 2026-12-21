@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:43:07.443Z",
+  "updatedAt": "2026-12-21T01:53:08.040Z",
   "counts": {
-    "vocab": 816,
-    "sentences": 588,
-    "pairs": 283
+    "vocab": 826,
+    "sentences": 598,
+    "pairs": 288
   },
   "languages": [
     "English",
@@ -36,6 +36,7 @@
     "body",
     "book",
     "bookstore",
+    "business",
     "cafe",
     "camping",
     "chores",
@@ -181,23 +182,23 @@
     "workspace",
     "zeitmanagement"
   ],
-  "latestDate": "2026-12-20",
+  "latestDate": "2026-12-21",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-21",
+    "cutoffIso": "2026-09-22",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 66,
-        "sentenceCount": 58
+        "vocabCount": 87,
+        "sentenceCount": 68
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 214,
-        "sentenceCount": 180
+        "vocabCount": 224,
+        "sentenceCount": 190
       },
       {
         "month": "2026-11",

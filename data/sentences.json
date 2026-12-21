@@ -1,5 +1,200 @@
 [
   {
+    "id": "s-en-20261221-01-we-introduced-a-rate-lim",
+    "legacyKey": "English:We introduced a rate limiter at the gateway to prevent our backend services from being overloaded.",
+    "pairId": "20261221-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "We introduced a rate limiter at the gateway to prevent our backend services from being overloaded.",
+    "translation": "백엔드 서비스의 과부하를 방지하기 위해 게이트웨이에 요청 속도 제한기(rate limiter)를 도입했습니다.",
+    "cloze": "rate limiter",
+    "keyPoints": "introduced a rate limiter: 속도 제한기를 도입함, prevent ... from being overloaded: 과부하 방지",
+    "vocabIds": [
+      "en-rate-limiter"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-de-20261221-01-wir-haben-eine-ratengren",
+    "legacyKey": "German:Wir haben eine Ratengrenze am Gateway implementiert, um eine Überlastung der nachgelagerten Dienste zuverlässig abzufangen.",
+    "pairId": "20261221-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "Wir haben eine Ratengrenze am Gateway implementiert, um eine Überlastung der nachgelagerten Dienste zuverlässig abzufangen.",
+    "translation": "하위 서비스들의 과부하를 확실히 차단하기 위해 게이트웨이에 요청 제한(Ratengrenze)을 구현했습니다.",
+    "cloze": "abzufangen",
+    "keyPoints": "Ratengrenze am Gateway: 게이트웨이 요청 제한, um ... abzufangen: ~를 차단/완충하기 위해",
+    "vocabIds": [
+      "de-die-ratengrenze",
+      "de-abfangen"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-en-20261221-02-the-database-aborted-the",
+    "legacyKey": "English:The database aborted the transaction automatically to resolve an unexpected deadlock.",
+    "pairId": "20261221-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "database",
+    "tags": [
+      "database"
+    ],
+    "sentence": "The database aborted the transaction automatically to resolve an unexpected deadlock.",
+    "translation": "예기치 않은 데드락(교착 상태)을 해결하기 위해 데이터베이스가 트랜잭션을 자동으로 중단했습니다.",
+    "cloze": "deadlock",
+    "keyPoints": "aborted the transaction: 트랜잭션을 중단함, resolve a deadlock: 교착 상태를 해결하다",
+    "vocabIds": [
+      "en-deadlock"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-de-20261221-02-die-datenbank-hat-die-tr",
+    "legacyKey": "German:Die Datenbank hat die Transaktion automatisch abgebrochen, um die unerwartete Verklemmung aufzuheben.",
+    "pairId": "20261221-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "database",
+    "tags": [
+      "database"
+    ],
+    "sentence": "Die Datenbank hat die Transaktion automatisch abgebrochen, um die unerwartete Verklemmung aufzuheben.",
+    "translation": "데이터베이스는 예기치 않은 교착 상태(Verklemmung)를 해소하기 위해 트랜잭션을 자동으로 중단했습니다.",
+    "cloze": "Verklemmung",
+    "keyPoints": "Transaktion abgebrochen: 트랜잭션 중단, Verklemmung aufheben: 교착 상태 해소",
+    "vocabIds": [
+      "de-die-verklemmung",
+      "de-aufheben"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-en-20261221-03-after-a-constructive-dis",
+    "legacyKey": "English:After a constructive discussion, we reached a reasonable compromise on the interface design.",
+    "pairId": "20261221-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "collaboration",
+    "tags": [
+      "collaboration"
+    ],
+    "sentence": "After a constructive discussion, we reached a reasonable compromise on the interface design.",
+    "translation": "건설적인 논의 끝에 우리는 인터페이스 설계에 대해 합리적인 타협안에 도달했습니다.",
+    "cloze": "compromise",
+    "keyPoints": "constructive discussion: 건설적인 논의, reached a compromise: 타협점에 도달했다",
+    "vocabIds": [
+      "en-compromise"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-de-20261221-03-nach-einer-konstruktiven",
+    "legacyKey": "German:Nach einer konstruktiven Diskussion konnten wir bezüglich des Schnittstellendesigns einen vernünftigen Kompromiss erzielen.",
+    "pairId": "20261221-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "collaboration",
+    "tags": [
+      "collaboration"
+    ],
+    "sentence": "Nach einer konstruktiven Diskussion konnten wir bezüglich des Schnittstellendesigns einen vernünftigen Kompromiss erzielen.",
+    "translation": "건설적인 토론을 거친 후, 인터페이스 설계와 관련해 타당한 타협안을 이끌어낼 수 있었습니다.",
+    "cloze": "Kompromiss",
+    "keyPoints": "bezüglich (+Gen): ~에 관하여, einen Kompromiss erzielen: 타협을 이루다",
+    "vocabIds": [
+      "de-der-kompromiss",
+      "de-erzielen"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-en-20261221-04-during-the-standup-we-i",
+    "legacyKey": "English:During the standup, we identified a workflow bottleneck that was delaying our testing phase.",
+    "pairId": "20261221-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "meeting",
+    "tags": [
+      "meeting"
+    ],
+    "sentence": "During the standup, we identified a workflow bottleneck that was delaying our testing phase.",
+    "translation": "스탠드업 미팅 도중 테스트 단계를 지연시키던 워크플로우 상의 병목 현상을 확인했습니다.",
+    "cloze": "bottleneck",
+    "keyPoints": "workflow bottleneck: 워크플로우 병목, delaying: 지연시키는",
+    "vocabIds": [
+      "en-bottleneck"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-de-20261221-04-im-taeglichen-standup-hab",
+    "legacyKey": "German:Im täglichen Standup haben wir einen internen Engpass identifiziert, der unsere Testphase verzögert hat.",
+    "pairId": "20261221-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "meeting",
+    "tags": [
+      "meeting"
+    ],
+    "sentence": "Im täglichen Standup haben wir einen internen Engpass identifiziert, der unsere Testphase verzögert hat.",
+    "translation": "일일 스탠드업에서 우리의 테스트 단계를 지연시켰던 내부 병목 현상(Engpass)을 파악했습니다.",
+    "cloze": "Engpass",
+    "keyPoints": "einen Engpass identifizieren: 병목을 식별하다, verzögert hat: 지연시켰다",
+    "vocabIds": [
+      "de-der-engpass",
+      "de-beseitigen"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-en-20261221-05-i-open-the-window-to-let",
+    "legacyKey": "English:I open the window to let fresh air into the room and stretch for a few minutes before starting work.",
+    "pairId": "20261221-05",
+    "lang": "English",
+    "level": "A2",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "I open the window to let fresh air into the room and stretch for a few minutes before starting work.",
+    "translation": "업무를 시작하기 전 방에 신선한 공기를 들이기 위해 창문을 열고 몇 분간 가볍게 스트레칭을 합니다.",
+    "cloze": "stretch",
+    "keyPoints": "let fresh air into the room: 방을 환기하다, stretch for a few minutes: 몇 분 동안 몸을 풀다",
+    "vocabIds": [
+      "en-stretch"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-de-20261221-05-ich-oeffne-das-fenster-fue",
+    "legacyKey": "German:Ich öffne das Fenster für frische Luft und dehne mich gründlich, bevor ich mich an den Schreibtisch setze.",
+    "pairId": "20261221-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Ich öffne das Fenster für frische Luft und dehne mich gründlich, bevor ich mich an den Schreibtisch setze.",
+    "translation": "신선한 공기를 쐬려 창문을 열고, 책상에 앉기 전 몸을 꼼꼼히 스트레칭합니다.",
+    "cloze": "dehne",
+    "keyPoints": "frische Luft: 신선한 공기, sich dehnen: 스트레칭하다, an den Schreibtisch setzen: 책상에 앉다",
+    "vocabIds": [
+      "de-dehnen",
+      "de-der-schreibtischstuhl"
+    ],
+    "date": "2026-12-21"
+  },
+  {
     "id": "s-en-20261220-01-i-used-a-heating-pad-aft",
     "legacyKey": "English:I used a heating pad after coding to soothe my shoulders.",
     "pairId": "20261220-01",

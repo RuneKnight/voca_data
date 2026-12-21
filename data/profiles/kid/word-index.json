@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:43:18.942Z",
+  "updatedAt": "2026-12-21T01:54:57.533Z",
   "counts": {
-    "vocab": 162,
-    "sentences": 84,
-    "englishVocab": 162,
+    "vocab": 165,
+    "sentences": 87,
+    "englishVocab": 165,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "bed",
+      "ruler",
+      "bone",
       "cloud",
       "high",
       "toy",
@@ -176,6 +179,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "Coco jumps out of bed and wiggles his tail."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "Coco shares his ruler with a friend."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "Coco finds a crunchy bone in his bowl."
+    },
+    {
       "date": "2026-12-20",
       "lang": "English",
       "sentence": "Coco sees a big cloud high up."
@@ -309,21 +327,6 @@
       "date": "2026-12-10",
       "lang": "English",
       "sentence": "Coco shares food with a duck."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "Coco sees a cute bird sing a song."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "Coco finds a small green leaf."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "Coco feels glad with new friends."
     }
   ]
 }

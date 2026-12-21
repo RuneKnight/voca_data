@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:43:07.442Z",
+  "updatedAt": "2026-12-21T01:53:08.039Z",
   "counts": {
-    "vocab": 816,
-    "sentences": 588,
-    "englishVocab": 360,
-    "germanVocab": 456
+    "vocab": 826,
+    "sentences": 598,
+    "englishVocab": 362,
+    "germanVocab": 464
   },
   "words": {
     "English": [
+      "rate limiter",
+      "compromise",
       "heating pad",
       "soothe",
       "diffuser",
@@ -371,6 +373,14 @@
       "relaxing"
     ],
     "German": [
+      "die Ratengrenze",
+      "die Verklemmung",
+      "aufheben",
+      "der Kompromiss",
+      "erzielen",
+      "beseitigen",
+      "dehnen",
+      "der Schreibtischstuhl",
       "die Wärmflasche",
       "lindern",
       "der Raumduft",
@@ -831,6 +841,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "We introduced a rate limiter at the gateway to prevent our backend services from being overloaded."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "German",
+      "sentence": "Wir haben eine Ratengrenze am Gateway implementiert, um eine Überlastung der nachgelagerten Dienste zuverlässig abzufangen."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "The database aborted the transaction automatically to resolve an unexpected deadlock."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "German",
+      "sentence": "Die Datenbank hat die Transaktion automatisch abgebrochen, um die unerwartete Verklemmung aufzuheben."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "After a constructive discussion, we reached a reasonable compromise on the interface design."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "German",
+      "sentence": "Nach einer konstruktiven Diskussion konnten wir bezüglich des Schnittstellendesigns einen vernünftigen Kompromiss erzielen."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "During the standup, we identified a workflow bottleneck that was delaying our testing phase."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "German",
+      "sentence": "Im täglichen Standup haben wir einen internen Engpass identifiziert, der unsere Testphase verzögert hat."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "I open the window to let fresh air into the room and stretch for a few minutes before starting work."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "German",
+      "sentence": "Ich öffne das Fenster für frische Luft und dehne mich gründlich, bevor ich mich an den Schreibtisch setze."
+    },
+    {
       "date": "2026-12-20",
       "lang": "English",
       "sentence": "I used a heating pad after coding to soothe my shoulders."
@@ -929,56 +989,6 @@
       "date": "2026-12-19",
       "lang": "German",
       "sentence": "Mit deiner Kritik hast du genau den Nagel auf den Kopf getroffen."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "We need tangible outcomes from today's retrospective to improve our workflow."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "German",
-      "sentence": "Wir brauchen greifbare Ergebnisse aus der heutigen Retrospektive, um unseren Arbeitsfluss zu verbessern."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "Reaching this milestone allows us to begin the upcoming project phase next week."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "German",
-      "sentence": "Das Erreichen dieses Meilensteins ermöglicht es uns, nächste Woche die kommende Projektphase zu beginnen."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "I checked the pantry to see which ingredients we need for the weekend cooking."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "German",
-      "sentence": "Ich habe den Vorratsschrank überprüft, um zu sehen, welche Zutaten wir zum Kochen am Wochenende brauchen."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "I plan to disconnect completely and recharge my batteries in a quiet park."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "German",
-      "sentence": "Ich plane, komplett abzuschalten und in einem ruhigen Park neue Energie zu auftanken."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "We had to take a long detour during our bike ride because the main path was blocked."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "German",
-      "sentence": "Wir mussten während unserer Fahrradtour eine Umleitung nehmen, da der Hauptweg gesperrt war."
     }
   ]
 }

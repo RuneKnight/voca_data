@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261221-01-coco-jumps-out-of-bed-an",
+    "legacyKey": "English:Coco jumps out of bed and wiggles his tail.",
+    "pairId": "kid-20261221-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Coco jumps out of bed and wiggles his tail.",
+    "translation": "코코가 침대에서 펄쩍 뛰어나와 꼬리를 흔들어요.",
+    "cloze": "jumps out of bed",
+    "keyPoints": "아침에 일어나서 기분 좋게 움직이는 모습을 나타내는 표현이에요.",
+    "vocabIds": [
+      "en-vocab-01-4",
+      "en-vocab-02-3"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-en-kid-20261221-02-coco-shares-his-ruler-wi",
+    "legacyKey": "English:Coco shares his ruler with a friend.",
+    "pairId": "kid-20261221-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "school",
+    "tags": [
+      "school"
+    ],
+    "sentence": "Coco shares his ruler with a friend.",
+    "translation": "코코가 친구와 자를 함께 써요.",
+    "cloze": "shares his ruler",
+    "keyPoints": "학용품을 친구와 함께 나누어 쓰는 따뜻한 행동을 배워요.",
+    "vocabIds": [
+      "en-vocab-desk",
+      "en-vocab-04-4"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "id": "s-en-kid-20261221-03-coco-finds-a-crunchy-bon",
+    "legacyKey": "English:Coco finds a crunchy bone in his bowl.",
+    "pairId": "kid-20261221-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "snack",
+    "tags": [
+      "snack"
+    ],
+    "sentence": "Coco finds a crunchy bone in his bowl.",
+    "translation": "코코가 그릇 속에서 바삭한 뼈다귀를 찾아요.",
+    "cloze": "crunchy bone",
+    "keyPoints": "강아지가 좋아하는 맛있는 간식을 발견했을 때 쓰는 표현이에요.",
+    "vocabIds": [
+      "en-vocab-05-3",
+      "en-vocab-06-4"
+    ],
+    "date": "2026-12-21"
+  },
+  {
     "id": "s-en-kid-20261220-01-coco-sees-a-big-cloud-hi",
     "legacyKey": "English:Coco sees a big cloud high up.",
     "pairId": "kid-20261220-01",

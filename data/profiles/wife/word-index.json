@@ -1,14 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:43:13.558Z",
+  "updatedAt": "2026-12-21T01:54:51.699Z",
   "counts": {
-    "vocab": 173,
-    "sentences": 84,
-    "englishVocab": 173,
+    "vocab": 180,
+    "sentences": 87,
+    "englishVocab": 180,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "layover",
+      "fasten",
+      "upright",
+      "whisk",
+      "pinch",
+      "unplug",
+      "mindful",
       "wipe down",
       "dust",
       "herbal tea",
@@ -187,6 +194,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "Make sure your seat is upright and fasten your seatbelt before we take off."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "Whisk the batter until smooth and add a pinch of cinnamon for flavor."
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "English",
+      "sentence": "I like to unplug for an hour in the evening and do some mindful breathing exercises."
+    },
+    {
       "date": "2026-12-20",
       "lang": "English",
       "sentence": "Let's quickly wipe down the tables and dust the shelves so the house feels fresh."
@@ -320,21 +342,6 @@
       "date": "2026-12-10",
       "lang": "English",
       "sentence": "I love listening to an inspiring podcast while sipping my morning tea."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "Could I get a cappuccino with dairy-free milk and one pump of vanilla syrup, for here please?"
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "I usually water my succulent once every two weeks so it gets enough sunlight without rotting."
-    },
-    {
-      "date": "2026-12-09",
-      "lang": "English",
-      "sentence": "Lighting a scented candle before reading really helps set the mood for a calm night."
     }
   ]
 }

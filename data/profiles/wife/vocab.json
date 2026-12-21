@@ -1,5 +1,145 @@
 [
   {
+    "id": "en-layover",
+    "legacyKey": "English:layover",
+    "lang": "English",
+    "level": "B1",
+    "word": "layover",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "경유 시간, 중간 기착",
+    "example": "We have a two-hour layover before our connecting flight.",
+    "tags": [
+      "travel",
+      "airport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "wife-20261221-01"
+  },
+  {
+    "id": "en-fasten",
+    "legacyKey": "English:fasten",
+    "lang": "English",
+    "level": "A2",
+    "word": "fasten",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "매다, 채우다",
+    "example": "Please fasten your seatbelt during takeoff and landing.",
+    "tags": [
+      "travel",
+      "airplane"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "wife-20261221-01"
+  },
+  {
+    "id": "en-upright",
+    "legacyKey": "English:upright",
+    "lang": "English",
+    "level": "B1",
+    "word": "upright",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "똑바른, 수직의",
+    "example": "Keep your seat back in the upright position.",
+    "tags": [
+      "travel",
+      "flight"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "wife-20261221-01"
+  },
+  {
+    "id": "en-whisk",
+    "legacyKey": "English:whisk",
+    "lang": "English",
+    "level": "B1",
+    "word": "whisk",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "휘젓다, 거품기로 섞다",
+    "example": "Whisk the eggs gently until the mixture is smooth.",
+    "tags": [
+      "cooking",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "wife-20261221-02"
+  },
+  {
+    "id": "en-pinch",
+    "legacyKey": "English:pinch",
+    "lang": "English",
+    "level": "A2",
+    "word": "pinch",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "한 꼬집 (적은 양)",
+    "example": "Add a pinch of salt to balance the sweetness.",
+    "tags": [
+      "cooking",
+      "measurement"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "wife-20261221-02"
+  },
+  {
+    "id": "en-unplug",
+    "legacyKey": "English:unplug",
+    "lang": "English",
+    "level": "B1",
+    "word": "unplug",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "전자기기 사용을 멈추고 쉬다, 플러그를 뽑다",
+    "example": "I try to unplug completely over the weekend.",
+    "tags": [
+      "lifestyle",
+      "wellbeing"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "wife-20261221-03"
+  },
+  {
+    "id": "en-mindful",
+    "legacyKey": "English:mindful",
+    "lang": "English",
+    "level": "B1",
+    "word": "mindful",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "마음을 기울이는, 유념하는",
+    "example": "Taking a mindful deep breath helps relieve daily stress.",
+    "tags": [
+      "wellness",
+      "mindset"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "wife-20261221-03"
+  },
+  {
     "id": "en-wipe-down",
     "legacyKey": "English:wipe down",
     "lang": "English",

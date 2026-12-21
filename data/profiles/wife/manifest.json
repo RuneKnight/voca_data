@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:43:13.558Z",
+  "updatedAt": "2026-12-21T01:54:51.699Z",
   "counts": {
-    "vocab": 173,
-    "sentences": 84,
-    "pairs": 81
+    "vocab": 180,
+    "sentences": 87,
+    "pairs": 84
   },
   "languages": [
     "English",
@@ -20,6 +20,7 @@
     "activity",
     "advice",
     "agreement",
+    "airplane",
     "airport",
     "appliance",
     "art",
@@ -75,6 +76,7 @@
     "life",
     "lifestyle",
     "location",
+    "measurement",
     "menu",
     "mind",
     "mindfulness",
@@ -113,20 +115,21 @@
     "travel",
     "weather",
     "weekend",
+    "wellbeing",
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-20",
+  "latestDate": "2026-12-21",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-21",
+    "cutoffIso": "2026-09-22",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 113,
-        "sentenceCount": 54
+        "vocabCount": 120,
+        "sentenceCount": 57
       },
       {
         "month": "2026-11",

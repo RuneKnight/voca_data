@@ -1,5 +1,199 @@
 [
   {
+    "id": "en-rate-limiter",
+    "legacyKey": "English:rate limiter",
+    "lang": "English",
+    "level": "B1",
+    "word": "rate limiter",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "a mechanism to control the rate of requests sent or received",
+    "example": "We configured a rate limiter to protect our API from sudden traffic bursts.",
+    "tags": [
+      "tech",
+      "api"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-01"
+  },
+  {
+    "id": "de-die-ratengrenze",
+    "legacyKey": "German:die Ratengrenze",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Ratengrenze",
+    "pos": "noun",
+    "posDetail": "Feminin (die Ratengrenzen)",
+    "gender": "die",
+    "plural": "die Ratengrenzen",
+    "meaning": "rate limit / rate limiting boundary",
+    "example": "Wir müssen eine Ratengrenze einführen, um die Stabilität der Schnittstelle zu gewährleisten.",
+    "tags": [
+      "tech",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-01"
+  },
+  {
+    "id": "de-die-verklemmung",
+    "legacyKey": "German:die Verklemmung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Verklemmung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Verklemmungen)",
+    "gender": "die",
+    "plural": "die Verklemmungen",
+    "meaning": "deadlock in concurrent computing",
+    "example": "Durch die strikte Reihenfolge der Sperren lässt sich die Verklemmung verhindern.",
+    "tags": [
+      "database"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-02"
+  },
+  {
+    "id": "de-aufheben",
+    "legacyKey": "German:aufheben",
+    "lang": "German",
+    "level": "B2",
+    "word": "aufheben",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "to cancel, resolve, or undo",
+    "example": "Die Datenbank bricht eine Transaktion ab, um den blockierten Zustand aufzuheben.",
+    "tags": [
+      "verbs"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-02"
+  },
+  {
+    "id": "en-compromise",
+    "legacyKey": "English:compromise",
+    "lang": "English",
+    "level": "B1",
+    "word": "compromise",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "an agreement reached by each side making concessions",
+    "example": "We finally found a compromise regarding the deployment schedule.",
+    "tags": [
+      "teamwork"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-03"
+  },
+  {
+    "id": "de-der-kompromiss",
+    "legacyKey": "German:der Kompromiss",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Kompromiss",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Kompromisse)",
+    "gender": "der",
+    "plural": "die Kompromisse",
+    "meaning": "compromise",
+    "example": "Nach einer langen Debatte schlossen wir einen tragfähigen Kompromiss.",
+    "tags": [
+      "meeting"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-03"
+  },
+  {
+    "id": "de-erzielen",
+    "legacyKey": "German:erzielen",
+    "lang": "German",
+    "level": "B2",
+    "word": "erzielen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "to achieve or attain an agreement or result",
+    "example": "Beide Teams konnten im Termin eine Einigung erzielen.",
+    "tags": [
+      "business"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-03"
+  },
+  {
+    "id": "de-beseitigen",
+    "legacyKey": "German:beseitigen",
+    "lang": "German",
+    "level": "B2",
+    "word": "beseitigen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "to eliminate, remove, or clear away",
+    "example": "Das Team arbeitet intensiv daran, die Hindernisse zu beseitigen.",
+    "tags": [
+      "verbs"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-04"
+  },
+  {
+    "id": "de-dehnen",
+    "legacyKey": "German:dehnen",
+    "lang": "German",
+    "level": "B1",
+    "word": "dehnen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "to stretch one's muscles or body",
+    "example": "Er dehnt sich jeden Morgen für ein paar Minuten.",
+    "tags": [
+      "routine",
+      "health"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-05"
+  },
+  {
+    "id": "de-der-schreibtischstuhl",
+    "legacyKey": "German:der Schreibtischstuhl",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Schreibtischstuhl",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Schreibtischstühle)",
+    "gender": "der",
+    "plural": "die Schreibtischstühle",
+    "meaning": "desk chair / office chair",
+    "example": "Ein ergonomischer Schreibtischstuhl verhindert Rückenschmerzen.",
+    "tags": [
+      "office",
+      "furniture"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "20261221-05"
+  },
+  {
     "id": "en-20261220-01-1",
     "legacyKey": "English:heating pad",
     "lang": "English",

@@ -1,5 +1,65 @@
 [
   {
+    "id": "en-vocab-01-4",
+    "legacyKey": "English:bed",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "bed",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "침대",
+    "example": "Coco gets out of bed.",
+    "tags": [
+      "morning",
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "kid-20261221-01"
+  },
+  {
+    "id": "en-vocab-04-4",
+    "legacyKey": "English:ruler",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "ruler",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "자",
+    "example": "Coco shares a ruler.",
+    "tags": [
+      "school",
+      "friends"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "kid-20261221-02"
+  },
+  {
+    "id": "en-vocab-06-4",
+    "legacyKey": "English:bone",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "bone",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "뼈다귀",
+    "example": "Coco eats a yummy bone.",
+    "tags": [
+      "food",
+      "coco"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-21",
+    "pairId": "kid-20261221-03"
+  },
+  {
     "id": "en-vocab-cloud",
     "legacyKey": "English:cloud",
     "lang": "English",
