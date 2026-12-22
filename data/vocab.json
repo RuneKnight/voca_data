@@ -1,5 +1,225 @@
 [
   {
+    "id": "en-fallback-mechanism",
+    "legacyKey": "English:fallback mechanism",
+    "lang": "English",
+    "level": "B1",
+    "word": "fallback mechanism",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "대체 메커니즘",
+    "example": "The service activated a fallback mechanism during the server outage.",
+    "tags": [
+      "backend",
+      "incident"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-01"
+  },
+  {
+    "id": "de-fallback-mechanismus",
+    "legacyKey": "German:der Fallback-Mechanismus",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Fallback-Mechanismus",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Fallback-Mechanismen)",
+    "gender": "der",
+    "plural": "die Fallback-Mechanismen",
+    "meaning": "대체 메커니즘",
+    "example": "Der Fallback-Mechanismus verhinderte einen vollständigen Systemausfall.",
+    "tags": [
+      "backend",
+      "incident"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-01"
+  },
+  {
+    "id": "en-lock-timeout",
+    "legacyKey": "English:lock timeout",
+    "lang": "English",
+    "level": "B1",
+    "word": "lock timeout",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "잠금 시간 초과",
+    "example": "Increasing the lock timeout helped finish the large database migration.",
+    "tags": [
+      "backend",
+      "database"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-02"
+  },
+  {
+    "id": "de-sperrzeitueberschreitung",
+    "legacyKey": "German:die Sperrzeitüberschreitung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Sperrzeitüberschreitung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Sperrzeitüberschreitungen)",
+    "gender": "die",
+    "plural": "die Sperrzeitüberschreitungen",
+    "meaning": "잠금 시간 초과",
+    "example": "Eine Sperrzeitüberschreitung brach die laufende Transaktion ab.",
+    "tags": [
+      "backend",
+      "database"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-02"
+  },
+  {
+    "id": "en-zipper",
+    "legacyKey": "English:zipper",
+    "lang": "English",
+    "level": "A2",
+    "word": "zipper",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "지퍼",
+    "example": "The zipper on my winter coat broke yesterday.",
+    "tags": [
+      "daily",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-03"
+  },
+  {
+    "id": "de-reissverschluss",
+    "legacyKey": "German:der Reißverschluss",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Reißverschluss",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Reißverschlüsse)",
+    "gender": "der",
+    "plural": "die Reißverschlüsse",
+    "meaning": "지퍼",
+    "example": "Der Reißverschluss an meiner Jacke ist klemmt ständig.",
+    "tags": [
+      "daily",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-03"
+  },
+  {
+    "id": "en-dough",
+    "legacyKey": "English:dough",
+    "lang": "English",
+    "level": "A2",
+    "word": "dough",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "반죽",
+    "example": "Cover the dough with a clean cloth while it rests.",
+    "tags": [
+      "daily",
+      "cooking"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-04"
+  },
+  {
+    "id": "de-teig",
+    "legacyKey": "German:der Teig",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Teig",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Teige)",
+    "gender": "der",
+    "plural": "die Teige",
+    "meaning": "반죽",
+    "example": "Der Teig muss an einem warmen Ort ruhen.",
+    "tags": [
+      "daily",
+      "cooking"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-04"
+  },
+  {
+    "id": "en-tire-pressure",
+    "legacyKey": "English:tire pressure",
+    "lang": "English",
+    "level": "B1",
+    "word": "tire pressure",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "타이어 공기압",
+    "example": "Maintain correct tire pressure for smoother rides.",
+    "tags": [
+      "cycling",
+      "exercise"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-05"
+  },
+  {
+    "id": "de-reifendruck",
+    "legacyKey": "German:der Reifendruck",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Reifendruck",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Reifendrücke)",
+    "gender": "der",
+    "plural": "die Reifendrücke",
+    "meaning": "타이어 공기압",
+    "example": "Vor der Radtour habe ich den Reifendruck geprüft.",
+    "tags": [
+      "cycling",
+      "exercise"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-05"
+  },
+  {
+    "id": "de-reifenpanne",
+    "legacyKey": "German:die Reifenpanne",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Reifenpanne",
+    "pos": "noun",
+    "posDetail": "Feminin (die Reifenpannen)",
+    "gender": "die",
+    "plural": "die Reifenpannen",
+    "meaning": "타이어 펑크",
+    "example": "Eine Reifenpanne hat unsere Tour um eine Stunde verzögert.",
+    "tags": [
+      "cycling",
+      "exercise"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "20261222-05"
+  },
+  {
     "id": "en-rate-limiter",
     "legacyKey": "English:rate limiter",
     "lang": "English",

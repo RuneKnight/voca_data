@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:54:51.699Z",
+  "updatedAt": "2026-12-22T03:44:05.995Z",
   "counts": {
-    "vocab": 180,
-    "sentences": 87,
-    "englishVocab": 180,
+    "vocab": 185,
+    "sentences": 90,
+    "englishVocab": 185,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "room service",
+      "deliver",
+      "schedule",
+      "reflect",
+      "quiet",
       "layover",
       "fasten",
       "upright",
@@ -194,6 +199,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-22",
+      "lang": "English",
+      "sentence": "Could we please order room service and have it delivered to our room around eight?"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "English",
+      "sentence": "I want to catch up with my old friend once my schedule clears up."
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "English",
+      "sentence": "She enjoys sitting by the window in the quiet evening to reflect on her goals."
+    },
+    {
       "date": "2026-12-21",
       "lang": "English",
       "sentence": "Make sure your seat is upright and fasten your seatbelt before we take off."
@@ -327,21 +347,6 @@
       "date": "2026-12-11",
       "lang": "English",
       "sentence": "Learning a new craft helps me clear my mind after a busy week."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "Is there a local night market nearby where I can buy handcrafted gifts?"
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "I am trying out a new soup recipe tonight to keep us warm."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "I love listening to an inspiring podcast while sipping my morning tea."
     }
   ]
 }

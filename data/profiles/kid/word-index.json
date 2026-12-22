@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:54:57.533Z",
+  "updatedAt": "2026-12-22T03:44:13.556Z",
   "counts": {
-    "vocab": 165,
-    "sentences": 87,
-    "englishVocab": 165,
+    "vocab": 170,
+    "sentences": 90,
+    "englishVocab": 170,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "bus stop",
+      "count",
+      "sticker",
+      "game",
+      "shout",
       "bed",
       "ruler",
       "bone",
@@ -179,6 +184,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-22",
+      "lang": "English",
+      "sentence": "Coco runs to the bus stop and waves goodbye."
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "English",
+      "sentence": "Coco counts numbers and gets a shiny sticker."
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "English",
+      "sentence": "Coco plays a tag game and shouts hooray."
+    },
+    {
       "date": "2026-12-21",
       "lang": "English",
       "sentence": "Coco jumps out of bed and wiggles his tail."
@@ -312,21 +332,6 @@
       "date": "2026-12-11",
       "lang": "English",
       "sentence": "Coco is ready for Saturday."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "Coco opens the picnic basket."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "Coco eats a peach slice."
-    },
-    {
-      "date": "2026-12-10",
-      "lang": "English",
-      "sentence": "Coco shares food with a duck."
     }
   ]
 }

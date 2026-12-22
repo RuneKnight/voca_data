@@ -1,6 +1,226 @@
 {
-  "cutoffIso": "2026-09-22",
+  "cutoffIso": "2026-09-23",
   "vocab": [
+    {
+      "id": "en-fallback-mechanism",
+      "legacyKey": "English:fallback mechanism",
+      "lang": "English",
+      "level": "B1",
+      "word": "fallback mechanism",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "대체 메커니즘",
+      "example": "The service activated a fallback mechanism during the server outage.",
+      "tags": [
+        "backend",
+        "incident"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-01"
+    },
+    {
+      "id": "de-fallback-mechanismus",
+      "legacyKey": "German:der Fallback-Mechanismus",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Fallback-Mechanismus",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Fallback-Mechanismen)",
+      "gender": "der",
+      "plural": "die Fallback-Mechanismen",
+      "meaning": "대체 메커니즘",
+      "example": "Der Fallback-Mechanismus verhinderte einen vollständigen Systemausfall.",
+      "tags": [
+        "backend",
+        "incident"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-01"
+    },
+    {
+      "id": "en-lock-timeout",
+      "legacyKey": "English:lock timeout",
+      "lang": "English",
+      "level": "B1",
+      "word": "lock timeout",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "잠금 시간 초과",
+      "example": "Increasing the lock timeout helped finish the large database migration.",
+      "tags": [
+        "backend",
+        "database"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-02"
+    },
+    {
+      "id": "de-sperrzeitueberschreitung",
+      "legacyKey": "German:die Sperrzeitüberschreitung",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Sperrzeitüberschreitung",
+      "pos": "noun",
+      "posDetail": "Feminin (die Sperrzeitüberschreitungen)",
+      "gender": "die",
+      "plural": "die Sperrzeitüberschreitungen",
+      "meaning": "잠금 시간 초과",
+      "example": "Eine Sperrzeitüberschreitung brach die laufende Transaktion ab.",
+      "tags": [
+        "backend",
+        "database"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-02"
+    },
+    {
+      "id": "en-zipper",
+      "legacyKey": "English:zipper",
+      "lang": "English",
+      "level": "A2",
+      "word": "zipper",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "지퍼",
+      "example": "The zipper on my winter coat broke yesterday.",
+      "tags": [
+        "daily",
+        "shopping"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-03"
+    },
+    {
+      "id": "de-reissverschluss",
+      "legacyKey": "German:der Reißverschluss",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Reißverschluss",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Reißverschlüsse)",
+      "gender": "der",
+      "plural": "die Reißverschlüsse",
+      "meaning": "지퍼",
+      "example": "Der Reißverschluss an meiner Jacke ist klemmt ständig.",
+      "tags": [
+        "daily",
+        "shopping"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-03"
+    },
+    {
+      "id": "en-dough",
+      "legacyKey": "English:dough",
+      "lang": "English",
+      "level": "A2",
+      "word": "dough",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "반죽",
+      "example": "Cover the dough with a clean cloth while it rests.",
+      "tags": [
+        "daily",
+        "cooking"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-04"
+    },
+    {
+      "id": "de-teig",
+      "legacyKey": "German:der Teig",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Teig",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Teige)",
+      "gender": "der",
+      "plural": "die Teige",
+      "meaning": "반죽",
+      "example": "Der Teig muss an einem warmen Ort ruhen.",
+      "tags": [
+        "daily",
+        "cooking"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-04"
+    },
+    {
+      "id": "en-tire-pressure",
+      "legacyKey": "English:tire pressure",
+      "lang": "English",
+      "level": "B1",
+      "word": "tire pressure",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "타이어 공기압",
+      "example": "Maintain correct tire pressure for smoother rides.",
+      "tags": [
+        "cycling",
+        "exercise"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-05"
+    },
+    {
+      "id": "de-reifendruck",
+      "legacyKey": "German:der Reifendruck",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Reifendruck",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Reifendrücke)",
+      "gender": "der",
+      "plural": "die Reifendrücke",
+      "meaning": "타이어 공기압",
+      "example": "Vor der Radtour habe ich den Reifendruck geprüft.",
+      "tags": [
+        "cycling",
+        "exercise"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-05"
+    },
+    {
+      "id": "de-reifenpanne",
+      "legacyKey": "German:die Reifenpanne",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Reifenpanne",
+      "pos": "noun",
+      "posDetail": "Feminin (die Reifenpannen)",
+      "gender": "die",
+      "plural": "die Reifenpannen",
+      "meaning": "타이어 펑크",
+      "example": "Eine Reifenpanne hat unsere Tour um eine Stunde verzögert.",
+      "tags": [
+        "cycling",
+        "exercise"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-22",
+      "pairId": "20261222-05"
+    },
     {
       "id": "en-rate-limiter",
       "legacyKey": "English:rate limiter",
@@ -16950,303 +17170,6 @@
       "Date": "2026-09-23"
     },
     {
-      "id": "en-consistency",
-      "legacyKey": "English:consistency",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "consistency",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "정합성, 일관성",
-      "example": "transaction consistency",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "consistency",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "정합성, 일관성",
-      "Collocation / Example": "transaction consistency",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "en-compliance",
-      "legacyKey": "English:compliance",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "compliance",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "준법감시, 규제 준수",
-      "example": "regulatory compliance",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "compliance",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "준법감시, 규제 준수",
-      "Collocation / Example": "regulatory compliance",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "en-fallback",
-      "legacyKey": "English:fallback",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "fallback",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "대체 대비책",
-      "example": "fallback plan",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "fallback",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "대체 대비책",
-      "Collocation / Example": "fallback plan",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "en-substitute",
-      "legacyKey": "English:substitute",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "substitute",
-      "posDetail": "Noun/Verb",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "대체물; 대신하다",
-      "example": "suitable substitute",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "substitute",
-      "Part of Speech / Gender": "Noun/Verb",
-      "Meaning": "대체물; 대신하다",
-      "Collocation / Example": "suitable substitute",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "de-die-datenintegritaet",
-      "legacyKey": "German:die Datenintegrität",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Datenintegrität",
-      "posDetail": "Feminin (Sg.)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "Sg.",
-      "meaning": "데이터 무결성",
-      "example": "Datenintegrität gewährleisten",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Datenintegrität",
-      "Part of Speech / Gender": "Feminin (Sg.)",
-      "Meaning": "데이터 무결성",
-      "Collocation / Example": "Datenintegrität gewährleisten",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "de-die-abwicklung",
-      "legacyKey": "German:die Abwicklung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Abwicklung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "처리, 결제 집행",
-      "example": "schnelle Abwicklung",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Abwicklung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "처리, 결제 집행",
-      "Collocation / Example": "schnelle Abwicklung",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "de-der-buchungssatz",
-      "legacyKey": "German:der Buchungssatz",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "der Buchungssatz",
-      "posDetail": "Maskulin (⸚e)",
-      "pos": "noun",
-      "gender": "der",
-      "plural": "⸚e",
-      "meaning": "분개, 회계 전표",
-      "example": "Buchungssätze erfassen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "der Buchungssatz",
-      "Part of Speech / Gender": "Maskulin (⸚e)",
-      "Meaning": "분개, 회계 전표",
-      "Collocation / Example": "Buchungssätze erfassen",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "de-das-ausfallrisiko",
-      "legacyKey": "German:das Ausfallrisiko",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "das Ausfallrisiko",
-      "posDetail": "Neutrum (die Ausfallrisiken)",
-      "pos": "noun",
-      "gender": "das",
-      "plural": "die Ausfallrisiken",
-      "meaning": "장애 위험, 리스크",
-      "example": "Ausfallrisiken minimieren",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "das Ausfallrisiko",
-      "Part of Speech / Gender": "Neutrum (die Ausfallrisiken)",
-      "Meaning": "장애 위험, 리스크",
-      "Collocation / Example": "Ausfallrisiken minimieren",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "de-die-vorschrift",
-      "legacyKey": "German:die Vorschrift",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Vorschrift",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "규정, 법규",
-      "example": "Vorschriften einhalten",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Vorschrift",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "규정, 법규",
-      "Collocation / Example": "Vorschriften einhalten",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "de-redundant",
-      "legacyKey": "German:redundant",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "redundant",
-      "posDetail": "Adjektiv",
-      "pos": "adj",
-      "gender": null,
-      "plural": null,
-      "meaning": "이중화된",
-      "example": "redundante Systeme",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "redundant",
-      "Part of Speech / Gender": "Adjektiv",
-      "Meaning": "이중화된",
-      "Collocation / Example": "redundante Systeme",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "de-ueberpruefen",
-      "legacyKey": "German:überprüfen",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "überprüfen",
-      "posDetail": "Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "점검하다, 검토하다",
-      "example": "Transaktionen überprüfen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-09-22",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "überprüfen",
-      "Part of Speech / Gender": "Verb",
-      "Meaning": "점검하다, 검토하다",
-      "Collocation / Example": "Transaktionen überprüfen",
-      "Review Status": "New",
-      "Date": "2026-09-22"
-    },
-    {
       "id": "en-integrity",
       "legacyKey": "English:integrity",
       "lang": "English",
@@ -17707,6 +17630,197 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261222-01-when-the-worker-nodes-ov",
+      "legacyKey": "English:When the worker nodes overloaded, the system triggered a fallback mechanism.",
+      "pairId": "20261222-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "incident",
+      "tags": [
+        "incident"
+      ],
+      "sentence": "When the worker nodes overloaded, the system triggered a fallback mechanism.",
+      "translation": "작업 노드에 과부하가 걸렸을 때 시스템이 대체 메커니즘을 발동했습니다.",
+      "cloze": "fallback mechanism",
+      "keyPoints": "A fallback mechanism acts as a contingency plan when primary components fail.",
+      "vocabIds": [
+        "en-fallback-mechanism"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-de-20261222-01-als-die-knoten-ueberlaste",
+      "legacyKey": "German:Als die Knoten überlastet waren, löste das System einen Fallback-Mechanismus aus.",
+      "pairId": "20261222-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "incident",
+      "tags": [
+        "incident"
+      ],
+      "sentence": "Als die Knoten überlastet waren, löste das System einen Fallback-Mechanismus aus.",
+      "translation": "노드가 과부하되었을 때 시스템이 대체 메커니즘을 발동했습니다.",
+      "cloze": "Fallback-Mechanismus",
+      "keyPoints": "auslösen means to trigger, taking an accusative object like Fallback-Mechanismus.",
+      "vocabIds": [
+        "de-fallback-mechanismus"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-en-20261222-02-the-migration-script-abo",
+      "legacyKey": "English:The migration script aborted after encountering a lock timeout.",
+      "pairId": "20261222-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "backend",
+      "tags": [
+        "backend"
+      ],
+      "sentence": "The migration script aborted after encountering a lock timeout.",
+      "translation": "마이그레이션 스크립트가 잠금 시간 초과를 겪은 후 중단되었습니다.",
+      "cloze": "lock timeout",
+      "keyPoints": "Lock timeouts occur when a database thread waits too long for a locked resource.",
+      "vocabIds": [
+        "en-lock-timeout"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-de-20261222-02-das-migrationsskript-bra",
+      "legacyKey": "German:Das Migrationsskript brach ab, nachdem eine Sperrzeitüberschreitung aufgetreten war.",
+      "pairId": "20261222-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "backend",
+      "tags": [
+        "backend"
+      ],
+      "sentence": "Das Migrationsskript brach ab, nachdem eine Sperrzeitüberschreitung aufgetreten war.",
+      "translation": "마이그레이션 스크립트는 잠금 시간 초과가 발생한 후 중단되었습니다.",
+      "cloze": "Sperrzeitüberschreitung",
+      "keyPoints": "abbrechen (brach ab) means to abort or terminate prematurely.",
+      "vocabIds": [
+        "de-sperrzeitueberschreitung"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-en-20261222-03-i-need-to-return-this-ja",
+      "legacyKey": "English:I need to return this jacket because the zipper gets stuck easily.",
+      "pairId": "20261222-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "shopping",
+      "tags": [
+        "shopping"
+      ],
+      "sentence": "I need to return this jacket because the zipper gets stuck easily.",
+      "translation": "지퍼가 쉽게 걸려서 이 재킷을 반품해야 합니다.",
+      "cloze": "gets stuck",
+      "keyPoints": "get stuck means to become jammed or immobile.",
+      "vocabIds": [
+        "en-zipper"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-de-20261222-03-ich-muss-diese-jacke-zur",
+      "legacyKey": "German:Ich muss diese Jacke zurückgeben, weil der Reißverschluss leicht klemmt.",
+      "pairId": "20261222-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "shopping"
+      ],
+      "sentence": "Ich muss diese Jacke zurückgeben, weil der Reißverschluss leicht klemmt.",
+      "translation": "지퍼가 쉽게 걸려서 이 재킷을 반품해야 합니다.",
+      "cloze": "Reißverschluss",
+      "keyPoints": "klemmen means to jam or get stuck mechanically.",
+      "vocabIds": [
+        "de-reissverschluss"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-en-20261222-04-you-should-leave-the-dou",
+      "legacyKey": "English:You should leave the dough in a warm place so it can rise properly.",
+      "pairId": "20261222-04",
+      "lang": "English",
+      "level": "A2",
+      "topic": "cooking",
+      "tags": [
+        "cooking"
+      ],
+      "sentence": "You should leave the dough in a warm place so it can rise properly.",
+      "translation": "반죽이 잘 부풀어 오르도록 따뜻한 곳에 두어야 합니다.",
+      "cloze": "dough",
+      "keyPoints": "rise describes yeast dough expanding during fermentation.",
+      "vocabIds": [
+        "en-dough"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-de-20261222-04-du-solltest-den-teig-an",
+      "legacyKey": "German:Du solltest den Teig an einem warmen Ort lassen, damit er gut aufgeht.",
+      "pairId": "20261222-04",
+      "lang": "German",
+      "level": "B1",
+      "topic": "cooking",
+      "tags": [
+        "cooking"
+      ],
+      "sentence": "Du solltest den Teig an einem warmen Ort lassen, damit er gut aufgeht.",
+      "translation": "반죽이 잘 부풀어 오르도록 따뜻한 곳에 두어야 합니다.",
+      "cloze": "Teig",
+      "keyPoints": "aufgehen means to rise or expand in the context of baking dough.",
+      "vocabIds": [
+        "de-teig"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-en-20261222-05-checking-the-tire-pressu",
+      "legacyKey": "English:Checking the tire pressure before every long ride helps prevent a flat tire.",
+      "pairId": "20261222-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "Checking the tire pressure before every long ride helps prevent a flat tire.",
+      "translation": "장거리 라이딩 전마다 타이어 공기압을 점검하면 펑크를 예방하는 데 도움이 됩니다.",
+      "cloze": "tire pressure",
+      "keyPoints": "tire pressure determines rolling resistance and ride comfort.",
+      "vocabIds": [
+        "en-tire-pressure"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "id": "s-de-20261222-05-die-ueberpruefung-des-reif",
+      "legacyKey": "German:Die Überprüfung des Reifendrucks vor jeder langen Fahrt hilft, eine Reifenpanne zu vermeiden.",
+      "pairId": "20261222-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "Die Überprüfung des Reifendrucks vor jeder langen Fahrt hilft, eine Reifenpanne zu vermeiden.",
+      "translation": "장거리 라이딩 전마다 타이어 공기압을 점검하면 펑크를 예방하는 데 도움이 됩니다.",
+      "cloze": "Reifendrucks",
+      "keyPoints": "Reifendrucks is the genitive form of der Reifendruck following die Überprüfung.",
+      "vocabIds": [
+        "de-reifendruck",
+        "de-reifenpanne"
+      ],
+      "date": "2026-12-22"
+    },
     {
       "id": "s-en-20261221-01-we-introduced-a-rate-lim",
       "legacyKey": "English:We introduced a rate limiter at the gateway to prevent our backend services from being overloaded.",
@@ -29016,261 +29130,6 @@
       "Translation": "오늘 아키텍처 회의에서 나온 핵심 결정사항들을 요약하여 위키에 올려두겠습니다.",
       "Key Points": "zusammenfassen (요약하다), der Beschluss (결정사항), ins Wiki stellen (위키에 게시하다)",
       "Date": "2026-09-23"
-    },
-    {
-      "id": "s-en-20260922-01-we-must-guarantee-databa",
-      "legacyKey": "English:We must guarantee database transaction consistency before initiating the core banking migration.",
-      "pairId": "20260922-01",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "We must guarantee database transaction consistency before initiating the core banking migration.",
-      "translation": "계정계 마이그레이션을 시작하기 전에 데이터베이스 트랜잭션 정합성을 반드시 보장해야 합니다.",
-      "cloze": "core banking",
-      "keyPoints": "guarantee consistency (정합성 보장), core banking (계정계)",
-      "vocabIds": [
-        "en-consistency",
-        "en-core"
-      ],
-      "date": "2026-09-22",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "We must guarantee database transaction consistency before initiating the core banking migration.",
-      "Translation": "계정계 마이그레이션을 시작하기 전에 데이터베이스 트랜잭션 정합성을 반드시 보장해야 합니다.",
-      "Key Points": "guarantee consistency (정합성 보장), core banking (계정계)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-en-20260922-02-the-financial-compliance",
-      "legacyKey": "English:The financial compliance team requested detailed audit logs for all cross-border transactions.",
-      "pairId": "20260922-02",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "The financial compliance team requested detailed audit logs for all cross-border transactions.",
-      "translation": "금융 컴플라이언스(준법감시) 팀에서 모든 해외 송금 거래에 대한 상세 감사 로그를 요청했습니다.",
-      "cloze": "compliance team",
-      "keyPoints": "compliance team (준법감시팀), cross-border transaction (해외 거래)",
-      "vocabIds": [
-        "en-compliance"
-      ],
-      "date": "2026-09-22",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "The financial compliance team requested detailed audit logs for all cross-border transactions.",
-      "Translation": "금융 컴플라이언스(준법감시) 팀에서 모든 해외 송금 거래에 대한 상세 감사 로그를 요청했습니다.",
-      "Key Points": "compliance team (준법감시팀), cross-border transaction (해외 거래)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-en-20260922-03-our-batch-processing-job",
-      "legacyKey": "English:Our batch processing job should finish before peak trading hours to prevent latency.",
-      "pairId": "20260922-03",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Our batch processing job should finish before peak trading hours to prevent latency.",
-      "translation": "지연 현상을 방지하기 위해 배치 처리 작업은 거래량이 몰리는 피크 시간대 전에 완료되어야 합니다.",
-      "cloze": "batch processing",
-      "keyPoints": "batch processing (배치 처리), prevent latency (지연 방지)",
-      "vocabIds": [
-        "en-latency"
-      ],
-      "date": "2026-09-22",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "Our batch processing job should finish before peak trading hours to prevent latency.",
-      "Translation": "지연 현상을 방지하기 위해 배치 처리 작업은 거래량이 몰리는 피크 시간대 전에 완료되어야 합니다.",
-      "Key Points": "batch processing (배치 처리), prevent latency (지연 방지)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-en-20260922-04-let-s-conduct-a-post-mor",
-      "legacyKey": "English:Let's conduct a post-mortem meeting to identify what caused the unexpected service downtime.",
-      "pairId": "20260922-04",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Let's conduct a post-mortem meeting to identify what caused the unexpected service downtime.",
-      "translation": "예기치 못한 서비스 다운타임의 원인을 파악하기 위해 사후 검토(포스트모텀) 회의를 진행합시다.",
-      "cloze": "post",
-      "keyPoints": "post-mortem meeting (사후 분석 회의), service downtime (서비스 다운타임)",
-      "vocabIds": [
-        "en-downtime"
-      ],
-      "date": "2026-09-22",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "Let's conduct a post-mortem meeting to identify what caused the unexpected service downtime.",
-      "Translation": "예기치 못한 서비스 다운타임의 원인을 파악하기 위해 사후 검토(포스트모텀) 회의를 진행합시다.",
-      "Key Points": "post-mortem meeting (사후 분석 회의), service downtime (서비스 다운타임)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-en-20260922-05-i-will-step-out-for-a-qu",
-      "legacyKey": "English:I will step out for a quick coffee break, but feel free to message me if something urgent comes up.",
-      "pairId": "20260922-05",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "I will step out for a quick coffee break, but feel free to message me if something urgent comes up.",
-      "translation": "잠깐 커피 한잔 마시고 올 테지만, 급한 일이 생기면 편하게 메시지 남겨주세요.",
-      "cloze": "step out",
-      "keyPoints": "step out (잠시 자리를 비우다), feel free to (편하게 ~하다)",
-      "vocabIds": [
-        "en-step-out",
-        "en-urgent"
-      ],
-      "date": "2026-09-22",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "I will step out for a quick coffee break, but feel free to message me if something urgent comes up.",
-      "Translation": "잠깐 커피 한잔 마시고 올 테지만, 급한 일이 생기면 편하게 메시지 남겨주세요.",
-      "Key Points": "step out (잠시 자리를 비우다), feel free to (편하게 ~하다)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-de-20260922-01-bei-der-abwicklung-von-f",
-      "legacyKey": "German:Bei der Abwicklung von Finanztransaktionen muss die Datenintegrität unter allen Umständen gewahrt bleiben.",
-      "pairId": "20260922-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Bei der Abwicklung von Finanztransaktionen muss die Datenintegrität unter allen Umständen gewahrt bleiben.",
-      "translation": "금융 거래를 처리할 때 데이터 무결성은 어떠한 상황에서도 반드시 유지되어야 합니다.",
-      "cloze": "gewahrt bleiben",
-      "keyPoints": "die Abwicklung (결제 처리), gewahrt bleiben (유지되다)",
-      "vocabIds": [
-        "de-die-datenintegritaet",
-        "de-die-abwicklung"
-      ],
-      "date": "2026-09-22",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Bei der Abwicklung von Finanztransaktionen muss die Datenintegrität unter allen Umständen gewahrt bleiben.",
-      "Translation": "금융 거래를 처리할 때 데이터 무결성은 어떠한 상황에서도 반드시 유지되어야 합니다.",
-      "Key Points": "die Abwicklung (결제 처리), gewahrt bleiben (유지되다)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-de-20260922-02-wir-sind-gesetzlich-verp",
-      "legacyKey": "German:Wir sind gesetzlich verpflichtet, sämtliche Änderungen an den Buchungssätzen revisionssicher zu archivieren.",
-      "pairId": "20260922-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Wir sind gesetzlich verpflichtet, sämtliche Änderungen an den Buchungssätzen revisionssicher zu archivieren.",
-      "translation": "우리는 회계 전표에 대한 모든 변경 이력을 감사 추적 가능하도록(위변조 방지) 보관할 법적 의무가 있습니다.",
-      "cloze": "revisionssicher",
-      "keyPoints": "Buchungssatz (회계 전표), revisionssicher (감사 기준 준수)",
-      "vocabIds": [
-        "de-revisionssicher"
-      ],
-      "date": "2026-09-22",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Wir sind gesetzlich verpflichtet, sämtliche Änderungen an den Buchungssätzen revisionssicher zu archivieren.",
-      "Translation": "우리는 회계 전표에 대한 모든 변경 이력을 감사 추적 가능하도록(위변조 방지) 보관할 법적 의무가 있습니다.",
-      "Key Points": "Buchungssatz (회계 전표), revisionssicher (감사 기준 준수)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-de-20260922-03-um-das-ausfallrisiko-zu",
-      "legacyKey": "German:Um das Ausfallrisiko zu minimieren, wurde das Zahlungsgateway redundant auf zwei getrennten Rechenzentren aufgesetzt.",
-      "pairId": "20260922-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Um das Ausfallrisiko zu minimieren, wurde das Zahlungsgateway redundant auf zwei getrennten Rechenzentren aufgesetzt.",
-      "translation": "장애 위험을 최소화하기 위해, 결제 게이트웨이는 두 개의 독립된 데이터센터에 이중화되어 구축되었습니다.",
-      "cloze": "Ausfallrisiko",
-      "keyPoints": "Ausfallrisiko (장애 위험), redundant (이중화된)",
-      "vocabIds": [
-        "de-das-ausfallrisiko",
-        "de-redundant"
-      ],
-      "date": "2026-09-22",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Um das Ausfallrisiko zu minimieren, wurde das Zahlungsgateway redundant auf zwei getrennten Rechenzentren aufgesetzt.",
-      "Translation": "장애 위험을 최소화하기 위해, 결제 게이트웨이는 두 개의 독립된 데이터센터에 이중화되어 구축되었습니다.",
-      "Key Points": "Ausfallrisiko (장애 위험), redundant (이중화된)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-de-20260922-04-es-empfiehlt-sich-die-o",
-      "legacyKey": "German:Es empfiehlt sich, die offenen Punkte aus dem letzten Sprint-Review vor dem nächsten Meilenstein abzuarbeiten.",
-      "pairId": "20260922-04",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "dev",
-        "work"
-      ],
-      "sentence": "Es empfiehlt sich, die offenen Punkte aus dem letzten Sprint-Review vor dem nächsten Meilenstein abzuarbeiten.",
-      "translation": "다음 마일스톤에 도달하기 전에 지난 스프린트 리뷰에서 나온 미결 항목들을 처리하는 것이 권장됩니다.",
-      "cloze": "Es empfiehlt sich",
-      "keyPoints": "es empfiehlt sich (권장된다), abarbeiten (처리하다)",
-      "vocabIds": [
-        "de-der-meilenstein"
-      ],
-      "date": "2026-09-22",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Es empfiehlt sich, die offenen Punkte aus dem letzten Sprint-Review vor dem nächsten Meilenstein abzuarbeiten.",
-      "Translation": "다음 마일스톤에 도달하기 전에 지난 스프린트 리뷰에서 나온 미결 항목들을 처리하는 것이 권장됩니다.",
-      "Key Points": "es empfiehlt sich (권장된다), abarbeiten (처리하다)",
-      "Date": "2026-09-22"
-    },
-    {
-      "id": "s-de-20260922-05-ich-mache-kurz-eine-kaff",
-      "legacyKey": "German:Ich mache kurz eine Kaffeepause, bin aber in einer Viertelstunde wieder am Platz erreichbar.",
-      "pairId": "20260922-05",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Ich mache kurz eine Kaffeepause, bin aber in einer Viertelstunde wieder am Platz erreichbar.",
-      "translation": "잠깐 커피 한잔하고 올게요. 15분 뒤면 다시 자리에 있어 연락 가능합니다.",
-      "cloze": "Kaffeepause",
-      "keyPoints": "Kaffeepause (커피 휴식), am Platz erreichbar sein (자리에서 연락 닿다)",
-      "vocabIds": [
-        "de-erreichbar"
-      ],
-      "date": "2026-09-22",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Ich mache kurz eine Kaffeepause, bin aber in einer Viertelstunde wieder am Platz erreichbar.",
-      "Translation": "잠깐 커피 한잔하고 올게요. 15분 뒤면 다시 자리에 있어 연락 가능합니다.",
-      "Key Points": "Kaffeepause (커피 휴식), am Platz erreichbar sein (자리에서 연락 닿다)",
-      "Date": "2026-09-22"
     },
     {
       "id": "s-en-20261030-01-we-initiated-a-deploymen",

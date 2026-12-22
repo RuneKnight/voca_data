@@ -1,5 +1,105 @@
 [
   {
+    "id": "en-vocab-stop-2",
+    "legacyKey": "English:bus stop",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "bus stop",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "버스 정류장",
+    "example": "Coco waits at the bus stop.",
+    "tags": [
+      "school",
+      "morning"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "kid-20261222-01"
+  },
+  {
+    "id": "en-vocab-count",
+    "legacyKey": "English:count",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "count",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "세다, 숫자를 세다",
+    "example": "Let us count together.",
+    "tags": [
+      "study",
+      "math"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "kid-20261222-02"
+  },
+  {
+    "id": "en-vocab-star-2",
+    "legacyKey": "English:sticker",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "sticker",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "스티커",
+    "example": "Coco gets a gold sticker.",
+    "tags": [
+      "school",
+      "study"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "kid-20261222-02"
+  },
+  {
+    "id": "en-vocab-tag-2",
+    "legacyKey": "English:game",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "game",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "게임, 놀이",
+    "example": "We play a fun game.",
+    "tags": [
+      "play",
+      "friends"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "kid-20261222-03"
+  },
+  {
+    "id": "en-vocab-cheer",
+    "legacyKey": "English:shout",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "shout",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "소리치다, 외치다",
+    "example": "The puppies shout hooray!",
+    "tags": [
+      "play",
+      "happy"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "kid-20261222-03"
+  },
+  {
     "id": "en-vocab-01-4",
     "legacyKey": "English:bed",
     "lang": "English",

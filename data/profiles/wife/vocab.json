@@ -1,5 +1,101 @@
 [
   {
+    "id": "en-vocab-room-service",
+    "legacyKey": "English:room service",
+    "lang": "English",
+    "level": "B1",
+    "word": "room service",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "호텔 객실 내 식사 배달 서비스",
+    "example": "We decided to order room service after a long day.",
+    "tags": [
+      "travel",
+      "hotel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "wife-20261222-01"
+  },
+  {
+    "id": "en-vocab-deliver",
+    "legacyKey": "English:deliver",
+    "lang": "English",
+    "level": "B1",
+    "word": "deliver",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "배달하다, 전달하다",
+    "example": "Can you deliver the food to our room?",
+    "tags": [
+      "service"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "wife-20261222-01"
+  },
+  {
+    "id": "en-vocab-schedule",
+    "legacyKey": "English:schedule",
+    "lang": "English",
+    "level": "B1",
+    "word": "schedule",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "일정, 스케줄",
+    "example": "My schedule is quite flexible this week.",
+    "tags": [
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "wife-20261222-02"
+  },
+  {
+    "id": "en-vocab-reflect",
+    "legacyKey": "English:reflect",
+    "lang": "English",
+    "level": "B1",
+    "word": "reflect",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "곰곰이 생각하다, 돌아보다",
+    "example": "Evening is a great time to reflect on the day.",
+    "tags": [
+      "mindfulness"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "wife-20261222-03"
+  },
+  {
+    "id": "en-vocab-quiet",
+    "legacyKey": "English:quiet",
+    "lang": "English",
+    "level": "A2",
+    "word": "quiet",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "조용한, 한적한",
+    "example": "I love this quiet corner of the house.",
+    "tags": [
+      "mood"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-22",
+    "pairId": "wife-20261222-03"
+  },
+  {
     "id": "en-layover",
     "legacyKey": "English:layover",
     "lang": "English",

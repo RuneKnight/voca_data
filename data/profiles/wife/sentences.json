@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261222-01-could-we-please-order-ro",
+    "legacyKey": "English:Could we please order room service and have it delivered to our room around eight?",
+    "pairId": "wife-20261222-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "hotel",
+    "tags": [
+      "hotel"
+    ],
+    "sentence": "Could we please order room service and have it delivered to our room around eight?",
+    "translation": "8시쯤에 룸서비스를 주문해서 객실로 갖다 주실 수 있나요?",
+    "cloze": "room service",
+    "keyPoints": "호텔에서 룸서비스를 요청할 때 사용하는 정중하고 자연스러운 표현입니다.",
+    "vocabIds": [
+      "en-vocab-room-service",
+      "en-vocab-deliver"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "id": "s-en-wife-20261222-02-i-want-to-catch-up-with",
+    "legacyKey": "English:I want to catch up with my old friend once my schedule clears up.",
+    "pairId": "wife-20261222-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "routine",
+    "tags": [
+      "routine"
+    ],
+    "sentence": "I want to catch up with my old friend once my schedule clears up.",
+    "translation": "일정이 정리되면 오랜 친구와 만나서 회포를 풀고 싶어요.",
+    "cloze": "catch up",
+    "keyPoints": "오랜만에 만난 사람과 이야기 나누거나 근황을 공유할 때 쓰는 필수 표현입니다.",
+    "vocabIds": [
+      "en-catch-up",
+      "en-vocab-schedule"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "id": "s-en-wife-20261222-03-she-enjoys-sitting-by-th",
+    "legacyKey": "English:She enjoys sitting by the window in the quiet evening to reflect on her goals.",
+    "pairId": "wife-20261222-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "evening",
+    "tags": [
+      "evening"
+    ],
+    "sentence": "She enjoys sitting by the window in the quiet evening to reflect on her goals.",
+    "translation": "그녀는 조용한 저녁 창가에 앉아 자신의 목표를 되돌아보는 것을 즐깁니다.",
+    "cloze": "reflect",
+    "keyPoints": "하루를 차분히 마무리하며 생각을 정리할 때 쓸 수 있는 고급스러운 어휘입니다.",
+    "vocabIds": [
+      "en-vocab-reflect",
+      "en-vocab-quiet"
+    ],
+    "date": "2026-12-22"
+  },
+  {
     "id": "s-en-wife-20261221-01-make-sure-your-seat-is-u",
     "legacyKey": "English:Make sure your seat is upright and fasten your seatbelt before we take off.",
     "pairId": "wife-20261221-01",
