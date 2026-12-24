@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T03:43:53.592Z",
+  "updatedAt": "2026-12-24T03:01:49.300Z",
   "counts": {
-    "vocab": 837,
-    "sentences": 608,
-    "englishVocab": 367,
-    "germanVocab": 470
+    "vocab": 847,
+    "sentences": 618,
+    "englishVocab": 372,
+    "germanVocab": 475
   },
   "words": {
     "English": [
+      "latency spike",
+      "aggregation",
+      "platform change",
+      "receipt",
+      "hardcover",
       "fallback mechanism",
       "lock timeout",
       "zipper",
@@ -378,6 +383,11 @@
       "relaxing"
     ],
     "German": [
+      "die Latenzspitze",
+      "die Datenaggregation",
+      "der Gleiswechsel",
+      "der Kassenbon",
+      "das Hardcover",
       "der Fallback-Mechanismus",
       "die Sperrzeitüberschreitung",
       "der Reißverschluss",
@@ -852,6 +862,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "The monitoring dashboard alerted us to a significant latency spike during peak traffic hours."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "German",
+      "sentence": "Das Überwachungs-Dashboard hat uns während der Hauptverkehrszeiten auf eine erhebliche Latenzspitze aufmerksam gemacht."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "Efficient data aggregation allows the analytics pipeline to process millions of records swiftly."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "German",
+      "sentence": "Effiziente Datenaggregation ermöglicht es der Analyse-Pipeline, Millionen von Datensätzen zügig zu verarbeiten."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "Due to maintenance work, passengers must prepare for a sudden platform change."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "German",
+      "sentence": "Wegen Wartungsarbeiten müssen sich die Fahrgäste auf einen kurzfristigen Gleiswechsel einstellen."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "Please keep your receipt in a safe place in case you need a refund."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "German",
+      "sentence": "Bitte bewahren Sie Ihren Kassenbon an einem sicheren Ort auf, falls Sie eine Rückerstattung benötigen."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "The collector decided to buy the special hardcover edition of the novel."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "German",
+      "sentence": "Der Sammler beschloss, die spezielle Hardcover-Ausgabe des Romans zu kaufen."
+    },
+    {
       "date": "2026-12-22",
       "lang": "English",
       "sentence": "When the worker nodes overloaded, the system triggered a fallback mechanism."
@@ -950,56 +1010,6 @@
       "date": "2026-12-21",
       "lang": "German",
       "sentence": "Ich öffne das Fenster für frische Luft und dehne mich gründlich, bevor ich mich an den Schreibtisch setze."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "I used a heating pad after coding to soothe my shoulders."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "German",
-      "sentence": "Ich habe mir eine Wärmflasche auf die Schultern gelegt, um die Verspannung zu lindern."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "The lavender scent from the diffuser creates a calming atmosphere in my room."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "German",
-      "sentence": "Der dezente Raumduft mit Lavendel hat eine ausgesprochen beruhigende Wirkung auf mich."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "My family decided to reheat the weekend leftovers instead of ordering food."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "German",
-      "sentence": "Wir haben beschlossen, heute Abend einfach die Essensreste vom Wochenende aufzuwärmen."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "I spent thirty minutes clearing out a cluttered drawer full of loose cables."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "German",
-      "sentence": "Ich habe die vollgestopfte Schublade durchforstet und alle unbrauchbaren Ladekabel entsorgt."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "For next week, I plan to schedule extra buffer time between major tasks."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "German",
-      "sentence": "Für die kommende Woche nehme ich mir vor, bewusst mehr Zeitpuffer zwischen den Aufgaben einzuräumen."
     }
   ]
 }

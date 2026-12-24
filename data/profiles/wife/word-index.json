@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T03:44:05.995Z",
+  "updatedAt": "2026-12-24T03:01:55.361Z",
   "counts": {
-    "vocab": 185,
-    "sentences": 90,
-    "englishVocab": 185,
+    "vocab": 187,
+    "sentences": 93,
+    "englishVocab": 187,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "alteration",
+      "checkout",
       "room service",
       "deliver",
       "schedule",
@@ -199,6 +201,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "Excuse me, where is the checkout counter, and do you offer any alteration services?"
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "Writing down my daily goals always helps me feel much more productive."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "I truly appreciate your warm support and friendly advice."
+    },
+    {
       "date": "2026-12-22",
       "lang": "English",
       "sentence": "Could we please order room service and have it delivered to our room around eight?"
@@ -332,21 +349,6 @@
       "date": "2026-12-12",
       "lang": "English",
       "sentence": "Let's make some fresh popcorn and play a fun board game tonight."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "I would like to settle my final bill and check out now."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "We decided to spend a quiet weekend at home."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "Learning a new craft helps me clear my mind after a busy week."
     }
   ]
 }

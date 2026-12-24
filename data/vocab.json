@@ -1,5 +1,205 @@
 [
   {
+    "id": "en-vocab-01-3",
+    "legacyKey": "English:latency spike",
+    "lang": "English",
+    "level": "B1",
+    "word": "latency spike",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "a sudden, sharp increase in response time",
+    "example": "We noticed a sudden latency spike after deploying the new query.",
+    "tags": [
+      "performance",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-01"
+  },
+  {
+    "id": "de-vocab-01-2",
+    "legacyKey": "German:die Latenzspitze",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Latenzspitze",
+    "pos": "noun",
+    "posDetail": "Feminin (die Latenzspitzen)",
+    "gender": "die",
+    "plural": "die Latenzspitzen",
+    "meaning": "a sudden increase in latency",
+    "example": "Die Latenzspitze wurde durch einen langsamen Datenbankaufruf verursacht.",
+    "tags": [
+      "performance",
+      "backend"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-01"
+  },
+  {
+    "id": "en-vocab-02-2",
+    "legacyKey": "English:aggregation",
+    "lang": "English",
+    "level": "B1",
+    "word": "aggregation",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "the gathering of data into a summary form",
+    "example": "Data aggregation helps us understand user behavior trends.",
+    "tags": [
+      "analytics",
+      "database"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-02"
+  },
+  {
+    "id": "de-vocab-02-2",
+    "legacyKey": "German:die Datenaggregation",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Datenaggregation",
+    "pos": "noun",
+    "posDetail": "Feminin (die Datenaggregationen)",
+    "gender": "die",
+    "plural": "die Datenaggregationen",
+    "meaning": "the collection and summarization of data",
+    "example": "Die Datenaggregation erfolgt jede Nacht im Hintergrund.",
+    "tags": [
+      "analytics",
+      "database"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-02"
+  },
+  {
+    "id": "en-vocab-03-3",
+    "legacyKey": "English:platform change",
+    "lang": "English",
+    "level": "A2",
+    "word": "platform change",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "moving to a different train platform",
+    "example": "Listen to the announcement for a sudden platform change.",
+    "tags": [
+      "travel",
+      "station"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-03"
+  },
+  {
+    "id": "de-vocab-03-2",
+    "legacyKey": "German:der Gleiswechsel",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Gleiswechsel",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Gleiswechsel)",
+    "gender": "der",
+    "plural": "die Gleiswechsel",
+    "meaning": "change of train track or platform",
+    "example": "Achten Sie auf den Gleiswechsel am Bahnhof.",
+    "tags": [
+      "travel",
+      "station"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-03"
+  },
+  {
+    "id": "en-vocab-04-3",
+    "legacyKey": "English:receipt",
+    "lang": "English",
+    "level": "A2",
+    "word": "receipt",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "a printed statement showing payment",
+    "example": "Keep your receipt if you want to exchange the item.",
+    "tags": [
+      "shopping",
+      "finance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-04"
+  },
+  {
+    "id": "de-vocab-04-4",
+    "legacyKey": "German:der Kassenbon",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Kassenbon",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Kassenbons)",
+    "gender": "der",
+    "plural": "die Kassenbons",
+    "meaning": "store receipt",
+    "example": "Brauchen Sie den Kassenbon für die Steuererklärung?",
+    "tags": [
+      "shopping",
+      "finance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-04"
+  },
+  {
+    "id": "en-vocab-05-4",
+    "legacyKey": "English:hardcover",
+    "lang": "English",
+    "level": "B1",
+    "word": "hardcover",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "a book with a stiff cover",
+    "example": "I prefer reading a hardcover book before going to sleep.",
+    "tags": [
+      "reading",
+      "hobby"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-05"
+  },
+  {
+    "id": "de-vocab-05-4",
+    "legacyKey": "German:das Hardcover",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Hardcover",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Hardcover)",
+    "gender": "das",
+    "plural": "die Hardcover",
+    "meaning": "hardcover book",
+    "example": "Dieses spannende Buch ist auch als Hardcover erhältlich.",
+    "tags": [
+      "reading",
+      "hobby"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "20261224-05"
+  },
+  {
     "id": "en-fallback-mechanism",
     "legacyKey": "English:fallback mechanism",
     "lang": "English",

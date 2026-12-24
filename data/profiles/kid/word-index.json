@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T03:44:13.556Z",
+  "updatedAt": "2026-12-24T03:02:00.541Z",
   "counts": {
-    "vocab": 170,
-    "sentences": 90,
-    "englishVocab": 170,
+    "vocab": 172,
+    "sentences": 93,
+    "englishVocab": 172,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "drink",
+      "food",
       "bus stop",
       "count",
       "sticker",
@@ -184,6 +186,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "Coco opens the basket."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "Coco drinks sweet juice."
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "English",
+      "sentence": "Coco shares food with a friend."
+    },
+    {
       "date": "2026-12-22",
       "lang": "English",
       "sentence": "Coco runs to the bus stop and waves goodbye."
@@ -317,21 +334,6 @@
       "date": "2026-12-12",
       "lang": "English",
       "sentence": "We can fly a kite in the park."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "Coco loves to climb the tall ladder."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "Pass the soft ball to your friend."
-    },
-    {
-      "date": "2026-12-11",
-      "lang": "English",
-      "sentence": "Coco is ready for Saturday."
     }
   ]
 }

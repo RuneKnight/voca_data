@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261224-01-the-monitoring-dashboard",
+    "legacyKey": "English:The monitoring dashboard alerted us to a significant latency spike during peak traffic hours.",
+    "pairId": "20261224-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "performance",
+    "tags": [
+      "performance"
+    ],
+    "sentence": "The monitoring dashboard alerted us to a significant latency spike during peak traffic hours.",
+    "translation": "모니터링 대시보드가 피크 트래픽 시간 동안 상당한 지연 시간 급증을 우리에게 경고했습니다.",
+    "cloze": "latency spike",
+    "keyPoints": "Use 'latency spike' to describe sudden performance degradation.",
+    "vocabIds": [
+      "en-vocab-01-3"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-de-20261224-01-das-ueberwachungs-dashboa",
+    "legacyKey": "German:Das Überwachungs-Dashboard hat uns während der Hauptverkehrszeiten auf eine erhebliche Latenzspitze aufmerksam gemacht.",
+    "pairId": "20261224-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "performance",
+    "tags": [
+      "performance"
+    ],
+    "sentence": "Das Überwachungs-Dashboard hat uns während der Hauptverkehrszeiten auf eine erhebliche Latenzspitze aufmerksam gemacht.",
+    "translation": "모니터링 대시보드가 주요 교통 시간(피크 타임) 동안 상당한 지연 시간 급증에 대해 우리에게 주의를 주었습니다.",
+    "cloze": "Latenzspitze",
+    "keyPoints": "Use 'die Latenzspitze' with 'aufmerksam machen auf' for alerting.",
+    "vocabIds": [
+      "de-vocab-01-2"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-en-20261224-02-efficient-data-aggregati",
+    "legacyKey": "English:Efficient data aggregation allows the analytics pipeline to process millions of records swiftly.",
+    "pairId": "20261224-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "analytics",
+    "tags": [
+      "analytics"
+    ],
+    "sentence": "Efficient data aggregation allows the analytics pipeline to process millions of records swiftly.",
+    "translation": "효율적인 데이터 집계는 분석 파이프라인이 수백만 개의 레코드를 신속하게 처리할 수 있도록 합니다.",
+    "cloze": "data aggregation",
+    "keyPoints": "Combine 'data' with 'aggregation' to talk about summary processing.",
+    "vocabIds": [
+      "en-vocab-02-2"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-de-20261224-02-effiziente-datenaggregat",
+    "legacyKey": "German:Effiziente Datenaggregation ermöglicht es der Analyse-Pipeline, Millionen von Datensätzen zügig zu verarbeiten.",
+    "pairId": "20261224-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "analytics",
+    "tags": [
+      "analytics"
+    ],
+    "sentence": "Effiziente Datenaggregation ermöglicht es der Analyse-Pipeline, Millionen von Datensätzen zügig zu verarbeiten.",
+    "translation": "효율적인 데이터 집계는 분석 파이프라인이 수백만 개의 데이터 레코드를 빠르게 처리할 수 있게 합니다.",
+    "cloze": "Datenaggregation",
+    "keyPoints": "Use 'die Datenaggregation' to refer to summary data processing.",
+    "vocabIds": [
+      "de-vocab-02-2"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-en-20261224-03-due-to-maintenance-work",
+    "legacyKey": "English:Due to maintenance work, passengers must prepare for a sudden platform change.",
+    "pairId": "20261224-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "commute",
+    "tags": [
+      "commute"
+    ],
+    "sentence": "Due to maintenance work, passengers must prepare for a sudden platform change.",
+    "translation": "유지보수 작업으로 인해 승객들은 갑작스러운 승강장 변경에 대비해야 합니다.",
+    "cloze": "platform change",
+    "keyPoints": "Express station announcements with 'platform change'.",
+    "vocabIds": [
+      "en-vocab-03-3"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-de-20261224-03-wegen-wartungsarbeiten-m",
+    "legacyKey": "German:Wegen Wartungsarbeiten müssen sich die Fahrgäste auf einen kurzfristigen Gleiswechsel einstellen.",
+    "pairId": "20261224-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "commute",
+    "tags": [
+      "commute"
+    ],
+    "sentence": "Wegen Wartungsarbeiten müssen sich die Fahrgäste auf einen kurzfristigen Gleiswechsel einstellen.",
+    "translation": "보수 작업 때문에 승객들은 단기적인 승강장 변경에 대비해야 합니다.",
+    "cloze": "Gleiswechsel",
+    "keyPoints": "Use 'der Gleiswechsel' with 'sich einstellen auf'.",
+    "vocabIds": [
+      "de-vocab-03-2"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-en-20261224-04-please-keep-your-receipt",
+    "legacyKey": "English:Please keep your receipt in a safe place in case you need a refund.",
+    "pairId": "20261224-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "shopping",
+    "tags": [
+      "shopping"
+    ],
+    "sentence": "Please keep your receipt in a safe place in case you need a refund.",
+    "translation": "환불이 필요한 경우를 대비해 영수증을 안전한 곳에 보관해 주세요.",
+    "cloze": "receipt",
+    "keyPoints": "Use 'receipt' for proof of purchase.",
+    "vocabIds": [
+      "en-vocab-04-3"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-de-20261224-04-bitte-bewahren-sie-ihren",
+    "legacyKey": "German:Bitte bewahren Sie Ihren Kassenbon an einem sicheren Ort auf, falls Sie eine Rückerstattung benötigen.",
+    "pairId": "20261224-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "shopping",
+    "tags": [
+      "shopping"
+    ],
+    "sentence": "Bitte bewahren Sie Ihren Kassenbon an einem sicheren Ort auf, falls Sie eine Rückerstattung benötigen.",
+    "translation": "환불이 필요한 경우를 대비해 영수증을 안전한 곳에 보관해 주세요.",
+    "cloze": "Kassenbon",
+    "keyPoints": "Use 'der Kassenbon' with 'aufbewahren'.",
+    "vocabIds": [
+      "de-vocab-04-4"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-en-20261224-05-the-collector-decided-to",
+    "legacyKey": "English:The collector decided to buy the special hardcover edition of the novel.",
+    "pairId": "20261224-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "reading",
+    "tags": [
+      "reading"
+    ],
+    "sentence": "The collector decided to buy the special hardcover edition of the novel.",
+    "translation": "수집가는 그 소설의 특별 하드커버 판을 구매하기로 결정했습니다.",
+    "cloze": "hardcover",
+    "keyPoints": "Use 'hardcover' to specify book binding types.",
+    "vocabIds": [
+      "en-vocab-05-4"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-de-20261224-05-der-sammler-beschloss-d",
+    "legacyKey": "German:Der Sammler beschloss, die spezielle Hardcover-Ausgabe des Romans zu kaufen.",
+    "pairId": "20261224-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "reading",
+    "tags": [
+      "reading"
+    ],
+    "sentence": "Der Sammler beschloss, die spezielle Hardcover-Ausgabe des Romans zu kaufen.",
+    "translation": "수집가는 그 소설의 특별 하드커버 판을 사기로 결정했습니다.",
+    "cloze": "Hardcover",
+    "keyPoints": "Use 'das Hardcover' in combination with 'Ausgabe'.",
+    "vocabIds": [
+      "de-vocab-05-4"
+    ],
+    "date": "2026-12-24"
+  },
+  {
     "id": "s-en-20261222-01-when-the-worker-nodes-ov",
     "legacyKey": "English:When the worker nodes overloaded, the system triggered a fallback mechanism.",
     "pairId": "20261222-01",

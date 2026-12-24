@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261224-01-coco-opens-the-basket",
+    "legacyKey": "English:Coco opens the basket.",
+    "pairId": "kid-20261224-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "picnic",
+    "tags": [
+      "picnic"
+    ],
+    "sentence": "Coco opens the basket.",
+    "translation": "코코가 바구니를 열어요.",
+    "cloze": "basket",
+    "keyPoints": "바구니를 뜻하는 basket과 열다를 뜻하는 open을 배워봐요!",
+    "vocabIds": [
+      "en-basket",
+      "en-vocab-open-01"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-en-kid-20261224-02-coco-drinks-sweet-juice",
+    "legacyKey": "English:Coco drinks sweet juice.",
+    "pairId": "kid-20261224-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "food",
+    "tags": [
+      "food"
+    ],
+    "sentence": "Coco drinks sweet juice.",
+    "translation": "코코가 달콤한 주스를 마셔요.",
+    "cloze": "juice",
+    "keyPoints": "마시다 drink와 맛있는 주스 juice를 함께 기억해요!",
+    "vocabIds": [
+      "en-picnic-juice",
+      "en-vocab-drink"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "id": "s-en-kid-20261224-03-coco-shares-food-with-a",
+    "legacyKey": "English:Coco shares food with a friend.",
+    "pairId": "kid-20261224-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "sharing",
+    "tags": [
+      "sharing"
+    ],
+    "sentence": "Coco shares food with a friend.",
+    "translation": "코코가 친구와 음식을 나눠 먹어요.",
+    "cloze": "share",
+    "keyPoints": "친구와 함께 나누는 행동을 뜻하는 share를 배워보아요!",
+    "vocabIds": [
+      "en-share",
+      "en-vocab-food"
+    ],
+    "date": "2026-12-24"
+  },
+  {
     "id": "s-en-kid-20261222-01-coco-runs-to-the-bus-sto",
     "legacyKey": "English:Coco runs to the bus stop and waves goodbye.",
     "pairId": "kid-20261222-01",

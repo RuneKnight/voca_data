@@ -1,5 +1,45 @@
 [
   {
+    "id": "en-vocab-01-4",
+    "legacyKey": "English:alteration",
+    "lang": "English",
+    "level": "B1",
+    "word": "alteration",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "수선, 변경",
+    "example": "Do you offer alteration services for this jacket?",
+    "tags": [
+      "shopping",
+      "clothing"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "wife-20261224-01"
+  },
+  {
+    "id": "en-vocab-02-5",
+    "legacyKey": "English:checkout",
+    "lang": "English",
+    "level": "A2",
+    "word": "checkout",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "계산대",
+    "example": "The line at the checkout is quite long right now.",
+    "tags": [
+      "shopping",
+      "store"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-24",
+    "pairId": "wife-20261224-01"
+  },
+  {
     "id": "en-vocab-room-service",
     "legacyKey": "English:room service",
     "lang": "English",
