@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:01:55.361Z",
+  "updatedAt": "2026-12-25T02:55:07.791Z",
   "counts": {
-    "vocab": 187,
-    "sentences": 93,
-    "pairs": 90
+    "vocab": 193,
+    "sentences": 96,
+    "pairs": 93
   },
   "languages": [
     "English",
@@ -66,6 +66,7 @@
     "habit",
     "health",
     "help",
+    "hobbies",
     "hobby",
     "home",
     "homemaking",
@@ -121,17 +122,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-24",
+  "latestDate": "2026-12-25",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-25",
+    "cutoffIso": "2026-09-26",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 127,
-        "sentenceCount": 63
+        "vocabCount": 133,
+        "sentenceCount": 66
       },
       {
         "month": "2026-11",

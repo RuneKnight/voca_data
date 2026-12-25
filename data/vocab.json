@@ -1,5 +1,143 @@
 [
   {
+    "id": "de-20261225-03-2",
+    "legacyKey": "German:der Einkaufszettel",
+    "lang": "German",
+    "level": "A2",
+    "word": "der Einkaufszettel",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Einkaufszettel)",
+    "gender": "der",
+    "plural": "die Einkaufszettel",
+    "meaning": "장보기 메모, 구매 목록",
+    "example": "Ich habe den Einkaufszettel auf der Küchentheke vergessen.",
+    "tags": [
+      "shopping",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "20261225-03"
+  },
+  {
+    "id": "en-20261225-04-1",
+    "legacyKey": "English:ventilate",
+    "lang": "English",
+    "level": "B1",
+    "word": "ventilate",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "환기하다",
+    "example": "Remember to ventilate the bedroom every morning.",
+    "tags": [
+      "home",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "20261225-04"
+  },
+  {
+    "id": "en-20261225-04-2",
+    "legacyKey": "English:thoroughly",
+    "lang": "English",
+    "level": "B1",
+    "word": "thoroughly",
+    "pos": "adv",
+    "posDetail": "Adverb",
+    "gender": null,
+    "plural": null,
+    "meaning": "철저히, 꼼꼼하게",
+    "example": "He cleaned the room thoroughly before the guests arrived.",
+    "tags": [
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "20261225-04"
+  },
+  {
+    "id": "de-20261225-04-3",
+    "legacyKey": "German:lüften",
+    "lang": "German",
+    "level": "B1",
+    "word": "lüften",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "환기하다, 바람을 쐬다",
+    "example": "Im Winter sollte man mehrmals täglich stoßweise lüften.",
+    "tags": [
+      "home",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "20261225-04"
+  },
+  {
+    "id": "en-20261225-05-1",
+    "legacyKey": "English:brake pads",
+    "lang": "English",
+    "level": "B1",
+    "word": "brake pads",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "브레이크 패드",
+    "example": "You must replace the worn brake pads before the long ride.",
+    "tags": [
+      "cycling",
+      "maintenance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "20261225-05"
+  },
+  {
+    "id": "de-20261225-05-2",
+    "legacyKey": "German:der Bremsbelag",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Bremsbelag",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Bremsbeläge)",
+    "gender": "der",
+    "plural": "die Bremsbeläge",
+    "meaning": "브레이크 라이닝, 브레이크 패드",
+    "example": "Der Mechaniker hat die abgenutzten Bremsbeläge sofort ausgetauscht.",
+    "tags": [
+      "cycling",
+      "maintenance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "20261225-05"
+  },
+  {
+    "id": "de-20261225-05-3",
+    "legacyKey": "German:der Sattel",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Sattel",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Sättel)",
+    "gender": "der",
+    "plural": "die Sättel",
+    "meaning": "안장",
+    "example": "Der Sattel ist zu niedrig für lange Strecken.",
+    "tags": [
+      "cycling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "20261225-05"
+  },
+  {
     "id": "en-vocab-01-3",
     "legacyKey": "English:latency spike",
     "lang": "English",

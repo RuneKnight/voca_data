@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261225-01-coco-goes-down-the-slide",
+    "legacyKey": "English:Coco goes down the slide very fast.",
+    "pairId": "kid-20261225-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "playground",
+    "tags": [
+      "playground"
+    ],
+    "sentence": "Coco goes down the slide very fast.",
+    "translation": "코코가 미끄럼틀을 타고 아주 빠르게 내려가요.",
+    "cloze": "slide",
+    "keyPoints": "미끄럼틀(slide)을 타고 빠르게(fast) 내려가는 코코의 신나는 놀이터 모험이에요!",
+    "vocabIds": [
+      "en-vocab-slide",
+      "en-vocab-fast"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-en-kid-20261225-02-coco-kicks-the-ball-and",
+    "legacyKey": "English:Coco kicks the ball and makes a goal.",
+    "pairId": "kid-20261225-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "sports",
+    "tags": [
+      "sports"
+    ],
+    "sentence": "Coco kicks the ball and makes a goal.",
+    "translation": "코코가 공을 차서 골을 넣어요.",
+    "cloze": "kick",
+    "keyPoints": "공을 차다(kick)와 멋진 골(goal)을 만드는 신나는 운동 시간이에요!",
+    "vocabIds": [
+      "en-vocab-kick",
+      "en-vocab-goal"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-en-kid-20261225-03-the-fun-weekend-party-st",
+    "legacyKey": "English:The fun weekend party starts soon.",
+    "pairId": "kid-20261225-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "The fun weekend party starts soon.",
+    "translation": "재미있는 주말 파티가 곧 시작돼요.",
+    "cloze": "party",
+    "keyPoints": "곧(soon) 다가올 즐거운 파티(party)를 기다리는 설레는 마음이에요!",
+    "vocabIds": [
+      "en-vocab-soon",
+      "en-vocab-party"
+    ],
+    "date": "2026-12-25"
+  },
+  {
     "id": "s-en-kid-20261224-01-coco-opens-the-basket",
     "legacyKey": "English:Coco opens the basket.",
     "pairId": "kid-20261224-01",

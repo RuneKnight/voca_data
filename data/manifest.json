@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:01:49.301Z",
+  "updatedAt": "2026-12-25T02:55:02.002Z",
   "counts": {
-    "vocab": 847,
-    "sentences": 618,
-    "pairs": 298
+    "vocab": 854,
+    "sentences": 628,
+    "pairs": 303
   },
   "languages": [
     "English",
@@ -83,6 +83,7 @@
     "furniture",
     "gear",
     "gesundheit",
+    "groceries",
     "grocery",
     "habit",
     "haushalt",
@@ -186,23 +187,23 @@
     "workspace",
     "zeitmanagement"
   ],
-  "latestDate": "2026-12-24",
+  "latestDate": "2026-12-25",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-25",
+    "cutoffIso": "2026-09-26",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 148,
-        "sentenceCount": 108
+        "vocabCount": 166,
+        "sentenceCount": 118
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 245,
-        "sentenceCount": 210
+        "vocabCount": 252,
+        "sentenceCount": 220
       },
       {
         "month": "2026-11",

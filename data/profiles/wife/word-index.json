@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:01:55.361Z",
+  "updatedAt": "2026-12-25T02:55:07.791Z",
   "counts": {
-    "vocab": 187,
-    "sentences": 93,
-    "englishVocab": 187,
+    "vocab": 193,
+    "sentences": 96,
+    "englishVocab": 193,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "express service",
+      "invoice",
+      "stretch out",
+      "hygiene",
+      "pottery wheel",
+      "sculpt",
       "alteration",
       "checkout",
       "room service",
@@ -201,6 +207,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "I would like to settle my bill and request the final invoice via email."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "I usually stretch out on the sofa with a warm blanket on lazy mornings."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "I spent the afternoon learning how to sculpt clay on a pottery wheel."
+    },
+    {
       "date": "2026-12-24",
       "lang": "English",
       "sentence": "Excuse me, where is the checkout counter, and do you offer any alteration services?"
@@ -334,21 +355,6 @@
       "date": "2026-12-13",
       "lang": "English",
       "sentence": "There is no rush to decide right now, so why don't we sleep on it?"
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "Could you drizzle some honey over this warm pastry?"
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "Why don't we browse around the flea market this afternoon?"
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "Let's make some fresh popcorn and play a fun board game tonight."
     }
   ]
 }

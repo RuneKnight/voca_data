@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261225-01-i-would-like-to-settle-m",
+    "legacyKey": "English:I would like to settle my bill and request the final invoice via email.",
+    "pairId": "wife-20261225-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "sentence": "I would like to settle my bill and request the final invoice via email.",
+    "translation": "계산을 마치고 최종 청구서를 이메일로 받고 싶습니다.",
+    "cloze": "settle my bill",
+    "keyPoints": "호텔 체크아웃이나 계산을 할 때 정중하게 결제하고 청구서를 요청하는 유용한 표현입니다.",
+    "vocabIds": [
+      "en-express-service",
+      "en-invoice"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-en-wife-20261225-02-i-usually-stretch-out-on",
+    "legacyKey": "English:I usually stretch out on the sofa with a warm blanket on lazy mornings.",
+    "pairId": "wife-20261225-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "routine",
+    "tags": [
+      "routine"
+    ],
+    "sentence": "I usually stretch out on the sofa with a warm blanket on lazy mornings.",
+    "translation": "저는 보통 게으른 아침이면 따뜻한 담요를 덮고 소파에 편히 누워 있습니다.",
+    "cloze": "stretch out",
+    "keyPoints": "몸을 편안하게 뻗거나 누울 때 쓰는 일상 회화 표현입니다.",
+    "vocabIds": [
+      "en-stretch-out",
+      "en-hygiene"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-en-wife-20261225-03-i-spent-the-afternoon-le",
+    "legacyKey": "English:I spent the afternoon learning how to sculpt clay on a pottery wheel.",
+    "pairId": "wife-20261225-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "hobbies",
+    "tags": [
+      "hobbies"
+    ],
+    "sentence": "I spent the afternoon learning how to sculpt clay on a pottery wheel.",
+    "translation": "저는 오후 시간을 물레 위에서 점토를 빚는 법을 배우며 보냈습니다.",
+    "cloze": "pottery wheel",
+    "keyPoints": "취미로 공예나 도예를 배울 때 자주 등장하는 어휘입니다.",
+    "vocabIds": [
+      "en-pottery-wheel",
+      "en-sculpt"
+    ],
+    "date": "2026-12-25"
+  },
+  {
     "id": "s-en-wife-20261224-01-excuse-me-where-is-the",
     "legacyKey": "English:Excuse me, where is the checkout counter, and do you offer any alteration services?",
     "pairId": "wife-20261224-01",

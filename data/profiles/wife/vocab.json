@@ -1,5 +1,124 @@
 [
   {
+    "id": "en-express-service",
+    "legacyKey": "English:express service",
+    "lang": "English",
+    "level": "B1",
+    "word": "express service",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "신속하고 간편하게 처리해 주는 서비스",
+    "example": "We used the express service to leave the hotel key without waiting in line.",
+    "tags": [
+      "travel",
+      "hotel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "wife-20261225-01"
+  },
+  {
+    "id": "en-invoice",
+    "legacyKey": "English:invoice",
+    "lang": "English",
+    "level": "B1",
+    "word": "invoice",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "청구서, 송장",
+    "example": "Could you please email the final invoice to my company address?",
+    "tags": [
+      "travel",
+      "business"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "wife-20261225-01"
+  },
+  {
+    "id": "en-stretch-out",
+    "legacyKey": "English:stretch out",
+    "lang": "English",
+    "level": "A2",
+    "word": "stretch out",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "몸을 쭉 펴다, 눕다",
+    "example": "After a long day, I love to stretch out on the sofa and watch a movie.",
+    "tags": [
+      "daily",
+      "relax"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "wife-20261225-02"
+  },
+  {
+    "id": "en-hygiene",
+    "legacyKey": "English:hygiene",
+    "lang": "English",
+    "level": "B1",
+    "word": "hygiene",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "위생",
+    "example": "Personal hygiene is extremely important when preparing food in the kitchen.",
+    "tags": [
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "wife-20261225-02"
+  },
+  {
+    "id": "en-pottery-wheel",
+    "legacyKey": "English:pottery wheel",
+    "lang": "English",
+    "level": "B1",
+    "word": "pottery wheel",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "도예용 물레",
+    "example": "Using the pottery wheel requires both patience and delicate hand movement.",
+    "tags": [
+      "hobby",
+      "art"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "wife-20261225-03"
+  },
+  {
+    "id": "en-sculpt",
+    "legacyKey": "English:sculpt",
+    "lang": "English",
+    "level": "B1",
+    "word": "sculpt",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "조각하다, 빚다",
+    "example": "She loves to sculpt small animals out of soft clay during weekends.",
+    "tags": [
+      "art",
+      "craft"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-25",
+    "pairId": "wife-20261225-03"
+  },
+  {
     "id": "en-vocab-01-4",
     "legacyKey": "English:alteration",
     "lang": "English",

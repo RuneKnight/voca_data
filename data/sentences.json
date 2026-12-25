@@ -1,5 +1,199 @@
 [
   {
+    "id": "s-en-20261225-01-in-our-retrospective-we",
+    "legacyKey": "English:In our retrospective, we identified a critical bottleneck in the code review phase.",
+    "pairId": "20261225-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "retrospective",
+    "tags": [
+      "retrospective"
+    ],
+    "sentence": "In our retrospective, we identified a critical bottleneck in the code review phase.",
+    "translation": "회고 미팅에서 우리는 코드 리뷰 단계의 심각한 병목 현상을 파악했습니다.",
+    "cloze": "bottleneck",
+    "keyPoints": "identify a bottleneck은 '병목 현상을 파악하다'라는 의미로 실무에서 매우 자주 쓰입니다.",
+    "vocabIds": [
+      "en-bottleneck"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-de-20261225-01-in-unserer-retrospektive",
+    "legacyKey": "German:In unserer Retrospektive haben wir einen kritischen Engpass in der Phase der Code-Begutachtung festgestellt.",
+    "pairId": "20261225-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "retrospective",
+    "tags": [
+      "retrospective"
+    ],
+    "sentence": "In unserer Retrospektive haben wir einen kritischen Engpass in der Phase der Code-Begutachtung festgestellt.",
+    "translation": "회고에서 우리는 코드 검토 단계의 중대한 병목 현상을 확인했습니다.",
+    "cloze": "Engpass",
+    "keyPoints": "feststellen은 '인지하다, 발견하다'라는 뜻이며, der Engpass는 남성 명사로 4격(einen Engpass)으로 활용되었습니다.",
+    "vocabIds": [
+      "de-der-engpass"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-en-20261225-02-for-the-upcoming-quarter",
+    "legacyKey": "English:For the upcoming quarter, we should establish realistic milestones to tackle technical debt efficiently.",
+    "pairId": "20261225-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "For the upcoming quarter, we should establish realistic milestones to tackle technical debt efficiently.",
+    "translation": "다가오는 분기에는 기술 부채를 효율적으로 해결하기 위해 현실적인 마일스톤을 수립해야 합니다.",
+    "cloze": "milestones",
+    "keyPoints": "establish realistic milestones는 프로젝트 계획 단계에서 자주 쓰이는 실용적 표현입니다.",
+    "vocabIds": [
+      "en-milestone"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-de-20261225-02-fuer-das-kommende-quartal",
+    "legacyKey": "German:Für das kommende Quartal sollten wir realistische Meilensteine festlegen, um technische Schulden effizient abzubauen.",
+    "pairId": "20261225-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Für das kommende Quartal sollten wir realistische Meilensteine festlegen, um technische Schulden effizient abzubauen.",
+    "translation": "다음 분기를 위해 기술 부채를 효율적으로 감축할 수 있도록 현실적인 마일스톤을 설정해야 합니다.",
+    "cloze": "Meilensteine",
+    "keyPoints": "um ... zu + 동사원형 구문으로 목적을 나타내며, abbauen은 분리동사로서 문장 끝에 위치합니다.",
+    "vocabIds": [
+      "de-der-meilenstein",
+      "de-abbauen"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-en-20261225-03-i-wrote-down-all-the-ing",
+    "legacyKey": "English:I wrote down all the ingredients on a piece of paper before heading to the supermarket.",
+    "pairId": "20261225-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "groceries",
+    "tags": [
+      "groceries"
+    ],
+    "sentence": "I wrote down all the ingredients on a piece of paper before heading to the supermarket.",
+    "translation": "슈퍼마켓에 가기 전에 종이에 모든 요리 재료를 적어 두었습니다.",
+    "cloze": "ingredients",
+    "keyPoints": "write down은 '적어 두다', before heading to는 '~로 향하기 전에'라는 일상 표현입니다.",
+    "vocabIds": [
+      "en-ingredient"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-de-20261225-03-ich-habe-alle-zutaten-au",
+    "legacyKey": "German:Ich habe alle Zutaten auf einen Einkaufszettel geschrieben, bevor ich zum Supermarkt gegangen bin.",
+    "pairId": "20261225-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "groceries",
+    "tags": [
+      "groceries"
+    ],
+    "sentence": "Ich habe alle Zutaten auf einen Einkaufszettel geschrieben, bevor ich zum Supermarkt gegangen bin.",
+    "translation": "슈퍼마켓에 가기 전에 장보기 메모에 모든 식재료를 적어 두었습니다.",
+    "cloze": "Einkaufszettel",
+    "keyPoints": "auf + 4격(einen Einkaufszettel)으로 작성 대상 표면을 나타내며, bevor 절에서는 완료 시제 동사가 후치됩니다.",
+    "vocabIds": [
+      "de-20261225-03-2",
+      "de-die-zutat"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-en-20261225-04-before-relaxing-on-the-s",
+    "legacyKey": "English:Before relaxing on the sofa, I decided to ventilate the living room thoroughly.",
+    "pairId": "20261225-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "Before relaxing on the sofa, I decided to ventilate the living room thoroughly.",
+    "translation": "소파에서 휴식을 취하기 전에 거실을 구석구석 철저히 환기하기로 마음먹었습니다.",
+    "cloze": "ventilate",
+    "keyPoints": "decide to + 동사원형 구문과 부사 thoroughly(철저하게)의 결합입니다.",
+    "vocabIds": [
+      "en-20261225-04-1",
+      "en-20261225-04-2"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-de-20261225-04-bevor-ich-mich-auf-dem-s",
+    "legacyKey": "German:Bevor ich mich auf dem Sofa entspannte, beschloss ich, das Wohnzimmer gründlich zu lüften.",
+    "pairId": "20261225-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "Bevor ich mich auf dem Sofa entspannte, beschloss ich, das Wohnzimmer gründlich zu lüften.",
+    "translation": "소파에서 쉬기 전에 나는 거실을 꼼꼼하게 환기하기로 결정했습니다.",
+    "cloze": "lüften",
+    "keyPoints": "beschließen + zu 부정사 구문이며, sich entspannen은 재귀동사로 '휴식을 취하다'를 뜻합니다.",
+    "vocabIds": [
+      "de-20261225-04-3"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-en-20261225-05-before-starting-our-long",
+    "legacyKey": "English:Before starting our long ride, I carefully checked the brake pads on my road bike.",
+    "pairId": "20261225-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Before starting our long ride, I carefully checked the brake pads on my road bike.",
+    "translation": "장거리 라이딩을 출발하기 전에 로드 자전거의 브레이크 패드를 주의 깊게 점검했습니다.",
+    "cloze": "brake pads",
+    "keyPoints": "carefully checked는 점검 작업 시 자주 쓰는 결합이며 road bike는 포장 도로용 자전거를 뜻합니다.",
+    "vocabIds": [
+      "en-20261225-05-1"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "id": "s-de-20261225-05-vor-dem-aufbruch-zu-unse",
+    "legacyKey": "German:Vor dem Aufbruch zu unserer langen Radtour überprüfte ich sorgfältig die Bremsbeläge an meinem Rennrad.",
+    "pairId": "20261225-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Vor dem Aufbruch zu unserer langen Radtour überprüfte ich sorgfältig die Bremsbeläge an meinem Rennrad.",
+    "translation": "긴 자전거 여행을 출발하기 전, 나는 로드 자전거의 브레이크 패드를 꼼꼼히 점검했습니다.",
+    "cloze": "Bremsbeläge",
+    "keyPoints": "Vor dem Aufbruch(출발 전) 전치사구와 4격 복수 명사 die Bremsbeläge의 쓰임새를 익힐 수 있습니다.",
+    "vocabIds": [
+      "de-20261225-05-2",
+      "de-20261225-05-3"
+    ],
+    "date": "2026-12-25"
+  },
+  {
     "id": "s-en-20261224-01-the-monitoring-dashboard",
     "legacyKey": "English:The monitoring dashboard alerted us to a significant latency spike during peak traffic hours.",
     "pairId": "20261224-01",

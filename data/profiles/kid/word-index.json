@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:02:00.541Z",
+  "updatedAt": "2026-12-25T02:55:13.238Z",
   "counts": {
     "vocab": 172,
-    "sentences": 93,
+    "sentences": 96,
     "englishVocab": 172,
     "germanVocab": 0
   },
@@ -186,6 +186,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "Coco goes down the slide very fast."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "Coco kicks the ball and makes a goal."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "The fun weekend party starts soon."
+    },
+    {
       "date": "2026-12-24",
       "lang": "English",
       "sentence": "Coco opens the basket."
@@ -319,21 +334,6 @@
       "date": "2026-12-13",
       "lang": "English",
       "sentence": "Coco says please with a polite voice."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "The cute tiger can roar loud."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "I have five yellow stars."
-    },
-    {
-      "date": "2026-12-12",
-      "lang": "English",
-      "sentence": "We can fly a kite in the park."
     }
   ]
 }

@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:01:49.300Z",
+  "updatedAt": "2026-12-25T02:55:02.001Z",
   "counts": {
-    "vocab": 847,
-    "sentences": 618,
-    "englishVocab": 372,
-    "germanVocab": 475
+    "vocab": 854,
+    "sentences": 628,
+    "englishVocab": 375,
+    "germanVocab": 479
   },
   "words": {
     "English": [
+      "ventilate",
+      "thoroughly",
+      "brake pads",
       "latency spike",
       "aggregation",
       "platform change",
@@ -383,6 +386,10 @@
       "relaxing"
     ],
     "German": [
+      "der Einkaufszettel",
+      "lüften",
+      "der Bremsbelag",
+      "der Sattel",
       "die Latenzspitze",
       "die Datenaggregation",
       "der Gleiswechsel",
@@ -862,6 +869,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "In our retrospective, we identified a critical bottleneck in the code review phase."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "German",
+      "sentence": "In unserer Retrospektive haben wir einen kritischen Engpass in der Phase der Code-Begutachtung festgestellt."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "For the upcoming quarter, we should establish realistic milestones to tackle technical debt efficiently."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "German",
+      "sentence": "Für das kommende Quartal sollten wir realistische Meilensteine festlegen, um technische Schulden effizient abzubauen."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "I wrote down all the ingredients on a piece of paper before heading to the supermarket."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "German",
+      "sentence": "Ich habe alle Zutaten auf einen Einkaufszettel geschrieben, bevor ich zum Supermarkt gegangen bin."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "Before relaxing on the sofa, I decided to ventilate the living room thoroughly."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "German",
+      "sentence": "Bevor ich mich auf dem Sofa entspannte, beschloss ich, das Wohnzimmer gründlich zu lüften."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "English",
+      "sentence": "Before starting our long ride, I carefully checked the brake pads on my road bike."
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "German",
+      "sentence": "Vor dem Aufbruch zu unserer langen Radtour überprüfte ich sorgfältig die Bremsbeläge an meinem Rennrad."
+    },
+    {
       "date": "2026-12-24",
       "lang": "English",
       "sentence": "The monitoring dashboard alerted us to a significant latency spike during peak traffic hours."
@@ -960,56 +1017,6 @@
       "date": "2026-12-22",
       "lang": "German",
       "sentence": "Die Überprüfung des Reifendrucks vor jeder langen Fahrt hilft, eine Reifenpanne zu vermeiden."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "We introduced a rate limiter at the gateway to prevent our backend services from being overloaded."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "German",
-      "sentence": "Wir haben eine Ratengrenze am Gateway implementiert, um eine Überlastung der nachgelagerten Dienste zuverlässig abzufangen."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "The database aborted the transaction automatically to resolve an unexpected deadlock."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "German",
-      "sentence": "Die Datenbank hat die Transaktion automatisch abgebrochen, um die unerwartete Verklemmung aufzuheben."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "After a constructive discussion, we reached a reasonable compromise on the interface design."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "German",
-      "sentence": "Nach einer konstruktiven Diskussion konnten wir bezüglich des Schnittstellendesigns einen vernünftigen Kompromiss erzielen."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "During the standup, we identified a workflow bottleneck that was delaying our testing phase."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "German",
-      "sentence": "Im täglichen Standup haben wir einen internen Engpass identifiziert, der unsere Testphase verzögert hat."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "I open the window to let fresh air into the room and stretch for a few minutes before starting work."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "German",
-      "sentence": "Ich öffne das Fenster für frische Luft und dehne mich gründlich, bevor ich mich an den Schreibtisch setze."
     }
   ]
 }
