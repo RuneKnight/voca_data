@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T02:55:02.001Z",
+  "updatedAt": "2026-12-26T02:46:58.366Z",
   "counts": {
-    "vocab": 854,
-    "sentences": 628,
-    "englishVocab": 375,
-    "germanVocab": 479
+    "vocab": 864,
+    "sentences": 638,
+    "englishVocab": 380,
+    "germanVocab": 484
   },
   "words": {
     "English": [
+      "wrench",
+      "compass",
+      "napkin",
+      "soup spoon",
+      "get the ball rolling",
       "ventilate",
       "thoroughly",
       "brake pads",
@@ -386,6 +391,11 @@
       "relaxing"
     ],
     "German": [
+      "der Werkzeugkasten",
+      "der Kompass",
+      "die Serviette",
+      "der Esslöffel",
+      "ins Rollen bringen",
       "der Einkaufszettel",
       "lüften",
       "der Bremsbelag",
@@ -869,6 +879,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "Please grab the wrench from the toolbox before you fix the wheel."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "German",
+      "sentence": "Bitte hol den Werkzeugkasten, bevor du das Fahrrad reparierst."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "Always check your compass if you get lost on the mountain trail."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "German",
+      "sentence": "Man sollte immer einen Kompass dabei haben, wenn man im Wald wandert."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "I spilled my coffee, so I need an extra napkin right now."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "German",
+      "sentence": "Ich habe Kaffee verschüttet und brauche dringend eine saubere Serviette."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "Please ask the server for a clean soup spoon for the vegetable broth."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "German",
+      "sentence": "Bitte fragen Sie den Kellner nach einem sauberen Esslöffel für die Suppe."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "We need someone to get the ball rolling on our weekly sprint planning."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "German",
+      "sentence": "Wir brauchen jemanden, der die Planung für unser nächstes Projekt ins Rollen bringt."
+    },
+    {
       "date": "2026-12-25",
       "lang": "English",
       "sentence": "In our retrospective, we identified a critical bottleneck in the code review phase."
@@ -967,56 +1027,6 @@
       "date": "2026-12-24",
       "lang": "German",
       "sentence": "Der Sammler beschloss, die spezielle Hardcover-Ausgabe des Romans zu kaufen."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "English",
-      "sentence": "When the worker nodes overloaded, the system triggered a fallback mechanism."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "German",
-      "sentence": "Als die Knoten überlastet waren, löste das System einen Fallback-Mechanismus aus."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "English",
-      "sentence": "The migration script aborted after encountering a lock timeout."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "German",
-      "sentence": "Das Migrationsskript brach ab, nachdem eine Sperrzeitüberschreitung aufgetreten war."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "English",
-      "sentence": "I need to return this jacket because the zipper gets stuck easily."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "German",
-      "sentence": "Ich muss diese Jacke zurückgeben, weil der Reißverschluss leicht klemmt."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "English",
-      "sentence": "You should leave the dough in a warm place so it can rise properly."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "German",
-      "sentence": "Du solltest den Teig an einem warmen Ort lassen, damit er gut aufgeht."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "English",
-      "sentence": "Checking the tire pressure before every long ride helps prevent a flat tire."
-    },
-    {
-      "date": "2026-12-22",
-      "lang": "German",
-      "sentence": "Die Überprüfung des Reifendrucks vor jeder langen Fahrt hilft, eine Reifenpanne zu vermeiden."
     }
   ]
 }

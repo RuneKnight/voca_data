@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261226-01-please-grab-the-wrench-f",
+    "legacyKey": "English:Please grab the wrench from the toolbox before you fix the wheel.",
+    "pairId": "20261226-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Please grab the wrench from the toolbox before you fix the wheel.",
+    "translation": "바퀴를 고치기 전에 공구 상자에서 스패너를 가져다주세요.",
+    "cloze": "wrench",
+    "keyPoints": "Use 'grab' for quickly fetching an item and 'toolbox' as a compound noun.",
+    "vocabIds": [
+      "en-wrench"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-de-20261226-01-bitte-hol-den-werkzeugka",
+    "legacyKey": "German:Bitte hol den Werkzeugkasten, bevor du das Fahrrad reparierst.",
+    "pairId": "20261226-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Bitte hol den Werkzeugkasten, bevor du das Fahrrad reparierst.",
+    "translation": "자전거를 수리하기 전에 공구 상자를 가져와.",
+    "cloze": "Werkzeugkasten",
+    "keyPoints": "Note the use of the separable verb 'abholen' or simple 'holen' and the masculine noun 'der Werkzeugkasten'.",
+    "vocabIds": [
+      "de-werkzeugkasten"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-en-20261226-02-always-check-your-compas",
+    "legacyKey": "English:Always check your compass if you get lost on the mountain trail.",
+    "pairId": "20261226-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "outdoor",
+    "tags": [
+      "outdoor"
+    ],
+    "sentence": "Always check your compass if you get lost on the mountain trail.",
+    "translation": "산길에서 길을 잃으면 항상 나침반을 확인하세요.",
+    "cloze": "compass",
+    "keyPoints": "Conditional clause using 'if' with present tense for general advice.",
+    "vocabIds": [
+      "en-compass"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-de-20261226-02-man-sollte-immer-einen-k",
+    "legacyKey": "German:Man sollte immer einen Kompass dabei haben, wenn man im Wald wandert.",
+    "pairId": "20261226-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "outdoor",
+    "tags": [
+      "outdoor"
+    ],
+    "sentence": "Man sollte immer einen Kompass dabei haben, wenn man im Wald wandert.",
+    "translation": "숲에서 하이킹을 할 때는 항상 나침반을 지니고 있어야 한다.",
+    "cloze": "Kompass",
+    "keyPoints": "Use of modal 'sollte' for recommendation and 'dabei haben' meaning to have with oneself.",
+    "vocabIds": [
+      "de-kompass"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-en-20261226-03-i-spilled-my-coffee-so",
+    "legacyKey": "English:I spilled my coffee, so I need an extra napkin right now.",
+    "pairId": "20261226-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "I spilled my coffee, so I need an extra napkin right now.",
+    "translation": "커피를 쏟아서 지금 여분의 냅킨이 필요해요.",
+    "cloze": "napkin",
+    "keyPoints": "Polite request formulation using 'extra' and expression of immediate need.",
+    "vocabIds": [
+      "en-napkin"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-de-20261226-03-ich-habe-kaffee-verschuet",
+    "legacyKey": "German:Ich habe Kaffee verschüttet und brauche dringend eine saubere Serviette.",
+    "pairId": "20261226-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "Ich habe Kaffee verschüttet und brauche dringend eine saubere Serviette.",
+    "translation": "커피를 쏟아서 깨끗한 냅킨이 급히 필요해요.",
+    "cloze": "Serviette",
+    "keyPoints": "Perfekt tense 'verschüttet' combined with present tense and adverb 'dringend'.",
+    "vocabIds": [
+      "de-serviette"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-en-20261226-04-please-ask-the-server-fo",
+    "legacyKey": "English:Please ask the server for a clean soup spoon for the vegetable broth.",
+    "pairId": "20261226-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "dining",
+    "tags": [
+      "dining"
+    ],
+    "sentence": "Please ask the server for a clean soup spoon for the vegetable broth.",
+    "translation": "직원에게 야채 육수를 위한 깨끗한 수프 숟가락을 요청해 주세요.",
+    "cloze": "soup spoon",
+    "keyPoints": "Phrasing a polite request with 'ask someone for something'.",
+    "vocabIds": [
+      "en-soup-spoon"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-de-20261226-04-bitte-fragen-sie-den-kel",
+    "legacyKey": "German:Bitte fragen Sie den Kellner nach einem sauberen Esslöffel für die Suppe.",
+    "pairId": "20261226-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "dining",
+    "tags": [
+      "dining"
+    ],
+    "sentence": "Bitte fragen Sie den Kellner nach einem sauberen Esslöffel für die Suppe.",
+    "translation": "웨이터에게 수프를 위한 깨끗한 숟가락을 달라고 요청해 주세요.",
+    "cloze": "Esslöffel",
+    "keyPoints": "Formal address 'fragen Sie' combined with prepositional object 'nach + dativ'.",
+    "vocabIds": [
+      "de-essloeffel"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-en-20261226-05-we-need-someone-to-get-t",
+    "legacyKey": "English:We need someone to get the ball rolling on our weekly sprint planning.",
+    "pairId": "20261226-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "We need someone to get the ball rolling on our weekly sprint planning.",
+    "translation": "우리의 주간 스프린트 계획을 시작하게 만들 사람이 필요합니다.",
+    "cloze": "get the ball rolling",
+    "keyPoints": "Classic idiom for initiating action or discussion in a team setting.",
+    "vocabIds": [
+      "en-ball-rolling"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-de-20261226-05-wir-brauchen-jemanden-d",
+    "legacyKey": "German:Wir brauchen jemanden, der die Planung für unser nächstes Projekt ins Rollen bringt.",
+    "pairId": "20261226-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "Wir brauchen jemanden, der die Planung für unser nächstes Projekt ins Rollen bringt.",
+    "translation": "우리의 다음 프로젝트 계획을 시작할 누군가가 필요합니다.",
+    "cloze": null,
+    "keyPoints": "Fixed collocation 'etwas ins Rollen bringen' used with a relative clause.",
+    "vocabIds": [
+      "de-ins-rollen-bringen"
+    ],
+    "date": "2026-12-26"
+  },
+  {
     "id": "s-en-20261225-01-in-our-retrospective-we",
     "legacyKey": "English:In our retrospective, we identified a critical bottleneck in the code review phase.",
     "pairId": "20261225-01",

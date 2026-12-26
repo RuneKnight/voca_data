@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261226-01-coco-and-her-family-see",
+    "legacyKey": "English:Coco and her family see a big elephant.",
+    "pairId": "kid-20261226-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "zoo",
+    "tags": [
+      "zoo"
+    ],
+    "sentence": "Coco and her family see a big elephant.",
+    "translation": "코코와 가족들이 커다란 코끼리를 봐요.",
+    "cloze": "elephant",
+    "keyPoints": "동물원 구경하기",
+    "vocabIds": [
+      "en-vocab-elephant",
+      "en-vocab-family"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-en-kid-20261226-02-coco-counts-six-pink-blo",
+    "legacyKey": "English:Coco counts six pink blocks.",
+    "pairId": "kid-20261226-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "numbers",
+    "tags": [
+      "numbers"
+    ],
+    "sentence": "Coco counts six pink blocks.",
+    "translation": "코코가 분홍색 블록 여섯 개를 세어요.",
+    "cloze": "six",
+    "keyPoints": "숫자와 색깔 말하기",
+    "vocabIds": [
+      "en-vocab-six",
+      "en-vocab-pink"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-en-kid-20261226-03-coco-can-push-the-toy-bo",
+    "legacyKey": "English:Coco can push the toy boat in the water.",
+    "pairId": "kid-20261226-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "play",
+    "tags": [
+      "play"
+    ],
+    "sentence": "Coco can push the toy boat in the water.",
+    "translation": "코코가 물속에서 장난감 배를 밀 수 있어요.",
+    "cloze": "push",
+    "keyPoints": "재미있는 놀이 표현",
+    "vocabIds": [
+      "en-vocab-boat",
+      "en-vocab-push"
+    ],
+    "date": "2026-12-26"
+  },
+  {
     "id": "s-en-kid-20261225-01-coco-goes-down-the-slide",
     "legacyKey": "English:Coco goes down the slide very fast.",
     "pairId": "kid-20261225-01",

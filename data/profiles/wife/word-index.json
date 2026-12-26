@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T02:55:07.791Z",
+  "updatedAt": "2026-12-26T02:47:04.244Z",
   "counts": {
-    "vocab": 193,
-    "sentences": 96,
-    "englishVocab": 193,
+    "vocab": 197,
+    "sentences": 99,
+    "englishVocab": 197,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "brunch spot",
+      "crave",
+      "lazy",
+      "laughter",
       "express service",
       "invoice",
       "stretch out",
@@ -207,6 +211,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "Let us try that new brunch spot because I am craving a warm waffle."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "We can sleep in today and enjoy a lazy morning with family."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "Gathering around the table for a board game always brings loud laughter."
+    },
+    {
       "date": "2026-12-25",
       "lang": "English",
       "sentence": "I would like to settle my bill and request the final invoice via email."
@@ -340,21 +359,6 @@
       "date": "2026-12-14",
       "lang": "English",
       "sentence": "Having some screen-free time with a bit of journaling brings a soothing end to a busy day."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "I think I will take a warm bubble bath to loosen my stiff shoulders."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "I blended some frozen berries and yogurt for a quick morning snack."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "There is no rush to decide right now, so why don't we sleep on it?"
     }
   ]
 }

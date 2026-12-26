@@ -1,5 +1,85 @@
 [
   {
+    "id": "en-vocab-01-5",
+    "legacyKey": "English:brunch spot",
+    "lang": "English",
+    "level": "A2",
+    "word": "brunch spot",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "브런치 장소",
+    "example": "We found a lovely brunch spot near the park.",
+    "tags": [
+      "cafe",
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-26",
+    "pairId": "wife-20261226-01"
+  },
+  {
+    "id": "en-vocab-02-6",
+    "legacyKey": "English:crave",
+    "lang": "English",
+    "level": "B1",
+    "word": "crave",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "간절히 원하다",
+    "example": "I am craving something sweet for dessert.",
+    "tags": [
+      "food",
+      "feeling"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-26",
+    "pairId": "wife-20261226-01"
+  },
+  {
+    "id": "en-vocab-04-5",
+    "legacyKey": "English:lazy",
+    "lang": "English",
+    "level": "B1",
+    "word": "lazy",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "느긋한, 게으른",
+    "example": "We spent a lazy afternoon reading books.",
+    "tags": [
+      "weekend",
+      "mood"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-26",
+    "pairId": "wife-20261226-02"
+  },
+  {
+    "id": "en-vocab-06-5",
+    "legacyKey": "English:laughter",
+    "lang": "English",
+    "level": "B1",
+    "word": "laughter",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "웃음, 웃음소리",
+    "example": "The room was filled with laughter and joy.",
+    "tags": [
+      "emotion",
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-26",
+    "pairId": "wife-20261226-03"
+  },
+  {
     "id": "en-express-service",
     "legacyKey": "English:express service",
     "lang": "English",

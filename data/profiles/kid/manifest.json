@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T02:55:13.238Z",
+  "updatedAt": "2026-12-26T02:47:09.435Z",
   "counts": {
-    "vocab": 172,
-    "sentences": 96,
-    "pairs": 93
+    "vocab": 178,
+    "sentences": 99,
+    "pairs": 96
   },
   "languages": [
     "English",
@@ -73,6 +73,7 @@
     "object",
     "park",
     "party",
+    "people",
     "personality",
     "picnic",
     "plant",
@@ -115,17 +116,17 @@
     "winter",
     "zoo"
   ],
-  "latestDate": "2026-12-25",
+  "latestDate": "2026-12-26",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-26",
+    "cutoffIso": "2026-09-27",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 112,
-        "sentenceCount": 66
+        "vocabCount": 118,
+        "sentenceCount": 69
       },
       {
         "month": "2026-11",

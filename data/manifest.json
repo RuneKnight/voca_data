@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T02:55:02.002Z",
+  "updatedAt": "2026-12-26T02:46:58.367Z",
   "counts": {
-    "vocab": 854,
-    "sentences": 628,
-    "pairs": 303
+    "vocab": 864,
+    "sentences": 638,
+    "pairs": 308
   },
   "languages": [
     "English",
@@ -33,6 +33,7 @@
     "bakery",
     "benchmarking",
     "beverage",
+    "bike",
     "body",
     "book",
     "bookstore",
@@ -49,6 +50,7 @@
     "commute",
     "conversation",
     "cooking",
+    "cutlery",
     "cycling",
     "daily",
     "database",
@@ -113,6 +115,7 @@
     "mood",
     "morning",
     "nature",
+    "navigation",
     "noun",
     "office",
     "operations",
@@ -172,6 +175,7 @@
     "tech",
     "time",
     "time-management",
+    "tools",
     "transit",
     "transport",
     "travel",
@@ -187,10 +191,10 @@
     "workspace",
     "zeitmanagement"
   ],
-  "latestDate": "2026-12-25",
+  "latestDate": "2026-12-26",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-26",
+    "cutoffIso": "2026-09-27",
     "recent": "recent.json",
     "archiveMonths": [
       {
@@ -202,8 +206,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 252,
-        "sentenceCount": 220
+        "vocabCount": 262,
+        "sentenceCount": 230
       },
       {
         "month": "2026-11",

@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261226-01-let-us-try-that-new-brun",
+    "legacyKey": "English:Let us try that new brunch spot because I am craving a warm waffle.",
+    "pairId": "wife-20261226-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "brunch",
+    "tags": [
+      "brunch"
+    ],
+    "sentence": "Let us try that new brunch spot because I am craving a warm waffle.",
+    "translation": "새로 생긴 저 브런치 가게요, 따뜻한 와플이 간절히 먹고 싶으니 가봐요.",
+    "cloze": "brunch spot",
+    "keyPoints": "일상적인 외식 제안과 식욕을 표현할 때 유용한 표현들입니다.",
+    "vocabIds": [
+      "en-vocab-01-5",
+      "en-vocab-02-6"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-en-wife-20261226-02-we-can-sleep-in-today-an",
+    "legacyKey": "English:We can sleep in today and enjoy a lazy morning with family.",
+    "pairId": "wife-20261226-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "We can sleep in today and enjoy a lazy morning with family.",
+    "translation": "오늘 아침은 늦잠을 자고 가족과 함께 느긋한 아침을 즐겨봐요.",
+    "cloze": "sleep in",
+    "keyPoints": "주말 여유로운 일상을 나타낼 때 자주 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-sleepin",
+      "en-vocab-04-5"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "id": "s-en-wife-20261226-03-gathering-around-the-tab",
+    "legacyKey": "English:Gathering around the table for a board game always brings loud laughter.",
+    "pairId": "wife-20261226-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Gathering around the table for a board game always brings loud laughter.",
+    "translation": "테이블에 둘러앉아 보드게임을 하면 늘 큰 웃음이 가득해집니다.",
+    "cloze": "board game",
+    "keyPoints": "가족이나 친구들과 함께 보내는 화기애애한 시간을 묘사하는 표현입니다.",
+    "vocabIds": [
+      "en-board-game-03",
+      "en-vocab-06-5"
+    ],
+    "date": "2026-12-26"
+  },
+  {
     "id": "s-en-wife-20261225-01-i-would-like-to-settle-m",
     "legacyKey": "English:I would like to settle my bill and request the final invoice via email.",
     "pairId": "wife-20261225-01",

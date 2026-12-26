@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T02:55:13.238Z",
+  "updatedAt": "2026-12-26T02:47:09.435Z",
   "counts": {
-    "vocab": 172,
-    "sentences": 96,
-    "englishVocab": 172,
+    "vocab": 178,
+    "sentences": 99,
+    "englishVocab": 178,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "elephant",
+      "family",
+      "six",
+      "pink",
+      "boat",
+      "push",
       "drink",
       "food",
       "bus stop",
@@ -186,6 +192,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "Coco and her family see a big elephant."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "Coco counts six pink blocks."
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "English",
+      "sentence": "Coco can push the toy boat in the water."
+    },
+    {
       "date": "2026-12-25",
       "lang": "English",
       "sentence": "Coco goes down the slide very fast."
@@ -319,21 +340,6 @@
       "date": "2026-12-14",
       "lang": "English",
       "sentence": "Coco drinks water from his bowl."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "Pretty snow falls from the cloudy sky."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "Coco takes a short nap on the clean rug."
-    },
-    {
-      "date": "2026-12-13",
-      "lang": "English",
-      "sentence": "Coco says please with a polite voice."
     }
   ]
 }
