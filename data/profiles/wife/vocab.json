@@ -1,5 +1,105 @@
 [
   {
+    "id": "en-vocab-20261227-01",
+    "legacyKey": "English:put your feet up",
+    "lang": "English",
+    "level": "B1",
+    "word": "put your feet up",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "편히 쉬다, 다리를 뻗고 휴식하다",
+    "example": "After a long day at work, you should just put your feet up.",
+    "tags": [
+      "relaxation",
+      "evening"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "wife-20261227-01"
+  },
+  {
+    "id": "en-vocab-20261227-02",
+    "legacyKey": "English:deserve",
+    "lang": "English",
+    "level": "B1",
+    "word": "deserve",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "~할 자격이 있다, 마땅히 ~하다",
+    "example": "You worked so hard today, you deserve a nice treat.",
+    "tags": [
+      "daily",
+      "praise"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "wife-20261227-01"
+  },
+  {
+    "id": "en-vocab-20261227-03",
+    "legacyKey": "English:freshly brewed",
+    "lang": "English",
+    "level": "A2",
+    "word": "freshly brewed",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "갓 우려낸, 신선하게 내린",
+    "example": "I love the smell of freshly brewed coffee in the morning.",
+    "tags": [
+      "morning",
+      "coffee"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "wife-20261227-02"
+  },
+  {
+    "id": "en-vocab-20261227-05",
+    "legacyKey": "English:cost an arm and a leg",
+    "lang": "English",
+    "level": "B1",
+    "word": "cost an arm and a leg",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "비용이 터무니없이 많이 들다, 엄청나게 비싸다",
+    "example": "I want that fancy watch, but it costs an arm and a leg.",
+    "tags": [
+      "idiom",
+      "money"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "wife-20261227-03"
+  },
+  {
+    "id": "en-vocab-20261227-06",
+    "legacyKey": "English:alternative",
+    "lang": "English",
+    "level": "A2",
+    "word": "alternative",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "대안, 대체 가능한 것",
+    "example": "We need to find a cheaper alternative.",
+    "tags": [
+      "shopping",
+      "choice"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "wife-20261227-03"
+  },
+  {
     "id": "en-vocab-01-5",
     "legacyKey": "English:brunch spot",
     "lang": "English",

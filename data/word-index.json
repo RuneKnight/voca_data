@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:46:58.366Z",
+  "updatedAt": "2026-12-27T02:17:50.969Z",
   "counts": {
-    "vocab": 864,
-    "sentences": 638,
-    "englishVocab": 380,
-    "germanVocab": 484
+    "vocab": 870,
+    "sentences": 648,
+    "englishVocab": 383,
+    "germanVocab": 487
   },
   "words": {
     "English": [
+      "stretching",
+      "reminisce",
+      "housework",
       "wrench",
       "compass",
       "napkin",
@@ -391,6 +394,9 @@
       "relaxing"
     ],
     "German": [
+      "die Vitalität",
+      "in Erinnerungen schwelgen",
+      "der Hausputz",
       "der Werkzeugkasten",
       "der Kompass",
       "die Serviette",
@@ -879,6 +885,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "Taking a short afternoon nap restores my vitality and clears my mind."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "German",
+      "sentence": "Ein kurzes Nachmittagsschläfchen stellt meine Vitalität wieder her und klärt den Geist."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "Gentle stretching exercises in the morning keep my joints flexible."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "German",
+      "sentence": "Sanfte Dehnübungen am Morgen halten meine Gelenke beweglich."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "During dinner, the family loves to reminisce about old vacation trips."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "German",
+      "sentence": "Beim Abendessen schwelgt die Familie gerne in Erinnerungen an alte Urlaube."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "Sharing housework makes evening conversations much more relaxed."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "German",
+      "sentence": "Das gemeinsame Aufteilen der Aufgaben beim Hausputz entlastet alle."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "Next week's schedule focuses entirely on achieving our primary milestone."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "German",
+      "sentence": "Der Zeitplan für die nächste Woche konzentriert sich voll und ganz auf diesen Meilenstein."
+    },
+    {
       "date": "2026-12-26",
       "lang": "English",
       "sentence": "Please grab the wrench from the toolbox before you fix the wheel."
@@ -977,56 +1033,6 @@
       "date": "2026-12-25",
       "lang": "German",
       "sentence": "Vor dem Aufbruch zu unserer langen Radtour überprüfte ich sorgfältig die Bremsbeläge an meinem Rennrad."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "English",
-      "sentence": "The monitoring dashboard alerted us to a significant latency spike during peak traffic hours."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "German",
-      "sentence": "Das Überwachungs-Dashboard hat uns während der Hauptverkehrszeiten auf eine erhebliche Latenzspitze aufmerksam gemacht."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "English",
-      "sentence": "Efficient data aggregation allows the analytics pipeline to process millions of records swiftly."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "German",
-      "sentence": "Effiziente Datenaggregation ermöglicht es der Analyse-Pipeline, Millionen von Datensätzen zügig zu verarbeiten."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "English",
-      "sentence": "Due to maintenance work, passengers must prepare for a sudden platform change."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "German",
-      "sentence": "Wegen Wartungsarbeiten müssen sich die Fahrgäste auf einen kurzfristigen Gleiswechsel einstellen."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "English",
-      "sentence": "Please keep your receipt in a safe place in case you need a refund."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "German",
-      "sentence": "Bitte bewahren Sie Ihren Kassenbon an einem sicheren Ort auf, falls Sie eine Rückerstattung benötigen."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "English",
-      "sentence": "The collector decided to buy the special hardcover edition of the novel."
-    },
-    {
-      "date": "2026-12-24",
-      "lang": "German",
-      "sentence": "Der Sammler beschloss, die spezielle Hardcover-Ausgabe des Romans zu kaufen."
     }
   ]
 }

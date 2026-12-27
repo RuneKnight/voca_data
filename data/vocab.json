@@ -1,5 +1,125 @@
 [
   {
+    "id": "de-vocab-01-3",
+    "legacyKey": "German:die Vitalität",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Vitalität",
+    "pos": "noun",
+    "posDetail": "Feminin (die Vitalitäten)",
+    "gender": "die",
+    "plural": "die Vitalitäten",
+    "meaning": "활력, 생기",
+    "example": "Guter Schlaf steigert die körperliche Vitalität im Alltag.",
+    "tags": [
+      "health",
+      "recovery"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "20261227-01"
+  },
+  {
+    "id": "en-vocab-02-3",
+    "legacyKey": "English:stretching",
+    "lang": "English",
+    "level": "A2",
+    "word": "stretching",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "스트레칭, 몸풀기",
+    "example": "Daily stretching prevents muscle stiffness.",
+    "tags": [
+      "exercise",
+      "wellness"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "20261227-02"
+  },
+  {
+    "id": "en-vocab-03-4",
+    "legacyKey": "English:reminisce",
+    "lang": "English",
+    "level": "B1",
+    "word": "reminisce",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "추억하다, 옛 생각을 하다",
+    "example": "We gathered around the table to reminisce about childhood memories.",
+    "tags": [
+      "family",
+      "conversation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "20261227-03"
+  },
+  {
+    "id": "de-vocab-03-3",
+    "legacyKey": "German:in Erinnerungen schwelgen",
+    "lang": "German",
+    "level": "B2",
+    "word": "in Erinnerungen schwelgen",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "추억에 잠기다, 옛 생각을 하다",
+    "example": "Beim Abendessen pflegen wir oft in Erinnerungen zu schwelgen.",
+    "tags": [
+      "family",
+      "conversation"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "20261227-03"
+  },
+  {
+    "id": "en-vocab-04-4",
+    "legacyKey": "English:housework",
+    "lang": "English",
+    "level": "A2",
+    "word": "housework",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "집안일",
+    "example": "We divide the housework equally among family members.",
+    "tags": [
+      "household",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "20261227-04"
+  },
+  {
+    "id": "de-vocab-04-5",
+    "legacyKey": "German:der Hausputz",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Hausputz",
+    "pos": "noun",
+    "posDetail": "Maskulin",
+    "gender": "der",
+    "plural": null,
+    "meaning": "대청소, 집안 대청소",
+    "example": "Am Wochenende machen wir gemeinsam den Hausputz.",
+    "tags": [
+      "household",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-27",
+    "pairId": "20261227-04"
+  },
+  {
     "id": "en-wrench",
     "legacyKey": "English:wrench",
     "lang": "English",

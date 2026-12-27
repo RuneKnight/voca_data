@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261227-01-taking-a-short-afternoon",
+    "legacyKey": "English:Taking a short afternoon nap restores my vitality and clears my mind.",
+    "pairId": "20261227-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Taking a short afternoon nap restores my vitality and clears my mind.",
+    "translation": "짧은 오후 낮잠은 나의 활력을 회복시키고 마음을 맑게 해줍니다.",
+    "cloze": "vitality",
+    "keyPoints": "Use 'restore vitality' to describe regaining energy through resting.",
+    "vocabIds": [
+      "en-vitality"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-de-20261227-01-ein-kurzes-nachmittagssc",
+    "legacyKey": "German:Ein kurzes Nachmittagsschläfchen stellt meine Vitalität wieder her und klärt den Geist.",
+    "pairId": "20261227-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Ein kurzes Nachmittagsschläfchen stellt meine Vitalität wieder her und klärt den Geist.",
+    "translation": "짧은 오후 낮잠은 나의 활력을 회복시키고 정신을 맑게 한다.",
+    "cloze": "Vitalität",
+    "keyPoints": "Use 'wiederherstellen' combined with 'Vitalität' for restoring energy.",
+    "vocabIds": [
+      "de-vocab-01-3"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-en-20261227-02-gentle-stretching-exerci",
+    "legacyKey": "English:Gentle stretching exercises in the morning keep my joints flexible.",
+    "pairId": "20261227-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Gentle stretching exercises in the morning keep my joints flexible.",
+    "translation": "아침의 부드러운 스트레칭 운동은 관절을 유연하게 유지해 줍니다.",
+    "cloze": "stretching",
+    "keyPoints": "Combine 'stretching' with 'flexible' to talk about joint health.",
+    "vocabIds": [
+      "en-vocab-02-3"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-de-20261227-02-sanfte-dehnuebungen-am-mo",
+    "legacyKey": "German:Sanfte Dehnübungen am Morgen halten meine Gelenke beweglich.",
+    "pairId": "20261227-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Sanfte Dehnübungen am Morgen halten meine Gelenke beweglich.",
+    "translation": "아침의 부드러운 스트레칭 운동은 나의 관절을 유연하게 유지해 준다.",
+    "cloze": "Dehnübungen",
+    "keyPoints": "Use 'beweglich halten' to express keeping something flexible or mobile.",
+    "vocabIds": [
+      "de-die-dehnuebung"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-en-20261227-03-during-dinner-the-famil",
+    "legacyKey": "English:During dinner, the family loves to reminisce about old vacation trips.",
+    "pairId": "20261227-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "During dinner, the family loves to reminisce about old vacation trips.",
+    "translation": "저녁 식사 시간 동안 가족들은 예전 휴가 여행을 추억하는 것을 좋아합니다.",
+    "cloze": "reminisce",
+    "keyPoints": "Use 'reminisce about' when talking about fond memories from the past.",
+    "vocabIds": [
+      "en-vocab-03-4"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-de-20261227-03-beim-abendessen-schwelgt",
+    "legacyKey": "German:Beim Abendessen schwelgt die Familie gerne in Erinnerungen an alte Urlaube.",
+    "pairId": "20261227-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Beim Abendessen schwelgt die Familie gerne in Erinnerungen an alte Urlaube.",
+    "translation": "저녁 식사 시간에 가족들은 지난 휴가들에 대한 추억에 잠기기를 좋아한다.",
+    "cloze": "Erinnerungen",
+    "keyPoints": "The idiom 'in Erinnerungen schwelgen' is perfect for deep family chats.",
+    "vocabIds": [
+      "de-vocab-03-3"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-en-20261227-04-sharing-housework-makes",
+    "legacyKey": "English:Sharing housework makes evening conversations much more relaxed.",
+    "pairId": "20261227-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Sharing housework makes evening conversations much more relaxed.",
+    "translation": "집안일을 나누어 하면 저녁 대화가 훨씬 더 편안해집니다.",
+    "cloze": "housework",
+    "keyPoints": "Use 'sharing housework' for collaborative household chores.",
+    "vocabIds": [
+      "en-vocab-04-4"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-de-20261227-04-das-gemeinsame-aufteilen",
+    "legacyKey": "German:Das gemeinsame Aufteilen der Aufgaben beim Hausputz entlastet alle.",
+    "pairId": "20261227-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "family",
+    "tags": [
+      "family"
+    ],
+    "sentence": "Das gemeinsame Aufteilen der Aufgaben beim Hausputz entlastet alle.",
+    "translation": "대청소 업무를 함께 나누어 맡는 것은 모두의 부담을 덜어준다.",
+    "cloze": "Hausputz",
+    "keyPoints": "Use 'entlasten' to describe relieving burden in chores.",
+    "vocabIds": [
+      "de-vocab-04-5"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-en-20261227-05-next-week-s-schedule-foc",
+    "legacyKey": "English:Next week's schedule focuses entirely on achieving our primary milestone.",
+    "pairId": "20261227-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Next week's schedule focuses entirely on achieving our primary milestone.",
+    "translation": "다음 주 일정은 우리의 주된 이정표를 달성하는 것에 온전히 집중되어 있습니다.",
+    "cloze": "milestone",
+    "keyPoints": "Use 'achieving a milestone' to talk about project target goals.",
+    "vocabIds": [
+      "en-milestone"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-de-20261227-05-der-zeitplan-fuer-die-naec",
+    "legacyKey": "German:Der Zeitplan für die nächste Woche konzentriert sich voll und ganz auf diesen Meilenstein.",
+    "pairId": "20261227-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Der Zeitplan für die nächste Woche konzentriert sich voll und ganz auf diesen Meilenstein.",
+    "translation": "다음 주의 일정은 온전히 이 Meilenstein(이정표)에 집중되어 있다.",
+    "cloze": "Meilenstein",
+    "keyPoints": "Use 'konzentrieren auf' with 'Meilenstein' for project planning.",
+    "vocabIds": [
+      "de-der-meilenstein"
+    ],
+    "date": "2026-12-27"
+  },
+  {
     "id": "s-en-20261226-01-please-grab-the-wrench-f",
     "legacyKey": "English:Please grab the wrench from the toolbox before you fix the wheel.",
     "pairId": "20261226-01",

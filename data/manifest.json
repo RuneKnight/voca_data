@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:46:58.367Z",
+  "updatedAt": "2026-12-27T02:17:50.971Z",
   "counts": {
-    "vocab": 864,
-    "sentences": 638,
-    "pairs": 308
+    "vocab": 870,
+    "sentences": 648,
+    "pairs": 313
   },
   "languages": [
     "English",
@@ -140,6 +140,7 @@
     "process",
     "productivity",
     "reading",
+    "recovery",
     "refactoring",
     "refinement",
     "reflection",
@@ -191,10 +192,10 @@
     "workspace",
     "zeitmanagement"
   ],
-  "latestDate": "2026-12-26",
+  "latestDate": "2026-12-27",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-27",
+    "cutoffIso": "2026-09-28",
     "recent": "recent.json",
     "archiveMonths": [
       {
@@ -206,8 +207,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 262,
-        "sentenceCount": 230
+        "vocabCount": 268,
+        "sentenceCount": 240
       },
       {
         "month": "2026-11",

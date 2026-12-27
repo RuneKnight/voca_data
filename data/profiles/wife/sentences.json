@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261227-01-you-should-just-put-your",
+    "legacyKey": "English:You should just put your feet up and relax because you really deserve a break.",
+    "pairId": "wife-20261227-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "evening",
+    "tags": [
+      "evening"
+    ],
+    "sentence": "You should just put your feet up and relax because you really deserve a break.",
+    "translation": "너 오늘 정말 쉴 자격이 충분하니까 다리 쭉 뻗고 편히 쉬어.",
+    "cloze": "put your feet up",
+    "keyPoints": "바쁜 하루를 보낸 상대방에게 편안한 휴식을 권할 때 쓰는 자연스러운 표현입니다.",
+    "vocabIds": [
+      "en-vocab-20261227-01",
+      "en-vocab-20261227-02"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-en-wife-20261227-02-a-cup-of-freshly-brewed",
+    "legacyKey": "English:A cup of freshly brewed tea will instantly energize you for the morning.",
+    "pairId": "wife-20261227-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "A cup of freshly brewed tea will instantly energize you for the morning.",
+    "translation": "갓 우려낸 차 한 잔이 아침 활력을 즉시 북돋아 줄 거야.",
+    "cloze": "freshly brewed",
+    "keyPoints": "아침에 갓 내린 음료가 주는 상쾌함과 활력을 표현할 때 유용한 조합입니다.",
+    "vocabIds": [
+      "en-vocab-20261227-03",
+      "en-vocab-energize"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-en-wife-20261227-03-that-jacket-looks-amazin",
+    "legacyKey": "English:That jacket looks amazing, but it would cost an arm and a leg to buy.",
+    "pairId": "wife-20261227-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "idiom",
+    "tags": [
+      "idiom"
+    ],
+    "sentence": "That jacket looks amazing, but it would cost an arm and a leg to buy.",
+    "translation": "저 자켓 정말 멋져 보이지만 사려면 엄청난 돈이 들 거야.",
+    "cloze": "cost an arm and a leg",
+    "keyPoints": "가격이 매우 비싸다는 것을 생생하고 원어민스럽게 비유하는 대표적인 관용구입니다.",
+    "vocabIds": [
+      "en-vocab-20261227-05",
+      "en-vocab-20261227-06"
+    ],
+    "date": "2026-12-27"
+  },
+  {
     "id": "s-en-wife-20261226-01-let-us-try-that-new-brun",
     "legacyKey": "English:Let us try that new brunch spot because I am craving a warm waffle.",
     "pairId": "wife-20261226-01",

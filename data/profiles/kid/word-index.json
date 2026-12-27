@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:47:09.435Z",
+  "updatedAt": "2026-12-27T02:18:02.459Z",
   "counts": {
     "vocab": 178,
-    "sentences": 99,
+    "sentences": 102,
     "englishVocab": 178,
     "germanVocab": 0
   },
@@ -192,6 +192,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "Coco feels the cool wind under the bright sun."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "Coco hugs a soft pillow when he is sleepy."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "Coco says thank you and shares a cookie with his friend."
+    },
+    {
       "date": "2026-12-26",
       "lang": "English",
       "sentence": "Coco and her family see a big elephant."
@@ -325,21 +340,6 @@
       "date": "2026-12-17",
       "lang": "English",
       "sentence": "Coco brings a clean plate for his friends."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "Coco opens the door and wags his tail."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "Coco says hello to meet a new friend."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "Coco drinks water from his bowl."
     }
   ]
 }

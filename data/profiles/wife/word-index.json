@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:47:04.244Z",
+  "updatedAt": "2026-12-27T02:17:56.937Z",
   "counts": {
-    "vocab": 197,
-    "sentences": 99,
-    "englishVocab": 197,
+    "vocab": 202,
+    "sentences": 102,
+    "englishVocab": 202,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "put your feet up",
+      "deserve",
+      "freshly brewed",
+      "cost an arm and a leg",
+      "alternative",
       "brunch spot",
       "crave",
       "lazy",
@@ -211,6 +216,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "You should just put your feet up and relax because you really deserve a break."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "A cup of freshly brewed tea will instantly energize you for the morning."
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "English",
+      "sentence": "That jacket looks amazing, but it would cost an arm and a leg to buy."
+    },
+    {
       "date": "2026-12-26",
       "lang": "English",
       "sentence": "Let us try that new brunch spot because I am craving a warm waffle."
@@ -344,21 +364,6 @@
       "date": "2026-12-17",
       "lang": "English",
       "sentence": "Learning to prioritize my daily tasks really helps me balance my time better."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "They just made the final call, so please have your boarding pass ready and proceed to the gate."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "If you don't feel like cooking, we can just reheat the leftovers or whip up a quick omelet."
-    },
-    {
-      "date": "2026-12-14",
-      "lang": "English",
-      "sentence": "Having some screen-free time with a bit of journaling brings a soothing end to a busy day."
     }
   ]
 }

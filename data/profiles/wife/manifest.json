@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T02:47:04.244Z",
+  "updatedAt": "2026-12-27T02:17:56.937Z",
   "counts": {
-    "vocab": 197,
-    "sentences": 99,
-    "pairs": 96
+    "vocab": 202,
+    "sentences": 102,
+    "pairs": 99
   },
   "languages": [
     "English",
@@ -33,11 +33,13 @@
     "cafe",
     "calm",
     "checkout",
+    "choice",
     "chores",
     "city",
     "cleaning",
     "clothes",
     "clothing",
+    "coffee",
     "comfort",
     "communication",
     "conversation",
@@ -97,6 +99,7 @@
     "place",
     "plans",
     "polite",
+    "praise",
     "price",
     "productivity",
     "relation",
@@ -122,17 +125,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-26",
+  "latestDate": "2026-12-27",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-27",
+    "cutoffIso": "2026-09-28",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 137,
-        "sentenceCount": 69
+        "vocabCount": 142,
+        "sentenceCount": 72
       },
       {
         "month": "2026-11",

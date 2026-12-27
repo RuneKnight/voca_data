@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261227-01-coco-feels-the-cool-wind",
+    "legacyKey": "English:Coco feels the cool wind under the bright sun.",
+    "pairId": "kid-20261227-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "nature",
+    "tags": [
+      "nature"
+    ],
+    "sentence": "Coco feels the cool wind under the bright sun.",
+    "translation": "코코는 밝은 태양 아래에서 시원한 바람을 느껴요.",
+    "cloze": "wind",
+    "keyPoints": "wind는 바람, bright는 밝은 이라는 뜻이에요.",
+    "vocabIds": [
+      "en-vocab-wind",
+      "en-bright"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-en-kid-20261227-02-coco-hugs-a-soft-pillow",
+    "legacyKey": "English:Coco hugs a soft pillow when he is sleepy.",
+    "pairId": "kid-20261227-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "home",
+    "tags": [
+      "home"
+    ],
+    "sentence": "Coco hugs a soft pillow when he is sleepy.",
+    "translation": "코코는 졸릴 때 폭신한 베개를 안아요.",
+    "cloze": "pillow",
+    "keyPoints": "pillow는 베개, sleepy는 졸린 이라는 뜻이에요.",
+    "vocabIds": [
+      "en-vocab-03",
+      "en-vocab-04"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "id": "s-en-kid-20261227-03-coco-says-thank-you-and",
+    "legacyKey": "English:Coco says thank you and shares a cookie with his friend.",
+    "pairId": "kid-20261227-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "politeness",
+    "tags": [
+      "politeness"
+    ],
+    "sentence": "Coco says thank you and shares a cookie with his friend.",
+    "translation": "코코는 고맙다고 말하고 친구와 쿠키를 나눠 먹어요.",
+    "cloze": "share",
+    "keyPoints": "share는 나누다, cookie는 쿠키라는 뜻이에요.",
+    "vocabIds": [
+      "en-share",
+      "en-vocab-06"
+    ],
+    "date": "2026-12-27"
+  },
+  {
     "id": "s-en-kid-20261226-01-coco-and-her-family-see",
     "legacyKey": "English:Coco and her family see a big elephant.",
     "pairId": "kid-20261226-01",
