@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:17:56.937Z",
+  "updatedAt": "2026-12-28T02:42:02.616Z",
   "counts": {
-    "vocab": 202,
-    "sentences": 102,
-    "englishVocab": 202,
+    "vocab": 208,
+    "sentences": 105,
+    "englishVocab": 208,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "customs declaration",
+      "declare",
+      "get into the groove",
+      "tackle",
+      "reflection",
+      "grateful",
       "put your feet up",
       "deserve",
       "freshly brewed",
@@ -216,6 +222,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "Please fill out this customs declaration form before heading to the baggage claim."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "Take a deep breath and let yourself slowly get into the groove of the day."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "A few minutes of quiet reflection can make you feel genuinely grateful."
+    },
+    {
       "date": "2026-12-27",
       "lang": "English",
       "sentence": "You should just put your feet up and relax because you really deserve a break."
@@ -349,21 +370,6 @@
       "date": "2026-12-18",
       "lang": "English",
       "sentence": "I let the tomato sauce simmer slowly on the stove while adding freshly chopped herbs."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "Would it be possible to exchange this item or get a refund with my receipt?"
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "Excuse me, could you point me in the direction of the nearest subway station?"
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "Learning to prioritize my daily tasks really helps me balance my time better."
     }
   ]
 }

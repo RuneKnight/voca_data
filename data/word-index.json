@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:17:50.969Z",
+  "updatedAt": "2026-12-28T02:41:57.095Z",
   "counts": {
-    "vocab": 870,
-    "sentences": 648,
-    "englishVocab": 383,
-    "germanVocab": 487
+    "vocab": 874,
+    "sentences": 658,
+    "englishVocab": 384,
+    "germanVocab": 490
   },
   "words": {
     "English": [
+      "facilitate",
       "stretching",
       "reminisce",
       "housework",
@@ -394,6 +395,9 @@
       "relaxing"
     ],
     "German": [
+      "die Abstimmung",
+      "moderieren",
+      "der Energieschub",
       "die Vitalität",
       "in Erinnerungen schwelgen",
       "der Hausputz",
@@ -885,6 +889,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "We should decouple the authentication module from the core application to minimize risk."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "German",
+      "sentence": "Wir sollten das Authentifizierungsmodul von der Kernanwendung entkoppeln, um das Risiko zu minimieren."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "Let us identify the performance bottleneck before adding more server instances."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "German",
+      "sentence": "Lass uns den Leistungsengpass identifizieren, bevor wir weitere Serverinstanzen hinzufügen."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "We should align on the project deliverables during today's sync meeting."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "German",
+      "sentence": "Wir sollten uns während des heutigen Meetings über die Projektgegenstände abstimmen."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "She will facilitate the technical workshop to help everyone understand the new framework."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "German",
+      "sentence": "Sie wird den technischen Workshop moderieren, um allen zu helfen, das neue Framework zu verstehen."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "Drinking a large glass of water helps me refresh before checking my work emails."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "German",
+      "sentence": "Eine Tasse warmer Tee am Morgen gibt mir einen angenehmen Energieschub für den Tag."
+    },
+    {
       "date": "2026-12-27",
       "lang": "English",
       "sentence": "Taking a short afternoon nap restores my vitality and clears my mind."
@@ -983,56 +1037,6 @@
       "date": "2026-12-26",
       "lang": "German",
       "sentence": "Wir brauchen jemanden, der die Planung für unser nächstes Projekt ins Rollen bringt."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "English",
-      "sentence": "In our retrospective, we identified a critical bottleneck in the code review phase."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "German",
-      "sentence": "In unserer Retrospektive haben wir einen kritischen Engpass in der Phase der Code-Begutachtung festgestellt."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "English",
-      "sentence": "For the upcoming quarter, we should establish realistic milestones to tackle technical debt efficiently."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "German",
-      "sentence": "Für das kommende Quartal sollten wir realistische Meilensteine festlegen, um technische Schulden effizient abzubauen."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "English",
-      "sentence": "I wrote down all the ingredients on a piece of paper before heading to the supermarket."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "German",
-      "sentence": "Ich habe alle Zutaten auf einen Einkaufszettel geschrieben, bevor ich zum Supermarkt gegangen bin."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "English",
-      "sentence": "Before relaxing on the sofa, I decided to ventilate the living room thoroughly."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "German",
-      "sentence": "Bevor ich mich auf dem Sofa entspannte, beschloss ich, das Wohnzimmer gründlich zu lüften."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "English",
-      "sentence": "Before starting our long ride, I carefully checked the brake pads on my road bike."
-    },
-    {
-      "date": "2026-12-25",
-      "lang": "German",
-      "sentence": "Vor dem Aufbruch zu unserer langen Radtour überprüfte ich sorgfältig die Bremsbeläge an meinem Rennrad."
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:18:02.459Z",
+  "updatedAt": "2026-12-28T02:42:07.788Z",
   "counts": {
     "vocab": 178,
-    "sentences": 102,
-    "pairs": 99
+    "sentences": 105,
+    "pairs": 102
   },
   "languages": [
     "English",
@@ -116,17 +116,17 @@
     "winter",
     "zoo"
   ],
-  "latestDate": "2026-12-27",
+  "latestDate": "2026-12-28",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-28",
+    "cutoffIso": "2026-09-29",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
         "vocabCount": 118,
-        "sentenceCount": 72
+        "sentenceCount": 75
       },
       {
         "month": "2026-11",

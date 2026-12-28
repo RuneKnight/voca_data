@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-vocab-customs-01",
+    "legacyKey": "English:customs declaration",
+    "lang": "English",
+    "level": "B1",
+    "word": "customs declaration",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "세관 신고서",
+    "example": "Do you need to fill out a customs declaration form?",
+    "tags": [
+      "travel",
+      "airport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "wife-20261228-01"
+  },
+  {
+    "id": "en-vocab-declare-02",
+    "legacyKey": "English:declare",
+    "lang": "English",
+    "level": "A2",
+    "word": "declare",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "신고하다",
+    "example": "I have nothing to declare.",
+    "tags": [
+      "travel",
+      "airport"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "wife-20261228-01"
+  },
+  {
+    "id": "en-vocab-groove-01",
+    "legacyKey": "English:get into the groove",
+    "lang": "English",
+    "level": "B1",
+    "word": "get into the groove",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "리듬을 타다, 일에 익숙해지다",
+    "example": "It takes a while to get into the groove on Monday mornings.",
+    "tags": [
+      "routine",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "wife-20261228-02"
+  },
+  {
+    "id": "en-vocab-productive-02",
+    "legacyKey": "English:tackle",
+    "lang": "English",
+    "level": "A2",
+    "word": "tackle",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "착수하다, 해결하려 들다",
+    "example": "Let us tackle the hardest task first.",
+    "tags": [
+      "work",
+      "routine"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "wife-20261228-02"
+  },
+  {
+    "id": "en-vocab-reflection-01",
+    "legacyKey": "English:reflection",
+    "lang": "English",
+    "level": "B1",
+    "word": "reflection",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "반성, 심사숙고",
+    "example": "Evening is a great time for quiet reflection.",
+    "tags": [
+      "mindfulness",
+      "evening"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "wife-20261228-03"
+  },
+  {
+    "id": "en-vocab-grateful-02",
+    "legacyKey": "English:grateful",
+    "lang": "English",
+    "level": "A2",
+    "word": "grateful",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "감사하는",
+    "example": "I am grateful for the small things today.",
+    "tags": [
+      "emotion",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "wife-20261228-03"
+  },
+  {
     "id": "en-vocab-20261227-01",
     "legacyKey": "English:put your feet up",
     "lang": "English",

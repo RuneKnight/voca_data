@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:18:02.459Z",
+  "updatedAt": "2026-12-28T02:42:07.788Z",
   "counts": {
     "vocab": 178,
-    "sentences": 102,
+    "sentences": 105,
     "englishVocab": 178,
     "germanVocab": 0
   },
@@ -192,6 +192,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "Good morning, Coco, time to stretch!"
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "Coco holds a blue crayon to paint."
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "English",
+      "sentence": "Coco wants to taste the cheese."
+    },
+    {
       "date": "2026-12-27",
       "lang": "English",
       "sentence": "Coco feels the cool wind under the bright sun."
@@ -325,21 +340,6 @@
       "date": "2026-12-18",
       "lang": "English",
       "sentence": "Coco dreams of a wonderful Sunday with family."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "Coco sits on the big red mat."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "The sweet green pear is very crisp."
-    },
-    {
-      "date": "2026-12-17",
-      "lang": "English",
-      "sentence": "Coco brings a clean plate for his friends."
     }
   ]
 }

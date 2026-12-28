@@ -1,5 +1,85 @@
 [
   {
+    "id": "de-vocab-03-4",
+    "legacyKey": "German:die Abstimmung",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Abstimmung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Abstimmungen)",
+    "gender": "die",
+    "plural": "die Abstimmungen",
+    "meaning": "업무 조율 및 의견 일치",
+    "example": "Diese Aufgabe erfordert eine enge Abstimmung im Team.",
+    "tags": [
+      "collaboration",
+      "strategy"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "20261228-03"
+  },
+  {
+    "id": "en-vocab-04-5",
+    "legacyKey": "English:facilitate",
+    "lang": "English",
+    "level": "A2",
+    "word": "facilitate",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "진행을 용이하게 하다, 조력하다",
+    "example": "Senior developers facilitate smooth knowledge sharing in workshops.",
+    "tags": [
+      "teamwork",
+      "leadership"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "20261228-04"
+  },
+  {
+    "id": "de-vocab-04-6",
+    "legacyKey": "German:moderieren",
+    "lang": "German",
+    "level": "B2",
+    "word": "moderieren",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "회의나 토론을 원활하게 진행하다",
+    "example": "Er wird die morgige Retrospektive moderieren.",
+    "tags": [
+      "teamwork",
+      "leadership"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "20261228-04"
+  },
+  {
+    "id": "de-vocab-05-5",
+    "legacyKey": "German:der Energieschub",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Energieschub",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Energieschübe)",
+    "gender": "der",
+    "plural": "die Energieschübe",
+    "meaning": "활력 충전, 에너지의 급격한 상승",
+    "example": "Eine kalte Dusche am Morgen gibt mir einen tollen Energieschub.",
+    "tags": [
+      "routine",
+      "wellness"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-28",
+    "pairId": "20261228-05"
+  },
+  {
     "id": "de-vocab-01-3",
     "legacyKey": "German:die Vitalität",
     "lang": "German",

@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261228-01-good-morning-coco-time",
+    "legacyKey": "English:Good morning, Coco, time to stretch!",
+    "pairId": "kid-20261228-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Good morning, Coco, time to stretch!",
+    "translation": "좋은 아침이야 코코, 기지개 켤 시간이야!",
+    "cloze": "stretch",
+    "keyPoints": "아침 인사와 기지개 켜는 동작을 나타내는 기초 표현을 배워요.",
+    "vocabIds": [
+      "en-vocab-morning-1",
+      "en-vocab-morning-2"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-en-kid-20261228-02-coco-holds-a-blue-crayon",
+    "legacyKey": "English:Coco holds a blue crayon to paint.",
+    "pairId": "kid-20261228-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "school",
+    "tags": [
+      "school"
+    ],
+    "sentence": "Coco holds a blue crayon to paint.",
+    "translation": "코코가 색칠하기 위해 파란색 크레용을 쥐고 있어요.",
+    "cloze": "crayon",
+    "keyPoints": "학교 미술 시간에 쓰는 크레용과 색칠하기 단어예요.",
+    "vocabIds": [
+      "en-vocab-school-1",
+      "en-vocab-school-2"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-en-kid-20261228-03-coco-wants-to-taste-the",
+    "legacyKey": "English:Coco wants to taste the cheese.",
+    "pairId": "kid-20261228-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "snack",
+    "tags": [
+      "snack"
+    ],
+    "sentence": "Coco wants to taste the cheese.",
+    "translation": "코코는 치즈 맛을 보고 싶어 해요.",
+    "cloze": "cheese",
+    "keyPoints": "간식 시간에 먹는 치즈와 맛보다라는 동사를 배워요.",
+    "vocabIds": [
+      "en-vocab-snack-1",
+      "en-vocab-snack-2"
+    ],
+    "date": "2026-12-28"
+  },
+  {
     "id": "s-en-kid-20261227-01-coco-feels-the-cool-wind",
     "legacyKey": "English:Coco feels the cool wind under the bright sun.",
     "pairId": "kid-20261227-01",

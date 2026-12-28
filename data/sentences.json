@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261228-01-we-should-decouple-the-a",
+    "legacyKey": "English:We should decouple the authentication module from the core application to minimize risk.",
+    "pairId": "20261228-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "We should decouple the authentication module from the core application to minimize risk.",
+    "translation": "리스크를 최소화하기 위해 인증 모듈을 코어 애플리케이션으로부터 분리해야 합니다.",
+    "cloze": "decouple",
+    "keyPoints": "decouple A from B 구조를 사용하여 두 시스템 요소의 종속성을 줄이는 의사소통 표현입니다.",
+    "vocabIds": [
+      "en-decouple"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-de-20261228-01-wir-sollten-das-authenti",
+    "legacyKey": "German:Wir sollten das Authentifizierungsmodul von der Kernanwendung entkoppeln, um das Risiko zu minimieren.",
+    "pairId": "20261228-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "architecture",
+    "tags": [
+      "architecture"
+    ],
+    "sentence": "Wir sollten das Authentifizierungsmodul von der Kernanwendung entkoppeln, um das Risiko zu minimieren.",
+    "translation": "리스크를 최소화하기 위해 인증 모듈을 코어 애플리케이션으로부터 분리해야 합니다.",
+    "cloze": "entkoppeln",
+    "keyPoints": "entkoppeln 동사는 von과 함께 쓰여 아키텍처 상의 모듈 분리를 나타낼 때 유용합니다.",
+    "vocabIds": [
+      "de-die-entkopplung"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-en-20261228-02-let-us-identify-the-perf",
+    "legacyKey": "English:Let us identify the performance bottleneck before adding more server instances.",
+    "pairId": "20261228-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "development",
+    "tags": [
+      "development"
+    ],
+    "sentence": "Let us identify the performance bottleneck before adding more server instances.",
+    "translation": "서버 인스턴스를 더 추가하기 전에 성능 병목 현상을 찾아봅시다.",
+    "cloze": "bottleneck",
+    "keyPoints": "identify the bottleneck은 코드 최적화 회의에서 빈번하게 사용하는 필수구문입니다.",
+    "vocabIds": [
+      "en-bottleneck"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-de-20261228-02-lass-uns-den-leistungsen",
+    "legacyKey": "German:Lass uns den Leistungsengpass identifizieren, bevor wir weitere Serverinstanzen hinzufügen.",
+    "pairId": "20261228-02",
+    "lang": "German",
+    "level": "B1",
+    "topic": "development",
+    "tags": [
+      "development"
+    ],
+    "sentence": "Lass uns den Leistungsengpass identifizieren, bevor wir weitere Serverinstanzen hinzufügen.",
+    "translation": "서버 인스턴스를 더 추가하기 전에 성능 병목 현상을 찾아봅시다.",
+    "cloze": "Leistungsengpass",
+    "keyPoints": "der Engpass는 시스템 성능 저하 원인을 지칭할 때 매우 자주 쓰이는 명사입니다.",
+    "vocabIds": [
+      "de-der-engpass"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-en-20261228-03-we-should-align-on-the-p",
+    "legacyKey": "English:We should align on the project deliverables during today's sync meeting.",
+    "pairId": "20261228-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "meeting",
+    "tags": [
+      "meeting"
+    ],
+    "sentence": "We should align on the project deliverables during today's sync meeting.",
+    "translation": "오늘 싱크 미팅 동안 프로젝트 산출물에 대해 의견을 조율해야 합니다.",
+    "cloze": "align",
+    "keyPoints": "align on something 표현은 팀원 간의 목표 합의를 이끌어낼 때 사용합니다.",
+    "vocabIds": [
+      "en-align"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-de-20261228-03-wir-sollten-uns-waehrend",
+    "legacyKey": "German:Wir sollten uns während des heutigen Meetings über die Projektgegenstände abstimmen.",
+    "pairId": "20261228-03",
+    "lang": "German",
+    "level": "B2",
+    "topic": "meeting",
+    "tags": [
+      "meeting"
+    ],
+    "sentence": "Wir sollten uns während des heutigen Meetings über die Projektgegenstände abstimmen.",
+    "translation": "오늘 미팅 동안 프로젝트 산출물에 대해 의견을 조율해야 합니다.",
+    "cloze": "abstimmen",
+    "keyPoints": "sich abstimmen über + Akk 구조는 업무 방향을 맞출 때 사용하는 고급 표현입니다.",
+    "vocabIds": [
+      "de-vocab-03-4"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-en-20261228-04-she-will-facilitate-the",
+    "legacyKey": "English:She will facilitate the technical workshop to help everyone understand the new framework.",
+    "pairId": "20261228-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "collaboration",
+    "tags": [
+      "collaboration"
+    ],
+    "sentence": "She will facilitate the technical workshop to help everyone understand the new framework.",
+    "translation": "그녀는 모두가 새로운 프레임워크를 이해할 수 있도록 기술 워크숍 진행을 도울 것입니다.",
+    "cloze": "facilitate",
+    "keyPoints": "facilitate a session은 회의나 워크숍을 원활히 이끌어갈 때 자주 쓰는 동사입니다.",
+    "vocabIds": [
+      "en-vocab-04-5"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-de-20261228-04-sie-wird-den-technischen",
+    "legacyKey": "German:Sie wird den technischen Workshop moderieren, um allen zu helfen, das neue Framework zu verstehen.",
+    "pairId": "20261228-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "collaboration",
+    "tags": [
+      "collaboration"
+    ],
+    "sentence": "Sie wird den technischen Workshop moderieren, um allen zu helfen, das neue Framework zu verstehen.",
+    "translation": "그녀는 모두가 새로운 프레임워크를 이해할 수 있도록 기술 워크숍을 진행할 것입니다.",
+    "cloze": "moderieren",
+    "keyPoints": "회의나 워크숍 등을 이끌 때 moderieren 동사를 활용할 수 있습니다.",
+    "vocabIds": [
+      "de-vocab-04-6"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-en-20261228-05-drinking-a-large-glass-o",
+    "legacyKey": "English:Drinking a large glass of water helps me refresh before checking my work emails.",
+    "pairId": "20261228-05",
+    "lang": "English",
+    "level": "A2",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Drinking a large glass of water helps me refresh before checking my work emails.",
+    "translation": "아침에 물 한 잔을 크게 마시는 것은 업무 이메일을 확인하기 전에 정신을 맑게 하는 데 도움이 됩니다.",
+    "cloze": "refresh",
+    "keyPoints": "refresh my mind 또는 refresh oneself 형태로 일상에서 가볍게 쓰이는 표현입니다.",
+    "vocabIds": [
+      "en-refresh"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-de-20261228-05-eine-tasse-warmer-tee-am",
+    "legacyKey": "German:Eine Tasse warmer Tee am Morgen gibt mir einen angenehmen Energieschub für den Tag.",
+    "pairId": "20261228-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Eine Tasse warmer Tee am Morgen gibt mir einen angenehmen Energieschub für den Tag.",
+    "translation": "아침에 따뜻한 차 한 잔은 하루를 위한 기분 좋은 활력을 줍니다.",
+    "cloze": "Energieschub",
+    "keyPoints": "der Energieschub은 아침에 활력을 얻는 상황을 묘사할 때 적절한 명사입니다.",
+    "vocabIds": [
+      "de-vocab-05-5"
+    ],
+    "date": "2026-12-28"
+  },
+  {
     "id": "s-en-20261227-01-taking-a-short-afternoon",
     "legacyKey": "English:Taking a short afternoon nap restores my vitality and clears my mind.",
     "pairId": "20261227-01",

@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261228-01-please-fill-out-this-cus",
+    "legacyKey": "English:Please fill out this customs declaration form before heading to the baggage claim.",
+    "pairId": "wife-20261228-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "airport",
+    "tags": [
+      "airport"
+    ],
+    "sentence": "Please fill out this customs declaration form before heading to the baggage claim.",
+    "translation": "수하물 찾는 곳으로 가기 전에 이 세관 신고서를 작성해 주세요.",
+    "cloze": "customs declaration",
+    "keyPoints": "customs declaration는 공항 세관에서 작성하는 서류를 의미합니다.",
+    "vocabIds": [
+      "en-vocab-customs-01",
+      "en-vocab-declare-02"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-en-wife-20261228-02-take-a-deep-breath-and-l",
+    "legacyKey": "English:Take a deep breath and let yourself slowly get into the groove of the day.",
+    "pairId": "wife-20261228-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Take a deep breath and let yourself slowly get into the groove of the day.",
+    "translation": "심호흡을 하고 천천히 오늘의 리듬에 몸을 맡겨보세요.",
+    "cloze": "get into the groove",
+    "keyPoints": "get into the groove는 새로운 상황이나 일과에 자연스럽게 적응할 때 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-vocab-groove-01",
+      "en-vocab-productive-02"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "id": "s-en-wife-20261228-03-a-few-minutes-of-quiet-r",
+    "legacyKey": "English:A few minutes of quiet reflection can make you feel genuinely grateful.",
+    "pairId": "wife-20261228-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "evening",
+    "tags": [
+      "evening"
+    ],
+    "sentence": "A few minutes of quiet reflection can make you feel genuinely grateful.",
+    "translation": "몇 분간의 조용한 성찰은 진심으로 감사함을 느끼게 해 줍니다.",
+    "cloze": "quiet reflection",
+    "keyPoints": "quiet reflection은 하루를 차분히 돌아보는 시간을 뜻합니다.",
+    "vocabIds": [
+      "en-vocab-reflection-01",
+      "en-vocab-grateful-02"
+    ],
+    "date": "2026-12-28"
+  },
+  {
     "id": "s-en-wife-20261227-01-you-should-just-put-your",
     "legacyKey": "English:You should just put your feet up and relax because you really deserve a break.",
     "pairId": "wife-20261227-01",

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:17:56.937Z",
+  "updatedAt": "2026-12-28T02:42:02.616Z",
   "counts": {
-    "vocab": 202,
-    "sentences": 102,
-    "pairs": 99
+    "vocab": 208,
+    "sentences": 105,
+    "pairs": 102
   },
   "languages": [
     "English",
@@ -125,17 +125,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-27",
+  "latestDate": "2026-12-28",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-28",
+    "cutoffIso": "2026-09-29",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 142,
-        "sentenceCount": 72
+        "vocabCount": 148,
+        "sentenceCount": 75
       },
       {
         "month": "2026-11",

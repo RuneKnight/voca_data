@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:17:50.971Z",
+  "updatedAt": "2026-12-28T02:41:57.096Z",
   "counts": {
-    "vocab": 870,
-    "sentences": 648,
-    "pairs": 313
+    "vocab": 874,
+    "sentences": 658,
+    "pairs": 318
   },
   "languages": [
     "English",
@@ -100,6 +100,7 @@
     "kitchen",
     "kochen",
     "latency",
+    "leadership",
     "life",
     "lifestyle",
     "living",
@@ -169,6 +170,7 @@
     "station",
     "status",
     "storage",
+    "strategy",
     "subway",
     "support",
     "system",
@@ -192,23 +194,23 @@
     "workspace",
     "zeitmanagement"
   ],
-  "latestDate": "2026-12-27",
+  "latestDate": "2026-12-28",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-28",
+    "cutoffIso": "2026-09-29",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 166,
-        "sentenceCount": 118
+        "vocabCount": 182,
+        "sentenceCount": 128
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 268,
-        "sentenceCount": 240
+        "vocabCount": 272,
+        "sentenceCount": 250
       },
       {
         "month": "2026-11",
