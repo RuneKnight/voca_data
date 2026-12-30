@@ -1,14 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:41:57.095Z",
+  "updatedAt": "2026-12-30T03:16:24.850Z",
   "counts": {
-    "vocab": 874,
-    "sentences": 658,
-    "englishVocab": 384,
-    "germanVocab": 490
+    "vocab": 880,
+    "sentences": 668,
+    "englishVocab": 387,
+    "germanVocab": 493
   },
   "words": {
     "English": [
+      "canary release",
+      "overwhelmed",
+      "balanced diet",
       "facilitate",
       "stretching",
       "reminisce",
@@ -395,6 +398,9 @@
       "relaxing"
     ],
     "German": [
+      "die Sichtweise",
+      "überfordert",
+      "die Ernährung",
       "die Abstimmung",
       "moderieren",
       "der Energieschub",
@@ -889,6 +895,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Let us check the metrics before proceeding with the canary release."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "German",
+      "sentence": "Lass uns die Messwerte überprüfen, bevor wir mit der Freigabe fortfahren."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "I found a performance bottleneck in your pull request."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "German",
+      "sentence": "Ich habe einen Leistungsengpass in deinem Pull-Request gefunden."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "From my perspective, we should simplify the user interface."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "German",
+      "sentence": "Aus meiner Sichtweise sollten wir die Benutzeroberfläche vereinfachen."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Sometimes I feel a bit overwhelmed when learning new frameworks."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "German",
+      "sentence": "Manchmal fühle ich mich ein bisschen überfordert, wenn ich neue Frameworks lerne."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Eating a balanced diet is essential for office workers."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "German",
+      "sentence": "Eine ausgewogene Ernährung ist für Büroarbeiter sehr wichtig."
+    },
+    {
       "date": "2026-12-28",
       "lang": "English",
       "sentence": "We should decouple the authentication module from the core application to minimize risk."
@@ -987,56 +1043,6 @@
       "date": "2026-12-27",
       "lang": "German",
       "sentence": "Der Zeitplan für die nächste Woche konzentriert sich voll und ganz auf diesen Meilenstein."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "English",
-      "sentence": "Please grab the wrench from the toolbox before you fix the wheel."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "German",
-      "sentence": "Bitte hol den Werkzeugkasten, bevor du das Fahrrad reparierst."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "English",
-      "sentence": "Always check your compass if you get lost on the mountain trail."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "German",
-      "sentence": "Man sollte immer einen Kompass dabei haben, wenn man im Wald wandert."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "English",
-      "sentence": "I spilled my coffee, so I need an extra napkin right now."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "German",
-      "sentence": "Ich habe Kaffee verschüttet und brauche dringend eine saubere Serviette."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "English",
-      "sentence": "Please ask the server for a clean soup spoon for the vegetable broth."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "German",
-      "sentence": "Bitte fragen Sie den Kellner nach einem sauberen Esslöffel für die Suppe."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "English",
-      "sentence": "We need someone to get the ball rolling on our weekly sprint planning."
-    },
-    {
-      "date": "2026-12-26",
-      "lang": "German",
-      "sentence": "Wir brauchen jemanden, der die Planung für unser nächstes Projekt ins Rollen bringt."
     }
   ]
 }

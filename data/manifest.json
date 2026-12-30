@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:41:57.096Z",
+  "updatedAt": "2026-12-30T03:16:24.851Z",
   "counts": {
-    "vocab": 874,
-    "sentences": 658,
-    "pairs": 318
+    "vocab": 880,
+    "sentences": 668,
+    "pairs": 323
   },
   "languages": [
     "English",
@@ -44,6 +44,7 @@
     "cleaning",
     "code",
     "codebase",
+    "codereview",
     "coding",
     "collaboration",
     "communication",
@@ -66,10 +67,12 @@
     "devops",
     "diet",
     "dining",
+    "discussion",
     "drink",
     "drinks",
     "drycleaning",
     "emotion",
+    "emotions",
     "engineering",
     "entspannung",
     "equipment",
@@ -118,6 +121,7 @@
     "nature",
     "navigation",
     "noun",
+    "nutrition",
     "office",
     "operations",
     "opinion",
@@ -190,27 +194,28 @@
     "wellness",
     "work",
     "workflow",
+    "workload",
     "workplace",
     "workspace",
     "zeitmanagement"
   ],
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-30",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-29",
+    "cutoffIso": "2026-10-01",
     "recent": "recent.json",
     "archiveMonths": [
       {
         "month": "2026-09",
-        "vocabCount": 182,
-        "sentenceCount": 128
+        "vocabCount": 212,
+        "sentenceCount": 148
       }
     ],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 272,
-        "sentenceCount": 250
+        "vocabCount": 278,
+        "sentenceCount": 260
       },
       {
         "month": "2026-11",

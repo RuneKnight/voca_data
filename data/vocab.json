@@ -1,5 +1,125 @@
 [
   {
+    "id": "en-canary-release",
+    "legacyKey": "English:canary release",
+    "lang": "English",
+    "level": "B1",
+    "word": "canary release",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "카나리 배포 (일부 사용자에게만 먼저 새 버전을 배포하는 방식)",
+    "example": "We should monitor the error rates closely after the canary release.",
+    "tags": [
+      "devops",
+      "deployment"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "20261230-01"
+  },
+  {
+    "id": "de-die-sichtweise",
+    "legacyKey": "German:die Sichtweise",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Sichtweise",
+    "pos": "noun",
+    "posDetail": "Feminin (die Sichtweisen)",
+    "gender": "die",
+    "plural": "die Sichtweisen",
+    "meaning": "관점, 견해",
+    "example": "Deine Sichtweise auf dieses Problem ist sehr hilfreich.",
+    "tags": [
+      "discussion",
+      "opinion"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "20261230-03"
+  },
+  {
+    "id": "en-overwhelmed",
+    "legacyKey": "English:overwhelmed",
+    "lang": "English",
+    "level": "B1",
+    "word": "overwhelmed",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "압도된, 벅찬",
+    "example": "I felt overwhelmed by the amount of documentation.",
+    "tags": [
+      "feeling",
+      "workload"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "20261230-04"
+  },
+  {
+    "id": "de-ueberfordert",
+    "legacyKey": "German:überfordert",
+    "lang": "German",
+    "level": "B1",
+    "word": "überfordert",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "부담스러운, 역부족인",
+    "example": "Manchmal fühle ich mich von den vielen Aufgaben überfordert.",
+    "tags": [
+      "feeling",
+      "workload"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "20261230-04"
+  },
+  {
+    "id": "en-balanced-diet",
+    "legacyKey": "English:balanced diet",
+    "lang": "English",
+    "level": "A2",
+    "word": "balanced diet",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "균형 잡힌 식단",
+    "example": "A balanced diet helps maintain high energy levels during long coding sessions.",
+    "tags": [
+      "health",
+      "nutrition"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "20261230-05"
+  },
+  {
+    "id": "de-die-ernaehrung",
+    "legacyKey": "German:die Ernährung",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Ernährung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Ernährungen)",
+    "gender": "die",
+    "plural": "die Ernährungen",
+    "meaning": "영양, 식단",
+    "example": "Eine gesunde Ernährung ist wichtig für die Konzentration.",
+    "tags": [
+      "health",
+      "nutrition"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "20261230-05"
+  },
+  {
     "id": "de-vocab-03-4",
     "legacyKey": "German:die Abstimmung",
     "lang": "German",

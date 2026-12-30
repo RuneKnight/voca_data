@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:42:07.788Z",
+  "updatedAt": "2026-12-30T03:16:42.026Z",
   "counts": {
-    "vocab": 178,
-    "sentences": 105,
-    "pairs": 102
+    "vocab": 184,
+    "sentences": 108,
+    "pairs": 105
   },
   "languages": [
     "English",
@@ -54,6 +54,7 @@
     "fun",
     "furniture",
     "game",
+    "garden",
     "greeting",
     "happy",
     "home",
@@ -109,6 +110,7 @@
     "tool",
     "toy",
     "toys",
+    "trait",
     "transport",
     "verbs",
     "weather",
@@ -116,17 +118,17 @@
     "winter",
     "zoo"
   ],
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-30",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-29",
+    "cutoffIso": "2026-10-01",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 118,
-        "sentenceCount": 75
+        "vocabCount": 124,
+        "sentenceCount": 78
       },
       {
         "month": "2026-11",

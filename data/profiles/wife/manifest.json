@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:42:02.616Z",
+  "updatedAt": "2026-12-30T03:16:33.588Z",
   "counts": {
-    "vocab": 208,
-    "sentences": 105,
-    "pairs": 102
+    "vocab": 212,
+    "sentences": 108,
+    "pairs": 105
   },
   "languages": [
     "English",
@@ -52,6 +52,7 @@
     "drink",
     "emotion",
     "encouragement",
+    "environment",
     "errands",
     "evening",
     "expression",
@@ -107,6 +108,7 @@
     "relaxation",
     "relaxing",
     "request",
+    "restaurant",
     "routine",
     "schedule",
     "senses",
@@ -125,17 +127,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-30",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-09-29",
+    "cutoffIso": "2026-10-01",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 148,
-        "sentenceCount": 75
+        "vocabCount": 152,
+        "sentenceCount": 78
       },
       {
         "month": "2026-11",

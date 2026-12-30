@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:42:07.788Z",
+  "updatedAt": "2026-12-30T03:16:42.026Z",
   "counts": {
-    "vocab": 178,
-    "sentences": 105,
-    "englishVocab": 178,
+    "vocab": 184,
+    "sentences": 108,
+    "englishVocab": 184,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "rabbit",
+      "hop",
+      "plant",
+      "smell",
+      "proud",
+      "brave",
       "elephant",
       "family",
       "six",
@@ -192,6 +198,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Coco sees a white rabbit hop on the grass."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Coco loves to smell every green plant."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Coco feels so proud and brave today."
+    },
+    {
       "date": "2026-12-28",
       "lang": "English",
       "sentence": "Good morning, Coco, time to stretch!"
@@ -325,21 +346,6 @@
       "date": "2026-12-19",
       "lang": "English",
       "sentence": "Coco shakes a toy drum."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "Coco loves to run and hide in the playground tunnel."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "Children cheer as Coco wins the fun race."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "Coco dreams of a wonderful Sunday with family."
     }
   ]
 }

@@ -1,5 +1,85 @@
 [
   {
+    "id": "en-vocab-recommendation",
+    "legacyKey": "English:recommendation",
+    "lang": "English",
+    "level": "A2",
+    "word": "recommendation",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "추천",
+    "example": "Do you have any recommendations for today?",
+    "tags": [
+      "restaurant",
+      "ordering"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "wife-20261230-01"
+  },
+  {
+    "id": "en-vocab-allergy",
+    "legacyKey": "English:allergy",
+    "lang": "English",
+    "level": "B1",
+    "word": "allergy",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "알레르기",
+    "example": "I have a severe nut allergy.",
+    "tags": [
+      "health",
+      "dining"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "wife-20261230-01"
+  },
+  {
+    "id": "en-vocab-motivation",
+    "legacyKey": "English:motivation",
+    "lang": "English",
+    "level": "B1",
+    "word": "motivation",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "동기 부여",
+    "example": "Finding some morning motivation is essential.",
+    "tags": [
+      "routine",
+      "mindset"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "wife-20261230-02"
+  },
+  {
+    "id": "en-vocab-atmosphere",
+    "legacyKey": "English:atmosphere",
+    "lang": "English",
+    "level": "A2",
+    "word": "atmosphere",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "분위기",
+    "example": "The room has a cozy atmosphere.",
+    "tags": [
+      "environment",
+      "home"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-30",
+    "pairId": "wife-20261230-03"
+  },
+  {
     "id": "en-vocab-customs-01",
     "legacyKey": "English:customs declaration",
     "lang": "English",

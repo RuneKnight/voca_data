@@ -1,5 +1,195 @@
 [
   {
+    "id": "s-en-20261230-01-let-us-check-the-metrics",
+    "legacyKey": "English:Let us check the metrics before proceeding with the canary release.",
+    "pairId": "20261230-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "deployment",
+    "tags": [
+      "deployment"
+    ],
+    "sentence": "Let us check the metrics before proceeding with the canary release.",
+    "translation": "카나리 배포를 진행하기 전에 지표를 확인합시다.",
+    "cloze": "canary release",
+    "keyPoints": "Use 'proceeding with' to indicate moving forward with a technical step.",
+    "vocabIds": [
+      "en-canary-release"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-de-20261230-01-lass-uns-die-messwerte-ue",
+    "legacyKey": "German:Lass uns die Messwerte überprüfen, bevor wir mit der Freigabe fortfahren.",
+    "pairId": "20261230-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "deployment",
+    "tags": [
+      "deployment"
+    ],
+    "sentence": "Lass uns die Messwerte überprüfen, bevor wir mit der Freigabe fortfahren.",
+    "translation": "배포를 진행하기 전에 측정값을 확인합시다.",
+    "cloze": "Freigabe",
+    "keyPoints": "Use 'fortfahren mit' for proceeding with an action.",
+    "vocabIds": [
+      "de-die-freigabe"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-en-20261230-02-i-found-a-performance-bo",
+    "legacyKey": "English:I found a performance bottleneck in your pull request.",
+    "pairId": "20261230-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "codereview",
+    "tags": [
+      "codereview"
+    ],
+    "sentence": "I found a performance bottleneck in your pull request.",
+    "translation": "당신의 풀 리퀘스트에서 성능 병목 현상을 발견했습니다.",
+    "cloze": "bottleneck",
+    "keyPoints": "Common term in code reviews when pointing out slow execution.",
+    "vocabIds": [
+      "en-bottleneck"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-de-20261230-02-ich-habe-einen-leistungs",
+    "legacyKey": "German:Ich habe einen Leistungsengpass in deinem Pull-Request gefunden.",
+    "pairId": "20261230-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "codereview",
+    "tags": [
+      "codereview"
+    ],
+    "sentence": "Ich habe einen Leistungsengpass in deinem Pull-Request gefunden.",
+    "translation": "네 풀 리퀘스트에서 성능 병목을 찾았어.",
+    "cloze": "Engpass",
+    "keyPoints": "Compound noun 'Leistungsengpass' combines performance and bottleneck.",
+    "vocabIds": [
+      "de-der-engpass"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-en-20261230-03-from-my-perspective-we",
+    "legacyKey": "English:From my perspective, we should simplify the user interface.",
+    "pairId": "20261230-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "opinion",
+    "tags": [
+      "opinion"
+    ],
+    "sentence": "From my perspective, we should simplify the user interface.",
+    "translation": "내 관점에서는 사용자 인터페이스를 단순화해야 합니다.",
+    "cloze": "perspective",
+    "keyPoints": "Use 'From my perspective' to politely introduce an opinion.",
+    "vocabIds": [
+      "en-perspective"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-de-20261230-03-aus-meiner-sichtweise-so",
+    "legacyKey": "German:Aus meiner Sichtweise sollten wir die Benutzeroberfläche vereinfachen.",
+    "pairId": "20261230-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "opinion",
+    "tags": [
+      "opinion"
+    ],
+    "sentence": "Aus meiner Sichtweise sollten wir die Benutzeroberfläche vereinfachen.",
+    "translation": "내 관점에서는 사용자 인터페이스를 단순화해야 합니다.",
+    "cloze": "Sichtweise",
+    "keyPoints": "Can also use 'Aus meiner Sicht' as a common variant.",
+    "vocabIds": [
+      "de-die-sichtweise"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-en-20261230-04-sometimes-i-feel-a-bit-o",
+    "legacyKey": "English:Sometimes I feel a bit overwhelmed when learning new frameworks.",
+    "pairId": "20261230-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "emotions",
+    "tags": [
+      "emotions"
+    ],
+    "sentence": "Sometimes I feel a bit overwhelmed when learning new frameworks.",
+    "translation": "새로운 프레임워크를 배울 때 가끔 조금 벅차다는 느낌이 듭니다.",
+    "cloze": "overwhelmed",
+    "keyPoints": "Expressing mild stress or heavy workload gracefully.",
+    "vocabIds": [
+      "en-overwhelmed"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-de-20261230-04-manchmal-fuehle-ich-mich",
+    "legacyKey": "German:Manchmal fühle ich mich ein bisschen überfordert, wenn ich neue Frameworks lerne.",
+    "pairId": "20261230-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "emotions",
+    "tags": [
+      "emotions"
+    ],
+    "sentence": "Manchmal fühle ich mich ein bisschen überfordert, wenn ich neue Frameworks lerne.",
+    "translation": "새로운 프레임워크를 배울 때 가끔 조금 부담스럽습니다.",
+    "cloze": "überfordert",
+    "keyPoints": "Reflexive verb phrase 'sich überfordert fühlen'.",
+    "vocabIds": [
+      "de-ueberfordert"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-en-20261230-05-eating-a-balanced-diet-i",
+    "legacyKey": "English:Eating a balanced diet is essential for office workers.",
+    "pairId": "20261230-05",
+    "lang": "English",
+    "level": "A2",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Eating a balanced diet is essential for office workers.",
+    "translation": "균형 잡힌 식단을 먹는 것은 사무직 종사자들에게 필수적입니다.",
+    "cloze": "balanced diet",
+    "keyPoints": "Use 'essential for' to stress importance.",
+    "vocabIds": [
+      "en-balanced-diet"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-de-20261230-05-eine-ausgewogene-ernaehru",
+    "legacyKey": "German:Eine ausgewogene Ernährung ist für Büroarbeiter sehr wichtig.",
+    "pairId": "20261230-05",
+    "lang": "German",
+    "level": "B1",
+    "topic": "health",
+    "tags": [
+      "health"
+    ],
+    "sentence": "Eine ausgewogene Ernährung ist für Büroarbeiter sehr wichtig.",
+    "translation": "균형 잡힌 식단은 사무실 근무자에게 매우 중요합니다.",
+    "cloze": "ausgewogene Ernährung",
+    "keyPoints": "'ausgewogen' acts as the adjective meaning balanced.",
+    "vocabIds": [
+      "de-die-ernaehrung"
+    ],
+    "date": "2026-12-30"
+  },
+  {
     "id": "s-en-20261228-01-we-should-decouple-the-a",
     "legacyKey": "English:We should decouple the authentication module from the core application to minimize risk.",
     "pairId": "20261228-01",

@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:42:02.616Z",
+  "updatedAt": "2026-12-30T03:16:33.588Z",
   "counts": {
-    "vocab": 208,
-    "sentences": 105,
-    "englishVocab": 208,
+    "vocab": 212,
+    "sentences": 108,
+    "englishVocab": 212,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "recommendation",
+      "allergy",
+      "motivation",
+      "atmosphere",
       "customs declaration",
       "declare",
       "get into the groove",
@@ -222,6 +226,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Could you give me a recommendation and let me know if it contains any nuts?"
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Starting the day with a clear plan gives me enough motivation to stay productive."
+    },
+    {
+      "date": "2026-12-30",
+      "lang": "English",
+      "sentence": "Dimming the lights helps create a cozy atmosphere to unwind after a long day."
+    },
+    {
       "date": "2026-12-28",
       "lang": "English",
       "sentence": "Please fill out this customs declaration form before heading to the baggage claim."
@@ -355,21 +374,6 @@
       "date": "2026-12-19",
       "lang": "English",
       "sentence": "I really appreciate hearing your unique perspective on this matter."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "I want to settle the room charges and get my deposit back before heading to the terminal."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "I spent the entire afternoon sketching by the sunlit window, feeling completely serene."
-    },
-    {
-      "date": "2026-12-18",
-      "lang": "English",
-      "sentence": "I let the tomato sauce simmer slowly on the stove while adding freshly chopped herbs."
     }
   ]
 }

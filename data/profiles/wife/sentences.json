@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20261230-01-could-you-give-me-a-reco",
+    "legacyKey": "English:Could you give me a recommendation and let me know if it contains any nuts?",
+    "pairId": "wife-20261230-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "restaurant",
+    "tags": [
+      "restaurant"
+    ],
+    "sentence": "Could you give me a recommendation and let me know if it contains any nuts?",
+    "translation": "추천 메뉴를 좀 알려주시고 견과류가 포함되어 있는지 확인해 주시겠어요?",
+    "cloze": "recommendation",
+    "keyPoints": "외식할 때 직원의 추천을 구하고 알레르기 유발 물질을 확인할 수 있는 실전 표현입니다.",
+    "vocabIds": [
+      "en-vocab-recommendation",
+      "en-vocab-allergy"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-en-wife-20261230-02-starting-the-day-with-a",
+    "legacyKey": "English:Starting the day with a clear plan gives me enough motivation to stay productive.",
+    "pairId": "wife-20261230-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Starting the day with a clear plan gives me enough motivation to stay productive.",
+    "translation": "명확한 계획과 함께 하루를 시작하는 것은 생산성을 유지할 충분한 동기 부여를 줍니다.",
+    "cloze": "motivation",
+    "keyPoints": "일상에서 하루의 목표와 동기 부여를 이야기할 때 유용한 표현입니다.",
+    "vocabIds": [
+      "en-vocab-motivation",
+      "en-vocab-productive"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "id": "s-en-wife-20261230-03-dimming-the-lights-helps",
+    "legacyKey": "English:Dimming the lights helps create a cozy atmosphere to unwind after a long day.",
+    "pairId": "wife-20261230-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "evening",
+    "tags": [
+      "evening"
+    ],
+    "sentence": "Dimming the lights helps create a cozy atmosphere to unwind after a long day.",
+    "translation": "조명을 어둡게 하면 긴 하루를 보낸 후 긴장을 풀 수 있는 아늑한 분위기를 만드는 데 도움이 됩니다.",
+    "cloze": "unwind",
+    "keyPoints": "저녁 시간에 휴식을 취하고 집안 분위기를 묘사할 때 자주 쓰이는 표현입니다.",
+    "vocabIds": [
+      "en-unwind-01",
+      "en-vocab-atmosphere"
+    ],
+    "date": "2026-12-30"
+  },
+  {
     "id": "s-en-wife-20261228-01-please-fill-out-this-cus",
     "legacyKey": "English:Please fill out this customs declaration form before heading to the baggage claim.",
     "pairId": "wife-20261228-01",
