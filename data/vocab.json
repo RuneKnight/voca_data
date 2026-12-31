@@ -1,5 +1,322 @@
 [
   {
+    "id": "en-20261231-01-1",
+    "legacyKey": "English:packet loss rate",
+    "lang": "English",
+    "level": "B1",
+    "word": "packet loss rate",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "패킷 손실률",
+    "example": "The network status was bad due to high packet loss rate.",
+    "tags": [
+      "network",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-01"
+  },
+  {
+    "id": "de-20261231-01-2",
+    "legacyKey": "German:die Paketverlustrate",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Paketverlustrate",
+    "pos": "noun",
+    "posDetail": "Feminin (die Paketverlustraten)",
+    "gender": "die",
+    "plural": "die Paketverlustraten",
+    "meaning": "패킷 손실률",
+    "example": "Eine hohe Paketverlustrate kann zu Unterbrechungen führen.",
+    "tags": [
+      "netzwerk",
+      "leistung"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-01"
+  },
+  {
+    "id": "de-20261231-01-3",
+    "legacyKey": "German:die Stoßzeit",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Stoßzeit",
+    "pos": "noun",
+    "posDetail": "Feminin (die Stoßzeiten)",
+    "gender": "die",
+    "plural": "die Stoßzeiten",
+    "meaning": "혼잡 시간대, 피크 타임",
+    "example": "Während der Stoßzeiten gibt es oft viel Verkehr.",
+    "tags": [
+      "alltag",
+      "zeit"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-01"
+  },
+  {
+    "id": "en-20261231-02-1",
+    "legacyKey": "English:response time",
+    "lang": "English",
+    "level": "A2",
+    "word": "response time",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "응답 시간",
+    "example": "We need to improve the server response time.",
+    "tags": [
+      "database",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-02"
+  },
+  {
+    "id": "de-20261231-02-2",
+    "legacyKey": "German:die Antwortzeit",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Antwortzeit",
+    "pos": "noun",
+    "posDetail": "Feminin (die Antwortzeiten)",
+    "gender": "die",
+    "plural": "die Antwortzeiten",
+    "meaning": "응답 시간",
+    "example": "Die Antwortzeit der Datenbank ist sehr kurz.",
+    "tags": [
+      "datenbank",
+      "performance"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-02"
+  },
+  {
+    "id": "de-20261231-02-3",
+    "legacyKey": "German:erheblich",
+    "lang": "German",
+    "level": "B2",
+    "word": "erheblich",
+    "pos": "adv",
+    "posDetail": "Adverb",
+    "gender": null,
+    "plural": null,
+    "meaning": "상당히, 현저하게",
+    "example": "Das System arbeitet jetzt erheblich schneller.",
+    "tags": [
+      "adverb"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-02"
+  },
+  {
+    "id": "en-20261231-03-1",
+    "legacyKey": "English:window seat",
+    "lang": "English",
+    "level": "A2",
+    "word": "window seat",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "창가 좌석",
+    "example": "She prefers a window seat on long flights.",
+    "tags": [
+      "travel",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-03"
+  },
+  {
+    "id": "de-20261231-03-2",
+    "legacyKey": "German:der Fensterplatz",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Fensterplatz",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Fensterplätze)",
+    "gender": "der",
+    "plural": "die Fensterplätze",
+    "meaning": "창가 좌석",
+    "example": "Möchten Sie einen Fensterplatz oder einen Gangplatz?",
+    "tags": [
+      "reise",
+      "alltag"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-03"
+  },
+  {
+    "id": "de-20261231-03-3",
+    "legacyKey": "German:der Schnellzug",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Schnellzug",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Schnellzüge)",
+    "gender": "der",
+    "plural": "die Schnellzüge",
+    "meaning": "고속열차, 급행열차",
+    "example": "Der Schnellzug kommt in zehn Minuten an.",
+    "tags": [
+      "verkehr",
+      "reise"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-03"
+  },
+  {
+    "id": "en-20261231-04-1",
+    "legacyKey": "English:bottle return machine",
+    "lang": "English",
+    "level": "B1",
+    "word": "bottle return machine",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "공병 반납기",
+    "example": "The bottle return machine is located at the back of the supermarket.",
+    "tags": [
+      "shopping",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-04"
+  },
+  {
+    "id": "de-20261231-04-2",
+    "legacyKey": "German:der Pfandautomat",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Pfandautomat",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Pfandautomaten)",
+    "gender": "der",
+    "plural": "die Pfandautomaten",
+    "meaning": "공병 반납기",
+    "example": "Der Pfandautomat nimmt diese Plastikflasche nicht an.",
+    "tags": [
+      "einkaufen",
+      "alltag"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-04"
+  },
+  {
+    "id": "de-20261231-04-3",
+    "legacyKey": "German:die Leergutflasche",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Leergutflasche",
+    "pos": "noun",
+    "posDetail": "Feminin (die Leergutflaschen)",
+    "gender": "die",
+    "plural": "die Leergutflaschen",
+    "meaning": "공병, 빈 병",
+    "example": "Wir haben viele Leergutflaschen im Keller.",
+    "tags": [
+      "haushalt",
+      "alltag"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-04"
+  },
+  {
+    "id": "en-20261231-05-1",
+    "legacyKey": "English:plot twist",
+    "lang": "English",
+    "level": "B1",
+    "word": "plot twist",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "반전, 예상치 못한 줄거리 전개",
+    "example": "That novel had a sudden plot twist at the end.",
+    "tags": [
+      "reading",
+      "novel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-05"
+  },
+  {
+    "id": "en-20261231-05-2",
+    "legacyKey": "English:off guard",
+    "lang": "English",
+    "level": "B1",
+    "word": "off guard",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "방심하여, 허를 찔리어",
+    "example": "The surprise question caught the speaker off guard.",
+    "tags": [
+      "idiom"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-05"
+  },
+  {
+    "id": "de-20261231-05-3",
+    "legacyKey": "German:die Handlung",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Handlung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Handlungen)",
+    "gender": "die",
+    "plural": "die Handlungen",
+    "meaning": "(소설·영화 등의) 줄거리, 전개",
+    "example": "Die Handlung des Buches ist sehr spannend.",
+    "tags": [
+      "buch",
+      "literatur"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-05"
+  },
+  {
+    "id": "de-20261231-05-4",
+    "legacyKey": "German:überraschen",
+    "lang": "German",
+    "level": "B1",
+    "word": "überraschen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "놀라게 하다",
+    "example": "Das Ende des Films hat alle überrascht.",
+    "tags": [
+      "verb"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "20261231-05"
+  },
+  {
     "id": "en-canary-release",
     "legacyKey": "English:canary release",
     "lang": "English",

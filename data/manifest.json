@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:16:24.851Z",
+  "updatedAt": "2026-12-31T03:28:10.286Z",
   "counts": {
-    "vocab": 880,
-    "sentences": 668,
-    "pairs": 323
+    "vocab": 896,
+    "sentences": 678,
+    "pairs": 328
   },
   "languages": [
     "English",
@@ -37,6 +37,7 @@
     "body",
     "book",
     "bookstore",
+    "buch",
     "business",
     "cafe",
     "camping",
@@ -54,7 +55,9 @@
     "cutlery",
     "cycling",
     "daily",
+    "data_analysis",
     "database",
+    "datenbank",
     "decision",
     "deployment",
     "description",
@@ -71,6 +74,7 @@
     "drink",
     "drinks",
     "drycleaning",
+    "einkaufen",
     "emotion",
     "emotions",
     "engineering",
@@ -104,8 +108,10 @@
     "kochen",
     "latency",
     "leadership",
+    "leistung",
     "life",
     "lifestyle",
+    "literatur",
     "living",
     "maintenance",
     "management",
@@ -120,7 +126,10 @@
     "morning",
     "nature",
     "navigation",
+    "network",
+    "netzwerk",
     "noun",
+    "novel",
     "nutrition",
     "office",
     "operations",
@@ -149,6 +158,7 @@
     "refactoring",
     "refinement",
     "reflection",
+    "reise",
     "relax",
     "relaxation",
     "remedy",
@@ -188,6 +198,7 @@
     "travel",
     "verb",
     "verbs",
+    "verkehr",
     "vocabulary",
     "weather",
     "weekend",
@@ -197,14 +208,20 @@
     "workload",
     "workplace",
     "workspace",
+    "zeit",
     "zeitmanagement"
   ],
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-10-01",
+    "cutoffIso": "2026-10-02",
     "recent": "recent.json",
     "archiveMonths": [
+      {
+        "month": "2026-10",
+        "vocabCount": 13,
+        "sentenceCount": 10
+      },
       {
         "month": "2026-09",
         "vocabCount": 212,
@@ -214,8 +231,8 @@
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 278,
-        "sentenceCount": 260
+        "vocabCount": 294,
+        "sentenceCount": 270
       },
       {
         "month": "2026-11",

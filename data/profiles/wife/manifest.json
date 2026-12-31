@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:16:33.588Z",
+  "updatedAt": "2026-12-31T03:32:05.640Z",
   "counts": {
-    "vocab": 212,
-    "sentences": 108,
-    "pairs": 105
+    "vocab": 221,
+    "sentences": 111,
+    "pairs": 108
   },
   "languages": [
     "English",
@@ -32,6 +32,7 @@
     "business",
     "cafe",
     "calm",
+    "celebration",
     "checkout",
     "choice",
     "chores",
@@ -44,6 +45,7 @@
     "communication",
     "conversation",
     "cooking",
+    "countdown",
     "craft",
     "customer",
     "daily",
@@ -107,6 +109,7 @@
     "relax",
     "relaxation",
     "relaxing",
+    "reminiscing",
     "request",
     "restaurant",
     "routine",
@@ -119,6 +122,7 @@
     "store",
     "taste",
     "thought",
+    "time",
     "transportation",
     "travel",
     "weather",
@@ -127,17 +131,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-10-01",
+    "cutoffIso": "2026-10-02",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2026-12",
-        "vocabCount": 152,
-        "sentenceCount": 78
+        "vocabCount": 161,
+        "sentenceCount": 81
       },
       {
         "month": "2026-11",

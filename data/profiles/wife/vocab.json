@@ -1,5 +1,185 @@
 [
   {
+    "id": "en-20261231-01-1",
+    "legacyKey": "English:gift-wrap",
+    "lang": "English",
+    "level": "A2",
+    "word": "gift-wrap",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "선물용으로 포장하다",
+    "example": "Could you gift-wrap this for me?",
+    "tags": [
+      "shopping",
+      "travel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-01"
+  },
+  {
+    "id": "en-20261231-01-2",
+    "legacyKey": "English:souvenir",
+    "lang": "English",
+    "level": "A2",
+    "word": "souvenir",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "기념품",
+    "example": "I bought a small souvenir for my coworker.",
+    "tags": [
+      "shopping",
+      "travel"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-01"
+  },
+  {
+    "id": "en-20261231-01-3",
+    "legacyKey": "English:extra fee",
+    "lang": "English",
+    "level": "B1",
+    "word": "extra fee",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "추가 요금, 별도 수수료",
+    "example": "Is there an extra fee for express delivery?",
+    "tags": [
+      "shopping",
+      "service"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-01"
+  },
+  {
+    "id": "en-20261231-02-1",
+    "legacyKey": "English:stay awake",
+    "lang": "English",
+    "level": "A2",
+    "word": "stay awake",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "자지 않고 깨어 있다",
+    "example": "I could barely stay awake during the long movie.",
+    "tags": [
+      "daily",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-02"
+  },
+  {
+    "id": "en-20261231-02-2",
+    "legacyKey": "English:midnight",
+    "lang": "English",
+    "level": "A2",
+    "word": "midnight",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "자정, 밤 열두 시",
+    "example": "The fireworks began right at midnight.",
+    "tags": [
+      "time",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-02"
+  },
+  {
+    "id": "en-20261231-02-3",
+    "legacyKey": "English:countdown",
+    "lang": "English",
+    "level": "A2",
+    "word": "countdown",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "카운트다운, 초읽기",
+    "example": "Everyone joined in the countdown to the new year.",
+    "tags": [
+      "celebration",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-02"
+  },
+  {
+    "id": "en-20261231-03-1",
+    "legacyKey": "English:flip through",
+    "lang": "English",
+    "level": "B1",
+    "word": "flip through",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "(책이나 앨범 등을) 훌훌 넘겨보다",
+    "example": "I like to flip through old magazines on rainy days.",
+    "tags": [
+      "action",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-03"
+  },
+  {
+    "id": "en-20261231-03-2",
+    "legacyKey": "English:bring back",
+    "lang": "English",
+    "level": "B1",
+    "word": "bring back",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "(기억이나 감정을) 떠올리게 하다, 되살리다",
+    "example": "That song always brings back good memories.",
+    "tags": [
+      "emotion",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-03"
+  },
+  {
+    "id": "en-20261231-03-3",
+    "legacyKey": "English:precious",
+    "lang": "English",
+    "level": "B1",
+    "word": "precious",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "소중한, 귀중한",
+    "example": "Time spent with family is truly precious.",
+    "tags": [
+      "feeling",
+      "daily"
+    ],
+    "reviewStatus": "New",
+    "date": "2026-12-31",
+    "pairId": "wife-20261231-03"
+  },
+  {
     "id": "en-vocab-recommendation",
     "legacyKey": "English:recommendation",
     "lang": "English",

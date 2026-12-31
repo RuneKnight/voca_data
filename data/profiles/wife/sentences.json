@@ -1,5 +1,68 @@
 [
   {
+    "id": "s-en-wife-20261231-01-could-you-please-gift-wr",
+    "legacyKey": "English:Could you please gift-wrap this souvenir, and does it require an extra fee?",
+    "pairId": "wife-20261231-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "shopping",
+    "tags": [
+      "shopping"
+    ],
+    "sentence": "Could you please gift-wrap this souvenir, and does it require an extra fee?",
+    "translation": "이 기념품 선물 포장 좀 해주실 수 있나요, 그리고 추가 요금이 드나요?",
+    "cloze": "gift-wrap",
+    "keyPoints": "'Could you please ~?'는 매장에서 정중하게 요청할 때 가장 널리 쓰이며, 'extra fee'는 포장이나 부가 서비스에 추가 요금이 붙는지 확인할 때 유용한 표현입니다.",
+    "vocabIds": [
+      "en-20261231-01-1",
+      "en-20261231-01-2",
+      "en-20261231-01-3"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-en-wife-20261231-02-let-s-stay-awake-until-m",
+    "legacyKey": "English:Let's stay awake until midnight so we can watch the exciting countdown together.",
+    "pairId": "wife-20261231-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "countdown",
+    "tags": [
+      "countdown"
+    ],
+    "sentence": "Let's stay awake until midnight so we can watch the exciting countdown together.",
+    "translation": "신나는 카운트다운을 함께 볼 수 있도록 자정까지 깨어 있자.",
+    "cloze": "stay awake",
+    "keyPoints": "'stay awake'는 잠들지 않고 깨어 있는 상태를 유지한다는 뜻이며, 'until midnight'와 함께 연말에 늦게까지 함께 시간을 보낼 때 자연스럽게 활용할 수 있습니다.",
+    "vocabIds": [
+      "en-20261231-02-1",
+      "en-20261231-02-2",
+      "en-20261231-02-3"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-en-wife-20261231-03-flipping-through-our-fam",
+    "legacyKey": "English:Flipping through our family albums always brings back such precious moments from the past year.",
+    "pairId": "wife-20261231-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "reminiscing",
+    "tags": [
+      "reminiscing"
+    ],
+    "sentence": "Flipping through our family albums always brings back such precious moments from the past year.",
+    "translation": "가족 앨범을 넘겨보는 것은 지난 한 해의 소중한 순간들을 언제나 떠올리게 해줘요.",
+    "cloze": "brings back",
+    "keyPoints": "'Flipping through ~'는 동명사 주어로 책장 등을 가볍게 훑어보는 모습을 그리며, 'bring back'은 마음속에 묻어둔 옛 추억이나 따뜻한 감정이 다시 피어오를 때 즐겨 쓰는 표현입니다.",
+    "vocabIds": [
+      "en-20261231-03-1",
+      "en-20261231-03-2",
+      "en-20261231-03-3"
+    ],
+    "date": "2026-12-31"
+  },
+  {
     "id": "s-en-wife-20261230-01-could-you-give-me-a-reco",
     "legacyKey": "English:Could you give me a recommendation and let me know if it contains any nuts?",
     "pairId": "wife-20261230-01",

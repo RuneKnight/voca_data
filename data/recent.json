@@ -1,6 +1,323 @@
 {
-  "cutoffIso": "2026-10-01",
+  "cutoffIso": "2026-10-02",
   "vocab": [
+    {
+      "id": "en-20261231-01-1",
+      "legacyKey": "English:packet loss rate",
+      "lang": "English",
+      "level": "B1",
+      "word": "packet loss rate",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "패킷 손실률",
+      "example": "The network status was bad due to high packet loss rate.",
+      "tags": [
+        "network",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-01"
+    },
+    {
+      "id": "de-20261231-01-2",
+      "legacyKey": "German:die Paketverlustrate",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Paketverlustrate",
+      "pos": "noun",
+      "posDetail": "Feminin (die Paketverlustraten)",
+      "gender": "die",
+      "plural": "die Paketverlustraten",
+      "meaning": "패킷 손실률",
+      "example": "Eine hohe Paketverlustrate kann zu Unterbrechungen führen.",
+      "tags": [
+        "netzwerk",
+        "leistung"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-01"
+    },
+    {
+      "id": "de-20261231-01-3",
+      "legacyKey": "German:die Stoßzeit",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Stoßzeit",
+      "pos": "noun",
+      "posDetail": "Feminin (die Stoßzeiten)",
+      "gender": "die",
+      "plural": "die Stoßzeiten",
+      "meaning": "혼잡 시간대, 피크 타임",
+      "example": "Während der Stoßzeiten gibt es oft viel Verkehr.",
+      "tags": [
+        "alltag",
+        "zeit"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-01"
+    },
+    {
+      "id": "en-20261231-02-1",
+      "legacyKey": "English:response time",
+      "lang": "English",
+      "level": "A2",
+      "word": "response time",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "응답 시간",
+      "example": "We need to improve the server response time.",
+      "tags": [
+        "database",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-02"
+    },
+    {
+      "id": "de-20261231-02-2",
+      "legacyKey": "German:die Antwortzeit",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Antwortzeit",
+      "pos": "noun",
+      "posDetail": "Feminin (die Antwortzeiten)",
+      "gender": "die",
+      "plural": "die Antwortzeiten",
+      "meaning": "응답 시간",
+      "example": "Die Antwortzeit der Datenbank ist sehr kurz.",
+      "tags": [
+        "datenbank",
+        "performance"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-02"
+    },
+    {
+      "id": "de-20261231-02-3",
+      "legacyKey": "German:erheblich",
+      "lang": "German",
+      "level": "B2",
+      "word": "erheblich",
+      "pos": "adv",
+      "posDetail": "Adverb",
+      "gender": null,
+      "plural": null,
+      "meaning": "상당히, 현저하게",
+      "example": "Das System arbeitet jetzt erheblich schneller.",
+      "tags": [
+        "adverb"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-02"
+    },
+    {
+      "id": "en-20261231-03-1",
+      "legacyKey": "English:window seat",
+      "lang": "English",
+      "level": "A2",
+      "word": "window seat",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "창가 좌석",
+      "example": "She prefers a window seat on long flights.",
+      "tags": [
+        "travel",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-03"
+    },
+    {
+      "id": "de-20261231-03-2",
+      "legacyKey": "German:der Fensterplatz",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Fensterplatz",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Fensterplätze)",
+      "gender": "der",
+      "plural": "die Fensterplätze",
+      "meaning": "창가 좌석",
+      "example": "Möchten Sie einen Fensterplatz oder einen Gangplatz?",
+      "tags": [
+        "reise",
+        "alltag"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-03"
+    },
+    {
+      "id": "de-20261231-03-3",
+      "legacyKey": "German:der Schnellzug",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Schnellzug",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Schnellzüge)",
+      "gender": "der",
+      "plural": "die Schnellzüge",
+      "meaning": "고속열차, 급행열차",
+      "example": "Der Schnellzug kommt in zehn Minuten an.",
+      "tags": [
+        "verkehr",
+        "reise"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-03"
+    },
+    {
+      "id": "en-20261231-04-1",
+      "legacyKey": "English:bottle return machine",
+      "lang": "English",
+      "level": "B1",
+      "word": "bottle return machine",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "공병 반납기",
+      "example": "The bottle return machine is located at the back of the supermarket.",
+      "tags": [
+        "shopping",
+        "daily"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-04"
+    },
+    {
+      "id": "de-20261231-04-2",
+      "legacyKey": "German:der Pfandautomat",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Pfandautomat",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Pfandautomaten)",
+      "gender": "der",
+      "plural": "die Pfandautomaten",
+      "meaning": "공병 반납기",
+      "example": "Der Pfandautomat nimmt diese Plastikflasche nicht an.",
+      "tags": [
+        "einkaufen",
+        "alltag"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-04"
+    },
+    {
+      "id": "de-20261231-04-3",
+      "legacyKey": "German:die Leergutflasche",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Leergutflasche",
+      "pos": "noun",
+      "posDetail": "Feminin (die Leergutflaschen)",
+      "gender": "die",
+      "plural": "die Leergutflaschen",
+      "meaning": "공병, 빈 병",
+      "example": "Wir haben viele Leergutflaschen im Keller.",
+      "tags": [
+        "haushalt",
+        "alltag"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-04"
+    },
+    {
+      "id": "en-20261231-05-1",
+      "legacyKey": "English:plot twist",
+      "lang": "English",
+      "level": "B1",
+      "word": "plot twist",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "반전, 예상치 못한 줄거리 전개",
+      "example": "That novel had a sudden plot twist at the end.",
+      "tags": [
+        "reading",
+        "novel"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-05"
+    },
+    {
+      "id": "en-20261231-05-2",
+      "legacyKey": "English:off guard",
+      "lang": "English",
+      "level": "B1",
+      "word": "off guard",
+      "pos": "phrase",
+      "posDetail": "Phrase",
+      "gender": null,
+      "plural": null,
+      "meaning": "방심하여, 허를 찔리어",
+      "example": "The surprise question caught the speaker off guard.",
+      "tags": [
+        "idiom"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-05"
+    },
+    {
+      "id": "de-20261231-05-3",
+      "legacyKey": "German:die Handlung",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Handlung",
+      "pos": "noun",
+      "posDetail": "Feminin (die Handlungen)",
+      "gender": "die",
+      "plural": "die Handlungen",
+      "meaning": "(소설·영화 등의) 줄거리, 전개",
+      "example": "Die Handlung des Buches ist sehr spannend.",
+      "tags": [
+        "buch",
+        "literatur"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-05"
+    },
+    {
+      "id": "de-20261231-05-4",
+      "legacyKey": "German:überraschen",
+      "lang": "German",
+      "level": "B1",
+      "word": "überraschen",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "놀라게 하다",
+      "example": "Das Ende des Films hat alle überrascht.",
+      "tags": [
+        "verb"
+      ],
+      "reviewStatus": "New",
+      "date": "2026-12-31",
+      "pairId": "20261231-05"
+    },
     {
       "id": "en-canary-release",
       "legacyKey": "English:canary release",
@@ -14598,357 +14915,6 @@
       "Date": "2026-10-02"
     },
     {
-      "id": "en-tracing",
-      "legacyKey": "English:tracing",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "tracing",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "추적, 자취",
-      "example": "distributed tracing",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "tracing",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "추적, 자취",
-      "Collocation / Example": "distributed tracing",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "en-privilege",
-      "legacyKey": "English:privilege",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "privilege",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "권한, 특권",
-      "example": "least privilege",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "privilege",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "권한, 특권",
-      "Collocation / Example": "least privilege",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "en-clearing",
-      "legacyKey": "English:clearing",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "clearing",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "청산, 계산 확인",
-      "example": "clearing house",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "clearing",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "청산, 계산 확인",
-      "Collocation / Example": "clearing house",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "en-cutover",
-      "legacyKey": "English:cutover",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "cutover",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "시스템 전환, 컷오버",
-      "example": "cutover window",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "cutover",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "시스템 전환, 컷오버",
-      "Collocation / Example": "cutover window",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "en-partition",
-      "legacyKey": "English:partition",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "partition",
-      "posDetail": "Noun/Verb",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "분할 구역, 파티션",
-      "example": "rebalance partitions",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "partition",
-      "Part of Speech / Gender": "Noun/Verb",
-      "Meaning": "분할 구역, 파티션",
-      "Collocation / Example": "rebalance partitions",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "de-die-nachverfolgung",
-      "legacyKey": "German:die Nachverfolgung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Nachverfolgung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "추적, 이력 추적",
-      "example": "lückenlose Nachverfolgung",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Nachverfolgung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "추적, 이력 추적",
-      "Collocation / Example": "lückenlose Nachverfolgung",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "de-die-rechtevergabe",
-      "legacyKey": "German:die Rechtevergabe",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Rechtevergabe",
-      "posDetail": "Feminin (Sg.)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "Sg.",
-      "meaning": "권한 부여, 관리",
-      "example": "minimale Rechtevergabe",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Rechtevergabe",
-      "Part of Speech / Gender": "Feminin (Sg.)",
-      "Meaning": "권한 부여, 관리",
-      "Collocation / Example": "minimale Rechtevergabe",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "de-der-verrechnungsauftrag",
-      "legacyKey": "German:der Verrechnungsauftrag",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "der Verrechnungsauftrag",
-      "posDetail": "Maskulin (⸚e)",
-      "pos": "noun",
-      "gender": "der",
-      "plural": "⸚e",
-      "meaning": "정산 주문, 결제 지시",
-      "example": "Auftrag ausführen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "der Verrechnungsauftrag",
-      "Part of Speech / Gender": "Maskulin (⸚e)",
-      "Meaning": "정산 주문, 결제 지시",
-      "Collocation / Example": "Auftrag ausführen",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "de-das-zeitfenster",
-      "legacyKey": "German:das Zeitfenster",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "das Zeitfenster",
-      "posDetail": "Neutrum (-)",
-      "pos": "noun",
-      "gender": "das",
-      "plural": "-",
-      "meaning": "작업 시간대, 윈도우",
-      "example": "geplantes Zeitfenster",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "das Zeitfenster",
-      "Part of Speech / Gender": "Neutrum (-)",
-      "Meaning": "작업 시간대, 윈도우",
-      "Collocation / Example": "geplantes Zeitfenster",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "de-die-spezifikation",
-      "legacyKey": "German:die Spezifikation",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Spezifikation",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "명세서, 기술 사양",
-      "example": "technische Spezifikation",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Spezifikation",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "명세서, 기술 사양",
-      "Collocation / Example": "technische Spezifikation",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "de-die-systemumstellung",
-      "legacyKey": "German:die Systemumstellung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Systemumstellung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "시스템 전환, 컷오버",
-      "example": "erfolgreiche Umstellung",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Systemumstellung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "시스템 전환, 컷오버",
-      "Collocation / Example": "erfolgreiche Umstellung",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "de-ausschliesslich",
-      "legacyKey": "German:ausschließlich",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "ausschließlich",
-      "posDetail": "Adjektiv/Adverb",
-      "pos": "adj",
-      "gender": null,
-      "plural": null,
-      "meaning": "오로지, 배타적인",
-      "example": "ausschließlich autorisiert",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "ausschließlich",
-      "Part of Speech / Gender": "Adjektiv/Adverb",
-      "Meaning": "오로지, 배타적인",
-      "Collocation / Example": "ausschließlich autorisiert",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "de-abarbeiten",
-      "legacyKey": "German:abarbeiten",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "abarbeiten",
-      "posDetail": "Verb (trennbar)",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "순차적으로 처리하다",
-      "example": "Aufgaben abarbeiten",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-01",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "abarbeiten",
-      "Part of Speech / Gender": "Verb (trennbar)",
-      "Meaning": "순차적으로 처리하다",
-      "Collocation / Example": "Aufgaben abarbeiten",
-      "Review Status": "New",
-      "Date": "2026-10-01"
-    },
-    {
       "id": "en-integrity",
       "legacyKey": "English:integrity",
       "lang": "English",
@@ -15409,6 +15375,202 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20261231-01-we-detected-a-high-packe",
+      "legacyKey": "English:We detected a high packet loss rate during peak hours.",
+      "pairId": "20261231-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "performance",
+      "tags": [
+        "performance"
+      ],
+      "sentence": "We detected a high packet loss rate during peak hours.",
+      "translation": "우리는 오늘 피크 시간대 동안 높은 패킷 손실률을 감지했습니다.",
+      "cloze": "packet loss rate",
+      "keyPoints": "detect(감지하다)와 peak hours(피크 시간대)의 활용 표현.",
+      "vocabIds": [
+        "en-20261231-01-1"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-de-20261231-01-wir-haben-heute-waehrend",
+      "legacyKey": "German:Wir haben heute während der Stoßzeiten eine hohe Paketverlustrate festgestellt.",
+      "pairId": "20261231-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "performance",
+      "tags": [
+        "performance"
+      ],
+      "sentence": "Wir haben heute während der Stoßzeiten eine hohe Paketverlustrate festgestellt.",
+      "translation": "우리는 오늘 피크 시간대 동안 높은 패킷 손실률을 확인했습니다.",
+      "cloze": "Paketverlustrate",
+      "keyPoints": "während + Genitiv (während der Stoßzeiten) 구문 활용.",
+      "vocabIds": [
+        "de-20261231-01-2",
+        "de-20261231-01-3"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-en-20261231-02-the-new-index-reduced-th",
+      "legacyKey": "English:The new index reduced the query response time significantly.",
+      "pairId": "20261231-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "data_analysis",
+      "tags": [
+        "data_analysis"
+      ],
+      "sentence": "The new index reduced the query response time significantly.",
+      "translation": "새로운 인덱스가 쿼리 응답 시간을 상당 부분 줄였습니다.",
+      "cloze": "response time",
+      "keyPoints": "reduce(줄이다)와 significantly(상당히)의 결합.",
+      "vocabIds": [
+        "en-20261231-02-1"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-de-20261231-02-der-neue-index-hat-die-a",
+      "legacyKey": "German:Der neue Index hat die Antwortzeit der Abfrage erheblich verkürzt.",
+      "pairId": "20261231-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "data_analysis",
+      "tags": [
+        "data_analysis"
+      ],
+      "sentence": "Der neue Index hat die Antwortzeit der Abfrage erheblich verkürzt.",
+      "translation": "새 인덱스는 쿼리의 응답 시간을 크게 단축했습니다.",
+      "cloze": "Antwortzeit",
+      "keyPoints": "verkürzen(단축하다)과 erheblich(상당히/크게)의 표현.",
+      "vocabIds": [
+        "de-20261231-02-2",
+        "de-20261231-02-3"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-en-20261231-03-i-reserved-a-window-seat",
+      "legacyKey": "English:I reserved a window seat on the express train for our trip.",
+      "pairId": "20261231-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "travel",
+      "tags": [
+        "travel"
+      ],
+      "sentence": "I reserved a window seat on the express train for our trip.",
+      "translation": "나는 우리 여행을 위해 고속열차의 창가 좌석을 예약했어요.",
+      "cloze": "window seat",
+      "keyPoints": "reserve(예약하다)와 window seat(창가 좌석)의 조합.",
+      "vocabIds": [
+        "en-20261231-03-1"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-de-20261231-03-ich-habe-fuer-unsere-reis",
+      "legacyKey": "German:Ich habe für unsere Reise einen Fensterplatz im Schnellzug reserviert.",
+      "pairId": "20261231-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "travel",
+      "tags": [
+        "travel"
+      ],
+      "sentence": "Ich habe für unsere Reise einen Fensterplatz im Schnellzug reserviert.",
+      "translation": "나는 우리 여행을 위해 고속열차의 창가 자리를 예약했습니다.",
+      "cloze": "Fensterplatz",
+      "keyPoints": "für + Akkusativ 와 im Schnellzug (전치사 결합).",
+      "vocabIds": [
+        "de-20261231-03-2",
+        "de-20261231-03-3"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-en-20261231-04-do-not-forget-to-put-the",
+      "legacyKey": "English:Do not forget to put the empty bottles into the bottle return machine.",
+      "pairId": "20261231-04",
+      "lang": "English",
+      "level": "A2",
+      "topic": "shopping",
+      "tags": [
+        "shopping"
+      ],
+      "sentence": "Do not forget to put the empty bottles into the bottle return machine.",
+      "translation": "빈 병들을 반납기에 넣는 것을 잊지 마세요.",
+      "cloze": "bottle return machine",
+      "keyPoints": "forget to do(~할 것을 잊다) 패턴.",
+      "vocabIds": [
+        "en-20261231-04-1"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-de-20261231-04-vergiss-nicht-die-leerg",
+      "legacyKey": "German:Vergiss nicht, die Leergutflaschen in den Pfandautomaten zu stecken.",
+      "pairId": "20261231-04",
+      "lang": "German",
+      "level": "B1",
+      "topic": "shopping",
+      "tags": [
+        "shopping"
+      ],
+      "sentence": "Vergiss nicht, die Leergutflaschen in den Pfandautomaten zu stecken.",
+      "translation": "빈 병을 공병 반납기에 넣는 것을 잊지 마라.",
+      "cloze": "Pfandautomaten",
+      "keyPoints": "zu + Infinitiv 구문 및 Akkusativ (in den Pfandautomaten).",
+      "vocabIds": [
+        "de-20261231-04-2",
+        "de-20261231-04-3"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-en-20261231-05-the-unexpected-plot-twis",
+      "legacyKey": "English:The unexpected plot twist in the story caught me completely off guard.",
+      "pairId": "20261231-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "reading",
+      "tags": [
+        "reading"
+      ],
+      "sentence": "The unexpected plot twist in the story caught me completely off guard.",
+      "translation": "이야기 속 예상치 못한 줄거리 전개는 나를 완전히 방심하게 만들었다.",
+      "cloze": "plot twist",
+      "keyPoints": "catch off guard(방심하게 만들다, 허를 찌르다) 숙어.",
+      "vocabIds": [
+        "en-20261231-05-1",
+        "en-20261231-05-2"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "s-de-20261231-05-die-unerwartete-wendung",
+      "legacyKey": "German:Die unerwartete Wendung der Handlung hat mich völlig überrascht.",
+      "pairId": "20261231-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "reading",
+      "tags": [
+        "reading"
+      ],
+      "sentence": "Die unerwartete Wendung der Handlung hat mich völlig überrascht.",
+      "translation": "이야기의 예상치 못한 전개는 나를 완전히 놀라게 했다.",
+      "cloze": "Handlung",
+      "keyPoints": "Genitiv Ergänzung (der Handlung)와 überraschen 동사.",
+      "vocabIds": [
+        "de-20261231-05-3",
+        "de-20261231-05-4"
+      ],
+      "date": "2026-12-31"
+    },
     {
       "id": "s-en-20261230-01-let-us-check-the-metrics",
       "legacyKey": "English:Let us check the metrics before proceeding with the canary release.",
@@ -26004,267 +26166,6 @@
       "Translation": "이제 마지막 점검들을 마무리하고 퇴근합니다. 모두 장애 없이 평온하고 재충전되는 주말 보내세요.",
       "Key Points": "abschließen (마무리하다), störungsfrei (장애 없는), erholsam (휴식이 되는)",
       "Date": "2026-10-02"
-    },
-    {
-      "id": "s-en-20261001-01-we-added-distributed-tra",
-      "legacyKey": "English:We added distributed tracing headers to follow transaction paths across all settlement microservices.",
-      "pairId": "20261001-01",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "We added distributed tracing headers to follow transaction paths across all settlement microservices.",
-      "translation": "모든 정산 마이크로서비스에 걸친 트랜잭션 경로를 추적하기 위해 분산 추적 헤더를 추가했습니다.",
-      "cloze": "distributed tracing",
-      "keyPoints": "distributed tracing (분산 추적), tracing headers (추적 헤더)",
-      "vocabIds": [
-        "en-tracing",
-        "en-distributed",
-        "en-settlement"
-      ],
-      "date": "2026-10-01",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "We added distributed tracing headers to follow transaction paths across all settlement microservices.",
-      "Translation": "모든 정산 마이크로서비스에 걸친 트랜잭션 경로를 추적하기 위해 분산 추적 헤더를 추가했습니다.",
-      "Key Points": "distributed tracing (분산 추적), tracing headers (추적 헤더)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-en-20261001-02-under-the-principle-of-l",
-      "legacyKey": "English:Under the principle of least privilege, service accounts can only read the ledgers assigned to them.",
-      "pairId": "20261001-02",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Under the principle of least privilege, service accounts can only read the ledgers assigned to them.",
-      "translation": "최소 권한의 원칙에 따라, 서비스 계정은 자신에게 할당된 원장만 읽을 수 있습니다.",
-      "cloze": "least privilege",
-      "keyPoints": "least privilege (최소 권한), ledger (원장)",
-      "vocabIds": [
-        "en-privilege",
-        "en-ledger"
-      ],
-      "date": "2026-10-01",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "Under the principle of least privilege, service accounts can only read the ledgers assigned to them.",
-      "Translation": "최소 권한의 원칙에 따라, 서비스 계정은 자신에게 할당된 원장만 읽을 수 있습니다.",
-      "Key Points": "least privilege (최소 권한), ledger (원장)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-en-20261001-03-increasing-the-partition",
-      "legacyKey": "English:Increasing the partition count allowed the consumer group to process clearing events in parallel without delay.",
-      "pairId": "20261001-03",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Increasing the partition count allowed the consumer group to process clearing events in parallel without delay.",
-      "translation": "파티션 수를 늘림으로써 컨슈머 그룹이 지연 없이 청산 이벤트를 병렬로 처리할 수 있게 되었습니다.",
-      "cloze": "partition count",
-      "keyPoints": "partition count (파티션 수), in parallel (병렬로)",
-      "vocabIds": [
-        "en-clearing",
-        "en-partition"
-      ],
-      "date": "2026-10-01",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "Increasing the partition count allowed the consumer group to process clearing events in parallel without delay.",
-      "Translation": "파티션 수를 늘림으로써 컨슈머 그룹이 지연 없이 청산 이벤트를 병렬로 처리할 수 있게 되었습니다.",
-      "Key Points": "partition count (파티션 수), in parallel (병렬로)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-en-20261001-04-let-s-review-the-depende",
-      "legacyKey": "English:Let's review the dependency graph this afternoon so we can coordinate the cutover window smoothly.",
-      "pairId": "20261001-04",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Let's review the dependency graph this afternoon so we can coordinate the cutover window smoothly.",
-      "translation": "시스템 전환 작업 시간대를 원활하게 조율할 수 있도록 오늘 오후에 의존성 그래프를 검토합시다.",
-      "cloze": "dependency graph",
-      "keyPoints": "dependency graph (의존성 그래프), cutover window (전환 시간대)",
-      "vocabIds": [
-        "en-cutover",
-        "en-coordinate",
-        "en-dependency"
-      ],
-      "date": "2026-10-01",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "Let's review the dependency graph this afternoon so we can coordinate the cutover window smoothly.",
-      "Translation": "시스템 전환 작업 시간대를 원활하게 조율할 수 있도록 오늘 오후에 의존성 그래프를 검토합시다.",
-      "Key Points": "dependency graph (의존성 그래프), cutover window (전환 시간대)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-en-20261001-05-i-am-about-to-wrap-up-th",
-      "legacyKey": "English:I am about to wrap up this technical report; feel free to ping me if you need help with testing.",
-      "pairId": "20261001-05",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "I am about to wrap up this technical report; feel free to ping me if you need help with testing.",
-      "translation": "이 기술 보고서를 막 마무리하려는 참이니, 테스트 관련 도움이 필요하시면 편하게 메시지 남겨주세요.",
-      "cloze": "wrap up",
-      "keyPoints": "wrap up (마무리하다), ping me (연락하다)",
-      "vocabIds": [
-        "en-wrap-up",
-        "en-ping"
-      ],
-      "date": "2026-10-01",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "I am about to wrap up this technical report; feel free to ping me if you need help with testing.",
-      "Translation": "이 기술 보고서를 막 마무리하려는 참이니, 테스트 관련 도움이 필요하시면 편하게 메시지 남겨주세요.",
-      "Key Points": "wrap up (마무리하다), ping me (연락하다)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-de-20261001-01-zur-lueckenlosen-nachverf",
-      "legacyKey": "German:Zur lückenlosen Nachverfolgung komplexer Buchungswege setzen wir auf verteilte Tracing-Mechanismen über alle beteiligten Dienste.",
-      "pairId": "20261001-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Zur lückenlosen Nachverfolgung komplexer Buchungswege setzen wir auf verteilte Tracing-Mechanismen über alle beteiligten Dienste.",
-      "translation": "복잡한 회계 분개 경로를 누락 없이 추적하기 위해 우리는 모든 관련 서비스에 분산 추적 메커니즘을 적용합니다.",
-      "cloze": "Nachverfolgung",
-      "keyPoints": "Nachverfolgung (추적), Buchungsweg (기장 경로), Tracing (추적)",
-      "vocabIds": [
-        "de-die-nachverfolgung",
-        "de-lueckenlos"
-      ],
-      "date": "2026-10-01",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Zur lückenlosen Nachverfolgung komplexer Buchungswege setzen wir auf verteilte Tracing-Mechanismen über alle beteiligten Dienste.",
-      "Translation": "복잡한 회계 분개 경로를 누락 없이 추적하기 위해 우리는 모든 관련 서비스에 분산 추적 메커니즘을 적용합니다.",
-      "Key Points": "Nachverfolgung (추적), Buchungsweg (기장 경로), Tracing (추적)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-de-20261001-02-nach-dem-prinzip-der-min",
-      "legacyKey": "German:Nach dem Prinzip der minimalen Rechtevergabe dürfen Service-Konten ausschließlich auf die ihnen zugewiesenen Saldenkonten zugreifen.",
-      "pairId": "20261001-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Nach dem Prinzip der minimalen Rechtevergabe dürfen Service-Konten ausschließlich auf die ihnen zugewiesenen Saldenkonten zugreifen.",
-      "translation": "최소 권한 부여 원칙에 따라 서비스 계정은 오직 자신에게 할당된 잔액 계좌에만 접근할 수 있습니다.",
-      "cloze": "ausschließlich",
-      "keyPoints": "minimale Rechtevergabe (최소 권한), ausschließlich (오로지)",
-      "vocabIds": [
-        "de-die-rechtevergabe",
-        "de-ausschliesslich"
-      ],
-      "date": "2026-10-01",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Nach dem Prinzip der minimalen Rechtevergabe dürfen Service-Konten ausschließlich auf die ihnen zugewiesenen Saldenkonten zugreifen.",
-      "Translation": "최소 권한 부여 원칙에 따라 서비스 계정은 오직 자신에게 할당된 잔액 계좌에만 접근할 수 있습니다.",
-      "Key Points": "minimale Rechtevergabe (최소 권한), ausschließlich (오로지)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-de-20261001-03-die-erhoehung-der-partiti",
-      "legacyKey": "German:Die Erhöhung der Partitionen ermöglichte es, die Verrechnungsaufträge ohne Verzögerung parallel abzuarbeiten.",
-      "pairId": "20261001-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Die Erhöhung der Partitionen ermöglichte es, die Verrechnungsaufträge ohne Verzögerung parallel abzuarbeiten.",
-      "translation": "파티션 확장을 통해 정산 처리 주문을 지연 없이 병렬로 처리하는 것이 가능해졌습니다.",
-      "cloze": "Erhöhung",
-      "keyPoints": "Erhöhung (확장), Verrechnungsauftrag (정산 주문), parallel (병렬로)",
-      "vocabIds": [
-        "de-die-verzoegerung"
-      ],
-      "date": "2026-10-01",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Die Erhöhung der Partitionen ermöglichte es, die Verrechnungsaufträge ohne Verzögerung parallel abzuarbeiten.",
-      "Translation": "파티션 확장을 통해 정산 처리 주문을 지연 없이 병렬로 처리하는 것이 가능해졌습니다.",
-      "Key Points": "Erhöhung (확장), Verrechnungsauftrag (정산 주문), parallel (병렬로)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-de-20261001-04-wir-muessen-das-zeitfenst",
-      "legacyKey": "German:Wir müssen das Zeitfenster für die Systemumstellung im Vorfeld mit dem Betriebsteam verbindlich abstimmen.",
-      "pairId": "20261001-04",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "work",
-      "tags": [
-        "work"
-      ],
-      "sentence": "Wir müssen das Zeitfenster für die Systemumstellung im Vorfeld mit dem Betriebsteam verbindlich abstimmen.",
-      "translation": "시스템 전환 작업 시간대를 운영팀과 사전에 확정적으로 조율해야 합니다.",
-      "cloze": "Zeitfenster",
-      "keyPoints": "Zeitfenster (작업 시간대), Systemumstellung (시스템 전환), abstimmen (조율하다)",
-      "vocabIds": [
-        "de-das-zeitfenster",
-        "de-die-systemumstellung"
-      ],
-      "date": "2026-10-01",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Wir müssen das Zeitfenster für die Systemumstellung im Vorfeld mit dem Betriebsteam verbindlich abstimmen.",
-      "Translation": "시스템 전환 작업 시간대를 운영팀과 사전에 확정적으로 조율해야 합니다.",
-      "Key Points": "Zeitfenster (작업 시간대), Systemumstellung (시스템 전환), abstimmen (조율하다)",
-      "Date": "2026-10-01"
-    },
-    {
-      "id": "s-de-20261001-05-ich-stelle-die-spezifika",
-      "legacyKey": "German:Ich stelle die Spezifikation der neuen Schnittstelle gleich ins Confluence; geben Sie mir Bescheid, falls Sie Fragen dazu haben.",
-      "pairId": "20261001-05",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Ich stelle die Spezifikation der neuen Schnittstelle gleich ins Confluence; geben Sie mir Bescheid, falls Sie Fragen dazu haben.",
-      "translation": "새 인터페이스 명세서를 곧 컨플루언스에 올려둘 테니, 관련해서 질문이 있으시면 알려주세요.",
-      "cloze": "Spezifikation",
-      "keyPoints": "Spezifikation (명세서), Bescheid geben (알려주다)",
-      "vocabIds": [
-        "de-die-spezifikation",
-        "de-die-schnittstelle"
-      ],
-      "date": "2026-10-01",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Ich stelle die Spezifikation der neuen Schnittstelle gleich ins Confluence; geben Sie mir Bescheid, falls Sie Fragen dazu haben.",
-      "Translation": "새 인터페이스 명세서를 곧 컨플루언스에 올려둘 테니, 관련해서 질문이 있으시면 알려주세요.",
-      "Key Points": "Spezifikation (명세서), Bescheid geben (알려주다)",
-      "Date": "2026-10-01"
     },
     {
       "id": "s-en-20261030-01-we-initiated-a-deploymen",

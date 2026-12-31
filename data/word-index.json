@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:16:24.850Z",
+  "updatedAt": "2026-12-31T03:28:10.285Z",
   "counts": {
-    "vocab": 880,
-    "sentences": 668,
-    "englishVocab": 387,
-    "germanVocab": 493
+    "vocab": 896,
+    "sentences": 678,
+    "englishVocab": 393,
+    "germanVocab": 503
   },
   "words": {
     "English": [
+      "packet loss rate",
+      "response time",
+      "window seat",
+      "bottle return machine",
+      "plot twist",
+      "off guard",
       "canary release",
       "overwhelmed",
       "balanced diet",
@@ -398,6 +404,16 @@
       "relaxing"
     ],
     "German": [
+      "die Paketverlustrate",
+      "die Stoßzeit",
+      "die Antwortzeit",
+      "erheblich",
+      "der Fensterplatz",
+      "der Schnellzug",
+      "der Pfandautomat",
+      "die Leergutflasche",
+      "die Handlung",
+      "überraschen",
       "die Sichtweise",
       "überfordert",
       "die Ernährung",
@@ -895,6 +911,56 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "We detected a high packet loss rate during peak hours."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "German",
+      "sentence": "Wir haben heute während der Stoßzeiten eine hohe Paketverlustrate festgestellt."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "The new index reduced the query response time significantly."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "German",
+      "sentence": "Der neue Index hat die Antwortzeit der Abfrage erheblich verkürzt."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "I reserved a window seat on the express train for our trip."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "German",
+      "sentence": "Ich habe für unsere Reise einen Fensterplatz im Schnellzug reserviert."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "Do not forget to put the empty bottles into the bottle return machine."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "German",
+      "sentence": "Vergiss nicht, die Leergutflaschen in den Pfandautomaten zu stecken."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "The unexpected plot twist in the story caught me completely off guard."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "German",
+      "sentence": "Die unerwartete Wendung der Handlung hat mich völlig überrascht."
+    },
+    {
       "date": "2026-12-30",
       "lang": "English",
       "sentence": "Let us check the metrics before proceeding with the canary release."
@@ -993,56 +1059,6 @@
       "date": "2026-12-28",
       "lang": "German",
       "sentence": "Eine Tasse warmer Tee am Morgen gibt mir einen angenehmen Energieschub für den Tag."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "English",
-      "sentence": "Taking a short afternoon nap restores my vitality and clears my mind."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "German",
-      "sentence": "Ein kurzes Nachmittagsschläfchen stellt meine Vitalität wieder her und klärt den Geist."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "English",
-      "sentence": "Gentle stretching exercises in the morning keep my joints flexible."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "German",
-      "sentence": "Sanfte Dehnübungen am Morgen halten meine Gelenke beweglich."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "English",
-      "sentence": "During dinner, the family loves to reminisce about old vacation trips."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "German",
-      "sentence": "Beim Abendessen schwelgt die Familie gerne in Erinnerungen an alte Urlaube."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "English",
-      "sentence": "Sharing housework makes evening conversations much more relaxed."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "German",
-      "sentence": "Das gemeinsame Aufteilen der Aufgaben beim Hausputz entlastet alle."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "English",
-      "sentence": "Next week's schedule focuses entirely on achieving our primary milestone."
-    },
-    {
-      "date": "2026-12-27",
-      "lang": "German",
-      "sentence": "Der Zeitplan für die nächste Woche konzentriert sich voll und ganz auf diesen Meilenstein."
     }
   ]
 }

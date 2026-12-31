@@ -1,5 +1,201 @@
 [
   {
+    "id": "s-en-20261231-01-we-detected-a-high-packe",
+    "legacyKey": "English:We detected a high packet loss rate during peak hours.",
+    "pairId": "20261231-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "performance",
+    "tags": [
+      "performance"
+    ],
+    "sentence": "We detected a high packet loss rate during peak hours.",
+    "translation": "우리는 오늘 피크 시간대 동안 높은 패킷 손실률을 감지했습니다.",
+    "cloze": "packet loss rate",
+    "keyPoints": "detect(감지하다)와 peak hours(피크 시간대)의 활용 표현.",
+    "vocabIds": [
+      "en-20261231-01-1"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-de-20261231-01-wir-haben-heute-waehrend",
+    "legacyKey": "German:Wir haben heute während der Stoßzeiten eine hohe Paketverlustrate festgestellt.",
+    "pairId": "20261231-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "performance",
+    "tags": [
+      "performance"
+    ],
+    "sentence": "Wir haben heute während der Stoßzeiten eine hohe Paketverlustrate festgestellt.",
+    "translation": "우리는 오늘 피크 시간대 동안 높은 패킷 손실률을 확인했습니다.",
+    "cloze": "Paketverlustrate",
+    "keyPoints": "während + Genitiv (während der Stoßzeiten) 구문 활용.",
+    "vocabIds": [
+      "de-20261231-01-2",
+      "de-20261231-01-3"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-en-20261231-02-the-new-index-reduced-th",
+    "legacyKey": "English:The new index reduced the query response time significantly.",
+    "pairId": "20261231-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "data_analysis",
+    "tags": [
+      "data_analysis"
+    ],
+    "sentence": "The new index reduced the query response time significantly.",
+    "translation": "새로운 인덱스가 쿼리 응답 시간을 상당 부분 줄였습니다.",
+    "cloze": "response time",
+    "keyPoints": "reduce(줄이다)와 significantly(상당히)의 결합.",
+    "vocabIds": [
+      "en-20261231-02-1"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-de-20261231-02-der-neue-index-hat-die-a",
+    "legacyKey": "German:Der neue Index hat die Antwortzeit der Abfrage erheblich verkürzt.",
+    "pairId": "20261231-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "data_analysis",
+    "tags": [
+      "data_analysis"
+    ],
+    "sentence": "Der neue Index hat die Antwortzeit der Abfrage erheblich verkürzt.",
+    "translation": "새 인덱스는 쿼리의 응답 시간을 크게 단축했습니다.",
+    "cloze": "Antwortzeit",
+    "keyPoints": "verkürzen(단축하다)과 erheblich(상당히/크게)의 표현.",
+    "vocabIds": [
+      "de-20261231-02-2",
+      "de-20261231-02-3"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-en-20261231-03-i-reserved-a-window-seat",
+    "legacyKey": "English:I reserved a window seat on the express train for our trip.",
+    "pairId": "20261231-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "travel",
+    "tags": [
+      "travel"
+    ],
+    "sentence": "I reserved a window seat on the express train for our trip.",
+    "translation": "나는 우리 여행을 위해 고속열차의 창가 좌석을 예약했어요.",
+    "cloze": "window seat",
+    "keyPoints": "reserve(예약하다)와 window seat(창가 좌석)의 조합.",
+    "vocabIds": [
+      "en-20261231-03-1"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-de-20261231-03-ich-habe-fuer-unsere-reis",
+    "legacyKey": "German:Ich habe für unsere Reise einen Fensterplatz im Schnellzug reserviert.",
+    "pairId": "20261231-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "travel",
+    "tags": [
+      "travel"
+    ],
+    "sentence": "Ich habe für unsere Reise einen Fensterplatz im Schnellzug reserviert.",
+    "translation": "나는 우리 여행을 위해 고속열차의 창가 자리를 예약했습니다.",
+    "cloze": "Fensterplatz",
+    "keyPoints": "für + Akkusativ 와 im Schnellzug (전치사 결합).",
+    "vocabIds": [
+      "de-20261231-03-2",
+      "de-20261231-03-3"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-en-20261231-04-do-not-forget-to-put-the",
+    "legacyKey": "English:Do not forget to put the empty bottles into the bottle return machine.",
+    "pairId": "20261231-04",
+    "lang": "English",
+    "level": "A2",
+    "topic": "shopping",
+    "tags": [
+      "shopping"
+    ],
+    "sentence": "Do not forget to put the empty bottles into the bottle return machine.",
+    "translation": "빈 병들을 반납기에 넣는 것을 잊지 마세요.",
+    "cloze": "bottle return machine",
+    "keyPoints": "forget to do(~할 것을 잊다) 패턴.",
+    "vocabIds": [
+      "en-20261231-04-1"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-de-20261231-04-vergiss-nicht-die-leerg",
+    "legacyKey": "German:Vergiss nicht, die Leergutflaschen in den Pfandautomaten zu stecken.",
+    "pairId": "20261231-04",
+    "lang": "German",
+    "level": "B1",
+    "topic": "shopping",
+    "tags": [
+      "shopping"
+    ],
+    "sentence": "Vergiss nicht, die Leergutflaschen in den Pfandautomaten zu stecken.",
+    "translation": "빈 병을 공병 반납기에 넣는 것을 잊지 마라.",
+    "cloze": "Pfandautomaten",
+    "keyPoints": "zu + Infinitiv 구문 및 Akkusativ (in den Pfandautomaten).",
+    "vocabIds": [
+      "de-20261231-04-2",
+      "de-20261231-04-3"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-en-20261231-05-the-unexpected-plot-twis",
+    "legacyKey": "English:The unexpected plot twist in the story caught me completely off guard.",
+    "pairId": "20261231-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "reading",
+    "tags": [
+      "reading"
+    ],
+    "sentence": "The unexpected plot twist in the story caught me completely off guard.",
+    "translation": "이야기 속 예상치 못한 줄거리 전개는 나를 완전히 방심하게 만들었다.",
+    "cloze": "plot twist",
+    "keyPoints": "catch off guard(방심하게 만들다, 허를 찌르다) 숙어.",
+    "vocabIds": [
+      "en-20261231-05-1",
+      "en-20261231-05-2"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-de-20261231-05-die-unerwartete-wendung",
+    "legacyKey": "German:Die unerwartete Wendung der Handlung hat mich völlig überrascht.",
+    "pairId": "20261231-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "reading",
+    "tags": [
+      "reading"
+    ],
+    "sentence": "Die unerwartete Wendung der Handlung hat mich völlig überrascht.",
+    "translation": "이야기의 예상치 못한 전개는 나를 완전히 놀라게 했다.",
+    "cloze": "Handlung",
+    "keyPoints": "Genitiv Ergänzung (der Handlung)와 überraschen 동사.",
+    "vocabIds": [
+      "de-20261231-05-3",
+      "de-20261231-05-4"
+    ],
+    "date": "2026-12-31"
+  },
+  {
     "id": "s-en-20261230-01-let-us-check-the-metrics",
     "legacyKey": "English:Let us check the metrics before proceeding with the canary release.",
     "pairId": "20261230-01",

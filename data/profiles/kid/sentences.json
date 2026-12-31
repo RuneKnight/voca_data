@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20261231-01-coco-opens-the-picnic-ba",
+    "legacyKey": "English:Coco opens the picnic basket for a tasty meal.",
+    "pairId": "kid-20261231-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "picnic",
+    "tags": [
+      "picnic"
+    ],
+    "sentence": "Coco opens the picnic basket for a tasty meal.",
+    "translation": "코코가 맛있는 식사를 위해 피크닉 바구니를 열어요.",
+    "cloze": "basket",
+    "keyPoints": "picnic basket과 tasty의 의미를 익혀보아요.",
+    "vocabIds": [
+      "en-basket",
+      "en-vocab-tasty-01"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-en-kid-20261231-02-coco-bites-a-juicy-orang",
+    "legacyKey": "English:Coco bites a juicy orange in the sun.",
+    "pairId": "kid-20261231-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "fruit",
+    "tags": [
+      "fruit"
+    ],
+    "sentence": "Coco bites a juicy orange in the sun.",
+    "translation": "코코가 햇살 아래서 과즙이 많은 오렌지를 한 입 베어 물어요.",
+    "cloze": "juicy",
+    "keyPoints": "orange와 juicy로 과일의 맛을 표현해봐요.",
+    "vocabIds": [
+      "en-vocab-orange-01",
+      "en-vocab-juicy-01"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "id": "s-en-kid-20261231-03-coco-and-his-pal-split-t",
+    "legacyKey": "English:Coco and his pal split the food and smile.",
+    "pairId": "kid-20261231-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "sharing",
+    "tags": [
+      "sharing"
+    ],
+    "sentence": "Coco and his pal split the food and smile.",
+    "translation": "코코와 친구는 음식을 나눠 먹고 미소 지어요.",
+    "cloze": "split",
+    "keyPoints": "친구와 함께 나누는 행동을 split으로 표현해요.",
+    "vocabIds": [
+      "en-vocab-split-01",
+      "en-share-smile"
+    ],
+    "date": "2026-12-31"
+  },
+  {
     "id": "s-en-kid-20261230-01-coco-sees-a-white-rabbit",
     "legacyKey": "English:Coco sees a white rabbit hop on the grass.",
     "pairId": "kid-20261230-01",

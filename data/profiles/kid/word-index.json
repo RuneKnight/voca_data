@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:16:42.026Z",
+  "updatedAt": "2026-12-31T03:32:11.086Z",
   "counts": {
-    "vocab": 184,
-    "sentences": 108,
-    "englishVocab": 184,
+    "vocab": 188,
+    "sentences": 111,
+    "englishVocab": 188,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "tasty",
+      "orange",
+      "juicy",
+      "split",
       "rabbit",
       "hop",
       "plant",
@@ -198,6 +202,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "Coco opens the picnic basket for a tasty meal."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "Coco bites a juicy orange in the sun."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "Coco and his pal split the food and smile."
+    },
+    {
       "date": "2026-12-30",
       "lang": "English",
       "sentence": "Coco sees a white rabbit hop on the grass."
@@ -331,21 +350,6 @@
       "date": "2026-12-20",
       "lang": "English",
       "sentence": "Coco says you are welcome with a nice smile."
-    },
-    {
-      "date": "2026-12-19",
-      "lang": "English",
-      "sentence": "Coco sees a big bear eat candy."
-    },
-    {
-      "date": "2026-12-19",
-      "lang": "English",
-      "sentence": "Coco counts four purple shoes."
-    },
-    {
-      "date": "2026-12-19",
-      "lang": "English",
-      "sentence": "Coco shakes a toy drum."
     }
   ]
 }

@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:16:33.588Z",
+  "updatedAt": "2026-12-31T03:32:05.640Z",
   "counts": {
-    "vocab": 212,
-    "sentences": 108,
-    "englishVocab": 212,
+    "vocab": 221,
+    "sentences": 111,
+    "englishVocab": 221,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "gift-wrap",
+      "souvenir",
+      "extra fee",
+      "stay awake",
+      "midnight",
+      "countdown",
+      "flip through",
+      "bring back",
+      "precious",
       "recommendation",
       "allergy",
       "motivation",
@@ -226,6 +235,21 @@
   },
   "recentSentences": [
     {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "Could you please gift-wrap this souvenir, and does it require an extra fee?"
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "Let's stay awake until midnight so we can watch the exciting countdown together."
+    },
+    {
+      "date": "2026-12-31",
+      "lang": "English",
+      "sentence": "Flipping through our family albums always brings back such precious moments from the past year."
+    },
+    {
       "date": "2026-12-30",
       "lang": "English",
       "sentence": "Could you give me a recommendation and let me know if it contains any nuts?"
@@ -359,21 +383,6 @@
       "date": "2026-12-20",
       "lang": "English",
       "sentence": "Once you get used to the daily routine, organizing everything becomes a piece of cake."
-    },
-    {
-      "date": "2026-12-19",
-      "lang": "English",
-      "sentence": "Could you please tell me what your signature dish is today?"
-    },
-    {
-      "date": "2026-12-19",
-      "lang": "English",
-      "sentence": "How about planning a spontaneous getaway for this weekend?"
-    },
-    {
-      "date": "2026-12-19",
-      "lang": "English",
-      "sentence": "I really appreciate hearing your unique perspective on this matter."
     }
   ]
 }
