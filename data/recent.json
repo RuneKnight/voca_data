@@ -1,6 +1,286 @@
 {
-  "cutoffIso": "2026-10-02",
+  "cutoffIso": "2026-10-03",
   "vocab": [
+    {
+      "id": "en-action-item",
+      "legacyKey": "English:action item",
+      "lang": "English",
+      "level": "B1",
+      "word": "action item",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "실행 과제, 조치 항목",
+      "example": "We assigned each action item to a team member.",
+      "tags": [
+        "work",
+        "meeting"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-01"
+    },
+    {
+      "id": "de-massnahme",
+      "legacyKey": "German:die Maßnahme",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Maßnahme",
+      "pos": "noun",
+      "posDetail": "Feminin (die Maßnahmen)",
+      "gender": "die",
+      "plural": "die Maßnahmen",
+      "meaning": "조치, 대책, 실행 과제",
+      "example": "Wir müssen konkrete Maßnahmen ergreifen.",
+      "tags": [
+        "work",
+        "meeting"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-01"
+    },
+    {
+      "id": "de-arbeitslast",
+      "legacyKey": "German:die Arbeitslast",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Arbeitslast",
+      "pos": "noun",
+      "posDetail": "Feminin (die Arbeitslasten)",
+      "gender": "die",
+      "plural": "die Arbeitslasten",
+      "meaning": "업무 부담, 작업 부하",
+      "example": "Die Arbeitslast ist im Quartal gestiegen.",
+      "tags": [
+        "work",
+        "office"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-02"
+    },
+    {
+      "id": "de-verteilen",
+      "legacyKey": "German:verteilen",
+      "lang": "German",
+      "level": "B1",
+      "word": "verteilen",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "나누다, 분배하다",
+      "example": "Wir verteilen die Aufgaben gleichmäßig.",
+      "tags": [
+        "work",
+        "management"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-02"
+    },
+    {
+      "id": "en-flea-market",
+      "legacyKey": "English:flea market",
+      "lang": "English",
+      "level": "A2",
+      "word": "flea market",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "벼룩시장",
+      "example": "We bought vintage mugs at the flea market.",
+      "tags": [
+        "weekend",
+        "shopping"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-03"
+    },
+    {
+      "id": "en-stock-up",
+      "legacyKey": "English:stock up",
+      "lang": "English",
+      "level": "B1",
+      "word": "stock up",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "비축하다, 채워 두다",
+      "example": "Let's stock up on fresh vegetables.",
+      "tags": [
+        "weekend",
+        "shopping"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-03"
+    },
+    {
+      "id": "de-flohmarkt",
+      "legacyKey": "German:der Flohmarkt",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Flohmarkt",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Flohmärkte)",
+      "gender": "der",
+      "plural": "die Flohmärkte",
+      "meaning": "벼룩시장",
+      "example": "Am Sonntag gehen wir auf den Flohmarkt.",
+      "tags": [
+        "weekend",
+        "shopping"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-03"
+    },
+    {
+      "id": "de-eindecken",
+      "legacyKey": "German:sich eindecken",
+      "lang": "German",
+      "level": "B2",
+      "word": "sich eindecken",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "~을 넉넉히 사두다, 비축하다",
+      "example": "Wir decken uns mit Obst ein.",
+      "tags": [
+        "weekend",
+        "shopping"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-03"
+    },
+    {
+      "id": "en-herbal-tea",
+      "legacyKey": "English:herbal tea",
+      "lang": "English",
+      "level": "A2",
+      "word": "herbal tea",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "허브차",
+      "example": "She brewed a cup of herbal tea.",
+      "tags": [
+        "weekend",
+        "drink"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-04"
+    },
+    {
+      "id": "de-abschalten",
+      "legacyKey": "German:abschalten",
+      "lang": "German",
+      "level": "B1",
+      "word": "abschalten",
+      "pos": "verb",
+      "posDetail": "Verb",
+      "gender": null,
+      "plural": null,
+      "meaning": "(스위치를 끄듯) 휴식하다, 생각을 비우다",
+      "example": "Am Wochenende kann ich gut abschalten.",
+      "tags": [
+        "weekend",
+        "wellness"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-04"
+    },
+    {
+      "id": "en-elevation",
+      "legacyKey": "English:elevation",
+      "lang": "English",
+      "level": "B1",
+      "word": "elevation",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "고도, 해발 높이, 상승 고도",
+      "example": "The elevation gain made the ride challenging.",
+      "tags": [
+        "cycling",
+        "travel"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-05"
+    },
+    {
+      "id": "en-cycle-path",
+      "legacyKey": "English:cycle path",
+      "lang": "English",
+      "level": "A2",
+      "word": "cycle path",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "자전거 전용 도로",
+      "example": "We rode along the riverside cycle path.",
+      "tags": [
+        "cycling",
+        "outdoor"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-05"
+    },
+    {
+      "id": "de-hoehenmeter",
+      "legacyKey": "German:der Höhenmeter",
+      "lang": "German",
+      "level": "B2",
+      "word": "der Höhenmeter",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Höhenmeter)",
+      "gender": "der",
+      "plural": "die Höhenmeter",
+      "meaning": "상승 고도(미터 단위)",
+      "example": "Die Tour hat über achthundert Höhenmeter.",
+      "tags": [
+        "cycling",
+        "sports"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-05"
+    },
+    {
+      "id": "de-radweg",
+      "legacyKey": "German:der Radweg",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Radweg",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Radwege)",
+      "gender": "der",
+      "plural": "die Radwege",
+      "meaning": "자전거 도로",
+      "example": "Der Radweg führt direkt am Fluss entlang.",
+      "tags": [
+        "cycling",
+        "transport"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-01",
+      "pairId": "20270101-05"
+    },
     {
       "id": "en-20261231-01-1",
       "legacyKey": "English:packet loss rate",
@@ -14483,438 +14763,6 @@
       "Date": "2026-10-05"
     },
     {
-      "id": "en-drill",
-      "legacyKey": "English:drill",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "drill",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "훈련, 예행연습",
-      "example": "recovery drill",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "drill",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "훈련, 예행연습",
-      "Collocation / Example": "recovery drill",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "en-inactivity",
-      "legacyKey": "English:inactivity",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "inactivity",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "유휴 상태, 활동 정지",
-      "example": "session inactivity",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "inactivity",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "유휴 상태, 활동 정지",
-      "Collocation / Example": "session inactivity",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "en-ingestion",
-      "legacyKey": "English:ingestion",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "ingestion",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "데이터 인입, 수집",
-      "example": "data ingestion",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "ingestion",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "데이터 인입, 수집",
-      "Collocation / Example": "data ingestion",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "en-freeze",
-      "legacyKey": "English:freeze",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "freeze",
-      "posDetail": "Noun/Verb",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "동결, 중단; 얼리다",
-      "example": "deployment freeze",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "freeze",
-      "Part of Speech / Gender": "Noun/Verb",
-      "Meaning": "동결, 중단; 얼리다",
-      "Collocation / Example": "deployment freeze",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "en-failover",
-      "legacyKey": "English:failover",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "failover",
-      "posDetail": "Noun",
-      "pos": "noun",
-      "gender": null,
-      "plural": null,
-      "meaning": "장애 대체 작동, 복구",
-      "example": "failover mechanisms",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "failover",
-      "Part of Speech / Gender": "Noun",
-      "Meaning": "장애 대체 작동, 복구",
-      "Collocation / Example": "failover mechanisms",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "en-hand-over",
-      "legacyKey": "English:hand over",
-      "lang": "English",
-      "level": "A2-B1",
-      "word": "hand over",
-      "posDetail": "Phrasal Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "인계하다, 넘겨주다",
-      "example": "hand over duties",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "English",
-      "Level": "A2-B1",
-      "Word/Phrase": "hand over",
-      "Part of Speech / Gender": "Phrasal Verb",
-      "Meaning": "인계하다, 넘겨주다",
-      "Collocation / Example": "hand over duties",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-die-notfalluebung",
-      "legacyKey": "German:die Notfallübung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Notfallübung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "재해 복구 훈련, 비상 훈련",
-      "example": "Notfallübung durchführen",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Notfallübung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "재해 복구 훈련, 비상 훈련",
-      "Collocation / Example": "Notfallübung durchführen",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-der-release-stopp",
-      "legacyKey": "German:der Release-Stopp",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "der Release-Stopp",
-      "posDetail": "Maskulin (-s)",
-      "pos": "noun",
-      "gender": "der",
-      "plural": "-s",
-      "meaning": "배포 동결, 배포 중단",
-      "example": "strikter Release-Stopp",
-      "tags": [
-        "dev"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "der Release-Stopp",
-      "Part of Speech / Gender": "Maskulin (-s)",
-      "Meaning": "배포 동결, 배포 중단",
-      "Collocation / Example": "strikter Release-Stopp",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-das-speichermedium",
-      "legacyKey": "German:das Speichermedium",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "das Speichermedium",
-      "posDetail": "Neutrum (die Speichermedien)",
-      "pos": "noun",
-      "gender": "das",
-      "plural": "die Speichermedien",
-      "meaning": "저장 매체, 스토리지",
-      "example": "redundante Medien",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "das Speichermedium",
-      "Part of Speech / Gender": "Neutrum (die Speichermedien)",
-      "Meaning": "저장 매체, 스토리지",
-      "Collocation / Example": "redundante Medien",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-der-datenverlust",
-      "legacyKey": "German:der Datenverlust",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "der Datenverlust",
-      "posDetail": "Maskulin (-e)",
-      "pos": "noun",
-      "gender": "der",
-      "plural": "-e",
-      "meaning": "데이터 유실, 손실",
-      "example": "Datenverluste vermeiden",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "der Datenverlust",
-      "Part of Speech / Gender": "Maskulin (-e)",
-      "Meaning": "데이터 유실, 손실",
-      "Collocation / Example": "Datenverluste vermeiden",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-der-bereitschaftsdienst",
-      "legacyKey": "German:der Bereitschaftsdienst",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "der Bereitschaftsdienst",
-      "posDetail": "Maskulin (-e)",
-      "pos": "noun",
-      "gender": "der",
-      "plural": "-e",
-      "meaning": "당직, 대기 근무 (온콜)",
-      "example": "im Bereitschaftsdienst",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "der Bereitschaftsdienst",
-      "Part of Speech / Gender": "Maskulin (-e)",
-      "Meaning": "당직, 대기 근무 (온콜)",
-      "Collocation / Example": "im Bereitschaftsdienst",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-die-trennung",
-      "legacyKey": "German:die Trennung",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "die Trennung",
-      "posDetail": "Feminin (-en)",
-      "pos": "noun",
-      "gender": "die",
-      "plural": "-en",
-      "meaning": "종료, 차단, 분리",
-      "example": "automatische Trennung",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "die Trennung",
-      "Part of Speech / Gender": "Feminin (-en)",
-      "Meaning": "종료, 차단, 분리",
-      "Collocation / Example": "automatische Trennung",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-stoerungsfrei",
-      "legacyKey": "German:störungsfrei",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "störungsfrei",
-      "posDetail": "Adjektiv",
-      "pos": "adj",
-      "gender": null,
-      "plural": null,
-      "meaning": "장애 없는, 무탈한",
-      "example": "störungsfreier Betrieb",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "störungsfrei",
-      "Part of Speech / Gender": "Adjektiv",
-      "Meaning": "장애 없는, 무탈한",
-      "Collocation / Example": "störungsfreier Betrieb",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-unmittelbar",
-      "legacyKey": "German:unmittelbar",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "unmittelbar",
-      "posDetail": "Adjektiv/Adverb",
-      "pos": "adj",
-      "gender": null,
-      "plural": null,
-      "meaning": "즉각적인; 곧바로",
-      "example": "unmittelbar reagieren",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "unmittelbar",
-      "Part of Speech / Gender": "Adjektiv/Adverb",
-      "Meaning": "즉각적인; 곧바로",
-      "Collocation / Example": "unmittelbar reagieren",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-persistieren",
-      "legacyKey": "German:persistieren",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "persistieren",
-      "posDetail": "Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "영구 저장하다, 지속화하다",
-      "example": "Daten persistieren",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "persistieren",
-      "Part of Speech / Gender": "Verb",
-      "Meaning": "영구 저장하다, 지속화하다",
-      "Collocation / Example": "Daten persistieren",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "de-belasten",
-      "legacyKey": "German:belasten",
-      "lang": "German",
-      "level": "B1-B2",
-      "word": "belasten",
-      "posDetail": "Verb",
-      "pos": "verb",
-      "gender": null,
-      "plural": null,
-      "meaning": "부담을 주다, 부하를 걸다",
-      "example": "Systeme belasten",
-      "tags": [
-        "daily"
-      ],
-      "reviewStatus": "New",
-      "date": "2026-10-02",
-      "pairId": null,
-      "Language": "German",
-      "Level": "B1-B2",
-      "Word/Phrase": "belasten",
-      "Part of Speech / Gender": "Verb",
-      "Meaning": "부담을 주다, 부하를 걸다",
-      "Collocation / Example": "Systeme belasten",
-      "Review Status": "New",
-      "Date": "2026-10-02"
-    },
-    {
       "id": "en-integrity",
       "legacyKey": "English:integrity",
       "lang": "English",
@@ -15375,6 +15223,206 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20270101-01-in-today-s-sprint-retros",
+      "legacyKey": "English:In today's sprint retrospective, we identified the main bottleneck and defined three clear action items for next week.",
+      "pairId": "20270101-01",
+      "lang": "English",
+      "level": "B1",
+      "topic": "retro",
+      "tags": [
+        "retro"
+      ],
+      "sentence": "In today's sprint retrospective, we identified the main bottleneck and defined three clear action items for next week.",
+      "translation": "오늘 스프린트 회고에서 우리는 주요 병목 요인을 확인하고 다음 주를 위한 세 가지 명확한 실행 과제를 정의했습니다.",
+      "cloze": "bottleneck",
+      "keyPoints": "identify와 define의 병렬 구조, 'action item'은 업무에서 구체적 실행 과제를 가리킴",
+      "vocabIds": [
+        "en-action-item",
+        "en-bottleneck"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-de-20270101-01-in-der-heutigen-sprint-r",
+      "legacyKey": "German:In der heutigen Sprint-Retrospektive haben wir den zentralen Engpass identifiziert und drei konkrete Maßnahmen für die nächste Woche festgelegt.",
+      "pairId": "20270101-01",
+      "lang": "German",
+      "level": "B2",
+      "topic": "retro",
+      "tags": [
+        "retro"
+      ],
+      "sentence": "In der heutigen Sprint-Retrospektive haben wir den zentralen Engpass identifiziert und drei konkrete Maßnahmen für die nächste Woche festgelegt.",
+      "translation": "오늘 스프린트 회고에서 우리는 핵심 병목 구간을 식별하고 다음 주를 위한 세 가지 구체적 조치를 확정했습니다.",
+      "cloze": "Engpass",
+      "keyPoints": "festlegen(확정하다) 분리동사의 현재완료 완료형(festgelegt), 남성 4격 den zentralen Engpass",
+      "vocabIds": [
+        "de-massnahme",
+        "de-der-engpass"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-en-20270101-02-to-prevent-overtime-we",
+      "legacyKey": "English:To prevent overtime, we should realistically assess our workload before we allocate the new project tickets.",
+      "pairId": "20270101-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "planning",
+      "tags": [
+        "planning"
+      ],
+      "sentence": "To prevent overtime, we should realistically assess our workload before we allocate the new project tickets.",
+      "translation": "야근을 방지하기 위해 새로운 프로젝트 티켓을 배분하기 전에 작업량을 현실적으로 평가해야 합니다.",
+      "cloze": "workload",
+      "keyPoints": "To prevent 부정사 목적 표현, 접속사 before 절의 현재시제 사용",
+      "vocabIds": [
+        "en-workload",
+        "en-allocate"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-de-20270101-02-um-ueberstunden-zu-vermei",
+      "legacyKey": "German:Um Überstunden zu vermeiden, sollten wir die anfallende Arbeitslast realistisch einschätzen, bevor wir die neuen Projekttickets verteilen.",
+      "pairId": "20270101-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "planning",
+      "tags": [
+        "planning"
+      ],
+      "sentence": "Um Überstunden zu vermeiden, sollten wir die anfallende Arbeitslast realistisch einschätzen, bevor wir die neuen Projekttickets verteilen.",
+      "translation": "초과 근무를 방지하기 위해 새 프로젝트 티켓들을 분배하기 전에 발생할 업무 부하를 현실적으로 가늠해야 합니다.",
+      "cloze": "Arbeitslast",
+      "keyPoints": "Um... zu 부정사 구조(목적), bevor 종속접속사 후치 어순, 접속법 2식 sollten의 완곡한 제안",
+      "vocabIds": [
+        "de-arbeitslast",
+        "de-verteilen"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-en-20270101-03-on-saturday-morning-i-w",
+      "legacyKey": "English:On Saturday morning, I will visit the local flea market and then stock up on groceries for the upcoming week.",
+      "pairId": "20270101-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "groceries",
+      "tags": [
+        "groceries"
+      ],
+      "sentence": "On Saturday morning, I will visit the local flea market and then stock up on groceries for the upcoming week.",
+      "translation": "토요일 아침에 나는 동네 벼룩시장을 방문한 뒤 다가오는 주를 위해 식료품을 넉넉히 사둘 것입니다.",
+      "cloze": "stock up",
+      "keyPoints": "시간 표현 On Saturday morning 도치와 등위접속사 and 뒤의 동사 원형 병렬",
+      "vocabIds": [
+        "en-flea-market",
+        "en-stock-up"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-de-20270101-03-am-samstagvormittag-besu",
+      "legacyKey": "German:Am Samstagvormittag besuche ich den örtlichen Flohmarkt und decke mich anschließend mit Vorräten für die kommende Woche ein.",
+      "pairId": "20270101-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "groceries",
+      "tags": [
+        "groceries"
+      ],
+      "sentence": "Am Samstagvormittag besuche ich den örtlichen Flohmarkt und decke mich anschließend mit Vorräten für die kommende Woche ein.",
+      "translation": "토요일 오전에는 지역 벼룩시장을 둘러보고 그 후 다가오는 주를 위한 식료품을 넉넉히 장만할 것입니다.",
+      "cloze": "Flohmarkt",
+      "keyPoints": "sich eindecken mit (+3격) 숙어 표현, 분리전철 ein-의 문미 배치",
+      "vocabIds": [
+        "de-flohmarkt",
+        "de-eindecken"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-en-20270101-04-i-want-to-properly-unwin",
+      "legacyKey": "English:I want to properly unwind this evening, so I turned off all phone notifications and brewed some warm herbal tea.",
+      "pairId": "20270101-04",
+      "lang": "English",
+      "level": "B1",
+      "topic": "relaxation",
+      "tags": [
+        "relaxation"
+      ],
+      "sentence": "I want to properly unwind this evening, so I turned off all phone notifications and brewed some warm herbal tea.",
+      "translation": "오늘 저녁에는 제대로 긴장을 풀고 싶어서 휴대전화 알림을 모두 끄고 따뜻한 허브차를 우렸습니다.",
+      "cloze": "unwind",
+      "keyPoints": "결과 접속사 so를 통한 문장 연결, brew(차를 우리다)의 과거형 brewed",
+      "vocabIds": [
+        "en-unwind",
+        "en-herbal-tea"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-de-20270101-04-um-heute-abend-richtig-a",
+      "legacyKey": "German:Um heute Abend richtig abzuschalten, habe ich sämtliche Benachrichtigungen stummgeschaltet und mir einen warmen Kräutertee aufgebrüht.",
+      "pairId": "20270101-04",
+      "lang": "German",
+      "level": "B2",
+      "topic": "relaxation",
+      "tags": [
+        "relaxation"
+      ],
+      "sentence": "Um heute Abend richtig abzuschalten, habe ich sämtliche Benachrichtigungen stummgeschaltet und mir einen warmen Kräutertee aufgebrüht.",
+      "translation": "오늘 저녁 제대로 휴식을 취하기 위해 모든 알림을 무음 처리하고 따뜻한 허브차를 직접 우려냈습니다.",
+      "cloze": "abzuschalten",
+      "keyPoints": "sämtliche(모든, 전격) 형용사 어미변화, stummschalten 및 aufbrühen의 현재완료 조합",
+      "vocabIds": [
+        "de-abschalten",
+        "de-der-kraeutertee"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-en-20270101-05-even-though-this-scenic",
+      "legacyKey": "English:Even though this scenic cycle path has considerable elevation, the picturesque mountain view makes every climb worthwhile.",
+      "pairId": "20270101-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "Even though this scenic cycle path has considerable elevation, the picturesque mountain view makes every climb worthwhile.",
+      "translation": "비록 이 경치 좋은 자전거 도로가 상당한 고도 상승을 요구하지만, 그림 같은 산 전망이 모든 오르막을 가치 있게 만듭니다.",
+      "cloze": "cycle path",
+      "keyPoints": "Even though 양보 부사절, make + 목적어 + worthwhile(형용사 보어) 구문",
+      "vocabIds": [
+        "en-elevation",
+        "en-cycle-path"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "s-de-20270101-05-obwohl-dieser-malerische",
+      "legacyKey": "German:Obwohl dieser malerische Radweg beachtliche Höhenmeter aufweist, entlohnt der malerische Bergblick für jede anstrengende Steigung.",
+      "pairId": "20270101-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "Obwohl dieser malerische Radweg beachtliche Höhenmeter aufweist, entlohnt der malerische Bergblick für jede anstrengende Steigung.",
+      "translation": "비록 이 그림 같은 자전거길이 상당한 고도 차이를 지니고 있지만, 수려한 산세 조망은 힘든 오르막마다 충분한 보상을 안겨줍니다.",
+      "cloze": "Höhenmeter",
+      "keyPoints": "Obwohl 종속접속사 절의 동사 후치(aufweist), entlohnen für (+4격) 보답하다/보상하다 구문",
+      "vocabIds": [
+        "de-hoehenmeter",
+        "de-radweg"
+      ],
+      "date": "2027-01-01"
+    },
     {
       "id": "s-en-20261231-01-we-detected-a-high-packe",
       "legacyKey": "English:We detected a high packet loss rate during peak hours.",
@@ -25905,267 +25953,6 @@
       "Translation": "새 릴리스를 위한 로컬 설정을 세팅하고 있습니다. 환경 변수가 누락된 경우 제게 알려주세요.",
       "Key Points": "lokale Konfiguration (로컬 설정), einrichten (세팅하다), Umgebungsvariable (환경 변수)",
       "Date": "2026-10-05"
-    },
-    {
-      "id": "s-en-20261002-01-we-scheduled-a-simulated",
-      "legacyKey": "English:We scheduled a simulated disaster recovery drill to verify automated failover before the market opens on Monday.",
-      "pairId": "20261002-01",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "We scheduled a simulated disaster recovery drill to verify automated failover before the market opens on Monday.",
-      "translation": "월요일 개장 전에 자동 장애 복구를 검증하기 위해 모의 재해 복구 훈련을 계획했습니다.",
-      "cloze": "disaster recovery drill",
-      "keyPoints": "disaster recovery drill (재해 복구 훈련), failover (장애 복구)",
-      "vocabIds": [
-        "en-drill",
-        "en-failover"
-      ],
-      "date": "2026-10-02",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "We scheduled a simulated disaster recovery drill to verify automated failover before the market opens on Monday.",
-      "Translation": "월요일 개장 전에 자동 장애 복구를 검증하기 위해 모의 재해 복구 훈련을 계획했습니다.",
-      "Key Points": "disaster recovery drill (재해 복구 훈련), failover (장애 복구)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-en-20261002-02-all-administrative-remot",
-      "legacyKey": "English:All administrative remote sessions to the core banking cluster will automatically disconnect after fifteen minutes of inactivity.",
-      "pairId": "20261002-02",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "All administrative remote sessions to the core banking cluster will automatically disconnect after fifteen minutes of inactivity.",
-      "translation": "계정계 클러스터에 대한 모든 관리자 원격 세션은 15분간 유휴 상태가 지속되면 자동으로 연결이 종료됩니다.",
-      "cloze": "inactivity",
-      "keyPoints": "administrative session (관리자 세션), inactivity (유휴 상태)",
-      "vocabIds": [
-        "en-inactivity",
-        "en-core"
-      ],
-      "date": "2026-10-02",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "All administrative remote sessions to the core banking cluster will automatically disconnect after fifteen minutes of inactivity.",
-      "Translation": "계정계 클러스터에 대한 모든 관리자 원격 세션은 15분간 유휴 상태가 지속되면 자동으로 연결이 종료됩니다.",
-      "Key Points": "administrative session (관리자 세션), inactivity (유휴 상태)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-en-20261002-03-the-payment-ingestion-pi",
-      "legacyKey": "English:The payment ingestion pipeline writes raw transaction records to persistent disks to prevent data loss during power outages.",
-      "pairId": "20261002-03",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "The payment ingestion pipeline writes raw transaction records to persistent disks to prevent data loss during power outages.",
-      "translation": "결제 인입 파이프라인은 정전 시 데이터 유실을 방지하기 위해 원시 트랜잭션 기록을 영구 디스크에 직접 기록합니다.",
-      "cloze": "ingestion pipeline",
-      "keyPoints": "ingestion pipeline (인입 파이프라인), power outage (정전)",
-      "vocabIds": [
-        "en-ingestion",
-        "en-pipeline"
-      ],
-      "date": "2026-10-02",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "The payment ingestion pipeline writes raw transaction records to persistent disks to prevent data loss during power outages.",
-      "Translation": "결제 인입 파이프라인은 정전 시 데이터 유실을 방지하기 위해 원시 트랜잭션 기록을 영구 디스크에 직접 기록합니다.",
-      "Key Points": "ingestion pipeline (인입 파이프라인), power outage (정전)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-en-20261002-04-we-are-entering-a-releas",
-      "legacyKey": "English:We are entering a release freeze this afternoon, so only critical security patches can be deployed until next week.",
-      "pairId": "20261002-04",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "We are entering a release freeze this afternoon, so only critical security patches can be deployed until next week.",
-      "translation": "오늘 오후부터 릴리즈 동결에 들어가므로, 다음 주까지는 긴급 보안 패치만 배포될 수 있습니다.",
-      "cloze": "release freeze",
-      "keyPoints": "release freeze (배포 동결), critical security patches (긴급 보안 패치)",
-      "vocabIds": [
-        "en-freeze",
-        "en-patch",
-        "en-critical"
-      ],
-      "date": "2026-10-02",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "We are entering a release freeze this afternoon, so only critical security patches can be deployed until next week.",
-      "Translation": "오늘 오후부터 릴리즈 동결에 들어가므로, 다음 주까지는 긴급 보안 패치만 배포될 수 있습니다.",
-      "Key Points": "release freeze (배포 동결), critical security patches (긴급 보안 패치)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-en-20261002-05-let-s-double-check-the-m",
-      "legacyKey": "English:Let's double-check the monitoring dashboards and hand over all pending tickets before heading out for the weekend.",
-      "pairId": "20261002-05",
-      "lang": "English",
-      "level": "A2-B1",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Let's double-check the monitoring dashboards and hand over all pending tickets before heading out for the weekend.",
-      "translation": "주말 퇴근 전에 모니터링 대시보드를 재확인하고 미결 티켓들을 모두 인계합시다.",
-      "cloze": "double",
-      "keyPoints": "double-check (재확인하다), hand over (인계하다)",
-      "vocabIds": [
-        "en-hand-over",
-        "en-pending"
-      ],
-      "date": "2026-10-02",
-      "Language": "English",
-      "Level": "A2-B1",
-      "Sentence": "Let's double-check the monitoring dashboards and hand over all pending tickets before heading out for the weekend.",
-      "Translation": "주말 퇴근 전에 모니터링 대시보드를 재확인하고 미결 티켓들을 모두 인계합시다.",
-      "Key Points": "double-check (재확인하다), hand over (인계하다)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-de-20261002-01-um-die-ausfallsicherheit",
-      "legacyKey": "German:Um die Ausfallsicherheit zu gewährleisten, führen wir heute Abend eine Notfallübung für das Kernbankensystem durch.",
-      "pairId": "20261002-01",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Um die Ausfallsicherheit zu gewährleisten, führen wir heute Abend eine Notfallübung für das Kernbankensystem durch.",
-      "translation": "고가용성을 보장하기 위해, 우리는 오늘 저녁 계정계 시스템에 대한 재해 복구 모의 훈련을 실시합니다.",
-      "cloze": "Ausfallsicherheit",
-      "keyPoints": "Ausfallsicherheit (고가용성), Notfallübung (재해 복구 훈련), durchführen (실시하다)",
-      "vocabIds": [
-        "de-die-notfalluebung",
-        "de-die-ausfallsicherheit",
-        "de-der-notfall",
-        "de-das-kernbankensystem",
-        "de-gewaehrleisten"
-      ],
-      "date": "2026-10-02",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Um die Ausfallsicherheit zu gewährleisten, führen wir heute Abend eine Notfallübung für das Kernbankensystem durch.",
-      "Translation": "고가용성을 보장하기 위해, 우리는 오늘 저녁 계정계 시스템에 대한 재해 복구 모의 훈련을 실시합니다.",
-      "Key Points": "Ausfallsicherheit (고가용성), Notfallübung (재해 복구 훈련), durchführen (실시하다)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-de-20261002-02-nach-zehn-minuten-ohne-a",
-      "legacyKey": "German:Nach zehn Minuten ohne Aktivität wird die Verbindung zur Datenbankkonsole aus Sicherheitsgründen automatisch getrennt.",
-      "pairId": "20261002-02",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Nach zehn Minuten ohne Aktivität wird die Verbindung zur Datenbankkonsole aus Sicherheitsgründen automatisch getrennt.",
-      "translation": "보안상의 이유로 데이터베이스 콘솔에 대한 연결은 10분 동안 활동이 없으면 자동으로 종료됩니다.",
-      "cloze": "aus Sicherheitsgründen",
-      "keyPoints": "aus Sicherheitsgründen (보안상의 이유로), getrennt werden (종료되다)",
-      "vocabIds": [],
-      "date": "2026-10-02",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Nach zehn Minuten ohne Aktivität wird die Verbindung zur Datenbankkonsole aus Sicherheitsgründen automatisch getrennt.",
-      "Translation": "보안상의 이유로 데이터베이스 콘솔에 대한 연결은 10분 동안 활동이 없으면 자동으로 종료됩니다.",
-      "Key Points": "aus Sicherheitsgründen (보안상의 이유로), getrennt werden (종료되다)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-de-20261002-03-zur-vermeidung-von-daten",
-      "legacyKey": "German:Zur Vermeidung von Datenverlusten werden alle Zahlungsnachrichten unmittelbar auf redundanten Speichermedien persistiert.",
-      "pairId": "20261002-03",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Zur Vermeidung von Datenverlusten werden alle Zahlungsnachrichten unmittelbar auf redundanten Speichermedien persistiert.",
-      "translation": "데이터 유실을 방지하기 위해 모든 결제 메시지는 이중화된 저장 매체에 즉시 영구 저장됩니다.",
-      "cloze": "Datenverlust",
-      "keyPoints": "Datenverlust (데이터 유실), persistieren (영구 저장하다)",
-      "vocabIds": [
-        "de-der-datenverlust",
-        "de-unmittelbar"
-      ],
-      "date": "2026-10-02",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Zur Vermeidung von Datenverlusten werden alle Zahlungsnachrichten unmittelbar auf redundanten Speichermedien persistiert.",
-      "Translation": "데이터 유실을 방지하기 위해 모든 결제 메시지는 이중화된 저장 매체에 즉시 영구 저장됩니다.",
-      "Key Points": "Datenverlust (데이터 유실), persistieren (영구 저장하다)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-de-20261002-04-ab-vierzehn-uhr-gilt-ein",
-      "legacyKey": "German:Ab vierzehn Uhr gilt ein strikter Release-Stopp, damit der Wochenend-Bereitschaftsdienst nicht durch unvorhergesehene Fehler belastet wird.",
-      "pairId": "20261002-04",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "dev",
-      "tags": [
-        "dev"
-      ],
-      "sentence": "Ab vierzehn Uhr gilt ein strikter Release-Stopp, damit der Wochenend-Bereitschaftsdienst nicht durch unvorhergesehene Fehler belastet wird.",
-      "translation": "주말 당직 대기조가 예기치 못한 오류로 부담을 겪지 않도록 14시부터 엄격한 배포 동결이 적용됩니다.",
-      "cloze": "Release",
-      "keyPoints": "Release-Stopp (배포 동결), Bereitschaftsdienst (당직 대기조)",
-      "vocabIds": [
-        "de-der-release-stopp",
-        "de-der-bereitschaftsdienst"
-      ],
-      "date": "2026-10-02",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Ab vierzehn Uhr gilt ein strikter Release-Stopp, damit der Wochenend-Bereitschaftsdienst nicht durch unvorhergesehene Fehler belastet wird.",
-      "Translation": "주말 당직 대기조가 예기치 못한 오류로 부담을 겪지 않도록 14시부터 엄격한 배포 동결이 적용됩니다.",
-      "Key Points": "Release-Stopp (배포 동결), Bereitschaftsdienst (당직 대기조)",
-      "Date": "2026-10-02"
-    },
-    {
-      "id": "s-de-20261002-05-ich-schliesse-jetzt-die-l",
-      "legacyKey": "German:Ich schließe jetzt die letzten Kontrollen ab und wünsche Ihnen allen ein erholsames, störungsfreies Wochenende.",
-      "pairId": "20261002-05",
-      "lang": "German",
-      "level": "B1-B2",
-      "topic": "daily",
-      "tags": [
-        "daily"
-      ],
-      "sentence": "Ich schließe jetzt die letzten Kontrollen ab und wünsche Ihnen allen ein erholsames, störungsfreies Wochenende.",
-      "translation": "이제 마지막 점검들을 마무리하고 퇴근합니다. 모두 장애 없이 평온하고 재충전되는 주말 보내세요.",
-      "cloze": "störungsfrei",
-      "keyPoints": "abschließen (마무리하다), störungsfrei (장애 없는), erholsam (휴식이 되는)",
-      "vocabIds": [
-        "de-stoerungsfrei",
-        "de-erholsam"
-      ],
-      "date": "2026-10-02",
-      "Language": "German",
-      "Level": "B1-B2",
-      "Sentence": "Ich schließe jetzt die letzten Kontrollen ab und wünsche Ihnen allen ein erholsames, störungsfreies Wochenende.",
-      "Translation": "이제 마지막 점검들을 마무리하고 퇴근합니다. 모두 장애 없이 평온하고 재충전되는 주말 보내세요.",
-      "Key Points": "abschließen (마무리하다), störungsfrei (장애 없는), erholsam (휴식이 되는)",
-      "Date": "2026-10-02"
     },
     {
       "id": "s-en-20261030-01-we-initiated-a-deploymen",

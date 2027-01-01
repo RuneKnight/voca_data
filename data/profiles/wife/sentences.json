@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20270101-01-could-i-please-get-the-i",
+    "legacyKey": "English:Could I please get the itemized bill for the express checkout?",
+    "pairId": "wife-20270101-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "checkout",
+    "tags": [
+      "checkout"
+    ],
+    "sentence": "Could I please get the itemized bill for the express checkout?",
+    "translation": "신속 체크아웃을 위해 세부 내역이 담긴 계산서를 받을 수 있을까요?",
+    "cloze": "itemized bill",
+    "keyPoints": "호텔 체크아웃 시 요금 세부 내역을 확인할 때 유용한 표현입니다.",
+    "vocabIds": [
+      "en-express-checkout",
+      "en-itemized-bill"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-en-wife-20270101-02-let-us-stretch-out-and-s",
+    "legacyKey": "English:Let us stretch out and set a simple daily goal together.",
+    "pairId": "wife-20270101-02",
+    "lang": "English",
+    "level": "A2",
+    "topic": "morning",
+    "tags": [
+      "morning"
+    ],
+    "sentence": "Let us stretch out and set a simple daily goal together.",
+    "translation": "함께 몸을 쭉 펴고 간단한 하루 목표를 세워봐요.",
+    "cloze": "stretch out",
+    "keyPoints": "아침 루틴을 시작하며 가볍게 몸을 풀고 목표를 다짐하는 표현입니다.",
+    "vocabIds": [
+      "en-stretch-out",
+      "en-goal"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-en-wife-20270101-03-it-is-time-to-wind-down",
+    "legacyKey": "English:It is time to wind down in our cozy living room.",
+    "pairId": "wife-20270101-03",
+    "lang": "English",
+    "level": "B1",
+    "topic": "evening",
+    "tags": [
+      "evening"
+    ],
+    "sentence": "It is time to wind down in our cozy living room.",
+    "translation": "우리 아늑한 거실에서 마음을 편히 가라앉힐 시간이에요.",
+    "cloze": "wind down",
+    "keyPoints": "하루를 마무리하며 휴식을 취할 때 자주 쓰이는 유용한 표현입니다.",
+    "vocabIds": [
+      "en-vocab-wind-down",
+      "en-cozy-02"
+    ],
+    "date": "2027-01-01"
+  },
+  {
     "id": "s-en-wife-20261231-01-could-you-please-gift-wr",
     "legacyKey": "English:Could you please gift-wrap this souvenir, and does it require an extra fee?",
     "pairId": "wife-20261231-01",

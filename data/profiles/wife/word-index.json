@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T03:32:05.640Z",
+  "updatedAt": "2027-01-01T03:36:24.329Z",
   "counts": {
-    "vocab": 221,
-    "sentences": 111,
-    "englishVocab": 221,
+    "vocab": 223,
+    "sentences": 114,
+    "englishVocab": 223,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "itemized bill",
+      "goal",
       "gift-wrap",
       "souvenir",
       "extra fee",
@@ -235,6 +237,21 @@
   },
   "recentSentences": [
     {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "Could I please get the itemized bill for the express checkout?"
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "Let us stretch out and set a simple daily goal together."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "It is time to wind down in our cozy living room."
+    },
+    {
       "date": "2026-12-31",
       "lang": "English",
       "sentence": "Could you please gift-wrap this souvenir, and does it require an extra fee?"
@@ -368,21 +385,6 @@
       "date": "2026-12-21",
       "lang": "English",
       "sentence": "I like to unplug for an hour in the evening and do some mindful breathing exercises."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "Let's quickly wipe down the tables and dust the shelves so the house feels fresh."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "I will brew some warm herbal tea and read my favourite book on the sofa."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "Once you get used to the daily routine, organizing everything becomes a piece of cake."
     }
   ]
 }

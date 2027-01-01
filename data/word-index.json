@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T03:28:10.285Z",
+  "updatedAt": "2027-01-01T03:36:15.820Z",
   "counts": {
-    "vocab": 896,
-    "sentences": 678,
-    "englishVocab": 393,
-    "germanVocab": 503
+    "vocab": 910,
+    "sentences": 688,
+    "englishVocab": 399,
+    "germanVocab": 511
   },
   "words": {
     "English": [
+      "action item",
+      "flea market",
+      "stock up",
+      "herbal tea",
+      "elevation",
+      "cycle path",
       "packet loss rate",
       "response time",
       "window seat",
@@ -404,6 +410,14 @@
       "relaxing"
     ],
     "German": [
+      "die Maßnahme",
+      "die Arbeitslast",
+      "verteilen",
+      "der Flohmarkt",
+      "sich eindecken",
+      "abschalten",
+      "der Höhenmeter",
+      "der Radweg",
       "die Paketverlustrate",
       "die Stoßzeit",
       "die Antwortzeit",
@@ -911,6 +925,56 @@
   },
   "recentSentences": [
     {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "In today's sprint retrospective, we identified the main bottleneck and defined three clear action items for next week."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "German",
+      "sentence": "In der heutigen Sprint-Retrospektive haben wir den zentralen Engpass identifiziert und drei konkrete Maßnahmen für die nächste Woche festgelegt."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "To prevent overtime, we should realistically assess our workload before we allocate the new project tickets."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "German",
+      "sentence": "Um Überstunden zu vermeiden, sollten wir die anfallende Arbeitslast realistisch einschätzen, bevor wir die neuen Projekttickets verteilen."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "On Saturday morning, I will visit the local flea market and then stock up on groceries for the upcoming week."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "German",
+      "sentence": "Am Samstagvormittag besuche ich den örtlichen Flohmarkt und decke mich anschließend mit Vorräten für die kommende Woche ein."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "I want to properly unwind this evening, so I turned off all phone notifications and brewed some warm herbal tea."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "German",
+      "sentence": "Um heute Abend richtig abzuschalten, habe ich sämtliche Benachrichtigungen stummgeschaltet und mir einen warmen Kräutertee aufgebrüht."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "Even though this scenic cycle path has considerable elevation, the picturesque mountain view makes every climb worthwhile."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "German",
+      "sentence": "Obwohl dieser malerische Radweg beachtliche Höhenmeter aufweist, entlohnt der malerische Bergblick für jede anstrengende Steigung."
+    },
+    {
       "date": "2026-12-31",
       "lang": "English",
       "sentence": "We detected a high packet loss rate during peak hours."
@@ -1009,56 +1073,6 @@
       "date": "2026-12-30",
       "lang": "German",
       "sentence": "Eine ausgewogene Ernährung ist für Büroarbeiter sehr wichtig."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "English",
-      "sentence": "We should decouple the authentication module from the core application to minimize risk."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "German",
-      "sentence": "Wir sollten das Authentifizierungsmodul von der Kernanwendung entkoppeln, um das Risiko zu minimieren."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "English",
-      "sentence": "Let us identify the performance bottleneck before adding more server instances."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "German",
-      "sentence": "Lass uns den Leistungsengpass identifizieren, bevor wir weitere Serverinstanzen hinzufügen."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "English",
-      "sentence": "We should align on the project deliverables during today's sync meeting."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "German",
-      "sentence": "Wir sollten uns während des heutigen Meetings über die Projektgegenstände abstimmen."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "English",
-      "sentence": "She will facilitate the technical workshop to help everyone understand the new framework."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "German",
-      "sentence": "Sie wird den technischen Workshop moderieren, um allen zu helfen, das neue Framework zu verstehen."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "English",
-      "sentence": "Drinking a large glass of water helps me refresh before checking my work emails."
-    },
-    {
-      "date": "2026-12-28",
-      "lang": "German",
-      "sentence": "Eine Tasse warmer Tee am Morgen gibt mir einen angenehmen Energieschub für den Tag."
     }
   ]
 }

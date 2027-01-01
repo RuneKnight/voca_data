@@ -1,5 +1,285 @@
 [
   {
+    "id": "en-action-item",
+    "legacyKey": "English:action item",
+    "lang": "English",
+    "level": "B1",
+    "word": "action item",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "실행 과제, 조치 항목",
+    "example": "We assigned each action item to a team member.",
+    "tags": [
+      "work",
+      "meeting"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-01"
+  },
+  {
+    "id": "de-massnahme",
+    "legacyKey": "German:die Maßnahme",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Maßnahme",
+    "pos": "noun",
+    "posDetail": "Feminin (die Maßnahmen)",
+    "gender": "die",
+    "plural": "die Maßnahmen",
+    "meaning": "조치, 대책, 실행 과제",
+    "example": "Wir müssen konkrete Maßnahmen ergreifen.",
+    "tags": [
+      "work",
+      "meeting"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-01"
+  },
+  {
+    "id": "de-arbeitslast",
+    "legacyKey": "German:die Arbeitslast",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Arbeitslast",
+    "pos": "noun",
+    "posDetail": "Feminin (die Arbeitslasten)",
+    "gender": "die",
+    "plural": "die Arbeitslasten",
+    "meaning": "업무 부담, 작업 부하",
+    "example": "Die Arbeitslast ist im Quartal gestiegen.",
+    "tags": [
+      "work",
+      "office"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-02"
+  },
+  {
+    "id": "de-verteilen",
+    "legacyKey": "German:verteilen",
+    "lang": "German",
+    "level": "B1",
+    "word": "verteilen",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "나누다, 분배하다",
+    "example": "Wir verteilen die Aufgaben gleichmäßig.",
+    "tags": [
+      "work",
+      "management"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-02"
+  },
+  {
+    "id": "en-flea-market",
+    "legacyKey": "English:flea market",
+    "lang": "English",
+    "level": "A2",
+    "word": "flea market",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "벼룩시장",
+    "example": "We bought vintage mugs at the flea market.",
+    "tags": [
+      "weekend",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-03"
+  },
+  {
+    "id": "en-stock-up",
+    "legacyKey": "English:stock up",
+    "lang": "English",
+    "level": "B1",
+    "word": "stock up",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "비축하다, 채워 두다",
+    "example": "Let's stock up on fresh vegetables.",
+    "tags": [
+      "weekend",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-03"
+  },
+  {
+    "id": "de-flohmarkt",
+    "legacyKey": "German:der Flohmarkt",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Flohmarkt",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Flohmärkte)",
+    "gender": "der",
+    "plural": "die Flohmärkte",
+    "meaning": "벼룩시장",
+    "example": "Am Sonntag gehen wir auf den Flohmarkt.",
+    "tags": [
+      "weekend",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-03"
+  },
+  {
+    "id": "de-eindecken",
+    "legacyKey": "German:sich eindecken",
+    "lang": "German",
+    "level": "B2",
+    "word": "sich eindecken",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "~을 넉넉히 사두다, 비축하다",
+    "example": "Wir decken uns mit Obst ein.",
+    "tags": [
+      "weekend",
+      "shopping"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-03"
+  },
+  {
+    "id": "en-herbal-tea",
+    "legacyKey": "English:herbal tea",
+    "lang": "English",
+    "level": "A2",
+    "word": "herbal tea",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "허브차",
+    "example": "She brewed a cup of herbal tea.",
+    "tags": [
+      "weekend",
+      "drink"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-04"
+  },
+  {
+    "id": "de-abschalten",
+    "legacyKey": "German:abschalten",
+    "lang": "German",
+    "level": "B1",
+    "word": "abschalten",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "(스위치를 끄듯) 휴식하다, 생각을 비우다",
+    "example": "Am Wochenende kann ich gut abschalten.",
+    "tags": [
+      "weekend",
+      "wellness"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-04"
+  },
+  {
+    "id": "en-elevation",
+    "legacyKey": "English:elevation",
+    "lang": "English",
+    "level": "B1",
+    "word": "elevation",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "고도, 해발 높이, 상승 고도",
+    "example": "The elevation gain made the ride challenging.",
+    "tags": [
+      "cycling",
+      "travel"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-05"
+  },
+  {
+    "id": "en-cycle-path",
+    "legacyKey": "English:cycle path",
+    "lang": "English",
+    "level": "A2",
+    "word": "cycle path",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "자전거 전용 도로",
+    "example": "We rode along the riverside cycle path.",
+    "tags": [
+      "cycling",
+      "outdoor"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-05"
+  },
+  {
+    "id": "de-hoehenmeter",
+    "legacyKey": "German:der Höhenmeter",
+    "lang": "German",
+    "level": "B2",
+    "word": "der Höhenmeter",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Höhenmeter)",
+    "gender": "der",
+    "plural": "die Höhenmeter",
+    "meaning": "상승 고도(미터 단위)",
+    "example": "Die Tour hat über achthundert Höhenmeter.",
+    "tags": [
+      "cycling",
+      "sports"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-05"
+  },
+  {
+    "id": "de-radweg",
+    "legacyKey": "German:der Radweg",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Radweg",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Radwege)",
+    "gender": "der",
+    "plural": "die Radwege",
+    "meaning": "자전거 도로",
+    "example": "Der Radweg führt direkt am Fluss entlang.",
+    "tags": [
+      "cycling",
+      "transport"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "20270101-05"
+  },
+  {
     "id": "en-20261231-01-1",
     "legacyKey": "English:packet loss rate",
     "lang": "English",

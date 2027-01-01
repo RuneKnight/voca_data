@@ -1,5 +1,44 @@
 [
   {
+    "id": "en-itemized-bill",
+    "legacyKey": "English:itemized bill",
+    "lang": "English",
+    "level": "B1",
+    "word": "itemized bill",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "항목별로 세부 내역이 적힌 계산서",
+    "example": "Could you check this itemized bill for me?",
+    "tags": [
+      "travel",
+      "finance"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "wife-20270101-01"
+  },
+  {
+    "id": "en-goal",
+    "legacyKey": "English:goal",
+    "lang": "English",
+    "level": "A2",
+    "word": "goal",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "목표",
+    "example": "What is your main goal for today?",
+    "tags": [
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-01",
+    "pairId": "wife-20270101-02"
+  },
+  {
     "id": "en-20261231-01-1",
     "legacyKey": "English:gift-wrap",
     "lang": "English",

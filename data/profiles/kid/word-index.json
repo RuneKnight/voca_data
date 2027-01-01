@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T03:32:11.086Z",
+  "updatedAt": "2027-01-01T03:36:31.487Z",
   "counts": {
     "vocab": 188,
-    "sentences": 111,
+    "sentences": 113,
     "englishVocab": 188,
     "germanVocab": 0
   },
@@ -202,6 +202,16 @@
   },
   "recentSentences": [
     {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "Coco climbs up the slide and laughs."
+    },
+    {
+      "date": "2027-01-01",
+      "lang": "English",
+      "sentence": "Saturday is here and a fun party comes soon."
+    },
+    {
       "date": "2026-12-31",
       "lang": "English",
       "sentence": "Coco opens the picnic basket for a tasty meal."
@@ -340,16 +350,6 @@
       "date": "2026-12-20",
       "lang": "English",
       "sentence": "Coco sees a big cloud high up."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "Coco puts the toy in the box."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "Coco says you are welcome with a nice smile."
     }
   ]
 }

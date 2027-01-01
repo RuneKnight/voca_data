@@ -1,5 +1,45 @@
 [
   {
+    "id": "s-en-kid-20270101-01-coco-climbs-up-the-slide",
+    "legacyKey": "English:Coco climbs up the slide and laughs.",
+    "pairId": "kid-20270101-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "playground",
+    "tags": [
+      "playground"
+    ],
+    "sentence": "Coco climbs up the slide and laughs.",
+    "translation": "코코가 미끄럼틀 위로 올라가서 웃어요.",
+    "cloze": "slide",
+    "keyPoints": "놀이터 미끄럼틀에서 신나게 노는 코코의 행동을 배워봐요!",
+    "vocabIds": [
+      "en-vocab-slide",
+      "en-vocab-laugh"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-en-kid-20270101-03-saturday-is-here-and-a-f",
+    "legacyKey": "English:Saturday is here and a fun party comes soon.",
+    "pairId": "kid-20270101-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Saturday is here and a fun party comes soon.",
+    "translation": "토요일이 왔고 즐거운 파티가 곧 시작돼요.",
+    "cloze": "soon",
+    "keyPoints": "기다리던 주말과 파티를 기대하는 마음을 표현해요!",
+    "vocabIds": [
+      "en-vocab-party",
+      "en-vocab-soon"
+    ],
+    "date": "2027-01-01"
+  },
+  {
     "id": "s-en-kid-20261231-01-coco-opens-the-picnic-ba",
     "legacyKey": "English:Coco opens the picnic basket for a tasty meal.",
     "pairId": "kid-20261231-01",

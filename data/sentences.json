@@ -1,5 +1,205 @@
 [
   {
+    "id": "s-en-20270101-01-in-today-s-sprint-retros",
+    "legacyKey": "English:In today's sprint retrospective, we identified the main bottleneck and defined three clear action items for next week.",
+    "pairId": "20270101-01",
+    "lang": "English",
+    "level": "B1",
+    "topic": "retro",
+    "tags": [
+      "retro"
+    ],
+    "sentence": "In today's sprint retrospective, we identified the main bottleneck and defined three clear action items for next week.",
+    "translation": "오늘 스프린트 회고에서 우리는 주요 병목 요인을 확인하고 다음 주를 위한 세 가지 명확한 실행 과제를 정의했습니다.",
+    "cloze": "bottleneck",
+    "keyPoints": "identify와 define의 병렬 구조, 'action item'은 업무에서 구체적 실행 과제를 가리킴",
+    "vocabIds": [
+      "en-action-item",
+      "en-bottleneck"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-de-20270101-01-in-der-heutigen-sprint-r",
+    "legacyKey": "German:In der heutigen Sprint-Retrospektive haben wir den zentralen Engpass identifiziert und drei konkrete Maßnahmen für die nächste Woche festgelegt.",
+    "pairId": "20270101-01",
+    "lang": "German",
+    "level": "B2",
+    "topic": "retro",
+    "tags": [
+      "retro"
+    ],
+    "sentence": "In der heutigen Sprint-Retrospektive haben wir den zentralen Engpass identifiziert und drei konkrete Maßnahmen für die nächste Woche festgelegt.",
+    "translation": "오늘 스프린트 회고에서 우리는 핵심 병목 구간을 식별하고 다음 주를 위한 세 가지 구체적 조치를 확정했습니다.",
+    "cloze": "Engpass",
+    "keyPoints": "festlegen(확정하다) 분리동사의 현재완료 완료형(festgelegt), 남성 4격 den zentralen Engpass",
+    "vocabIds": [
+      "de-massnahme",
+      "de-der-engpass"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-en-20270101-02-to-prevent-overtime-we",
+    "legacyKey": "English:To prevent overtime, we should realistically assess our workload before we allocate the new project tickets.",
+    "pairId": "20270101-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "To prevent overtime, we should realistically assess our workload before we allocate the new project tickets.",
+    "translation": "야근을 방지하기 위해 새로운 프로젝트 티켓을 배분하기 전에 작업량을 현실적으로 평가해야 합니다.",
+    "cloze": "workload",
+    "keyPoints": "To prevent 부정사 목적 표현, 접속사 before 절의 현재시제 사용",
+    "vocabIds": [
+      "en-workload",
+      "en-allocate"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-de-20270101-02-um-ueberstunden-zu-vermei",
+    "legacyKey": "German:Um Überstunden zu vermeiden, sollten wir die anfallende Arbeitslast realistisch einschätzen, bevor wir die neuen Projekttickets verteilen.",
+    "pairId": "20270101-02",
+    "lang": "German",
+    "level": "B2",
+    "topic": "planning",
+    "tags": [
+      "planning"
+    ],
+    "sentence": "Um Überstunden zu vermeiden, sollten wir die anfallende Arbeitslast realistisch einschätzen, bevor wir die neuen Projekttickets verteilen.",
+    "translation": "초과 근무를 방지하기 위해 새 프로젝트 티켓들을 분배하기 전에 발생할 업무 부하를 현실적으로 가늠해야 합니다.",
+    "cloze": "Arbeitslast",
+    "keyPoints": "Um... zu 부정사 구조(목적), bevor 종속접속사 후치 어순, 접속법 2식 sollten의 완곡한 제안",
+    "vocabIds": [
+      "de-arbeitslast",
+      "de-verteilen"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-en-20270101-03-on-saturday-morning-i-w",
+    "legacyKey": "English:On Saturday morning, I will visit the local flea market and then stock up on groceries for the upcoming week.",
+    "pairId": "20270101-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "groceries",
+    "tags": [
+      "groceries"
+    ],
+    "sentence": "On Saturday morning, I will visit the local flea market and then stock up on groceries for the upcoming week.",
+    "translation": "토요일 아침에 나는 동네 벼룩시장을 방문한 뒤 다가오는 주를 위해 식료품을 넉넉히 사둘 것입니다.",
+    "cloze": "stock up",
+    "keyPoints": "시간 표현 On Saturday morning 도치와 등위접속사 and 뒤의 동사 원형 병렬",
+    "vocabIds": [
+      "en-flea-market",
+      "en-stock-up"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-de-20270101-03-am-samstagvormittag-besu",
+    "legacyKey": "German:Am Samstagvormittag besuche ich den örtlichen Flohmarkt und decke mich anschließend mit Vorräten für die kommende Woche ein.",
+    "pairId": "20270101-03",
+    "lang": "German",
+    "level": "B1",
+    "topic": "groceries",
+    "tags": [
+      "groceries"
+    ],
+    "sentence": "Am Samstagvormittag besuche ich den örtlichen Flohmarkt und decke mich anschließend mit Vorräten für die kommende Woche ein.",
+    "translation": "토요일 오전에는 지역 벼룩시장을 둘러보고 그 후 다가오는 주를 위한 식료품을 넉넉히 장만할 것입니다.",
+    "cloze": "Flohmarkt",
+    "keyPoints": "sich eindecken mit (+3격) 숙어 표현, 분리전철 ein-의 문미 배치",
+    "vocabIds": [
+      "de-flohmarkt",
+      "de-eindecken"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-en-20270101-04-i-want-to-properly-unwin",
+    "legacyKey": "English:I want to properly unwind this evening, so I turned off all phone notifications and brewed some warm herbal tea.",
+    "pairId": "20270101-04",
+    "lang": "English",
+    "level": "B1",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "I want to properly unwind this evening, so I turned off all phone notifications and brewed some warm herbal tea.",
+    "translation": "오늘 저녁에는 제대로 긴장을 풀고 싶어서 휴대전화 알림을 모두 끄고 따뜻한 허브차를 우렸습니다.",
+    "cloze": "unwind",
+    "keyPoints": "결과 접속사 so를 통한 문장 연결, brew(차를 우리다)의 과거형 brewed",
+    "vocabIds": [
+      "en-unwind",
+      "en-herbal-tea"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-de-20270101-04-um-heute-abend-richtig-a",
+    "legacyKey": "German:Um heute Abend richtig abzuschalten, habe ich sämtliche Benachrichtigungen stummgeschaltet und mir einen warmen Kräutertee aufgebrüht.",
+    "pairId": "20270101-04",
+    "lang": "German",
+    "level": "B2",
+    "topic": "relaxation",
+    "tags": [
+      "relaxation"
+    ],
+    "sentence": "Um heute Abend richtig abzuschalten, habe ich sämtliche Benachrichtigungen stummgeschaltet und mir einen warmen Kräutertee aufgebrüht.",
+    "translation": "오늘 저녁 제대로 휴식을 취하기 위해 모든 알림을 무음 처리하고 따뜻한 허브차를 직접 우려냈습니다.",
+    "cloze": "abzuschalten",
+    "keyPoints": "sämtliche(모든, 전격) 형용사 어미변화, stummschalten 및 aufbrühen의 현재완료 조합",
+    "vocabIds": [
+      "de-abschalten",
+      "de-der-kraeutertee"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-en-20270101-05-even-though-this-scenic",
+    "legacyKey": "English:Even though this scenic cycle path has considerable elevation, the picturesque mountain view makes every climb worthwhile.",
+    "pairId": "20270101-05",
+    "lang": "English",
+    "level": "B1",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Even though this scenic cycle path has considerable elevation, the picturesque mountain view makes every climb worthwhile.",
+    "translation": "비록 이 경치 좋은 자전거 도로가 상당한 고도 상승을 요구하지만, 그림 같은 산 전망이 모든 오르막을 가치 있게 만듭니다.",
+    "cloze": "cycle path",
+    "keyPoints": "Even though 양보 부사절, make + 목적어 + worthwhile(형용사 보어) 구문",
+    "vocabIds": [
+      "en-elevation",
+      "en-cycle-path"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "id": "s-de-20270101-05-obwohl-dieser-malerische",
+    "legacyKey": "German:Obwohl dieser malerische Radweg beachtliche Höhenmeter aufweist, entlohnt der malerische Bergblick für jede anstrengende Steigung.",
+    "pairId": "20270101-05",
+    "lang": "German",
+    "level": "B2",
+    "topic": "cycling",
+    "tags": [
+      "cycling"
+    ],
+    "sentence": "Obwohl dieser malerische Radweg beachtliche Höhenmeter aufweist, entlohnt der malerische Bergblick für jede anstrengende Steigung.",
+    "translation": "비록 이 그림 같은 자전거길이 상당한 고도 차이를 지니고 있지만, 수려한 산세 조망은 힘든 오르막마다 충분한 보상을 안겨줍니다.",
+    "cloze": "Höhenmeter",
+    "keyPoints": "Obwohl 종속접속사 절의 동사 후치(aufweist), entlohnen für (+4격) 보답하다/보상하다 구문",
+    "vocabIds": [
+      "de-hoehenmeter",
+      "de-radweg"
+    ],
+    "date": "2027-01-01"
+  },
+  {
     "id": "s-en-20261231-01-we-detected-a-high-packe",
     "legacyKey": "English:We detected a high packet loss rate during peak hours.",
     "pairId": "20261231-01",
