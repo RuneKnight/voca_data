@@ -1,5 +1,45 @@
 [
   {
+    "id": "en-vocab-pastry-case",
+    "legacyKey": "English:pastry case",
+    "lang": "English",
+    "level": "B1",
+    "word": "pastry case",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "제과 진열장",
+    "example": "Let's take a look at what's in the pastry case.",
+    "tags": [
+      "cafe",
+      "food"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "wife-20270102-01"
+  },
+  {
+    "id": "en-vocab-weekend-plan",
+    "legacyKey": "English:weekend plan",
+    "lang": "English",
+    "level": "A2",
+    "word": "weekend plan",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "주말 계획",
+    "example": "Do you have any weekend plan?",
+    "tags": [
+      "social",
+      "chat"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "wife-20270102-03"
+  },
+  {
     "id": "en-itemized-bill",
     "legacyKey": "English:itemized bill",
     "lang": "English",

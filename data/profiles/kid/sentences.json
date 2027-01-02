@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-kid-20270102-01-coco-sees-a-tall-giraffe",
+    "legacyKey": "English:Coco sees a tall giraffe and a zebra.",
+    "pairId": "kid-20270102-01",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "zoo",
+    "tags": [
+      "zoo"
+    ],
+    "sentence": "Coco sees a tall giraffe and a zebra.",
+    "translation": "코코는 키가 큰 기린과 얼룩말을 봐요.",
+    "cloze": "tall",
+    "keyPoints": "동물원 구경하기: 보다(sees), 키가 큰(tall)",
+    "vocabIds": [
+      "en-vocab-zebra",
+      "en-vocab-tall"
+    ],
+    "date": "2027-01-02"
+  },
+  {
+    "id": "s-en-kid-20270102-02-coco-counts-seven-red-bl",
+    "legacyKey": "English:Coco counts seven red blocks.",
+    "pairId": "kid-20270102-02",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "colors",
+    "tags": [
+      "colors"
+    ],
+    "sentence": "Coco counts seven red blocks.",
+    "translation": "코코는 빨간색 블록을 일곱 개 세어요.",
+    "cloze": "seven",
+    "keyPoints": "숫자와 색깔: 세다(counts), 일곱(seven), 빨간색(red)",
+    "vocabIds": [
+      "en-vocab-red",
+      "en-vocab-seven"
+    ],
+    "date": "2027-01-02"
+  },
+  {
+    "id": "s-en-kid-20270102-03-coco-and-friends-ride-a",
+    "legacyKey": "English:Coco and friends ride a bike.",
+    "pairId": "kid-20270102-03",
+    "lang": "English",
+    "level": "Pre-A1",
+    "topic": "play",
+    "tags": [
+      "play"
+    ],
+    "sentence": "Coco and friends ride a bike.",
+    "translation": "코코와 친구들이 자전거를 타요.",
+    "cloze": "ride",
+    "keyPoints": "놀이 시간: 타다(ride), 자전거(bike)",
+    "vocabIds": [
+      "en-vocab-bike",
+      "en-vocab-ride"
+    ],
+    "date": "2027-01-02"
+  },
+  {
     "id": "s-en-kid-20270101-01-coco-climbs-up-the-slide",
     "legacyKey": "English:Coco climbs up the slide and laughs.",
     "pairId": "kid-20270101-01",

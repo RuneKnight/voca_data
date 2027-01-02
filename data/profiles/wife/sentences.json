@@ -1,5 +1,65 @@
 [
   {
+    "id": "s-en-wife-20270102-01-could-i-please-get-a-hot",
+    "legacyKey": "English:Could I please get a hot latte with oat milk and point out a treat from the pastry case?",
+    "pairId": "wife-20270102-01",
+    "lang": "English",
+    "level": "A2",
+    "topic": "cafe",
+    "tags": [
+      "cafe"
+    ],
+    "sentence": "Could I please get a hot latte with oat milk and point out a treat from the pastry case?",
+    "translation": "귀리 우유를 넣은 따뜻한 라떼 한 잔과 제과 진열장에서 디저트 하나를 골라 주문해도 될까요?",
+    "cloze": "oat milk",
+    "keyPoints": "카페에서 우유 종류를 변경하거나 진열된 디저트를 가리키며 주문할 때 유용한 표현입니다.",
+    "vocabIds": [
+      "en-oat-milk",
+      "en-vocab-pastry-case"
+    ],
+    "date": "2027-01-02"
+  },
+  {
+    "id": "s-en-wife-20270102-02-spending-a-rainy-afterno",
+    "legacyKey": "English:Spending a rainy afternoon playing a board game in our cozy living room sounds wonderful.",
+    "pairId": "wife-20270102-02",
+    "lang": "English",
+    "level": "B1",
+    "topic": "weekend",
+    "tags": [
+      "weekend"
+    ],
+    "sentence": "Spending a rainy afternoon playing a board game in our cozy living room sounds wonderful.",
+    "translation": "비 오는 오후를 아늑한 거실에서 보드게임을 하며 보내는 것은 정말 멋진 일 같아요.",
+    "cloze": "cozy living room",
+    "keyPoints": "주말에 집에서 편안하고 아늑한 시간을 보낼 때 사용하는 표현입니다.",
+    "vocabIds": [
+      "en-board-game-03",
+      "en-cozy-02"
+    ],
+    "date": "2027-01-02"
+  },
+  {
+    "id": "s-en-wife-20270102-03-my-main-weekend-plan-is",
+    "legacyKey": "English:My main weekend plan is just to sleep in and cook a nice breakfast for everyone.",
+    "pairId": "wife-20270102-03",
+    "lang": "English",
+    "level": "A2",
+    "topic": "conversation",
+    "tags": [
+      "conversation"
+    ],
+    "sentence": "My main weekend plan is just to sleep in and cook a nice breakfast for everyone.",
+    "translation": "나의 주말 주요 계획은 그저 늦잠을 자고 모두를 위해 맛있는 아침 식사를 요리하는 거예요.",
+    "cloze": "sleep in",
+    "keyPoints": "주말에 특별한 일정 없이 푹 쉬고 싶을 때 쓸 수 있는 대화 표현입니다.",
+    "vocabIds": [
+      "en-vocab-weekend-plan",
+      "en-vocab-sleepin"
+    ],
+    "date": "2027-01-02"
+  },
+  {
     "id": "s-en-wife-20270101-01-could-i-please-get-the-i",
     "legacyKey": "English:Could I please get the itemized bill for the express checkout?",
     "pairId": "wife-20270101-01",

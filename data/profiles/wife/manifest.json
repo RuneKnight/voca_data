@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:36:24.330Z",
+  "updatedAt": "2027-01-02T03:12:09.832Z",
   "counts": {
-    "vocab": 223,
-    "sentences": 114,
-    "pairs": 111
+    "vocab": 225,
+    "sentences": 117,
+    "pairs": 114
   },
   "languages": [
     "English",
@@ -33,6 +33,7 @@
     "cafe",
     "calm",
     "celebration",
+    "chat",
     "checkout",
     "choice",
     "chores",
@@ -131,17 +132,17 @@
     "wellness",
     "work"
   ],
-  "latestDate": "2027-01-01",
+  "latestDate": "2027-01-02",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-10-03",
+    "cutoffIso": "2026-10-04",
     "recent": null,
     "archiveMonths": [],
     "monthsSummary": [
       {
         "month": "2027-01",
-        "vocabCount": 2,
-        "sentenceCount": 3
+        "vocabCount": 4,
+        "sentenceCount": 6
       },
       {
         "month": "2026-12",

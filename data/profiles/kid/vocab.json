@@ -1,5 +1,122 @@
 [
   {
+    "id": "en-vocab-zebra",
+    "legacyKey": "English:zebra",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "zebra",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "얼룩말",
+    "example": "Look at the zebra.",
+    "tags": [
+      "animal",
+      "zoo"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "kid-20270102-01"
+  },
+  {
+    "id": "en-vocab-tall",
+    "legacyKey": "English:tall",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "tall",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "키가 큰",
+    "example": "The giraffe is tall.",
+    "tags": [
+      "size",
+      "zoo"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "kid-20270102-01"
+  },
+  {
+    "id": "en-vocab-red",
+    "legacyKey": "English:red",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "red",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "빨간색의",
+    "example": "I have a red hat.",
+    "tags": [
+      "color"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "kid-20270102-02"
+  },
+  {
+    "id": "en-vocab-seven",
+    "legacyKey": "English:seven",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "seven",
+    "pos": "other",
+    "posDetail": "Expression",
+    "gender": null,
+    "plural": null,
+    "meaning": "일곱",
+    "example": "I see seven stars.",
+    "tags": [
+      "number"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "kid-20270102-02"
+  },
+  {
+    "id": "en-vocab-bike",
+    "legacyKey": "English:bike",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "bike",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "자전거",
+    "example": "This is my bike.",
+    "tags": [
+      "toy",
+      "play"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "kid-20270102-03"
+  },
+  {
+    "id": "en-vocab-ride",
+    "legacyKey": "English:ride",
+    "lang": "English",
+    "level": "Pre-A1",
+    "word": "ride",
+    "pos": "verb",
+    "posDetail": "Verb",
+    "gender": null,
+    "plural": null,
+    "meaning": "타다",
+    "example": "I ride a horse.",
+    "tags": [
+      "action"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "kid-20270102-03"
+  },
+  {
     "id": "en-vocab-tasty-01",
     "legacyKey": "English:tasty",
     "lang": "English",

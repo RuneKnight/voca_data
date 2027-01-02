@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:36:24.329Z",
+  "updatedAt": "2027-01-02T03:12:09.831Z",
   "counts": {
-    "vocab": 223,
-    "sentences": 114,
-    "englishVocab": 223,
+    "vocab": 225,
+    "sentences": 117,
+    "englishVocab": 225,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "pastry case",
+      "weekend plan",
       "itemized bill",
       "goal",
       "gift-wrap",
@@ -237,6 +239,21 @@
   },
   "recentSentences": [
     {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Could I please get a hot latte with oat milk and point out a treat from the pastry case?"
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Spending a rainy afternoon playing a board game in our cozy living room sounds wonderful."
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "My main weekend plan is just to sleep in and cook a nice breakfast for everyone."
+    },
+    {
       "date": "2027-01-01",
       "lang": "English",
       "sentence": "Could I please get the itemized bill for the express checkout?"
@@ -370,21 +387,6 @@
       "date": "2026-12-22",
       "lang": "English",
       "sentence": "She enjoys sitting by the window in the quiet evening to reflect on her goals."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "Make sure your seat is upright and fasten your seatbelt before we take off."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "Whisk the batter until smooth and add a pinch of cinnamon for flavor."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "I like to unplug for an hour in the evening and do some mindful breathing exercises."
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:36:15.821Z",
+  "updatedAt": "2027-01-02T03:12:04.332Z",
   "counts": {
-    "vocab": 910,
-    "sentences": 688,
-    "pairs": 333
+    "vocab": 925,
+    "sentences": 698,
+    "pairs": 338
   },
   "languages": [
     "English",
@@ -50,6 +50,7 @@
     "collaboration",
     "communication",
     "commute",
+    "contract",
     "conversation",
     "cooking",
     "cutlery",
@@ -139,6 +140,7 @@
     "outdoor",
     "outing",
     "partitioning",
+    "parts",
     "pastry",
     "payment",
     "performance",
@@ -211,10 +213,10 @@
     "zeit",
     "zeitmanagement"
   ],
-  "latestDate": "2027-01-01",
+  "latestDate": "2027-01-02",
   "chunks": {
     "recentDays": 90,
-    "cutoffIso": "2026-10-03",
+    "cutoffIso": "2026-10-04",
     "recent": "recent.json",
     "archiveMonths": [
       {
@@ -231,8 +233,8 @@
     "monthsSummary": [
       {
         "month": "2027-01",
-        "vocabCount": 14,
-        "sentenceCount": 10
+        "vocabCount": 29,
+        "sentenceCount": 20
       },
       {
         "month": "2026-12",

@@ -1,14 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:36:31.487Z",
+  "updatedAt": "2027-01-02T03:12:14.706Z",
   "counts": {
-    "vocab": 188,
-    "sentences": 113,
-    "englishVocab": 188,
+    "vocab": 194,
+    "sentences": 116,
+    "englishVocab": 194,
     "germanVocab": 0
   },
   "words": {
     "English": [
+      "zebra",
+      "tall",
+      "red",
+      "seven",
+      "bike",
+      "ride",
       "tasty",
       "orange",
       "juicy",
@@ -202,6 +208,21 @@
   },
   "recentSentences": [
     {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Coco sees a tall giraffe and a zebra."
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Coco counts seven red blocks."
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Coco and friends ride a bike."
+    },
+    {
       "date": "2027-01-01",
       "lang": "English",
       "sentence": "Coco climbs up the slide and laughs."
@@ -335,21 +356,6 @@
       "date": "2026-12-21",
       "lang": "English",
       "sentence": "Coco jumps out of bed and wiggles his tail."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "Coco shares his ruler with a friend."
-    },
-    {
-      "date": "2026-12-21",
-      "lang": "English",
-      "sentence": "Coco finds a crunchy bone in his bowl."
-    },
-    {
-      "date": "2026-12-20",
-      "lang": "English",
-      "sentence": "Coco sees a big cloud high up."
     }
   ]
 }

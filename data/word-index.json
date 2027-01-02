@@ -1,14 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:36:15.820Z",
+  "updatedAt": "2027-01-02T03:12:04.331Z",
   "counts": {
-    "vocab": 910,
-    "sentences": 688,
-    "englishVocab": 399,
-    "germanVocab": 511
+    "vocab": 925,
+    "sentences": 698,
+    "englishVocab": 404,
+    "germanVocab": 521
   },
   "words": {
     "English": [
+      "handlebar",
+      "trail marking",
+      "milk foam",
+      "daily special",
+      "play it safe",
       "action item",
       "flea market",
       "stock up",
@@ -410,6 +415,16 @@
       "relaxing"
     ],
     "German": [
+      "der Lenker",
+      "der Scheinwerfer",
+      "die Wegmarkierung",
+      "steil",
+      "die Theke",
+      "der Milchschaum",
+      "das Tagesgericht",
+      "die Beilage",
+      "auf Nummer sicher gehen",
+      "die Klausel",
       "die Maßnahme",
       "die Arbeitslast",
       "verteilen",
@@ -925,6 +940,56 @@
   },
   "recentSentences": [
     {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Before we start our ride, I need to adjust the handlebar and check the front light."
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "German",
+      "sentence": "Bevor wir unsere Radtour beginnen, muss ich den Lenker einstellen und den Scheinwerfer überprüfen."
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "The path is quite steep here, so following the bright trail marking will keep us safe."
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "German",
+      "sentence": "Der Pfad ist hier ziemlich steil, daher sorgt das Befolgen der deutlichen Wegmarkierung für unsere Sicherheit."
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Could I please order a hot latte at the counter with extra milk foam?"
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "German",
+      "sentence": "Könnte ich bitte direkt an der Theke einen heißen Latte mit extra Milchschaum bestellen?"
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Which side dish would you recommend to go with today's daily special?"
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "German",
+      "sentence": "Welche Beilage würden Sie zum heutigen Tagesgericht besonders empfehlen?"
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "English",
+      "sentence": "Before signing the apartment contract, let us play it safe and read every clause carefully."
+    },
+    {
+      "date": "2027-01-02",
+      "lang": "German",
+      "sentence": "Vor der Unterzeichnung des Wohnungsvertrags sollten wir lieber auf Nummer sicher gehen und jede Klausel sorgfältig prüfen."
+    },
+    {
       "date": "2027-01-01",
       "lang": "English",
       "sentence": "In today's sprint retrospective, we identified the main bottleneck and defined three clear action items for next week."
@@ -1023,56 +1088,6 @@
       "date": "2026-12-31",
       "lang": "German",
       "sentence": "Die unerwartete Wendung der Handlung hat mich völlig überrascht."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "English",
-      "sentence": "Let us check the metrics before proceeding with the canary release."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "German",
-      "sentence": "Lass uns die Messwerte überprüfen, bevor wir mit der Freigabe fortfahren."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "English",
-      "sentence": "I found a performance bottleneck in your pull request."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "German",
-      "sentence": "Ich habe einen Leistungsengpass in deinem Pull-Request gefunden."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "English",
-      "sentence": "From my perspective, we should simplify the user interface."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "German",
-      "sentence": "Aus meiner Sichtweise sollten wir die Benutzeroberfläche vereinfachen."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "English",
-      "sentence": "Sometimes I feel a bit overwhelmed when learning new frameworks."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "German",
-      "sentence": "Manchmal fühle ich mich ein bisschen überfordert, wenn ich neue Frameworks lerne."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "English",
-      "sentence": "Eating a balanced diet is essential for office workers."
-    },
-    {
-      "date": "2026-12-30",
-      "lang": "German",
-      "sentence": "Eine ausgewogene Ernährung ist für Büroarbeiter sehr wichtig."
     }
   ]
 }

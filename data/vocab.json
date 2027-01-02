@@ -1,5 +1,305 @@
 [
   {
+    "id": "en-20270102-01-01",
+    "legacyKey": "English:handlebar",
+    "lang": "English",
+    "level": "A2",
+    "word": "handlebar",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "자전거 핸들",
+    "example": "Make sure your handlebar is adjusted to the correct height.",
+    "tags": [
+      "cycling",
+      "parts"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-01"
+  },
+  {
+    "id": "de-20270102-01-02",
+    "legacyKey": "German:der Lenker",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Lenker",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Lenker)",
+    "gender": "der",
+    "plural": "die Lenker",
+    "meaning": "자전거 핸들",
+    "example": "Ich muss den Lenker vor der Abfahrt festziehen.",
+    "tags": [
+      "cycling",
+      "parts"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-01"
+  },
+  {
+    "id": "de-20270102-01-03",
+    "legacyKey": "German:der Scheinwerfer",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Scheinwerfer",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Scheinwerfer)",
+    "gender": "der",
+    "plural": "die Scheinwerfer",
+    "meaning": "전조등, 헤드라이트",
+    "example": "Der Scheinwerfer funktioniert nach dem Batteriewechsel wieder einwandfrei.",
+    "tags": [
+      "cycling",
+      "gear"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-01"
+  },
+  {
+    "id": "en-20270102-02-01",
+    "legacyKey": "English:trail marking",
+    "lang": "English",
+    "level": "B1",
+    "word": "trail marking",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "등산로 표식",
+    "example": "Follow the red trail marking so you do not lose your way.",
+    "tags": [
+      "hiking",
+      "navigation"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-02"
+  },
+  {
+    "id": "de-20270102-02-02",
+    "legacyKey": "German:die Wegmarkierung",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Wegmarkierung",
+    "pos": "noun",
+    "posDetail": "Feminin (die Wegmarkierungen)",
+    "gender": "die",
+    "plural": "die Wegmarkierungen",
+    "meaning": "등산로 표시, 길 표식",
+    "example": "Die rote Wegmarkierung führt uns direkt zum Gipfel.",
+    "tags": [
+      "hiking",
+      "navigation"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-02"
+  },
+  {
+    "id": "de-20270102-02-03",
+    "legacyKey": "German:steil",
+    "lang": "German",
+    "level": "B1",
+    "word": "steil",
+    "pos": "adj",
+    "posDetail": "Adjective",
+    "gender": null,
+    "plural": null,
+    "meaning": "가파른, 경사진",
+    "example": "Der Aufstieg war steil, aber der Ausblick hat sich gelohnt.",
+    "tags": [
+      "hiking",
+      "nature"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-02"
+  },
+  {
+    "id": "en-20270102-03-01",
+    "legacyKey": "English:milk foam",
+    "lang": "English",
+    "level": "A2",
+    "word": "milk foam",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "우유 거품",
+    "example": "She loves having thick milk foam on her morning cappuccino.",
+    "tags": [
+      "cafe",
+      "beverage"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-03"
+  },
+  {
+    "id": "de-20270102-03-02",
+    "legacyKey": "German:die Theke",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Theke",
+    "pos": "noun",
+    "posDetail": "Feminin (die Theken)",
+    "gender": "die",
+    "plural": "die Theken",
+    "meaning": "카운터, 주문대",
+    "example": "Bestellungen werden direkt an der Theke aufgenommen.",
+    "tags": [
+      "cafe",
+      "service"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-03"
+  },
+  {
+    "id": "de-20270102-03-03",
+    "legacyKey": "German:der Milchschaum",
+    "lang": "German",
+    "level": "B1",
+    "word": "der Milchschaum",
+    "pos": "noun",
+    "posDetail": "Maskulin (die Milchschäume)",
+    "gender": "der",
+    "plural": "die Milchschäume",
+    "meaning": "우유 거품",
+    "example": "Der Barista bereitet besonders cremigen Milchschaum zu.",
+    "tags": [
+      "cafe",
+      "beverage"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-03"
+  },
+  {
+    "id": "en-20270102-04-01",
+    "legacyKey": "English:daily special",
+    "lang": "English",
+    "level": "B1",
+    "word": "daily special",
+    "pos": "noun",
+    "posDetail": "Noun",
+    "gender": null,
+    "plural": null,
+    "meaning": "오늘의 특선 요리",
+    "example": "Ask the waiter about the daily special before ordering.",
+    "tags": [
+      "dining",
+      "restaurant"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-04"
+  },
+  {
+    "id": "de-20270102-04-02",
+    "legacyKey": "German:das Tagesgericht",
+    "lang": "German",
+    "level": "B1",
+    "word": "das Tagesgericht",
+    "pos": "noun",
+    "posDetail": "Neutrum (die Tagesgerichte)",
+    "gender": "das",
+    "plural": "die Tagesgerichte",
+    "meaning": "오늘의 메뉴, 오늘의 특선 요리",
+    "example": "Das heutige Tagesgericht wird mit frischem Salat serviert.",
+    "tags": [
+      "dining",
+      "restaurant"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-04"
+  },
+  {
+    "id": "de-20270102-04-03",
+    "legacyKey": "German:die Beilage",
+    "lang": "German",
+    "level": "B1",
+    "word": "die Beilage",
+    "pos": "noun",
+    "posDetail": "Feminin (die Beilagen)",
+    "gender": "die",
+    "plural": "die Beilagen",
+    "meaning": "사이드 메뉴, 곁들임 요리",
+    "example": "Möchten Sie Pommes oder Gemüse als Beilage?",
+    "tags": [
+      "dining",
+      "restaurant"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-04"
+  },
+  {
+    "id": "en-20270102-05-01",
+    "legacyKey": "English:play it safe",
+    "lang": "English",
+    "level": "B1",
+    "word": "play it safe",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "안전책을 쓰다, 신중을 기하다",
+    "example": "Instead of guessing, let's play it safe and read the instructions.",
+    "tags": [
+      "idiom",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-05"
+  },
+  {
+    "id": "de-20270102-05-02",
+    "legacyKey": "German:auf Nummer sicher gehen",
+    "lang": "German",
+    "level": "B1",
+    "word": "auf Nummer sicher gehen",
+    "pos": "phrase",
+    "posDetail": "Phrase",
+    "gender": null,
+    "plural": null,
+    "meaning": "안전책을 택하다, 확실하게 하다",
+    "example": "Wir sollten auf Nummer sicher gehen und ein Backup anlegen.",
+    "tags": [
+      "idiom",
+      "lifestyle"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-05"
+  },
+  {
+    "id": "de-20270102-05-03",
+    "legacyKey": "German:die Klausel",
+    "lang": "German",
+    "level": "B2",
+    "word": "die Klausel",
+    "pos": "noun",
+    "posDetail": "Feminin (die Klauseln)",
+    "gender": "die",
+    "plural": "die Klauseln",
+    "meaning": "(계약서의) 조항, 조목",
+    "example": "Wir müssen jede einzelne Klausel im Vertrag gründlich prüfen.",
+    "tags": [
+      "contract",
+      "business"
+    ],
+    "reviewStatus": "New",
+    "date": "2027-01-02",
+    "pairId": "20270102-05"
+  },
+  {
     "id": "en-action-item",
     "legacyKey": "English:action item",
     "lang": "English",

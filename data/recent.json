@@ -1,6 +1,306 @@
 {
-  "cutoffIso": "2026-10-03",
+  "cutoffIso": "2026-10-04",
   "vocab": [
+    {
+      "id": "en-20270102-01-01",
+      "legacyKey": "English:handlebar",
+      "lang": "English",
+      "level": "A2",
+      "word": "handlebar",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "자전거 핸들",
+      "example": "Make sure your handlebar is adjusted to the correct height.",
+      "tags": [
+        "cycling",
+        "parts"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-01"
+    },
+    {
+      "id": "de-20270102-01-02",
+      "legacyKey": "German:der Lenker",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Lenker",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Lenker)",
+      "gender": "der",
+      "plural": "die Lenker",
+      "meaning": "자전거 핸들",
+      "example": "Ich muss den Lenker vor der Abfahrt festziehen.",
+      "tags": [
+        "cycling",
+        "parts"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-01"
+    },
+    {
+      "id": "de-20270102-01-03",
+      "legacyKey": "German:der Scheinwerfer",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Scheinwerfer",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Scheinwerfer)",
+      "gender": "der",
+      "plural": "die Scheinwerfer",
+      "meaning": "전조등, 헤드라이트",
+      "example": "Der Scheinwerfer funktioniert nach dem Batteriewechsel wieder einwandfrei.",
+      "tags": [
+        "cycling",
+        "gear"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-01"
+    },
+    {
+      "id": "en-20270102-02-01",
+      "legacyKey": "English:trail marking",
+      "lang": "English",
+      "level": "B1",
+      "word": "trail marking",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "등산로 표식",
+      "example": "Follow the red trail marking so you do not lose your way.",
+      "tags": [
+        "hiking",
+        "navigation"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-02"
+    },
+    {
+      "id": "de-20270102-02-02",
+      "legacyKey": "German:die Wegmarkierung",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Wegmarkierung",
+      "pos": "noun",
+      "posDetail": "Feminin (die Wegmarkierungen)",
+      "gender": "die",
+      "plural": "die Wegmarkierungen",
+      "meaning": "등산로 표시, 길 표식",
+      "example": "Die rote Wegmarkierung führt uns direkt zum Gipfel.",
+      "tags": [
+        "hiking",
+        "navigation"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-02"
+    },
+    {
+      "id": "de-20270102-02-03",
+      "legacyKey": "German:steil",
+      "lang": "German",
+      "level": "B1",
+      "word": "steil",
+      "pos": "adj",
+      "posDetail": "Adjective",
+      "gender": null,
+      "plural": null,
+      "meaning": "가파른, 경사진",
+      "example": "Der Aufstieg war steil, aber der Ausblick hat sich gelohnt.",
+      "tags": [
+        "hiking",
+        "nature"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-02"
+    },
+    {
+      "id": "en-20270102-03-01",
+      "legacyKey": "English:milk foam",
+      "lang": "English",
+      "level": "A2",
+      "word": "milk foam",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "우유 거품",
+      "example": "She loves having thick milk foam on her morning cappuccino.",
+      "tags": [
+        "cafe",
+        "beverage"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-03"
+    },
+    {
+      "id": "de-20270102-03-02",
+      "legacyKey": "German:die Theke",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Theke",
+      "pos": "noun",
+      "posDetail": "Feminin (die Theken)",
+      "gender": "die",
+      "plural": "die Theken",
+      "meaning": "카운터, 주문대",
+      "example": "Bestellungen werden direkt an der Theke aufgenommen.",
+      "tags": [
+        "cafe",
+        "service"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-03"
+    },
+    {
+      "id": "de-20270102-03-03",
+      "legacyKey": "German:der Milchschaum",
+      "lang": "German",
+      "level": "B1",
+      "word": "der Milchschaum",
+      "pos": "noun",
+      "posDetail": "Maskulin (die Milchschäume)",
+      "gender": "der",
+      "plural": "die Milchschäume",
+      "meaning": "우유 거품",
+      "example": "Der Barista bereitet besonders cremigen Milchschaum zu.",
+      "tags": [
+        "cafe",
+        "beverage"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-03"
+    },
+    {
+      "id": "en-20270102-04-01",
+      "legacyKey": "English:daily special",
+      "lang": "English",
+      "level": "B1",
+      "word": "daily special",
+      "pos": "noun",
+      "posDetail": "Noun",
+      "gender": null,
+      "plural": null,
+      "meaning": "오늘의 특선 요리",
+      "example": "Ask the waiter about the daily special before ordering.",
+      "tags": [
+        "dining",
+        "restaurant"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-04"
+    },
+    {
+      "id": "de-20270102-04-02",
+      "legacyKey": "German:das Tagesgericht",
+      "lang": "German",
+      "level": "B1",
+      "word": "das Tagesgericht",
+      "pos": "noun",
+      "posDetail": "Neutrum (die Tagesgerichte)",
+      "gender": "das",
+      "plural": "die Tagesgerichte",
+      "meaning": "오늘의 메뉴, 오늘의 특선 요리",
+      "example": "Das heutige Tagesgericht wird mit frischem Salat serviert.",
+      "tags": [
+        "dining",
+        "restaurant"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-04"
+    },
+    {
+      "id": "de-20270102-04-03",
+      "legacyKey": "German:die Beilage",
+      "lang": "German",
+      "level": "B1",
+      "word": "die Beilage",
+      "pos": "noun",
+      "posDetail": "Feminin (die Beilagen)",
+      "gender": "die",
+      "plural": "die Beilagen",
+      "meaning": "사이드 메뉴, 곁들임 요리",
+      "example": "Möchten Sie Pommes oder Gemüse als Beilage?",
+      "tags": [
+        "dining",
+        "restaurant"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-04"
+    },
+    {
+      "id": "en-20270102-05-01",
+      "legacyKey": "English:play it safe",
+      "lang": "English",
+      "level": "B1",
+      "word": "play it safe",
+      "pos": "phrase",
+      "posDetail": "Phrase",
+      "gender": null,
+      "plural": null,
+      "meaning": "안전책을 쓰다, 신중을 기하다",
+      "example": "Instead of guessing, let's play it safe and read the instructions.",
+      "tags": [
+        "idiom",
+        "lifestyle"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-05"
+    },
+    {
+      "id": "de-20270102-05-02",
+      "legacyKey": "German:auf Nummer sicher gehen",
+      "lang": "German",
+      "level": "B1",
+      "word": "auf Nummer sicher gehen",
+      "pos": "phrase",
+      "posDetail": "Phrase",
+      "gender": null,
+      "plural": null,
+      "meaning": "안전책을 택하다, 확실하게 하다",
+      "example": "Wir sollten auf Nummer sicher gehen und ein Backup anlegen.",
+      "tags": [
+        "idiom",
+        "lifestyle"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-05"
+    },
+    {
+      "id": "de-20270102-05-03",
+      "legacyKey": "German:die Klausel",
+      "lang": "German",
+      "level": "B2",
+      "word": "die Klausel",
+      "pos": "noun",
+      "posDetail": "Feminin (die Klauseln)",
+      "gender": "die",
+      "plural": "die Klauseln",
+      "meaning": "(계약서의) 조항, 조목",
+      "example": "Wir müssen jede einzelne Klausel im Vertrag gründlich prüfen.",
+      "tags": [
+        "contract",
+        "business"
+      ],
+      "reviewStatus": "New",
+      "date": "2027-01-02",
+      "pairId": "20270102-05"
+    },
     {
       "id": "en-action-item",
       "legacyKey": "English:action item",
@@ -15223,6 +15523,201 @@
     }
   ],
   "sentences": [
+    {
+      "id": "s-en-20270102-01-before-we-start-our-ride",
+      "legacyKey": "English:Before we start our ride, I need to adjust the handlebar and check the front light.",
+      "pairId": "20270102-01",
+      "lang": "English",
+      "level": "A2",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "Before we start our ride, I need to adjust the handlebar and check the front light.",
+      "translation": "라이딩을 시작하기 전에 핸들을 조절하고 전조등을 확인해야 해요.",
+      "cloze": "adjust the handlebar",
+      "keyPoints": "need to + 동사원형 구조와 자전거 주요 부품 명사 handlebar의 활용",
+      "vocabIds": [
+        "en-20270102-01-01"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-de-20270102-01-bevor-wir-unsere-radtour",
+      "legacyKey": "German:Bevor wir unsere Radtour beginnen, muss ich den Lenker einstellen und den Scheinwerfer überprüfen.",
+      "pairId": "20270102-01",
+      "lang": "German",
+      "level": "B1",
+      "topic": "cycling",
+      "tags": [
+        "cycling"
+      ],
+      "sentence": "Bevor wir unsere Radtour beginnen, muss ich den Lenker einstellen und den Scheinwerfer überprüfen.",
+      "translation": "자전거 투어를 시작하기 전에 핸들을 맞추고 전조등을 점검해야 합니다.",
+      "cloze": "den Lenker einstellen",
+      "keyPoints": "접속사 Bevor 후치문 구조 및 남성 4격 명사 목적어(den Lenker, den Scheinwerfer)",
+      "vocabIds": [
+        "de-20270102-01-02",
+        "de-20270102-01-03"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-en-20270102-02-the-path-is-quite-steep",
+      "legacyKey": "English:The path is quite steep here, so following the bright trail marking will keep us safe.",
+      "pairId": "20270102-02",
+      "lang": "English",
+      "level": "B1",
+      "topic": "outdoor",
+      "tags": [
+        "outdoor"
+      ],
+      "sentence": "The path is quite steep here, so following the bright trail marking will keep us safe.",
+      "translation": "여기 길은 꽤 가파르므로 눈에 띄는 등산로 표식을 따라가야 안전합니다.",
+      "cloze": "trail marking",
+      "keyPoints": "동명사 주어(following...)와 5형식 사역적 맥락(keep us safe)",
+      "vocabIds": [
+        "en-20270102-02-01"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-de-20270102-02-der-pfad-ist-hier-ziemli",
+      "legacyKey": "German:Der Pfad ist hier ziemlich steil, daher sorgt das Befolgen der deutlichen Wegmarkierung für unsere Sicherheit.",
+      "pairId": "20270102-02",
+      "lang": "German",
+      "level": "B2",
+      "topic": "outdoor",
+      "tags": [
+        "outdoor"
+      ],
+      "sentence": "Der Pfad ist hier ziemlich steil, daher sorgt das Befolgen der deutlichen Wegmarkierung für unsere Sicherheit.",
+      "translation": "길이 여기서 꽤 가파르기 때문에 선명한 길 표식을 따라가는 것이 안전을 지켜줍니다.",
+      "cloze": "Wegmarkierung",
+      "keyPoints": "원인-결과 접속부사 daher 및 2격 속격 수식(das Befolgen der deutlichen Wegmarkierung)",
+      "vocabIds": [
+        "de-20270102-02-02",
+        "de-20270102-02-03"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-en-20270102-03-could-i-please-order-a-h",
+      "legacyKey": "English:Could I please order a hot latte at the counter with extra milk foam?",
+      "pairId": "20270102-03",
+      "lang": "English",
+      "level": "A2",
+      "topic": "cafe",
+      "tags": [
+        "cafe"
+      ],
+      "sentence": "Could I please order a hot latte at the counter with extra milk foam?",
+      "translation": "카운터에서 우유 거품을 추가한 따뜻한 라테 한 잔 주문할 수 있을까요?",
+      "cloze": "milk foam",
+      "keyPoints": "정중한 요청의 Could I please + 동사원형 패턴",
+      "vocabIds": [
+        "en-20270102-03-01"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-de-20270102-03-koennte-ich-bitte-direkt",
+      "legacyKey": "German:Könnte ich bitte direkt an der Theke einen heißen Latte mit extra Milchschaum bestellen?",
+      "pairId": "20270102-03",
+      "lang": "German",
+      "level": "B1",
+      "topic": "cafe",
+      "tags": [
+        "cafe"
+      ],
+      "sentence": "Könnte ich bitte direkt an der Theke einen heißen Latte mit extra Milchschaum bestellen?",
+      "translation": "카운터에서 우유 거품을 추가한 따뜻한 라테를 바로 주문할 수 있을까요?",
+      "cloze": "Milchschaum",
+      "keyPoints": "접속법 2식 Könnte를 활용한 공손한 주문 및 남성 4격 관사(einen heißen Latte)",
+      "vocabIds": [
+        "de-20270102-03-02",
+        "de-20270102-03-03"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-en-20270102-04-which-side-dish-would-yo",
+      "legacyKey": "English:Which side dish would you recommend to go with today's daily special?",
+      "pairId": "20270102-04",
+      "lang": "English",
+      "level": "B1",
+      "topic": "dining",
+      "tags": [
+        "dining"
+      ],
+      "sentence": "Which side dish would you recommend to go with today's daily special?",
+      "translation": "오늘의 특선 메뉴와 어울리는 사이드 메뉴로 무엇을 추천하시나요?",
+      "cloze": "daily special",
+      "keyPoints": "which + 명사 의문문 형태와 to go with의 조합",
+      "vocabIds": [
+        "en-20270102-04-01"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-de-20270102-04-welche-beilage-wuerden-si",
+      "legacyKey": "German:Welche Beilage würden Sie zum heutigen Tagesgericht besonders empfehlen?",
+      "pairId": "20270102-04",
+      "lang": "German",
+      "level": "B2",
+      "topic": "dining",
+      "tags": [
+        "dining"
+      ],
+      "sentence": "Welche Beilage würden Sie zum heutigen Tagesgericht besonders empfehlen?",
+      "translation": "오늘의 특선 요리에 어울리는 사이드 메뉴로 무엇을 특히 추천하시겠어요?",
+      "cloze": "Tagesgericht",
+      "keyPoints": "würden Sie + 동사원형의 완곡한 존칭 질문 및 3격 전치사 zum(zu dem) 결합",
+      "vocabIds": [
+        "de-20270102-04-02",
+        "de-20270102-04-03"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-en-20270102-05-before-signing-the-apart",
+      "legacyKey": "English:Before signing the apartment contract, let us play it safe and read every clause carefully.",
+      "pairId": "20270102-05",
+      "lang": "English",
+      "level": "B1",
+      "topic": "idiom",
+      "tags": [
+        "idiom"
+      ],
+      "sentence": "Before signing the apartment contract, let us play it safe and read every clause carefully.",
+      "translation": "아파트 계약서에 서명하기 전에 안전을 기해서 모든 조항을 꼼꼼히 읽어봅시다.",
+      "cloze": "play it safe",
+      "keyPoints": "전치사 before + 동명사(-ing)와 let us 권유형 문장",
+      "vocabIds": [
+        "en-20270102-05-01"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "id": "s-de-20270102-05-vor-der-unterzeichnung-d",
+      "legacyKey": "German:Vor der Unterzeichnung des Wohnungsvertrags sollten wir lieber auf Nummer sicher gehen und jede Klausel sorgfältig prüfen.",
+      "pairId": "20270102-05",
+      "lang": "German",
+      "level": "B2",
+      "topic": "idiom",
+      "tags": [
+        "idiom"
+      ],
+      "sentence": "Vor der Unterzeichnung des Wohnungsvertrags sollten wir lieber auf Nummer sicher gehen und jede Klausel sorgfältig prüfen.",
+      "translation": "주택 임대 계약서에 서명하기 전에 우리는 확실을 기해 각 조항을 꼼꼼하게 검토해야 합니다.",
+      "cloze": "auf Nummer sicher gehen",
+      "keyPoints": "명사구 vor der Unterzeichnung des... 속격 구조 및 숙어 auf Nummer sicher gehen",
+      "vocabIds": [
+        "de-20270102-05-02",
+        "de-20270102-05-03"
+      ],
+      "date": "2027-01-02"
+    },
     {
       "id": "s-en-20270101-01-in-today-s-sprint-retros",
       "legacyKey": "English:In today's sprint retrospective, we identified the main bottleneck and defined three clear action items for next week.",
